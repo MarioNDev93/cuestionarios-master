@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCEI-T2-01",
+        "num": 1,
+        "question": "¿Cuál es la finalidad principal del proceso de concreción curricular?",
+        "options": {
+            "A": "Sustituir los decretos autonómicos por las normas internas aprobadas por cada departamento didáctico.",
+            "B": "Transformar el currículo oficial prescrito en el currículo que efectivamente se enseña en el aula, adaptándolo al alumnado y al entorno.",
+            "C": "Establecer un listado único y cerrado de actividades obligatorias para todos los centros de una misma comunidad autónoma.",
+            "D": "Eliminar la intervención del profesorado en la ordenación temporal de los saberes básicos de cada materia."
+        },
+        "correct": "B",
+        "justification": "La concreción curricular se define como el proceso por el que el currículo oficial o prescrito pasa a ser el currículo enseñado en el aula, conectando lo establecido normativamente con las decisiones educativas reales del centro y adaptándolo a las características socioeducativas del alumnado y su entorno."
+    },
+    {
+        "id": "PCEI-T2-02",
+        "num": 2,
+        "question": "¿Qué debe hacer un centro educativo en ejercicio de su autonomía cuando el decreto de secundaria no concreta la gradación de los elementos curriculares por nivel?",
+        "options": {
+            "A": "Aplazar la impartición de esos elementos hasta que la inspección educativa publique una resolución específica.",
+            "B": "Aplicar exactamente el mismo nivel de desempeño en todos los cursos de la etapa para garantizar la igualdad.",
+            "C": "Establecer dicha gradación por nivel educativo adecuándola a las características de su alumnado y entorno.",
+            "D": "Suprimir esos elementos curriculares de la propuesta pedagógica hasta que se modifique el real decreto estatal."
+        },
+        "correct": "C",
+        "justification": "En ejercicio de su autonomía, corresponde a los centros desarrollar, completar, adecuar y concretar el currículo del decreto de secundaria, estableciendo la gradación de los elementos curriculares por nivel cuando la norma no la haya concretado."
+    },
+    {
+        "id": "PCEI-T2-03",
+        "num": 3,
+        "question": "¿Cómo se define la línea pedagógica de un centro educativo y en qué documento se concreta?",
+        "options": {
+            "A": "Como el conjunto de estrategias, procedimientos, técnicas y acciones coordinadas para facilitar el aprendizaje y alcanzar las competencias, concretado en el Proyecto educativo.",
+            "B": "Como la distribución horaria semanal de cada materia optativa, concretada exclusivamente en las actas de cada departamento didáctico.",
+            "C": "Como el repertorio oficial de libros de texto y plataformas digitales obligatorias, concretado en el currículo prescrito estatal.",
+            "D": "Como el protocolo administrativo de supervisión docente aplicado por la inspección educativa, concretado en las memorias finales."
+        },
+        "correct": "A",
+        "justification": "Cada centro define y concreta de forma consciente y reflexiva su línea pedagógica en su Proyecto educativo, entendiéndose como el conjunto de estrategias, procedimientos, técnicas y acciones organizadas, planificadas y coordinadas para facilitar el aprendizaje y lograr las competencias."
+    },
+    {
+        "id": "PCEI-T2-04",
+        "num": 4,
+        "question": "En la infografía general de cuatro niveles de concreción curricular presentada en los materiales, ¿qué elemento ocupa el cuarto nivel y a quién se atribuye?",
+        "options": {
+            "A": "Las propuestas pedagógicas de departamento, atribuidas a la jefatura de estudios.",
+            "B": "La concreción curricular de centro, atribuida al consejo escolar.",
+            "C": "Los decretos autonómicos de desarrollo, atribuidos a las consejerías de educación.",
+            "D": "Las adaptaciones curriculares significativas, atribuidas al profesorado."
+        },
+        "correct": "D",
+        "justification": "La infografía de cuatro niveles sitúa en el nivel 1 el currículo prescrito, en el nivel 2 el Proyecto educativo, en el nivel 3 las programaciones de aula y en el nivel 4 las adaptaciones curriculares significativas, atribuidas al profesorado."
+    },
+    {
+        "id": "PCEI-T2-05",
+        "num": 5,
+        "question": "¿Qué órgano tiene la competencia de aprobar y evaluar la concreción curricular de centro?",
+        "options": {
+            "A": "La jefatura de cada departamento didáctico de forma individual.",
+            "B": "El claustro del centro educativo.",
+            "C": "La inspección educativa mediante resolución anual.",
+            "D": "El equipo docente de cada grupo en su sesión inicial."
+        },
+        "correct": "B",
+        "justification": "La concreción curricular de centro recoge las propuestas pedagógicas de los distintos departamentos didácticos, forma parte del Proyecto educativo y es el claustro quien la aprueba y evalúa."
+    },
+    {
+        "id": "PCEI-T2-06",
+        "num": 6,
+        "question": "¿Cuál de las siguientes afirmaciones describe correctamente la responsabilidad y función de la propuesta pedagógica de departamento?",
+        "options": {
+            "A": "La elabora y evalúa el claustro en pleno para fijar la distribución temporal diaria de cada aula.",
+            "B": "La redacta únicamente la inspección educativa para homogeneizar los criterios de calificación entre distintos institutos.",
+            "C": "La elabora y evalúa cada departamento didáctico, coordinado por su jefe/a, para desarrollar, completar, adecuar y concretar el currículo de las materias asignadas.",
+            "D": "Sustituye al Proyecto educativo del centro y exime al profesorado de elaborar programaciones de aula."
+        },
+        "correct": "C",
+        "justification": "Cada departamento didáctico, coordinado y dirigido por su jefe o jefa, elabora y evalúa la propuesta pedagógica de sus materias asignadas, concretando sus elementos curriculares e incluyendo instrumentos de recogida de información y medidas de inclusión."
+    },
+    {
+        "id": "PCEI-T2-07",
+        "num": 7,
+        "question": "¿A través de qué documentos supervisa y realiza el seguimiento de la concreción curricular la inspección educativa?",
+        "options": {
+            "A": "A través de las propuestas pedagógicas de departamento y de las programaciones de aula.",
+            "B": "A través de los reales decretos estatales y de las recomendaciones del Consejo de Europa.",
+            "C": "Únicamente a través de las calificaciones finales obtenidas por el alumnado en cada evaluación.",
+            "D": "Exclusivamente mediante las entrevistas individuales mantenidas con las familias al inicio de curso."
+        },
+        "correct": "A",
+        "justification": "Según el desarrollo documental de la concreción curricular, la inspección educativa supervisa y realiza el seguimiento de dicho proceso a través de las propuestas pedagógicas de departamento y de las programaciones de aula."
+    },
+    {
+        "id": "PCEI-T2-08",
+        "num": 8,
+        "question": "En la Comunidad Valenciana, ¿qué denominación sustituye a la anterior «programación didáctica» dentro de los documentos de concreción curricular?",
+        "options": {
+            "A": "Programación de aula.",
+            "B": "Línea pedagógica.",
+            "C": "Currículo prescrito.",
+            "D": "Propuesta pedagógica."
+        },
+        "correct": "D",
+        "justification": "El material especifica que en la Comunidad Valenciana la denominación «propuesta pedagógica» sustituye a la anterior «programación didáctica» como documento del departamento que concreta el currículo de las materias asignadas."
+    },
+    {
+        "id": "PCEI-T2-09",
+        "num": 9,
+        "question": "¿Cuál es la relación correcta entre la propuesta pedagógica de departamento y la programación de aula?",
+        "options": {
+            "A": "La propuesta pedagógica la redacta cada docente de manera independiente y posteriormente el departamento la recopila sin revisarla.",
+            "B": "La programación de aula la elabora cada docente para cada materia o ámbito, nivel y grupo, debiendo ser coherente con la propuesta pedagógica del departamento.",
+            "C": "Ambas son elaboradas y aprobadas exclusivamente por el claustro con carácter plurianual e inmodificable.",
+            "D": "La programación de aula sustituye a la propuesta pedagógica en aquellos departamentos que cuentan con un único docente."
+        },
+        "correct": "B",
+        "justification": "Cada docente elabora y evalúa una programación de aula por cada materia o ámbito que imparte, para cada nivel y grupo, garantizando su coherencia con la propuesta pedagógica del departamento y proyectando las intenciones educativas en situaciones de aprendizaje."
+    },
+    {
+        "id": "PCEI-T2-10",
+        "num": 10,
+        "question": "Un docente de Informática imparte Digitalización en dos grupos distintos de 4.º de ESO con características, intereses y necesidades de apoyo educativo diferentes. ¿Cómo debe proceder respecto a su programación de aula?",
+        "options": {
+            "A": "Debe aplicar exactamente la misma secuencia de actividades y tiempos en ambos grupos para respetar el orden literal del currículo prescrito.",
+            "B": "Debe delegar en la jefatura de departamento la redacción de dos propuestas pedagógicas diferentes para cada grupo.",
+            "C": "Debe elaborar y evaluar la programación de aula ajustada a cada nivel y grupo, organizando situaciones de aprendizaje contextualizadas y previendo adaptaciones inclusivas conforme al DUA.",
+            "D": "Debe eliminar los criterios de evaluación en el grupo con alumnado con necesidad específica de apoyo educativo."
+        },
+        "correct": "C",
+        "justification": "La programación de aula se elabora para cada materia o ámbito, nivel y grupo, ajustando las situaciones de aprendizaje a las características, intereses y necesidades del alumnado y previendo adaptaciones inclusivas conforme a los principios del DUA."
+    },
+    {
+        "id": "PCEI-T2-11",
+        "num": 11,
+        "question": "¿Cuáles son los seis elementos mínimos establecidos en el material para la estructura de una programación de aula?",
+        "options": {
+            "A": "Currículo prescrito, línea pedagógica, claustro, departamento, inspección educativa y memoria final.",
+            "B": "Relevancia, significado, motivación, amplitud, profundidad y diversidad.",
+            "C": "Conocimientos, capacidades, actitudes, decretos autonómicos, reales decretos y evaluación cualitativa.",
+            "D": "Situaciones de aprendizaje, criterios de evaluación, espacios, tiempo, recursos y materiales, e inclusión."
+        },
+        "correct": "D",
+        "justification": "Los seis elementos mínimos que debe prever la programación de aula son: A) situaciones de aprendizaje adaptadas al grupo, B) criterios de evaluación asociados, C) organización de espacios, D) distribución temporal, E) selección y organización de recursos y materiales, y F) medidas de respuesta educativa para la inclusión."
+    },
+    {
+        "id": "PCEI-T2-12",
+        "num": 12,
+        "question": "En la plantilla ilustrativa de situaciones de aprendizaje analizada en el tema, ¿qué diferencia los campos adicionales de la plantilla respecto a los seis elementos mínimos de la programación de aula?",
+        "options": {
+            "A": "Los campos adicionales concretan dichos mínimos en una ficha de trabajo (como título, justificación, retos del siglo XXI y ODS o instrumentos de recogida de información), sin constituir una lista distinta de mínimos.",
+            "B": "Los campos adicionales sustituyen legalmente a los seis elementos mínimos y anulan la necesidad de prever medidas de inclusión.",
+            "C": "Los seis elementos mínimos solo se aplican en Educación Primaria, mientras que los campos de la plantilla son exclusivos de Formación Profesional.",
+            "D": "Los campos adicionales corresponden únicamente a la concreción curricular de centro que aprueba el consejo escolar."
+        },
+        "correct": "A",
+        "justification": "El material aclara que el modelo visual de plantilla concreta los seis elementos mínimos mediante campos adicionales (como justificación, retos del siglo XXI, ODS o instrumentos de valoración del progreso), pero conviene reconocerlos como componentes de la plantilla y no confundirlos con una lista distinta de mínimos."
+    },
+    {
+        "id": "PCEI-T2-13",
+        "num": 13,
+        "question": "¿Cómo se definen los contenidos curriculares y cuál es su función respecto a las competencias específicas?",
+        "options": {
+            "A": "Son únicamente los datos teóricos y fechas históricas que deben memorizarse al margen de cualquier destreza o actitud.",
+            "B": "Son los conocimientos, destrezas y actitudes propios de una materia o ámbito cuyo aprendizaje es necesario para adquirir las competencias específicas.",
+            "C": "Son el listado cerrado de temas cuya ordenación normativa obliga a impartirlos en la misma secuencia en que figuran en el boletín oficial.",
+            "D": "Son los instrumentos de calificación cuantitativa que sustituyen a los criterios de evaluación en la propuesta pedagógica."
+        },
+        "correct": "B",
+        "justification": "Los contenidos curriculares (también denominados saberes básicos en las plantillas) se definen como los conocimientos, destrezas y actitudes propios de una materia o ámbito necesarios para adquirir las competencias específicas, estando al servicio de su desarrollo."
+    },
+    {
+        "id": "PCEI-T2-14",
+        "num": 14,
+        "question": "Según la recomendación del Consejo de Europa de 22 de mayo de 2018 citada en el material, ¿qué tres componentes integran una competencia?",
+        "options": {
+            "A": "Selección, secuenciación y organización.",
+            "B": "Espacios, tiempos y recursos materiales.",
+            "C": "Conocimientos, capacidades y actitudes.",
+            "D": "Relevancia, profundidad y equidad."
+        },
+        "correct": "C",
+        "justification": "La presentación recoge la definición del anexo de la recomendación del Consejo de Europa de 22 de mayo de 2018, donde las competencias se definen como una combinación de conocimientos (hechos, conceptos, teorías), capacidades (habilidad para realizar procesos y usar conocimientos) y actitudes (disposición para actuar o reaccionar)."
+    },
+    {
+        "id": "PCEI-T2-15",
+        "num": 15,
+        "question": "Un equipo docente observa que, en el decreto curricular de su materia, un bloque de saberes básicos aparece redactado en último lugar, pero consideran esencial trabajarlo desde el primer trimestre para abordar proyectos prácticos. ¿Es pedagógicamente correcto alterar ese orden?",
+        "options": {
+            "A": "No, porque el orden en que los saberes aparecen en el currículo oficial constituye una secuencia de aprendizaje obligatoria.",
+            "B": "Solo si se suprimen definitivamente los bloques anteriores para compensar la carga horaria del trimestre.",
+            "C": "Únicamente cuando así lo solicite por escrito la mayoría de las familias del grupo al inicio del curso.",
+            "D": "Sí, porque el orden en que aparecen en el currículo no implica una secuencia de aprendizaje; el equipo educativo puede priorizarlos, agruparlos y articularlos según criterios pedagógicos."
+        },
+        "correct": "D",
+        "justification": "El material subraya que el orden en que los saberes aparecen en el currículo de una materia no establece por sí solo el orden de aprendizaje; el equipo educativo puede profundizar más en unos que en otros, agruparlos y articularlos atendiendo a la concreción del centro, la diversidad del grupo y el contexto."
+    },
+    {
+        "id": "PCEI-T2-16",
+        "num": 16,
+        "question": "¿Qué diferencia conceptual existe entre seleccionar, secuenciar y organizar los contenidos curriculares?",
+        "options": {
+            "A": "Seleccionar responde a qué enseñar; secuenciar, a en qué orden enseñarlo; y organizar, a cómo estructurarlo para facilitar el aprendizaje.",
+            "B": "Seleccionar responde a en qué orden enseñar; secuenciar, a cómo estructurarlos con recursos; y organizar, a qué contenidos incorporar.",
+            "C": "Seleccionar corresponde exclusivamente al Ministerio; secuenciar, al claustro; y organizar, a la inspección educativa.",
+            "D": "Los tres términos designan exactamente la misma operación técnica consistente en copiar los saberes básicos en la plantilla."
+        },
+        "correct": "A",
+        "justification": "La selección determina qué se enseñará según objetivos y necesidades; la secuenciación define en qué orden se enseñará para construir progresivamente la comprensión; y la organización establece cómo se estructurará, agrupará y apoyará con recursos el contenido."
+    },
+    {
+        "id": "PCEI-T2-17",
+        "num": 17,
+        "question": "¿Qué exige el criterio de selección de contenidos denominado «amplitud y profundidad»?",
+        "options": {
+            "A": "Incluir exclusivamente contenidos teóricos muy extensos aunque no puedan trabajarse con detalle durante el curso.",
+            "B": "Valorar y equilibrar tanto la cantidad de contenidos como su nivel de detalle y complejidad, evitando sobrecargar o tratarlo todo superficialmente.",
+            "C": "Relacionar todos los saberes básicos con las aspiraciones profesionales futuras del alumnado.",
+            "D": "Garantizar que cada unidad didáctica incluya exactamente el mismo número de páginas de lectura."
+        },
+        "correct": "B",
+        "justification": "El criterio de amplitud y profundidad exige valorar tanto la cantidad de contenidos seleccionados como el nivel de detalle y complejidad con que se abordan, equilibrando ambos aspectos para no sobrecargar al alumnado ni caer en la superficialidad."
+    },
+    {
+        "id": "PCEI-T2-18",
+        "num": 18,
+        "question": "Al planificar los contenidos de una materia, un docente decide incorporar ejemplos y enfoques procedentes de diversas culturas y realidades sociales para favorecer la inclusión de todo su alumnado. ¿Qué criterio de selección de contenidos está aplicando?",
+        "options": {
+            "A": "Secuencia temática.",
+            "B": "Progresión lógica y progresiva.",
+            "C": "Diversidad y equidad.",
+            "D": "Agrupación lógica."
+        },
+        "correct": "C",
+        "justification": "El criterio de selección «diversidad y equidad» exige incluir variedad de contenidos y enfoques que reflejen diferentes perspectivas y culturas, promoviendo así la equidad y la inclusión educativa."
+    },
+    {
+        "id": "PCEI-T2-19",
+        "num": 19,
+        "question": "¿Cuáles son los tres criterios de secuenciación de los contenidos recogidos en el tema?",
+        "options": {
+            "A": "Estructura clara, agrupación lógica y recursos de apoyo.",
+            "B": "Relevancia y pertinencia, importancia y significado, e interés y motivación.",
+            "C": "Currículo prescrito, línea pedagógica y programación de aula.",
+            "D": "Progresión lógica y progresiva, conexiones y relaciones, y secuencia temática."
+        },
+        "correct": "D",
+        "justification": "Los criterios de secuenciación orientados a ordenar la enseñanza para construir progresivamente la comprensión son: progresión lógica y progresiva (de lo simple a lo complejo), conexiones y relaciones (favoreciendo la transferencia) y secuencia temática (agrupación en unidades coherentes)."
+    },
+    {
+        "id": "PCEI-T2-20",
+        "num": 20,
+        "question": "En el diseño de una unidad de aprendizaje, una profesora prepara materiales de lectura graduados, actividades prácticas y herramientas digitales para respaldar la estructura de los contenidos, permitiendo además ajustar el ritmo según la evolución del grupo. ¿A qué criterios de organización de contenidos responde esta actuación?",
+        "options": {
+            "A": "Recursos de apoyo y flexibilidad.",
+            "B": "Interés y motivación, y relevancia y pertinencia.",
+            "C": "Progresión lógica y secuencia temática.",
+            "D": "Concreción curricular de centro y línea pedagógica."
+        },
+        "correct": "A",
+        "justification": "Dentro de los criterios de organización de los contenidos (cómo estructurarlos para facilitar el aprendizaje), «recursos de apoyo» consiste en proporcionar materiales de lectura, actividades prácticas y herramientas digitales, mientras que «flexibilidad» permite adaptar la estructura según las necesidades del alumnado y los cambios del entorno."
+    }
+]
