@@ -1,0 +1,1042 @@
+[
+    {
+        "id": "PCEI-global-01",
+        "num": 1,
+        "question": "Según el enfoque de diseño competencial propuesto en los materiales, ¿qué tres elementos integran la composición de la acción competencial descrita por Zabala y Arnau (2018)?",
+        "options": {
+            "A": "Objetivo general, criterio de evaluación e instrumento de calificación.",
+            "B": "Acción (qué), objeto de aprendizaje (con qué) y contexto (cómo y para qué).",
+            "C": "Competencia clave, saber básico y situación de aprendizaje.",
+            "D": "Resultado de aprendizaje, contenido procedimental y evidencia de logro."
+        },
+        "correct": "B",
+        "justification": "El diseño competencial integra tres componentes definidos bajo la fórmula A + O + C según Zabala y Arnau (2018): acción (qué), objeto de aprendizaje (con qué) y contexto (cómo y para qué)."
+    },
+    {
+        "id": "PCEI-global-02",
+        "num": 2,
+        "question": "En Educación Secundaria Obligatoria y Bachillerato, ¿qué órgano coordina el trabajo de concreción curricular y programación en el centro educativo?",
+        "options": {
+            "A": "El Consejo Escolar del centro.",
+            "B": "El equipo educativo de cada grupo.",
+            "C": "La Comisión de Coordinación Pedagógica (COCOPE).",
+            "D": "El departamento de orientación educativa."
+        },
+        "correct": "C",
+        "justification": "Según los materiales del curso, la Comisión de Coordinación Pedagógica (COCOPE) es el órgano encargado de coordinar el trabajo de concreción curricular y programación."
+    },
+    {
+        "id": "PCEI-global-03",
+        "num": 3,
+        "question": "¿Cuál es la diferencia fundamental en la dirección del diseño competencial entre el Perfil de salida y las competencias específicas?",
+        "options": {
+            "A": "El Perfil de salida actúa como referencia general para la dirección deductiva, mientras que la competencia específica parte del diseño inductivo.",
+            "B": "El Perfil de salida se aplica exclusivamente en Bachillerato y las competencias específicas se reservan para la Educación Secundaria Obligatoria.",
+            "C": "El Perfil de salida corresponde a la programación de aula y las competencias específicas determinan el proyecto educativo del centro.",
+            "D": "El Perfil de salida define los contenidos conceptuales y las competencias específicas establecen los criterios de calificación."
+        },
+        "correct": "A",
+        "justification": "El Perfil de salida constituye la referencia general para la dirección deductiva del diseño competencial, mientras que la competencia específica es el desempeño vinculado a una materia que forma parte del diseño inductivo."
+    },
+    {
+        "id": "PCEI-global-04",
+        "num": 4,
+        "question": "En la planificación didáctica de ESO y Bachillerato, ¿cómo se diferencian la propuesta pedagógica y la programación de aula?",
+        "options": {
+            "A": "La propuesta pedagógica la elabora cada docente para su grupo y la programación de aula la aprueba la inspección educativa.",
+            "B": "La propuesta pedagógica concreta el currículo desde el departamento y la programación de aula organiza las situaciones de aprendizaje para un grupo concreto.",
+            "C": "La propuesta pedagógica establece las calificaciones trimestrales y la programación de aula determina la atribución docente de cada materia.",
+            "D": "La propuesta pedagógica se limita a las materias optativas y la programación de aula regula únicamente las materias troncales."
+        },
+        "correct": "B",
+        "justification": "En ESO y Bachillerato, la propuesta pedagógica de cada materia o departamento concreta el currículo dentro de la concreción curricular del centro, mientras que la programación de aula la elabora el docente para organizar situaciones de aprendizaje en un nivel y grupo concreto."
+    },
+    {
+        "id": "PCEI-global-05",
+        "num": 5,
+        "question": "¿Cómo se definen los saberes básicos dentro del currículo competencial de Educación Secundaria Obligatoria y Bachillerato?",
+        "options": {
+            "A": "Como los indicadores numéricos que permiten ponderar las pruebas escritas en cada evaluación.",
+            "B": "Como las actividades complementarias diseñadas para el alumnado con necesidades específicas de apoyo educativo.",
+            "C": "Como los conocimientos, destrezas y actitudes que se movilizan para desarrollar las competencias.",
+            "D": "Como los objetivos generales de etapa que sustituyen a los criterios de evaluación en los cursos impares."
+        },
+        "correct": "C",
+        "justification": "Los saberes básicos se definen en el currículo competencial como el conjunto de conocimientos, destrezas, actitudes y valores que el alumnado debe movilizar para adquirir y desarrollar las competencias específicas."
+    },
+    {
+        "id": "PCEI-global-06",
+        "num": 6,
+        "question": "Respecto a la elaboración de la programación didáctica en Formación Profesional, ¿qué restricción normativa existe sobre los elementos del currículo oficial?",
+        "options": {
+            "A": "No se pueden modificar las unidades de trabajo propuestas en el real decreto del título.",
+            "B": "No se pueden alterar los contenidos mínimos, aunque sí suprimir criterios de evaluación.",
+            "C": "No se pueden crear ni eliminar resultados de aprendizaje ni criterios de evaluación establecidos normativamente.",
+            "D": "No se pueden adaptar los instrumentos de evaluación ni la temporalización del módulo profesional."
+        },
+        "correct": "C",
+        "justification": "En Formación Profesional, los resultados de aprendizaje (RA) y sus criterios de evaluación (CE) son elementos prescriptivos establecidos normativamente, por lo que el profesorado no puede crearlos ni eliminarlos."
+    },
+    {
+        "id": "PCEI-global-07",
+        "num": 7,
+        "question": "¿Qué papel desempeñan los contenidos en los currículos de Formación Profesional de Grado Medio y Grado Superior según el Decreto 114/2025?",
+        "options": {
+            "A": "Constituyen el único referente prescriptivo para calcular la nota final de cada módulo profesional.",
+            "B": "Ya no son un elemento curricular prescriptivo y son adaptados por los equipos educativos.",
+            "C": "Son fijados de forma inamovible por la inspección educativa al inicio de cada curso escolar.",
+            "D": "Sustituyen a los resultados de aprendizaje en los módulos asociados a proyectos intermodulares."
+        },
+        "correct": "B",
+        "justification": "El material recalca que en FP los resultados de aprendizaje y criterios de evaluación son prescriptivos, mientras que los contenidos ya no son un elemento curricular prescriptivo y son adaptados por los equipos educativos."
+    },
+    {
+        "id": "PCEI-global-08",
+        "num": 8,
+        "question": "¿Cuál es la norma estatal que desarrolla la ordenación del Sistema de Formación Profesional derivado de la Ley Orgánica 3/2022?",
+        "options": {
+            "A": "El Real Decreto 286/2023, de 18 de abril.",
+            "B": "El Real Decreto 659/2023, de 18 de julio.",
+            "C": "El Real Decreto 217/2022, de 29 de marzo.",
+            "D": "El Real Decreto 800/2022, de 4 de octubre."
+        },
+        "correct": "B",
+        "justification": "El Real Decreto 659/2023, de 18 de julio, desarrolla la ordenación del Sistema de Formación Profesional establecida por la Ley Orgánica 3/2022, regulando su estructura, organización y evaluación."
+    },
+    {
+        "id": "PCEI-global-09",
+        "num": 9,
+        "question": "¿Qué documento de centro recoge el marco de actuación pedagógica y organizativa específico de un Centro Integrado de Formación Profesional (CIPFP)?",
+        "options": {
+            "A": "El Proyecto Educativo de Centro.",
+            "B": "La Memoria Anual de Departamento.",
+            "C": "El Proyecto Funcional.",
+            "D": "El Reglamento de Régimen Interior de Secundaria."
+        },
+        "correct": "C",
+        "justification": "Mientras que en un IES se utiliza el Proyecto Educativo de Centro, en un Centro Integrado de Formación Profesional (CIPFP) el marco de actuación pedagógica y organizativa se recoge en el Proyecto Funcional."
+    },
+    {
+        "id": "PCEI-global-10",
+        "num": 10,
+        "question": "¿Cuál es la función principal del Proyecto Curricular de Ciclo Formativo (PCCF) en la planificación de Formación Profesional?",
+        "options": {
+            "A": "Establecer el calendario oficial de días no lectivos de cada municipio.",
+            "B": "Recoger el acuerdo del equipo educativo que define la propuesta del ciclo en el contexto del centro y orienta la coordinación entre módulos.",
+            "C": "Determinar las especialidades docentes habilitadas a nivel estatal para impartir cada módulo profesional.",
+            "D": "Sustituir la programación didáctica individual de cada módulo profesional durante el primer trimestre."
+        },
+        "correct": "B",
+        "justification": "El Proyecto Curricular de Ciclo Formativo (PCCF) es el acuerdo del equipo educativo que define la propuesta del ciclo en el contexto del centro, orientando la coordinación entre módulos y la relación entre resultados de aprendizaje y competencias."
+    },
+    {
+        "id": "PCEI-global-11",
+        "num": 11,
+        "question": "Un docente de FP está elaborando la programación de su módulo para el nuevo curso y desea incorporar mejoras tras analizar las dificultades detectadas el año anterior. ¿Qué documento del centro debe consultar para ello?",
+        "options": {
+            "A": "La Memoria del curso anterior.",
+            "B": "El Real Decreto de especialidades docentes.",
+            "C": "La Resolución del calendario escolar municipal.",
+            "D": "El catálogo nacional de cualificaciones profesionales."
+        },
+        "correct": "A",
+        "justification": "La Memoria del curso anterior es el documento institucional que permite identificar logros, dificultades y propuestas de mejora que conviene integrar en la nueva programación."
+    },
+    {
+        "id": "PCEI-global-12",
+        "num": 12,
+        "question": "¿Qué significan respectivamente las siglas CE en el contexto curricular de ESO/Bachillerato y en el bloque de Formación Profesional?",
+        "options": {
+            "A": "Criterio de evaluación en ESO/Bachillerato y competencia específica en FP.",
+            "B": "Competencia específica en ESO/Bachillerato y criterio de evaluación en FP.",
+            "C": "Currículo estatal en ESO/Bachillerato y ciclo educativo en FP.",
+            "D": "Concreción educativa en ESO/Bachillerato y calificación estándar en FP."
+        },
+        "correct": "B",
+        "justification": "Según el glosario de los materiales, las siglas CE deben interpretarse según el contexto: en ESO/Bachillerato (LOMLOE) significan competencia específica, mientras que en el bloque de FP se emplean para criterios de evaluación."
+    },
+    {
+        "id": "PCEI-global-13",
+        "num": 13,
+        "question": "En la Comunitat Valenciana, ¿qué decreto establece los currículos de los ciclos formativos de Grado Medio y Grado Superior en aplicación de la Ley Orgánica 3/2022?",
+        "options": {
+            "A": "El Decreto 107/2022, de 5 de agosto.",
+            "B": "El Decreto 117/2025, de 5 de agosto.",
+            "C": "El Decreto 114/2025, de 29 de julio.",
+            "D": "El Decreto 108/2022, de 5 de agosto."
+        },
+        "correct": "C",
+        "justification": "El Decreto 114/2025, de 29 de julio, del Consell, establece los currículos de los ciclos formativos de Grado Medio y Grado Superior en la Comunitat Valenciana, determinando su secuenciación y carga horaria."
+    },
+    {
+        "id": "PCEI-global-14",
+        "num": 14,
+        "question": "¿Qué norma autonómica regula los currículos de los ciclos formativos de Grado Básico de Formación Profesional en la Comunitat Valenciana desde el curso 2025-2026?",
+        "options": {
+            "A": "El Decreto 117/2025, de 5 de agosto.",
+            "B": "El Decreto 114/2025, de 29 de julio.",
+            "C": "El Decreto 95/2026, de 19 de junio.",
+            "D": "El Decreto 66/2024, de 21 de junio."
+        },
+        "correct": "A",
+        "justification": "El Decreto 117/2025, de 5 de agosto, del Consell, establece los currículos, la secuenciación y los horarios de los ciclos formativos de Grado Básico de Formación Profesional en la Comunitat Valenciana."
+    },
+    {
+        "id": "PCEI-global-15",
+        "num": 15,
+        "question": "¿Qué norma regula los currículos de los cursos de especialización (Grado E) de Formación Profesional en la Comunitat Valenciana?",
+        "options": {
+            "A": "El Decreto 95/2026, de 19 de junio.",
+            "B": "El Decreto 103/2026, de 26 de junio.",
+            "C": "La Orden 19/2023, de 29 de junio.",
+            "D": "El Real Decreto 499/2024, de 21 de mayo."
+        },
+        "correct": "A",
+        "justification": "El Decreto 95/2026, de 19 de junio, publicado en el DOGV, establece los currículos de los cursos de especialización (Grado E) en la Comunitat Valenciana."
+    },
+    {
+        "id": "PCEI-global-16",
+        "num": 16,
+        "question": "En relación con la evaluación en ciclos y cursos de especialización de FP en la Comunitat Valenciana para el curso 2026-2027, ¿qué actualización normativa afecta a la Orden 8/2025, de 22 de abril?",
+        "options": {
+            "A": "Fue derogada íntegramente por el Real Decreto 659/2023.",
+            "B": "Fue modificada por la Orden 5/2026, de 1 de abril, que cuenta además con una corrección de errores en el DOGV.",
+            "C": "Quedó restringida exclusivamente a los ciclos formativos de Grado Básico.",
+            "D": "Fue sustituida por el Decreto 107/2022 en los centros públicos."
+        },
+        "correct": "B",
+        "justification": "Para el curso 2026-2027, la Orden 8/2025 sobre evaluación de FP fue modificada por la Orden 5/2026, de 1 de abril (con su correspondiente corrección de errores en el DOGV), por lo que debe consultarse la redacción resultante."
+    },
+    {
+        "id": "PCEI-global-17",
+        "num": 17,
+        "question": "En la programación de una Unidad de Trabajo (UT) en Formación Profesional, ¿qué elementos principales deben quedar articulados?",
+        "options": {
+            "A": "Perfil de salida, competencias clave, saberes básicos y criterios de promoción de etapa.",
+            "B": "Resultados de aprendizaje y criterios de evaluación, contenidos, actividades, procedimientos e instrumentos de evaluación, calificación y horas.",
+            "C": "Competencias específicas, ámbitos de conocimiento, proyectos interdisciplinares y planes de lectura.",
+            "D": "Unidades de competencia estatal, cualificaciones profesionales y baremos de acceso a la universidad."
+        },
+        "correct": "B",
+        "justification": "Una Unidad de Trabajo (UT) organiza una parte concreta del módulo articulando los RA y criterios de evaluación, los contenidos, las actividades, los procedimientos e instrumentos de evaluación, la calificación y la temporalización en horas."
+    },
+    {
+        "id": "PCEI-global-18",
+        "num": 18,
+        "question": "En un instituto de Educación Secundaria de la Comunitat Valenciana hay profesorado de la especialidad de Informática y de Tecnología. ¿Quién tiene preferencia para impartir la materia de Digitalización en 4.º de ESO?",
+        "options": {
+            "A": "Tecnología tiene preferencia sobre Informática en todos los cursos de la etapa.",
+            "B": "Informática tiene preferencia sobre Tecnología cuando el centro dispone de profesorado de dicha especialidad.",
+            "C": "Se reparte obligatoriamente al cincuenta por ciento entre ambos departamentos.",
+            "D": "La dirección del centro decide libremente sin que exista orden de prelación normativa."
+        },
+        "correct": "B",
+        "justification": "Según las reglas de atribución docente en ESO recogidas en los materiales, en la materia de opción Digitalización (4.º ESO), si el centro cuenta con profesorado de la especialidad de Informática, este tiene preferencia sobre Tecnología."
+    },
+    {
+        "id": "PCEI-global-19",
+        "num": 19,
+        "question": "¿Cuál es la carga horaria semanal y el curso en el que se imparte la materia de Digitalización en la Educación Secundaria Obligatoria?",
+        "options": {
+            "A": "2 horas semanales en 3.º de ESO.",
+            "B": "3 horas semanales en 4.º de ESO.",
+            "C": "4 horas semanales en 4.º de ESO.",
+            "D": "2 horas semanales en 1.º de ESO."
+        },
+        "correct": "B",
+        "justification": "La materia de Digitalización se cursa en 4.º de ESO como materia de opción y tiene una carga lectiva de 3 horas semanales."
+    },
+    {
+        "id": "PCEI-global-20",
+        "num": 20,
+        "question": "¿En qué curso de ESO se ofrece la materia optativa Taller de Relaciones Digitales Responsables y cuál es su carga horaria y prelación docente?",
+        "options": {
+            "A": "En 1.º de ESO, con 2 horas semanales y orden de prelación Informática y después Tecnología.",
+            "B": "En 2.º de ESO, con 3 horas semanales y orden de prelación Tecnología y después Informática.",
+            "C": "En 3.º de ESO, con 2 horas semanales y atribución exclusiva a Orientación Educativa.",
+            "D": "En 4.º de ESO, con 1 hora semanal y atribución indistinta a cualquier especialidad."
+        },
+        "correct": "A",
+        "justification": "El Taller de Relaciones Digitales Responsables se ofrece como optativa en 1.º de ESO con 2 horas semanales, siendo el orden de prelación docente primero Informática y después Tecnología."
+    },
+    {
+        "id": "PCEI-global-21",
+        "num": 21,
+        "question": "Respecto a la materia optativa Programación, Inteligencia Artificial y Robótica (PIAR) en ESO, ¿qué cursos y carga semanal contempla el currículo valenciano?",
+        "options": {
+            "A": "PIAR I en 1.º y 2.º de ESO (3 horas semanales) y PIAR II en 4.º de ESO (3 horas semanales).",
+            "B": "PIAR I en 2.º y 3.º de ESO (2 horas semanales) y PIAR II en 3.º de ESO (2 horas semanales).",
+            "C": "PIAR I únicamente en 4.º de ESO (4 horas semanales) sin segundo nivel en la etapa.",
+            "D": "PIAR I en 1.º de ESO (1 hora semanal) y PIAR II en 2.º de ESO (2 horas semanales)."
+        },
+        "correct": "B",
+        "justification": "Según la tabla de materias de ESO, PIAR I se oferta en 2.º y 3.º de ESO con 2 horas semanales en la optativa del curso, mientras que el catálogo contempla PIAR II en 3.º de ESO también con 2 horas semanales."
+    },
+    {
+        "id": "PCEI-global-22",
+        "num": 22,
+        "question": "En Bachillerato, ¿cómo se regula la asignación a las especialidades docentes de las materias optativas frente a las materias no optativas?",
+        "options": {
+            "A": "El Real Decreto 286/2023 asigna tanto las materias no optativas como todas las optativas autonómicas.",
+            "B": "El Real Decreto 286/2023 solo designa las materias no optativas; para las optativas, la asignación la determinan las administraciones educativas.",
+            "C": "Las administraciones educativas asignan las materias no optativas y los centros educativos deciden las optativas.",
+            "D": "El Decreto 107/2022 regula la atribución docente de todas las materias de Bachillerato."
+        },
+        "correct": "B",
+        "justification": "Las diapositivas precisan que el Real Decreto 286/2023 solo designa las materias no optativas en Bachillerato, mientras que la asignación de las materias optativas a las especialidades docentes corresponde a las administraciones educativas (en la Comunitat Valenciana, mediante el Decreto 108/2022 y sus modificaciones)."
+    },
+    {
+        "id": "PCEI-global-23",
+        "num": 23,
+        "question": "¿Qué cambio introduce el Decreto 103/2026, de 26 de junio, respecto a las materias optativas de Informática en Bachillerato?",
+        "options": {
+            "A": "Elimina las materias de Informática en Bachillerato y las integra en Tecnología e Ingeniería.",
+            "B": "Sustituye Programación, Redes y Sistemas Informáticos I y II por Informática I y II, ambas con 4 horas semanales.",
+            "C": "Reduce la carga lectiva de Programación, Redes y Sistemas Informáticos de 4 a 2 horas semanales.",
+            "D": "Implanta Informática I y II simultáneamente en 1.º y 2.º de Bachillerato en el curso 2026-2027."
+        },
+        "correct": "B",
+        "justification": "El Decreto 103/2026 modifica el Decreto 108/2022 sustituyendo Programación, Redes y Sistemas Informáticos I y II por Informática I y II, asignando a ambas materias 4 horas semanales."
+    },
+    {
+        "id": "PCEI-global-24",
+        "num": 24,
+        "question": "¿Cuál es el calendario de implantación de las materias Informática I e Informática II en Bachillerato según el Decreto 103/2026?",
+        "options": {
+            "A": "Implantación en 1.º desde 2025-2026 y en 2.º desde 2026-2027.",
+            "B": "Implantación en 1.º desde 2026-2027 y en 2.º desde 2027-2028.",
+            "C": "Implantación simultánea en 1.º y 2.º desde el curso 2027-2028.",
+            "D": "Implantación en 1.º desde 2026-2027 y carácter experimental en 2.º hasta 2029-2030."
+        },
+        "correct": "B",
+        "justification": "El Decreto 103/2026 establece que Informática I se implanta en 1.º de Bachillerato desde el curso 2026-2027, e Informática II en 2.º de Bachillerato desde el curso 2027-2028."
+    },
+    {
+        "id": "PCEI-global-25",
+        "num": 25,
+        "question": "¿Qué cambio en la denominación de la especialidad docente de Formación Profesional se produce tras el Real Decreto 800/2022, de 4 de octubre?",
+        "options": {
+            "A": "La especialidad de Informática pasa a denominarse Tecnología Digital y Robótica.",
+            "B": "La referencia a Profesor Técnico de FP (PT) de Sistemas y Aplicaciones Informáticas pasa a denominarse Profesor de Secundaria (PS) de Sistemas y Aplicaciones Informáticas.",
+            "C": "Se extinguen todas las especialidades de Sistemas y Aplicaciones Informáticas y se integran en Ingeniería Técnica.",
+            "D": "Los Profesores de Enseñanza Secundaria de Informática pasan a integrarse en el Cuerpo de Profesores Especialistas."
+        },
+        "correct": "B",
+        "justification": "Tras la integración regulada por el Real Decreto 800/2022, de 4 de octubre, la referencia a Profesor Técnico de FP (PT) para la especialidad de Sistemas y Aplicaciones Informáticas queda desactualizada y se sustituye por Profesor de Secundaria de Sistemas y Aplicaciones Informáticas (PS)."
+    },
+    {
+        "id": "PCEI-global-26",
+        "num": 26,
+        "question": "Si un docente necesita comprobar la atribución docente, los objetivos generales y los módulos de un ciclo de Grado Medio como Sistemas Microinformáticos y Redes (SMR), ¿qué normativa estatal debe consultar?",
+        "options": {
+            "A": "El Real Decreto 127/2014, de 28 de febrero.",
+            "B": "El Real Decreto 1691/2007, de 14 de diciembre, y sus modificaciones (como el Real Decreto 499/2024).",
+            "C": "El Real Decreto 1629/2009, de 30 de octubre.",
+            "D": "El Real Decreto 286/2023, de 18 de abril."
+        },
+        "correct": "B",
+        "justification": "Para atribuir módulos de Grado Medio y Grado Superior hay que consultar el real decreto del título y sus modificaciones; en el caso del Técnico en Sistemas Microinformáticos y Redes (SMR), se trata del Real Decreto 1691/2007 y su modificación mediante el Real Decreto 499/2024."
+    },
+    {
+        "id": "PCEI-global-27",
+        "num": 27,
+        "question": "¿A qué título de Formación Profesional Básica corresponde el Anexo IV del Real Decreto 127/2014, de 28 de febrero?",
+        "options": {
+            "A": "Título Profesional Básico en Informática de Oficina.",
+            "B": "Título Profesional Básico en Informática y Comunicaciones.",
+            "C": "Título Profesional Básico en Administración y Gestión.",
+            "D": "Título Profesional Básico en Electricidad y Electrónica."
+        },
+        "correct": "B",
+        "justification": "El Anexo IV del Real Decreto 127/2014, de 28 de febrero, regula el Título Profesional Básico en Informática y Comunicaciones, mientras que el Título Profesional Básico en Informática de Oficina se recoge en el Anexo VII del Real Decreto 356/2014."
+    },
+    {
+        "id": "PCEI-global-28",
+        "num": 28,
+        "question": "En relación con la modificación introducida por el Decreto 66/2024, de 21 de junio, sobre el Decreto 107/2022 en la Comunitat Valenciana, ¿qué precisan los materiales respecto a las materias de Informática en ESO?",
+        "options": {
+            "A": "Modifica sustancialmente los criterios de evaluación de Digitalización en 4.º de ESO.",
+            "B": "No modifica los currículos de Digitalización ni de Programación, Inteligencia Artificial y Robótica (PIAR).",
+            "C": "Suprime la materia optativa de PIAR II en 3.º de ESO.",
+            "D": "Transfiere la atribución docente de Digitalización exclusivamente al departamento de Matemáticas."
+        },
+        "correct": "B",
+        "justification": "Las diapositivas del tema indican expresamente que el Decreto 66/2024, de 21 de junio, del Consell, no modifica los currículos de Digitalización ni de PIAR."
+    },
+    {
+        "id": "PCEI-global-29",
+        "num": 29,
+        "question": "¿Cuál es la diferencia esencial en el tratamiento de la transversalidad entre la Educación Secundaria Obligatoria y la Formación Profesional?",
+        "options": {
+            "A": "En ESO los elementos transversales se integran en todas las materias, mientras que en FP las competencias transversales se concretan en módulos, en el proyecto intermodular y en contenidos comunes.",
+            "B": "En ESO los elementos transversales se evalúan únicamente mediante una prueba externa final, mientras que en FP carecen de evaluación.",
+            "C": "En ESO solo se trabajan en la hora de tutoría y en FP únicamente durante la formación en empresa.",
+            "D": "En ESO son voluntarios para cada departamento y en FP se limitan exclusivamente a los ciclos de Grado Básico."
+        },
+        "correct": "A",
+        "justification": "En ESO los elementos transversales recogidos en el art. 6.5 del Real Decreto 217/2022 se trabajan de forma integrada en todas las materias, mientras que en FP las competencias transversales se concretan en módulos, en el proyecto intermodular y en contenidos comunes."
+    },
+    {
+        "id": "PCEI-global-30",
+        "num": 30,
+        "question": "¿Qué elemento transversal específico incorpora el currículo valenciano de ESO (Decreto 107/2022) para su tratamiento en todas las materias?",
+        "options": {
+            "A": "La educación vial y primeros auxilios.",
+            "B": "Los valores cívicos y éticos.",
+            "C": "La historia de las instituciones europeas.",
+            "D": "La educación financiera y tributaria."
+        },
+        "correct": "B",
+        "justification": "El artículo 6.5 del Decreto 107/2022 remite a la norma estatal e incorpora específicamente el tratamiento transversal de los valores cívicos y éticos en todas las materias."
+    },
+    {
+        "id": "PCEI-global-31",
+        "num": 31,
+        "question": "¿Qué aspectos concretan las instrucciones valencianas de ESO y Bachillerato para el curso 2026-2027 (Resolución de 15 de julio de 2026) respecto a los elementos transversales?",
+        "options": {
+            "A": "El fomento de la lectura, la atención educativa a quien no cursa Religión y la coeducación e igualdad de género.",
+            "B": "La exención de educación física para deportistas de élite y el uso de dispositivos móviles en el aula.",
+            "C": "La distribución horaria de los módulos de Formación Profesional Dual y los proyectos intermodulares.",
+            "D": "El baremo de admisión en los cursos de especialización y la convalidación de idiomas."
+        },
+        "correct": "A",
+        "justification": "La Resolución de 15 de julio de 2026 concreta en sus instrucciones el fomento de la lectura (apartado 1.2.7.9), la atención educativa al alumnado que no cursa Religión (apartado 7.1.14) y la coeducación e igualdad de género (preámbulo)."
+    },
+    {
+        "id": "PCEI-global-32",
+        "num": 32,
+        "question": "Según el artículo 6.5 del Real Decreto 217/2022 de Educación Secundaria Obligatoria, ¿cuáles de los siguientes elementos se fomentan transversalmente en todo caso?",
+        "options": {
+            "A": "Educación para la salud (incluida la afectivo-sexual), formación estética, educación para la sostenibilidad y el consumo responsable, respeto mutuo y cooperación entre iguales.",
+            "B": "Programación estructurada, robótica industrial, diseño asistido por ordenador y ciberseguridad avanzada.",
+            "C": "Contabilidad financiera, gestión de recursos humanos, comercio internacional y logística.",
+            "D": "Lenguas clásicas, filosofía política, historia del arte y geografía económica."
+        },
+        "correct": "A",
+        "justification": "El Real Decreto 217/2022 establece que se fomentan transversalmente en todo caso la educación para la salud (incluida la afectivo-sexual), la formación estética, la educación para la sostenibilidad y el consumo responsable, el respeto mutuo y la cooperación entre iguales."
+    },
+    {
+        "id": "PCEI-global-33",
+        "num": 33,
+        "question": "En la materia de Tecnología y Digitalización, ¿qué actividad ejemplifica la integración de la expresión escrita, la competencia digital y la cooperación en una misma tarea según el Real Decreto 217/2022?",
+        "options": {
+            "A": "Realizar un examen individual tipo test sobre componentes hardware de un ordenador.",
+            "B": "Documentar en equipo cómo se ha creado un producto.",
+            "C": "Memorizar la cronología de las generaciones de microprocesadores.",
+            "D": "Copiar manualmente un diagrama de flujo desde la pizarra digital."
+        },
+        "correct": "B",
+        "justification": "Según el criterio 4.1 del anexo II del Real Decreto 217/2022 para Tecnología y Digitalización, documentar en equipo cómo se ha creado un producto permite trabajar simultáneamente la expresión escrita, la competencia digital y la cooperación."
+    },
+    {
+        "id": "PCEI-global-34",
+        "num": 34,
+        "question": "En la estructura del Sistema de Formación Profesional establecida por la Ley Orgánica 3/2022, ¿qué denominación reciben respectivamente los Grados A, B, C, D y E?",
+        "options": {
+            "A": "Acreditación parcial, certificado de competencia, certificado profesional, ciclo formativo y curso de especialización.",
+            "B": "Formación profesional básica, grado medio, grado superior, máster profesional y doctorado técnico.",
+            "C": "Módulo profesional, unidad formativa, bloque común, proyecto intermodular y formación en empresa.",
+            "D": "Cualificación inicial, diploma técnico, título profesional, especialización sectorial y acreditación laboral."
+        },
+        "correct": "A",
+        "justification": "La Ley Orgánica 3/2022 estructura las ofertas del Sistema de Formación Profesional en cinco grados ascendentes: Grado A (acreditación parcial de competencia), Grado B (certificado de competencia), Grado C (certificado profesional), Grado D (ciclo formativo) y Grado E (curso de especialización)."
+    },
+    {
+        "id": "PCEI-global-35",
+        "num": 35,
+        "question": "Dentro de los ciclos formativos de Grado Medio y Grado Superior (Grado D de FP), ¿qué lugar ocupa el proyecto intermodular en la estructura curricular?",
+        "options": {
+            "A": "Pertenece a la parte optativa que cada centro puede sustituir por horas de libre disposición.",
+            "B": "Forma parte de la parte troncal obligatoria e integra aprendizajes de distintos módulos.",
+            "C": "Se cursa exclusivamente en el primer trimestre del primer curso como introducción al ciclo.",
+            "D": "Está reservado únicamente para el alumnado que no realiza formación en empresa."
+        },
+        "correct": "B",
+        "justification": "En los ciclos formativos de Grado Medio y Grado Superior, el currículo distingue una parte troncal obligatoria y una parte optativa; el proyecto intermodular forma parte del tronco obligatorio y tiene como finalidad integrar aprendizajes de distintos módulos."
+    },
+    {
+        "id": "PCEI-global-36",
+        "num": 36,
+        "question": "¿Con qué ámbitos vincula principalmente la transversalidad la Ley Orgánica 3/2022 en la Formación Profesional?",
+        "options": {
+            "A": "Con la orientación laboral, el emprendimiento y la madurez profesional, además de la digitalización y la inteligencia artificial.",
+            "B": "Exclusivamente con la educación física y la prevención de riesgos deportivos.",
+            "C": "Únicamente con el aprendizaje de lenguas clásicas y literatura universal.",
+            "D": "Con la preparación de pruebas de acceso a la función pública docente."
+        },
+        "correct": "A",
+        "justification": "La Formación Profesional vincula la transversalidad con la orientación laboral, el emprendimiento y la madurez profesional, además de incorporar la digitalización y la inteligencia artificial (disposición adicional novena de la Ley Orgánica 3/2022)."
+    },
+    {
+        "id": "PCEI-global-37",
+        "num": 37,
+        "question": "En Educación Secundaria Obligatoria, ¿en qué documento institucional se integran las medidas de atención a la diversidad e inclusión y hacia qué referentes se orientan?",
+        "options": {
+            "A": "En el Proyecto educativo de centro, orientándose al Perfil de salida y a los objetivos de la etapa.",
+            "B": "En el reglamento económico del centro, orientándose exclusivamente a la obtención del título de Bachiller.",
+            "C": "En el plan de convivencia municipal, orientándose a la reducción del absentismo laboral.",
+            "D": "En las actas de evaluación final, orientándose únicamente a la repetición de curso."
+        },
+        "correct": "A",
+        "justification": "En ESO, las medidas de inclusión forman parte del Proyecto educativo de centro y se orientan al logro del Perfil de salida y de los objetivos generales de la etapa."
+    },
+    {
+        "id": "PCEI-global-38",
+        "num": 38,
+        "question": "Dentro de los niveles de respuesta educativa para la inclusión en ESO, ¿cómo se clasifica la adecuación personalizada de la programación?",
+        "options": {
+            "A": "Es una medida extraordinaria de nivel IV aplicada exclusivamente fuera del aula ordinaria.",
+            "B": "Es una medida curricular ordinaria de nivel II cuando se dirige a todo el grupo y de nivel III cuando se necesita una respuesta diferenciada.",
+            "C": "Es una medida administrativa de nivel I que afecta únicamente al calendario de exámenes finales.",
+            "D": "Es una adaptación curricular significativa que elimina los objetivos generales de la etapa."
+        },
+        "correct": "B",
+        "justification": "La adecuación personalizada de la programación es una medida curricular ordinaria que se sitúa en el nivel II cuando se planifica para todo el grupo y en el nivel III cuando requiere una respuesta diferenciada para determinado alumnado."
+    },
+    {
+        "id": "PCEI-global-39",
+        "num": 39,
+        "question": "¿En qué elementos concretos de una situación de aprendizaje se materializan las medidas de respuesta inclusiva en el aula?",
+        "options": {
+            "A": "Exclusivamente en el porcentaje asignado al examen final escrito.",
+            "B": "En la metodología, los agrupamientos, los recursos y la evaluación.",
+            "C": "Únicamente en la selección de los libros de texto aprobados por el consejo escolar.",
+            "D": "En la reducción del número de horas lectivas semanales de la materia."
+        },
+        "correct": "B",
+        "justification": "La situación de aprendizaje concreta las medidas de respuesta educativa inclusiva a través de decisiones en la metodología, los agrupamientos, los recursos y la evaluación."
+    },
+    {
+        "id": "PCEI-global-40",
+        "num": 40,
+        "question": "¿Qué rasgo distingue al modelo Diseño Universal y Aprendizaje Accesible (DUA-A), elaborado por el CEFIRE específico de Educación Inclusiva, respecto al enfoque general del DUA?",
+        "options": {
+            "A": "Sustituye los criterios de evaluación oficiales por rúbricas de autoevaluación exclusivas del alumnado.",
+            "B": "Sitúa la accesibilidad (a partir de cuatro tipos) como condición previa para diseñar las actividades, organizándolas con implicación y retroalimentación a lo largo del proceso.",
+            "C": "Limita el uso de recursos tecnológicos en el aula para priorizar únicamente la exposición magistral.",
+            "D": "Se aplica únicamente en centros de educación especial y no en centros ordinarios de ESO o FP."
+        },
+        "correct": "B",
+        "justification": "El modelo DUA-A del CEFIRE específico de Educación Inclusiva parte de cuatro tipos de accesibilidad situándola como condición previa para diseñar las actividades, y las organiza con implicación y retroalimentación continua durante todo el proceso."
+    },
+    {
+        "id": "PCEI-global-41",
+        "num": 41,
+        "question": "Según los principios del Diseño Universal para el Aprendizaje (DUA), ¿para qué tres dimensiones debe ofrecer distintas opciones la planificación docente?",
+        "options": {
+            "A": "Para implicarse, acceder a la información y expresar lo aprendido.",
+            "B": "Para memorizar contenidos, repetir ejercicios y superar pruebas estandarizadas.",
+            "C": "Para seleccionar optativas, convalidar módulos y promocionar de curso.",
+            "D": "Para gestionar el presupuesto, organizar excursiones y coordinar tutorías."
+        },
+        "correct": "A",
+        "justification": "El Diseño Universal para el Aprendizaje (DUA) orienta la planificación para anticipar barreras y ofrecer al alumnado múltiples opciones para implicarse en el aprendizaje, acceder a la información y expresar lo aprendido."
+    },
+    {
+        "id": "PCEI-global-42",
+        "num": 42,
+        "question": "¿Cuáles son los tres documentos específicos que se emplean para la atención a la diversidad en Formación Profesional?",
+        "options": {
+            "A": "Informe de admisión, plan formativo personalizado e informe final de evaluación.",
+            "B": "Dictamen de escolarización, adaptación curricular significativa y boletín trimestral.",
+            "C": "Proyecto curricular de ciclo, memoria de departamento y acta de claustro.",
+            "D": "Solicitud de matrícula, certificado de profesionalidad y contrato de formación."
+        },
+        "correct": "A",
+        "justification": "En Formación Profesional se utilizan tres documentos específicos para articular la respuesta inclusiva: el informe de admisión, el plan formativo personalizado y el informe final de evaluación."
+    },
+    {
+        "id": "PCEI-global-43",
+        "num": 43,
+        "question": "En Formación Profesional, ¿en qué tres ámbitos se presentan las medidas de respuesta educativa correspondientes a los niveles III y IV?",
+        "options": {
+            "A": "Acceso, aprendizaje o participación.",
+            "B": "Teoría, práctica o empresa.",
+            "C": "Diagnóstico, tratamiento o rehabilitación.",
+            "D": "Admisión, matriculación o titulación."
+        },
+        "correct": "A",
+        "justification": "En Formación Profesional, las medidas de atención a la diversidad de los niveles III y IV se estructuran en torno a tres ámbitos: acceso, aprendizaje o participación."
+    },
+    {
+        "id": "PCEI-global-44",
+        "num": 44,
+        "question": "¿Cuál es el reto práctico principal al evaluar módulos dualizables y proyectos intermodulares en el nuevo sistema de Formación Profesional?",
+        "options": {
+            "A": "Eliminar los criterios de evaluación para simplificar la calificación conjunta entre centro y empresa.",
+            "B": "Justificar de forma objetiva y sistemática la superación de cada resultado de aprendizaje tomando como referente sus criterios de evaluación asociados.",
+            "C": "Asignar la misma calificación numérica a todos los miembros del equipo que participan en el proyecto.",
+            "D": "Evaluar únicamente los contenidos teóricos impartidos en el aula antes de iniciar la estancia en empresa."
+        },
+        "correct": "B",
+        "justification": "Tanto los módulos dualizables como los proyectos intermodulares están basados en resultados de aprendizaje (RA), siendo el reto práctico fundamental justificar de forma objetiva y sistemática la superación de cada RA a partir de sus criterios de evaluación asociados."
+    },
+    {
+        "id": "PCEI-global-45",
+        "num": 45,
+        "question": "¿Cómo se vincula el Grado A del Sistema de Formación Profesional con los resultados de aprendizaje?",
+        "options": {
+            "A": "Consiste en una acreditación parcial de competencia vinculada a resultados de aprendizaje incluidos en una oferta superior.",
+            "B": "Equivale a la superación completa de todos los resultados de aprendizaje de un ciclo de Grado Superior.",
+            "C": "Es un curso de especialización que no requiere superar resultados de aprendizaje evaluables.",
+            "D": "Sustituye al proyecto intermodular en los ciclos formativos de Grado Básico."
+        },
+        "correct": "A",
+        "justification": "El material identifica el Grado A de FP con la acreditación parcial de competencia y lo vincula directamente a resultados de aprendizaje que forman parte de una oferta formativa superior."
+    },
+    {
+        "id": "PCEI-global-46",
+        "num": 46,
+        "question": "Un docente de un ciclo de Grado Medio está diseñando el sistema de calificación de su módulo profesional. ¿Qué debe garantizar para mantener la coherencia interna de su programación?",
+        "options": {
+            "A": "Que la calificación dependa exclusivamente de la asistencia a clase y la actitud en el taller.",
+            "B": "Que los resultados de aprendizaje, criterios de evaluación, contenidos, actividades, evidencias, instrumentos y calificación estén alineados.",
+            "C": "Que cada unidad de trabajo tenga exactamente el mismo peso porcentual con independencia de los RA que aborde.",
+            "D": "Que los criterios de evaluación se redacten de nuevo al finalizar cada trimestre según el ritmo del grupo."
+        },
+        "correct": "B",
+        "justification": "La coherencia interna de la programación exige que exista una alineación completa entre objetivos/competencias, resultados de aprendizaje, criterios de evaluación, contenidos, actividades, evidencias, instrumentos y calificación."
+    },
+    {
+        "id": "PCEI-global-47",
+        "num": 47,
+        "question": "Al planificar un módulo profesional de Formación Profesional, ¿qué aspectos contextuales debe verificar el docente en las instrucciones anuales de inicio de curso?",
+        "options": {
+            "A": "Únicamente el listado de libros de texto recomendados por la editorial.",
+            "B": "La modalidad de formación (presencial, semipresencial o a distancia), la integración de la FP Dual/formación en empresa, la atención a la diversidad y el tipo de centro (IES o CIPFP).",
+            "C": "El baremo de méritos para el concurso general de traslados del profesorado.",
+            "D": "Las tasas universitarias de convalidación de créditos ECTS para ciclos de Grado Medio."
+        },
+        "correct": "B",
+        "justification": "Las instrucciones anuales de inicio de curso permiten concretar los principios pedagógicos, la atención a la diversidad, la modalidad de formación (presencial, semipresencial o a distancia), la integración de la FP Dual/formación en empresa y las peculiaridades organizativas según el tipo de centro (IES o CIPFP)."
+    },
+    {
+        "id": "PCEI-global-48",
+        "num": 48,
+        "question": "¿Qué elemento debe incorporarse expresamente al calendario escolar del curso en la programación didáctica según las indicaciones del material?",
+        "options": {
+            "A": "Los días no lectivos municipales que correspondan a la localidad del centro.",
+            "B": "Las fechas de celebración de las pruebas de acceso a la universidad.",
+            "C": "Los periodos vacacionales de las empresas del sector tecnológico europeo.",
+            "D": "Las jornadas de formación sindical del profesorado interino."
+        },
+        "correct": "A",
+        "justification": "El material indica que, partiendo de la resolución del calendario escolar del curso, deben incorporarse los días no lectivos municipales que correspondan a la localidad del centro educativo."
+    },
+    {
+        "id": "PCEI-global-49",
+        "num": 49,
+        "question": "¿Qué fuente institucional recomienda expresamente el material para localizar el real decreto estatal actualizado de un título de ciclo formativo de Grado D y sus modificaciones?",
+        "options": {
+            "A": "El portal TodoFP (todofp.es).",
+            "B": "El boletín oficial de la Unión Europea.",
+            "C": "La base de datos del Instituto Nacional de Estadística.",
+            "D": "El registro mercantil de centros privados."
+        },
+        "correct": "A",
+        "justification": "El material recomienda localizar la normativa estatal del ciclo formativo y sus modificaciones en el portal TodoFP ([https://todofp.es/que-estudiar/grados-d.html](https://todofp.es/que-estudiar/grados-d.html))."
+    },
+    {
+        "id": "PCEI-global-50",
+        "num": 50,
+        "question": "¿Qué decreto establece la ordenación y el currículo del Bachillerato en la Comunitat Valenciana (modificado posteriormente en 2026 respecto a las materias de Informática)?",
+        "options": {
+            "A": "El Decreto 108/2022, de 5 de agosto, del Consell.",
+            "B": "El Decreto 107/2022, de 5 de agosto, del Consell.",
+            "C": "El Decreto 114/2025, de 29 de julio, del Consell.",
+            "D": "El Decreto 117/2025, de 5 de agosto, del Consell."
+        },
+        "correct": "A",
+        "justification": "El Decreto 108/2022, de 5 de agosto, del Consell, establece la ordenación y el currículo de Bachillerato en la Comunitat Valenciana, habiendo sido modificado por el Decreto 103/2026 en lo relativo a las materias optativas de Informática."
+    },
+    {
+        "id": "PCEI-global-51",
+        "num": 51,
+        "question": "En el diseño de una situación de aprendizaje en ESO o Bachillerato, ¿cómo se integran los saberes básicos y las competencias específicas?",
+        "options": {
+            "A": "Los saberes básicos se evalúan antes de iniciar la situación de aprendizaje y las competencias específicas al finalizar el curso.",
+            "B": "La situación de aprendizaje plantea un reto o contexto con tareas complejas que movilizan los saberes básicos para desplegar las competencias específicas y generar productos o evidencias evaluables.",
+            "C": "Las competencias específicas sustituyen a los saberes básicos en los cursos pares para evitar la sobrecarga curricular.",
+            "D": "Los saberes básicos son elegidos libremente por el alumnado sin vinculación con las competencias específicas."
+        },
+        "correct": "B",
+        "justification": "Una situación de aprendizaje organiza tareas complejas en un contexto o reto para movilizar los saberes básicos con el fin de desarrollar las competencias específicas, generando evidencias que se valoran mediante los criterios de evaluación."
+    },
+    {
+        "id": "PCEI-global-52",
+        "num": 52,
+        "question": "Si se compara la planificación de aula en ESO/Bachillerato con la de Formación Profesional, ¿qué instrumento o referente cumple en FP una función equivalente a los criterios de evaluación asociados a las situaciones de aprendizaje?",
+        "options": {
+            "A": "Los criterios de evaluación vinculados a cada resultado de aprendizaje (RA) y la ponderación de los RA para la calificación del módulo.",
+            "B": "Las orientaciones metodológicas generales del Proyecto Educativo de Centro.",
+            "C": "La distribución horaria semanal establecida en el anexo del Decreto 107/2022.",
+            "D": "Los objetivos generales de etapa definidos en la Ley Orgánica 2/2006."
+        },
+        "correct": "A",
+        "justification": "Mientras en ESO/Bachillerato la evaluación se articula mediante criterios asociados a cada situación de aprendizaje, en FP se realiza a través de los criterios de evaluación vinculados a cada resultado de aprendizaje (RA), junto con los instrumentos/evidencias y la ponderación de los RA."
+    },
+    {
+        "id": "PCEI-global-53",
+        "num": 53,
+        "question": "¿En qué documento de nivel de centro se concreta la propuesta pedagógica de cada materia o departamento en ESO y Bachillerato?",
+        "options": {
+            "A": "En la concreción curricular del centro.",
+            "B": "En el Proyecto Curricular de Ciclo Formativo.",
+            "C": "En el plan formativo personalizado.",
+            "D": "En la resolución anual de calendario escolar."
+        },
+        "correct": "A",
+        "justification": "Según el artículo 21 del Decreto 107/2022 y la comparativa de los materiales, la propuesta pedagógica de cada materia o departamento se integra en la concreción curricular del centro."
+    },
+    {
+        "id": "PCEI-global-54",
+        "num": 54,
+        "question": "Un departamento de Informática de un IES valenciano tiene que asignar las optativas Taller de Relaciones Digitales Responsables (1.º ESO) y PIAR I (2.º ESO). ¿Qué regla de prelación docente se aplica?",
+        "options": {
+            "A": "En ambas optativas el orden de prelación es Informática y después Tecnología.",
+            "B": "En 1.º ESO tiene preferencia Tecnología y en 2.º ESO tiene preferencia Informática.",
+            "C": "Ambas optativas están reservadas exclusivamente a la especialidad de Sistemas y Aplicaciones Informáticas.",
+            "D": "En las optativas de ESO no existe orden de prelación entre departamentos."
+        },
+        "correct": "A",
+        "justification": "Tanto para el Taller de Relaciones Digitales Responsables (1.º ESO) como para PIAR I (2.º y 3.º ESO) y PIAR II (3.º ESO), la normativa valenciana establece el orden de prelación Informática y después Tecnología."
+    },
+    {
+        "id": "PCEI-global-55",
+        "num": 55,
+        "question": "¿Cuál es la relación entre el Real Decreto 1629/2009 y la atribución docente en Formación Profesional mencionada en los materiales?",
+        "options": {
+            "A": "Regula la integración del profesorado técnico de FP en el cuerpo de secundaria.",
+            "B": "Establece el título de Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR) y sirve de referencia para la atribución docente en Grado Superior.",
+            "C": "Determina las materias no optativas de Bachillerato en todo el territorio nacional.",
+            "D": "Aprueba los currículos de los cursos de especialización en inteligencia artificial y big data."
+        },
+        "correct": "B",
+        "justification": "El Real Decreto 1629/2009, de 30 de octubre, establece el título de Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR) y se utiliza en el material como ejemplo de normativa estatal para consultar la atribución docente en Grado Superior."
+    },
+    {
+        "id": "PCEI-global-56",
+        "num": 56,
+        "question": "En el ámbito de la Formación Profesional, ¿qué norma autonómica debe consultarse para conocer la carga horaria de los módulos de un ciclo formativo de Grado Superior en la Comunitat Valenciana?",
+        "options": {
+            "A": "El Decreto 114/2025, de 29 de julio, del Consell.",
+            "B": "El Decreto 117/2025, de 5 de agosto, del Consell.",
+            "C": "El Real Decreto 286/2023, de 18 de abril.",
+            "D": "La Orden 19/2023, de 29 de junio."
+        },
+        "correct": "A",
+        "justification": "Para conocer el currículo autonómico, la secuenciación y la carga horaria de los módulos de ciclos formativos de Grado Medio y Grado Superior en la Comunitat Valenciana, las diapositivas remiten al Decreto 114/2025, de 29 de julio."
+    },
+    {
+        "id": "PCEI-global-57",
+        "num": 57,
+        "question": "¿Qué dispone la Ley Orgánica 3/2022 en su artículo 45.2 respecto a la organización curricular de los ciclos formativos de Grado Medio y Grado Superior?",
+        "options": {
+            "A": "Que todos los módulos tienen carácter optativo salvo el proyecto intermodular.",
+            "B": "Que se estructuran en una parte troncal obligatoria y una parte optativa.",
+            "C": "Que carecen de módulos profesionales asociados a estándares de competencia.",
+            "D": "Que su duración máxima no puede superar un curso académico."
+        },
+        "correct": "B",
+        "justification": "Según el artículo 45.2 de la Ley Orgánica 3/2022 citado en el glosario, los ciclos formativos de Grado Medio y Grado Superior se estructuran en una parte troncal obligatoria y una parte optativa."
+    },
+    {
+        "id": "PCEI-global-58",
+        "num": 58,
+        "question": "¿Dónde se regula la incorporación de la digitalización y la inteligencia artificial como elementos transversales en la Ley Orgánica 3/2022 de Formación Profesional?",
+        "options": {
+            "A": "En la disposición adicional novena.",
+            "B": "En el preámbulo de la Orden 19/2023.",
+            "C": "En el anexo I del Real Decreto 286/2023.",
+            "D": "En el artículo 21 del Decreto 107/2022."
+        },
+        "correct": "A",
+        "justification": "La disposición adicional novena de la Ley Orgánica 3/2022 recoge la digitalización y la inteligencia artificial dentro del marco transversal del Sistema de Formación Profesional."
+    },
+    {
+        "id": "PCEI-global-59",
+        "num": 59,
+        "question": "Un docente de ESO prepara una unidad didáctica y quiere asegurarse de que las medidas de inclusión no sean un mero añadido al final de la programación. ¿Cómo debe proceder según los principios del diseño competencial?",
+        "options": {
+            "A": "Prever la respuesta a la diversidad, la accesibilidad y el DUA desde el principio de la planificación.",
+            "B": "Esperar a los resultados de la primera evaluación para diseñar actividades de refuerzo aisladas.",
+            "C": "Delegar íntegramente el diseño de las actividades del aula en el departamento de orientación.",
+            "D": "Aplicar los mismos instrumentos y tiempos de evaluación a todo el alumnado sin excepciones."
+        },
+        "correct": "A",
+        "justification": "Uno de los principios clave del diseño competencial es que las medidas para responder a la diversidad, la accesibilidad y el Diseño Universal para el Aprendizaje (DUA) forman parte integral de la planificación desde el principio y no son un añadido final."
+    },
+    {
+        "id": "PCEI-global-60",
+        "num": 60,
+        "question": "¿Qué principio pedagógico rige el tratamiento de la educación afectivo-sexual y el consumo responsable en la Educación Secundaria Obligatoria?",
+        "options": {
+            "A": "Se fomentan transversalmente en todo caso en todas las materias de la etapa.",
+            "B": "Se abordan únicamente en charlas externas fuera del horario lectivo.",
+            "C": "Forman parte exclusiva del currículo de Biología y Geología en 3.º de ESO.",
+            "D": "Son contenidos optativos sujetos a la autorización previa del consejo escolar."
+        },
+        "correct": "A",
+        "justification": "El artículo 6.5 del Real Decreto 217/2022 establece que la educación para la salud (incluida la afectivo-sexual) y la educación para la sostenibilidad y el consumo responsable se fomentan transversalmente en todo caso."
+    },
+    {
+        "id": "PCEI-global-61",
+        "num": 61,
+        "question": "En Formación Profesional, ¿qué significado tiene la sigla UT (o UdT) en la estructura de la programación didáctica de un módulo?",
+        "options": {
+            "A": "Unidad de trabajo, equiparada en el material a unidad didáctica o unidad de programación.",
+            "B": "Unidad técnica de transferencia tecnológica con empresas del sector.",
+            "C": "Unidad territorial de inspección educativa de Formación Profesional.",
+            "D": "Unidad temporal de tutoría individualizada para alumnado repetidor."
+        },
+        "correct": "A",
+        "justification": "Las siglas UT o UdT corresponden a Unidad de trabajo, que los materiales equiparan a unidad didáctica o unidad de programación para organizar una parte concreta de un módulo profesional."
+    },
+    {
+        "id": "PCEI-global-62",
+        "num": 62,
+        "question": "Respecto a la legislación educativa básica estatal, ¿qué ley orgánica modifica a la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE)?",
+        "options": {
+            "A": "La Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE).",
+            "B": "La Ley Orgánica 3/2022, de 31 de marzo (LFP).",
+            "C": "El Real Decreto 659/2023, de 18 de julio.",
+            "D": "El Real Decreto 217/2022, de 29 de marzo."
+        },
+        "correct": "A",
+        "justification": "La Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE), es la norma que modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), conformando el marco general educativo estatal."
+    },
+    {
+        "id": "PCEI-global-63",
+        "num": 63,
+        "question": "¿Qué resolución autonómica establece las instrucciones para la organización y funcionamiento de grados D y E de Formación Profesional durante el curso 2026-2027 en la Comunitat Valenciana?",
+        "options": {
+            "A": "La Resolución de 16 de julio de 2026.",
+            "B": "La Resolución de 15 de julio de 2026.",
+            "C": "La Resolución de 15 de junio de 2026.",
+            "D": "La Orden 19/2023, de 29 de junio."
+        },
+        "correct": "A",
+        "justification": "La Resolución de 16 de julio de 2026 dicta las instrucciones prácticas anuales de organización y funcionamiento para los grados D (ciclos formativos) y E (cursos de especialización) de FP durante el curso 2026-2027."
+    },
+    {
+        "id": "PCEI-global-64",
+        "num": 64,
+        "question": "¿Cuál es el objeto de la Resolución de 15 de junio de 2026 citada en la planificación normativa del curso?",
+        "options": {
+            "A": "Fijar el calendario escolar del curso académico.",
+            "B": "Aprobar los currículos de los cursos de especialización de Grado E.",
+            "C": "Regular la evaluación de los módulos profesionales en modalidad semipresencial.",
+            "D": "Establecer la atribución docente de las optativas de Bachillerato."
+        },
+        "correct": "A",
+        "justification": "La Resolución de 15 de junio de 2026 fija el calendario escolar del curso, al que cada centro debe incorporar los días no lectivos municipales correspondientes."
+    },
+    {
+        "id": "PCEI-global-65",
+        "num": 65,
+        "question": "¿Qué requisito establece el material respecto a los requisitos formales de una programación didáctica elaborada para una oposición docente?",
+        "options": {
+            "A": "Son idénticos en todas las comunidades autónomas y convocatorias sin excepción.",
+            "B": "Dependen específicamente de lo establecido en cada convocatoria concreta.",
+            "C": "Vienen fijados exclusivamente por el Proyecto Educativo de Centro donde se realiza el examen.",
+            "D": "Se rigen únicamente por la Ley Orgánica 3/2022 sin intervención autonómica."
+        },
+        "correct": "B",
+        "justification": "El material advierte expresamente que, aunque exista un marco normativo común, los requisitos formales y específicos de una programación para una oposición concreta dependen de su convocatoria."
+    },
+    {
+        "id": "PCEI-global-66",
+        "num": 66,
+        "question": "Si se desea verificar si la publicación del Decreto 95/2026, de 19 de junio, afecta a un ciclo de Grado Medio o Grado Superior, ¿qué aspecto normativo debe comprobarse según la actualización del material?",
+        "options": {
+            "A": "Que incluye una disposición que modifica el Decreto 114/2025, por lo que conviene revisar si afecta al ciclo o módulo concreto.",
+            "B": "Que deroga completamente la Ley Orgánica 3/2022 en la Comunitat Valenciana.",
+            "C": "Que transforma todos los ciclos de Grado Superior en cursos de especialización de Grado E.",
+            "D": "Que elimina el proyecto intermodular en los ciclos de la familia de Informática y Comunicaciones."
+        },
+        "correct": "A",
+        "justification": "La actualización normativa señala que el Decreto 95/2026 (que establece los currículos de Grado E) incluye una disposición que modifica el Decreto 114/2025, por lo que conviene comprobar si dicha modificación afecta al ciclo o módulo concreto."
+    },
+    {
+        "id": "PCEI-global-67",
+        "num": 67,
+        "question": "¿Cuál es la finalidad de la Orden 19/2023, de 29 de junio, de la Conselleria de Educación, Cultura y Deporte?",
+        "options": {
+            "A": "Regular los procedimientos derivados del Decreto 107/2022 (ESO) y del Decreto 108/2022 (Bachillerato), así como el Bachillerato nocturno y a distancia en la Comunitat Valenciana.",
+            "B": "Establecer los currículos de los ciclos formativos de Grado Básico en la Comunitat Valenciana.",
+            "C": "Regular la integración del profesorado técnico de Formación Profesional en Secundaria.",
+            "D": "Aprobar los títulos profesionales básicos de Informática y Comunicaciones e Informática de Oficina."
+        },
+        "correct": "A",
+        "justification": "La Orden 19/2023, de 29 de junio, regula los procedimientos derivados de los decretos de ordenación y currículo de ESO (Decreto 107/2022) y Bachillerato (Decreto 108/2022), además de la organización del Bachillerato nocturno y a distancia."
+    },
+    {
+        "id": "PCEI-global-68",
+        "num": 68,
+        "question": "Un alumno de Formación Profesional presenta barreras en el acceso a los materiales digitales del aula y en el seguimiento de las actividades prácticas. ¿En qué documentos debe quedar reflejada la respuesta educativa personalizada?",
+        "options": {
+            "A": "En el plan formativo personalizado, articulado junto con el informe de admisión y el informe final de evaluación.",
+            "B": "Exclusivamente en el libro de actas de la Comisión de Coordinación Pedagógica.",
+            "C": "En una adaptación curricular significativa que suprima resultados de aprendizaje oficiales.",
+            "D": "En la resolución anual de organización y funcionamiento de Educación Secundaria."
+        },
+        "correct": "A",
+        "justification": "En Formación Profesional, la respuesta educativa inclusiva se documenta a través del informe de admisión, el plan formativo personalizado y el informe final de evaluación, sin suprimir resultados de aprendizaje oficiales."
+    },
+    {
+        "id": "PCEI-global-69",
+        "num": 69,
+        "question": "¿Qué elemento se considera el referente central en Formación Profesional para expresar qué se espera que el alumnado sepa hacer o alcanzar en un módulo?",
+        "options": {
+            "A": "El resultado de aprendizaje (RA).",
+            "B": "El saber básico interdisciplinar.",
+            "C": "El descriptor operativo del Perfil de salida.",
+            "D": "La competencia clave ciudadana."
+        },
+        "correct": "A",
+        "justification": "El resultado de aprendizaje (RA) es el referente central de los módulos profesionales en FP que expresa qué se espera que el alumnado sepa hacer o alcanzar."
+    },
+    {
+        "id": "PCEI-global-70",
+        "num": 70,
+        "question": "En el diseño de la evaluación de un módulo de Formación Profesional, ¿cómo se determina la calificación final del módulo a partir de sus elementos curriculares?",
+        "options": {
+            "A": "Mediante los criterios de evaluación vinculados a cada resultado de aprendizaje, los instrumentos/evidencias asociadas y la ponderación de los RA.",
+            "B": "Calculando la media aritmética simple de todas las actividades realizadas en clase sin ponderar los RA.",
+            "C": "Asignando el cien por cien de la nota a una prueba teórica final sobre los contenidos orientativos.",
+            "D": "Valorando exclusivamente los criterios de evaluación del proyecto intermodular."
+        },
+        "correct": "A",
+        "justification": "La evaluación en FP se estructura vinculando criterios de evaluación a cada resultado de aprendizaje (RA), recogiendo evidencias mediante instrumentos adecuados y aplicando la ponderación establecida para cada RA en la calificación del módulo."
+    },
+    {
+        "id": "PCEI-global-71",
+        "num": 71,
+        "question": "En la estructura curricular de la Educación Secundaria Obligatoria según el Decreto 107/2022, ¿qué artículo regula específicamente la concreción curricular y las propuestas pedagógicas?",
+        "options": {
+            "A": "El artículo 21.",
+            "B": "El artículo 6.5.",
+            "C": "La disposición adicional novena.",
+            "D": "El artículo 45.2."
+        },
+        "correct": "A",
+        "justification": "Según las referencias normativas del glosario, el artículo 21 del Decreto 107/2022, de 5 de agosto, regula la concreción curricular y las propuestas pedagógicas en Educación Secundaria Obligatoria."
+    },
+    {
+        "id": "PCEI-global-72",
+        "num": 72,
+        "question": "¿Qué función cumplen los criterios de evaluación tanto en ESO/Bachillerato como en Formación Profesional?",
+        "options": {
+            "A": "Son la referencia para valorar el logro de una competencia específica (en ESO/Bachillerato) o de un resultado de aprendizaje (en FP).",
+            "B": "Son el listado de contenidos conceptuales que el profesorado debe explicar en cada sesión.",
+            "C": "Son los requisitos administrativos para que un departamento didáctico pueda ofertar materias optativas.",
+            "D": "Son las normas de convivencia que regulan la evaluación de la conducta en el aula."
+        },
+        "correct": "A",
+        "justification": "El criterio de evaluación actúa como el referente objetivo para valorar el grado de logro de una competencia específica en ESO/Bachillerato o de un resultado de aprendizaje en FP (donde es prescriptivo junto con el RA)."
+    },
+    {
+        "id": "PCEI-global-73",
+        "num": 73,
+        "question": "En los ciclos formativos de Grado Medio y Grado Superior de la Comunitat Valenciana, ¿qué elemento curricular adapta también el equipo educativo además de los contenidos de los módulos según el Decreto 114/2025?",
+        "options": {
+            "A": "Los contenidos del proyecto intermodular.",
+            "B": "Los resultados de aprendizaje de los módulos troncales.",
+            "C": "La competencia general establecida en el real decreto estatal del título.",
+            "D": "Los criterios de evaluación de la formación en empresa."
+        },
+        "correct": "A",
+        "justification": "Según el glosario del tema de atribución y currículo, el proyecto intermodular aparece en los currículos de FP y sus contenidos también son adaptados por el equipo educativo conforme al Decreto 114/2025."
+    },
+    {
+        "id": "PCEI-global-74",
+        "num": 74,
+        "question": "¿Qué caracteriza a la atención educativa para el alumnado que no cursa la materia de Religión en ESO y Bachillerato según la Resolución de 15 de julio de 2026?",
+        "options": {
+            "A": "Se concreta dentro de las instrucciones valencianas del curso 2026-2027 (apartado 7.1.14) junto con el tratamiento de elementos transversales.",
+            "B": "Implica la reducción de la jornada lectiva semanal del alumnado que no elige Religión.",
+            "C": "Se sustituye automáticamente por horas de refuerzo obligatorio de Matemáticas e Informática.",
+            "D": "Carece de regulación autonómica y queda a criterio de cada familia."
+        },
+        "correct": "A",
+        "justification": "Las instrucciones valencianas de ESO y Bachillerato para 2026-2027 (Resolución de 15 de julio de 2026) concretan en su apartado 7.1.14 la atención educativa al alumnado que no cursa Religión."
+    },
+    {
+        "id": "PCEI-global-75",
+        "num": 75,
+        "question": "En el ámbito de la Formación Profesional, ¿qué aspectos regula el Real Decreto específico que establece cada título estatal?",
+        "options": {
+            "A": "Las competencias profesionales y para la empleabilidad, la competencia general, los objetivos, los módulos, los RA, los criterios de evaluación, los espacios y las orientaciones pedagógicas.",
+            "B": "El calendario escolar autonómico, los días no lectivos locales y el horario individual del profesorado.",
+            "C": "Las situaciones de aprendizaje de 1.º a 4.º de ESO y los descriptores operativos del Perfil de salida.",
+            "D": "La composición de la Comisión de Coordinación Pedagógica y el reglamento del consejo escolar."
+        },
+        "correct": "A",
+        "justification": "El Real Decreto estatal de cada título de FP establece las competencias profesionales y para la empleabilidad, la competencia general, los objetivos generales, los módulos profesionales, los resultados de aprendizaje, los criterios de evaluación, los espacios y las orientaciones pedagógicas."
+    },
+    {
+        "id": "PCEI-global-76",
+        "num": 76,
+        "question": "Un centro de secundaria quiere implantar la materia Informática I en 1.º de Bachillerato. ¿A partir de qué curso académico entra en vigor esta materia según el Decreto 103/2026 y con qué carga horaria semanal?",
+        "options": {
+            "A": "A partir del curso 2026-2027, con una carga de 4 horas semanales.",
+            "B": "A partir del curso 2027-2028, con una carga de 3 horas semanales.",
+            "C": "A partir del curso 2025-2026, con una carga de 2 horas semanales.",
+            "D": "A partir del curso 2026-2027, con una carga de 2 horas semanales."
+        },
+        "correct": "A",
+        "justification": "El Decreto 103/2026 establece la implantación de Informática I en 1.º de Bachillerato a partir del curso 2026-2027 con una carga horaria de 4 horas semanales."
+    },
+    {
+        "id": "PCEI-global-77",
+        "num": 77,
+        "question": "¿Cuál es la relación entre normalización, inclusión y accesibilidad en la planificación de Formación Profesional?",
+        "options": {
+            "A": "Son principios que deben integrarse en la programación didáctica mediante adaptaciones organizativas, curriculares y metodológicas aplicadas al grupo.",
+            "B": "Son medidas aplicables exclusivamente a los ciclos formativos de Grado Básico.",
+            "C": "Constituyen criterios de desempate en el proceso de admisión a los cursos de especialización.",
+            "D": "Implican la creación de currículos paralelos sin resultados de aprendizaje evaluables."
+        },
+        "correct": "A",
+        "justification": "En Formación Profesional, la atención a la diversidad se basa en la normalización, la inclusión y la accesibilidad, concretándose en adaptaciones organizativas, curriculares y metodológicas aplicadas al grupo."
+    },
+    {
+        "id": "PCEI-global-78",
+        "num": 78,
+        "question": "En ESO, ¿qué diferencia existe entre los dos grupos de elementos transversales recogidos en el artículo 6.5 del Real Decreto 217/2022?",
+        "options": {
+            "A": "Un grupo se integra en todas las materias (pudiendo abordarse también de forma específica) y otro grupo se fomenta transversalmente en todo caso (como educación para la salud, sostenibilidad o cooperación).",
+            "B": "Un grupo es evaluable en junio y el otro grupo únicamente en la convocatoria extraordinaria.",
+            "C": "Un grupo corresponde al primer ciclo de ESO y el otro grupo exclusivamente a 4.º de ESO.",
+            "D": "Un grupo lo imparte el profesorado titular y el otro grupo lo imparte personal externo al centro."
+        },
+        "correct": "A",
+        "justification": "El artículo 6.5 del Real Decreto 217/2022 distingue dos grupos de elementos transversales: aquellos que se trabajan desde todas las materias (como comprensión lectora, expresión oral y escrita, comunicación audiovisual, competencia digital, emprendimiento y educación cívica) y los que se fomentan transversalmente en todo caso (educación para la salud, formación estética, sostenibilidad, respeto mutuo y cooperación)."
+    },
+    {
+        "id": "PCEI-global-79",
+        "num": 79,
+        "question": "¿Qué sucede en Formación Profesional cuando un estudiante tiene módulos pendientes de cursos anteriores respecto a la asistencia a clase según los materiales?",
+        "options": {
+            "A": "Se contempla la regulación específica sobre la asistencia a las clases de los módulos pendientes dentro de la ordenación de FP.",
+            "B": "Queda prohibida por ley su asistencia a cualquier actividad lectiva del centro educativo.",
+            "C": "Se le convalidan automáticamente los módulos pendientes al matricularse en el proyecto intermodular.",
+            "D": "Debe cursar obligatoriamente un certificado de competencia de Grado B antes de examinarse."
+        },
+        "correct": "A",
+        "justification": "Los materiales del bloque de evaluación y retos del sistema de FP recogen expresamente la casuística de la asistencia a las clases de los módulos pendientes dentro de la organización académica del alumnado."
+    },
+    {
+        "id": "PCEI-global-80",
+        "num": 80,
+        "question": "¿Cuál es el propósito esencial de diseñar una propuesta didáctica coherente tanto en ESO/Bachillerato como en Formación Profesional?",
+        "options": {
+            "A": "Concretar el currículo oficial en una planificación contextualizada que alinee competencias o resultados de aprendizaje, metodología, evaluación e inclusión desde el inicio.",
+            "B": "Reproducir literalmente el texto del boletín oficial sin adaptarlo a las características del centro ni del grupo.",
+            "C": "Priorizar exclusivamente la memorización de contenidos conceptuales frente a las evidencias de desempeño.",
+            "D": "Separar la planificación de la evaluación y de la atención a la diversidad en documentos independientes sin relación entre sí."
+        },
+        "correct": "A",
+        "justification": "Diseñar una propuesta didáctica consiste en concretar el currículo en una planificación coherente y contextualizada, partiendo de la normativa y las competencias o RA, y articulando desde el principio las situaciones de aprendizaje o unidades de trabajo junto con la evaluación y la inclusión."
+    }
+]

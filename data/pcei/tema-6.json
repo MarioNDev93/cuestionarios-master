@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCEI-T6-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental en el tratamiento de los elementos y competencias transversales entre la ESO y la Formación Profesional (FP)?",
+        "options": {
+            "A": "En ESO se integran en todas las materias, mientras que en FP se concretan en módulos, en el proyecto intermodular y en contenidos comunes.",
+            "B": "En ESO se abordan exclusivamente mediante proyectos interdisciplinares optativos, mientras que en FP se trabajan de forma diluida en todas las materias.",
+            "C": "En ESO dependen únicamente de la acción tutorial, mientras que en FP se evalúan exclusivamente mediante una prueba final de madurez.",
+            "D": "En ESO se vinculan directamente con el Catálogo Nacional de Estándares de Competencia, mientras que en FP carecen de concreción modular."
+        },
+        "correct": "A",
+        "justification": "En ESO, los elementos transversales se integran en todas las materias, mientras que en FP las competencias transversales se concretan en módulos, en el proyecto intermodular y en contenidos comunes."
+    },
+    {
+        "id": "PCEI-T6-02",
+        "num": 2,
+        "question": "En relación con los elementos transversales en ESO, ¿qué función corresponde a las Administraciones educativas frente a los centros docentes?",
+        "options": {
+            "A": "Las Administraciones educativas elaboran las programaciones de aula, mientras que los centros docentes fijan el porcentaje horario de transversalidad.",
+            "B": "Las Administraciones educativas determinan la atención educativa al alumnado que no cursa Religión, mientras que los centros establecen las enseñanzas mínimas.",
+            "C": "Las Administraciones educativas establecen el currículo básico y fijan el porcentaje de horario disponible para integrar contenidos transversales, y los centros desarrollan y completan el currículo en su autonomía.",
+            "D": "Las Administraciones educativas aprueban los proyectos intermodulares de la etapa, mientras que los centros deciden qué materias incorporan la comprensión lectora."
+        },
+        "correct": "C",
+        "justification": "Las Administraciones educativas establecen el currículo con sus aspectos básicos y fijan el porcentaje de horario del que disponen los centros para integrar competencias y contenidos transversales, mientras que los centros docentes desarrollan y completan el currículo en el marco de su autonomía."
+    },
+    {
+        "id": "PCEI-T6-03",
+        "num": 3,
+        "question": "¿A qué norma y artículo pertenece realmente el precepto sobre elementos transversales en ESO que en el material aparece encabezado con la Ley Orgánica 3/2020 (LOMLOE)?",
+        "options": {
+            "A": "Al artículo 45.2 de la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional.",
+            "B": "Al artículo 6.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), en la redacción dada por la LOMLOE.",
+            "C": "Al artículo 1.2.7.9 del Decreto 107/2022, de 5 de agosto, del Consell, de currículo valenciano.",
+            "D": "Al artículo 40.1 del Real Decreto 217/2022, de 29 de marzo, por el que se establecen las enseñanzas mínimas de la ESO."
+        },
+        "correct": "B",
+        "justification": "Aunque el fragmento se encabeza con la Ley Orgánica 3/2020, de 29 de diciembre, el precepto corresponde al artículo 6.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), en la redacción dada por la LOMLOE (artículo único, apartado cuatro)."
+    },
+    {
+        "id": "PCEI-T6-04",
+        "num": 4,
+        "question": "Según el artículo 6.5 del Real Decreto 217/2022, ¿cuál de los siguientes grupos de elementos transversales se trabaja en todas las materias de ESO, sin perjuicio de su tratamiento específico?",
+        "options": {
+            "A": "Educación para la salud, formación estética, sostenibilidad y consumo responsable.",
+            "B": "Comprensión lectora, expresión oral y escrita, comunicación audiovisual, competencia digital y espíritu crítico y científico.",
+            "C": "Respeto mutuo, cooperación entre iguales, educación afectivo-sexual y lenguas extranjeras.",
+            "D": "Iniciativa empresarial, conocimiento de los sectores productivos, formación estética y valores cívicos."
+        },
+        "correct": "B",
+        "justification": "El artículo 6.5 del Real Decreto 217/2022 establece que en todas las materias, sin perjuicio de su tratamiento específico, se trabajan: comprensión lectora, expresión oral y escrita, comunicación audiovisual, competencia digital, emprendimiento social y empresarial, fomento del espíritu crítico y científico, educación emocional y en valores, igualdad de género y creatividad."
+    },
+    {
+        "id": "PCEI-T6-05",
+        "num": 5,
+        "question": "De acuerdo con la distinción del artículo 6.5 del Real Decreto 217/2022, ¿qué elementos se fomentan transversalmente en todo caso en la ESO?",
+        "options": {
+            "A": "La educación para la salud (incluida la afectivo-sexual), la formación estética, la educación para la sostenibilidad y el consumo responsable, el respeto mutuo y la cooperación entre iguales.",
+            "B": "La comprensión lectora, la comunicación audiovisual, la creatividad y el emprendimiento social y empresarial.",
+            "C": "La competencia digital, el espíritu crítico y científico, la igualdad de género y la expresión oral y escrita.",
+            "D": "La digitalización aplicada al sector productivo, la inteligencia artificial, la autoestima y la autonomía personal."
+        },
+        "correct": "A",
+        "justification": "El artículo 6.5 del Real Decreto 217/2022 diferencia un segundo grupo de elementos que se fomentan transversalmente en todo caso: educación para la salud (incluida la afectivo-sexual), formación estética, educación para la sostenibilidad y el consumo responsable, respeto mutuo y cooperación entre iguales."
+    },
+    {
+        "id": "PCEI-T6-06",
+        "num": 6,
+        "question": "Un docente de Tecnología y Digitalización diseña una actividad en la que el alumnado debe documentar en equipo cómo ha creado un producto digital. Según el material de estudio, ¿qué elementos transversales permite trabajar esta tarea de forma conjunta?",
+        "options": {
+            "A": "La formación estética, la educación afectivo-sexual y el consumo responsable.",
+            "B": "La expresión escrita, la competencia digital y la cooperación.",
+            "C": "La orientación laboral, la madurez socioprofesional y el emprendimiento empresarial.",
+            "D": "La comunicación audiovisual, el espíritu científico y la simplificación administrativa."
+        },
+        "correct": "B",
+        "justification": "Según el ejemplo del criterio 4.1 de Tecnología y Digitalización (anexo II del RD 217/2022), documentar en equipo cómo se ha creado un producto permite trabajar la expresión escrita, la competencia digital y la cooperación dentro de una misma actividad."
+    },
+    {
+        "id": "PCEI-T6-07",
+        "num": 7,
+        "question": "¿Qué novedad incorpora el currículo valenciano de ESO (Decreto 107/2022, en la redacción del Decreto 66/2024) respecto al tratamiento transversal recogido en la norma estatal?",
+        "options": {
+            "A": "Sustituye la educación emocional por la madurez socioprofesional en todos los cursos.",
+            "B": "Incorpora el tratamiento transversal de los valores cívicos y éticos en todas las materias.",
+            "C": "Limita la competencia digital y la creatividad exclusivamente a las materias del ámbito científico-tecnológico.",
+            "D": "Establece un proyecto intermodular obligatorio en cada curso de la Educación Secundaria Obligatoria."
+        },
+        "correct": "B",
+        "justification": "El Decreto 107/2022 (con las modificaciones del Decreto 66/2024) remite a la norma estatal e incorpora específicamente el tratamiento transversal de los valores cívicos y éticos en todas las materias."
+    },
+    {
+        "id": "PCEI-T6-08",
+        "num": 8,
+        "question": "Según el apartado 1.2.7.9 de la Resolución de 15 de julio de 2026 (instrucciones valencianas para el curso 2026-2027), ¿cómo debe concretarse el fomento de la lectura en los centros educativos?",
+        "options": {
+            "A": "Mediante actividades exclusivamente en soporte impreso aplicadas únicamente en las materias lingüísticas.",
+            "B": "A través de medidas para consolidar la comprensión lectora y la composición textual en soportes analógicos y digitales, incorporadas a las programaciones de aula y aplicadas en todas las materias, ámbitos y módulos.",
+            "C": "Mediante talleres voluntarios fuera del horario lectivo dirigidos al alumnado con dificultades de aprendizaje.",
+            "D": "A través del refuerzo de contenidos curriculares de las materias instrumentales durante las horas destinadas al alumnado que no cursa Religión."
+        },
+        "correct": "B",
+        "justification": "El apartado 1.2.7.9 de la Resolución de 15 de julio de 2026 establece que el centro elabora medidas para asegurar y consolidar la comprensión lectora y la composición textual de todo el alumnado, en soportes analógicos y digitales, que se incorporan a las programaciones de aula y se aplican en todas las materias, ámbitos y módulos."
+    },
+    {
+        "id": "PCEI-T6-09",
+        "num": 9,
+        "question": "En un instituto valenciano durante el curso 2026-2027, el equipo docente planifica la atención educativa para el alumnado de ESO que no cursa Religión. Conforme al apartado 7.1.14 de la Resolución de 15 de julio de 2026, ¿qué actuación sería incorrecta?",
+        "options": {
+            "A": "Desarrollar proyectos significativos y relevantes que favorezcan la interdisciplinariedad y la conexión entre saberes.",
+            "B": "Plantear actividades de resolución colaborativa de problemas que refuercen la autoestima, la autonomía, la reflexión y la responsabilidad.",
+            "C": "Aprovechar esas sesiones para el estudio dirigido y el refuerzo de contenidos curriculares de materias suspendidas.",
+            "D": "Trabajar los elementos transversales de las competencias sin abordar contenidos curriculares propios del hecho religioso."
+        },
+        "correct": "C",
+        "justification": "El apartado 7.1.14 de la Resolución de 15 de julio de 2026 indica que la atención educativa a quien no cursa Religión trabaja elementos transversales mediante proyectos significativos y resolución colaborativa de problemas, pero excluye expresamente contenidos curriculares del hecho religioso o de cualquier materia de la etapa, así como el estudio o refuerzo de otras materias."
+    },
+    {
+        "id": "PCEI-T6-10",
+        "num": 10,
+        "question": "¿En qué marco y con qué alcance se incorporan la coeducación y la igualdad de género según el Preámbulo de la Resolución de 15 de julio de 2026?",
+        "options": {
+            "A": "Se incorporan transversalmente y en todo momento, enmarcadas en la mejora de la calidad y la convivencia, la creación de entornos seguros, colaborativos e innovadores, la actualización curricular, el apoyo docente y la simplificación administrativa.",
+            "B": "Se aplican de forma puntual en fechas conmemorativas dentro del plan de acción tutorial, centrándose en la prevención del abandono escolar temprano.",
+            "C": "Se integran únicamente en los módulos optativos de Formación Profesional y en las materias de valores cívicos de la ESO.",
+            "D": "Se desarrollan mediante proyectos específicos dirigidos exclusivamente al alumnado que no opta por enseñanzas de Religión."
+        },
+        "correct": "A",
+        "justification": "El Preámbulo de la Resolución de 15 de julio de 2026 establece que la coeducación y la igualdad de género se incorporan transversalmente y en todo momento, enmarcándose en la mejora de la calidad y la convivencia, la creación de entornos seguros, colaborativos e innovadores, la actualización curricular, el apoyo docente y la simplificación y digitalización administrativas."
+    },
+    {
+        "id": "PCEI-T6-11",
+        "num": 11,
+        "question": "¿Cuáles son las tres características principales que definen el modelo de Formación Profesional según el esquema de grados de la oferta (A-E)?",
+        "options": {
+            "A": "Propedéutica, selectiva y terminal.",
+            "B": "Integrada, flexible y capitalizable.",
+            "C": "Obligatoria, generalista y no acumulable.",
+            "D": "Presencial, troncal y desvinculada de estándares."
+        },
+        "correct": "B",
+        "justification": "El modelo de FP presentado en el tema es integrado, flexible y capitalizable, de modo que las ofertas se conectan y los aprendizajes acreditados pueden acumularse tomando como referencia el Catálogo Nacional de Estándares de Competencia."
+    },
+    {
+        "id": "PCEI-T6-12",
+        "num": 12,
+        "question": "En la estructura de grados de la oferta de Formación Profesional (Grados A a E), ¿qué oferta corresponde específicamente al Grado B y cuál al Grado C?",
+        "options": {
+            "A": "El Grado B es una acreditación parcial de competencia y el Grado C es un ciclo formativo de grado básico.",
+            "B": "El Grado B es un certificado de competencia (un módulo profesional incluido en una oferta superior) y el Grado C es un Certificado Profesional (niveles 1, 2 y 3).",
+            "C": "El Grado B es un Certificado Profesional (niveles 1, 2 y 3) y el Grado C es un curso de especialización de grado medio.",
+            "D": "El Grado B es un título de Técnico Básico y el Grado C es un título de Especialista o Máster Profesional."
+        },
+        "correct": "B",
+        "justification": "Según la tabla de grados de FP del documento, el Grado B corresponde al Certificado de competencia (un módulo profesional incluido en una oferta superior) y el Grado C corresponde al Certificado Profesional (niveles 1, 2 y 3)."
+    },
+    {
+        "id": "PCEI-T6-13",
+        "num": 13,
+        "question": "Dentro de la clasificación de los grados de FP (A-E), ¿qué titulaciones se obtienen al cursar el Grado E?",
+        "options": {
+            "A": "Técnico Básico, Técnico y Técnico Superior.",
+            "B": "Certificado Profesional de nivel 1, nivel 2 y nivel 3.",
+            "C": "Especialista (en grado medio) y Máster Profesional (en grado superior), correspondientes a los cursos de especialización.",
+            "D": "Acreditación parcial de competencia y Certificado de competencia modular."
+        },
+        "correct": "C",
+        "justification": "El Grado E corresponde a los cursos de especialización, que conducen a la obtención de la titulación de Especialista en grado medio y de Máster Profesional en grado superior."
+    },
+    {
+        "id": "PCEI-T6-14",
+        "num": 14,
+        "question": "Según la estructura general del Grado D de Formación Profesional (art. 40.1 de la Ley Orgánica 3/2022), ¿qué función cumplen los módulos no asociados a estándares de competencia profesional?",
+        "options": {
+            "A": "Establecen la vinculación directa con uno o varios estándares del Catálogo Nacional de Estándares de Competencia.",
+            "B": "Desarrollan la orientación laboral, el emprendimiento y las competencias transversales y para la madurez socioprofesional.",
+            "C": "Sustituyen al proyecto intermodular en los ciclos formativos de grado básico y grado medio.",
+            "D": "Permiten acreditar parcialmente una competencia profesional sin cursar un ciclo formativo completo."
+        },
+        "correct": "B",
+        "justification": "En la estructura modular del Grado D, los módulos no asociados a estándares de competencia profesional tienen como finalidad desarrollar la orientación laboral, el emprendimiento y las competencias transversales y para la madurez socioprofesional."
+    },
+    {
+        "id": "PCEI-T6-15",
+        "num": 15,
+        "question": "¿Cuál es la relación habitual entre los módulos asociados a estándares de competencia profesional y dichos estándares en el Grado D de FP?",
+        "options": {
+            "A": "Cada módulo se vincula a un estándar de competencia y, excepcionalmente, a varios.",
+            "B": "Cada módulo debe vincularse obligatoriamente a un mínimo de tres estándares de competencia distintos.",
+            "C": "Los estándares de competencia solo se asocian a los módulos específicos de optatividad.",
+            "D": "Cada estándar de competencia se reparte de forma transversal entre todos los módulos no asociados."
+        },
+        "correct": "A",
+        "justification": "El material especifica que en los módulos asociados a estándares de competencia profesional, cada módulo se vincula a un estándar y, excepcionalmente, a varios."
+    },
+    {
+        "id": "PCEI-T6-16",
+        "num": 16,
+        "question": "Conforme al artículo 45.2 de la Ley Orgánica 3/2022, ¿cómo se organiza la estructura modular de los ciclos formativos de grado medio y superior?",
+        "options": {
+            "A": "En módulos propedéuticos, módulos de especialización y prácticas no laborales.",
+            "B": "En una parte troncal obligatoria y una parte optativa.",
+            "C": "En ámbitos de conocimiento científico-tecnológico, lingüístico-social y profesional.",
+            "D": "En módulos de nivel 1, nivel 2 y nivel 3 según el Catálogo Nacional de Estándares."
+        },
+        "correct": "B",
+        "justification": "El artículo 45.2 de la Ley Orgánica 3/2022 establece que la estructura modular de los ciclos de grado medio y superior se divide en dos partes: parte troncal obligatoria y parte optativa."
+    },
+    {
+        "id": "PCEI-T6-17",
+        "num": 17,
+        "question": "En un ciclo formativo de grado superior, ¿en qué parte de su estructura modular se ubica el proyecto intermodular y cuántos deben cursarse según el artículo 45.2 de la Ley Orgánica 3/2022?",
+        "options": {
+            "A": "En la parte optativa, cursándose un proyecto intermodular por cada trimestre lectivo.",
+            "B": "En la parte troncal obligatoria, debiendo incluirse al menos un proyecto intermodular a lo largo de los cursos del ciclo.",
+            "C": "En los módulos no asociados a estándares, siendo de carácter voluntario para el alumnado que ya posee experiencia laboral.",
+            "D": "En la parte troncal obligatoria, pero únicamente en los ciclos de grado medio y nunca en los de grado superior."
+        },
+        "correct": "B",
+        "justification": "Según el artículo 45.2 de la Ley Orgánica 3/2022, la parte troncal obligatoria define el ciclo, garantiza su competencia general e incluye, entre otros elementos, al menos un proyecto intermodular a lo largo de los cursos del ciclo."
+    },
+    {
+        "id": "PCEI-T6-18",
+        "num": 18,
+        "question": "Según el artículo 45.2 de la Ley Orgánica 3/2022, ¿qué finalidades tiene la parte optativa en los ciclos de grado medio y superior?",
+        "options": {
+            "A": "Garantizar la competencia general del título y acreditar los estándares básicos del Catálogo Modular de Formación Profesional.",
+            "B": "Flexibilizar y adaptar la oferta, permitiendo profundizar en competencias transversales (digitalización y desarrollo sostenible aplicados al sector, iniciativa empresarial y emprendimiento, lenguas extranjeras) o complementar la formación general del itinerario.",
+            "C": "Sustituir los módulos de orientación laboral y madurez profesional cuando el centro dispone de autonomía curricular.",
+            "D": "Ofrecer exclusivamente refuerzo de comprensión lectora y composición textual al alumnado con dificultades académicas."
+        },
+        "correct": "B",
+        "justification": "La parte optativa flexibiliza y adapta la oferta: la Administración puede establecer módulos para profundizar en competencias transversales (digitalización y desarrollo sostenible aplicados al sector, iniciativa empresarial y emprendimiento, lenguas extranjeras) o complementar la formación general del itinerario (conocimientos humanísticos, científicos-técnicos o habilidades sociales)."
+    },
+    {
+        "id": "PCEI-T6-19",
+        "num": 19,
+        "question": "¿Con qué elementos clave vincula la Formación Profesional la transversalidad, además de la digitalización y la inteligencia artificial (recogida en la disposición adicional novena de la LO 3/2022)?",
+        "options": {
+            "A": "Con la formación estética, la educación afectivo-sexual y el consumo responsable.",
+            "B": "Con la orientación laboral, el emprendimiento y la madurez profesional.",
+            "C": "Con la simplificación administrativa, el hecho religioso y la expresión artística.",
+            "D": "Con la acción tutorial individualizada, la educación vial y la educación física."
+        },
+        "correct": "B",
+        "justification": "El documento señala que la FP vincula la transversalidad con la orientación laboral, el emprendimiento y la madurez profesional, además de la digitalización y la inteligencia artificial."
+    },
+    {
+        "id": "PCEI-T6-20",
+        "num": 20,
+        "question": "Una Administración educativa autonómica desea diseñar un módulo optativo para un ciclo formativo de grado medio que complemente la formación general del itinerario del alumnado. Según el artículo 45.2 de la Ley Orgánica 3/2022, ¿qué tipo de contenidos son adecuados para este fin?",
+        "options": {
+            "A": "Conocimientos humanísticos, científicos-técnicos o habilidades sociales.",
+            "B": "Estándares de competencia profesional propios de un Grado E de especialización.",
+            "C": "Contenidos curriculares específicos del hecho religioso o de materias pendientes de la ESO.",
+            "D": "Acreditaciones parciales de competencia de nivel 1 correspondientes al Grado A."
+        },
+        "correct": "A",
+        "justification": "De acuerdo con el artículo 45.2 de la Ley Orgánica 3/2022, dentro de la parte optativa, la Administración puede establecer módulos para complementar la formación general del itinerario mediante conocimientos humanísticos, científicos-técnicos o habilidades sociales."
+    }
+]

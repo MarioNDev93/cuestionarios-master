@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCEI-T4-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre evaluar y calificar en el proceso educativo?",
+        "options": {
+            "A": "Evaluar consiste en obtener evidencias para mejorar la enseñanza y orientar al alumnado, mientras que calificar expresa el resultado de un juicio según los criterios establecidos.",
+            "B": "Evaluar implica asignar una puntuación numérica al finalizar el curso, mientras que calificar recoge información continua sobre las actitudes del grupo.",
+            "C": "Evaluar se centra únicamente en el aprendizaje del alumnado, mientras que calificar valora el diseño de la programación y la práctica docente.",
+            "D": "Evaluar determina quién promociona de etapa educativa, mientras que calificar proporciona retroalimentación descriptiva durante las actividades de aula."
+        },
+        "correct": "A",
+        "justification": "Evaluar consiste en obtener evidencias del aprendizaje, interpretarlas con criterios y utilizarlas para mejorar la enseñanza y orientar al alumnado, mientras que la calificación expresa el resultado de un juicio evaluativo según los criterios establecidos."
+    },
+    {
+        "id": "PCEI-T4-02",
+        "num": 2,
+        "question": "¿Qué tres elementos constituyen el objeto de la evaluación en el ámbito educativo?",
+        "options": {
+            "A": "Los contenidos curriculares, las infraestructuras del centro y los resultados de las pruebas externas.",
+            "B": "El aprendizaje del alumnado, los procesos de enseñanza y la propia práctica docente.",
+            "C": "Las calificaciones trimestrales, el absentismo escolar y la participación de las familias.",
+            "D": "Los objetivos de etapa, la distribución horaria semanal y los materiales didácticos empleados."
+        },
+        "correct": "B",
+        "justification": "La evaluación abarca de manera integral tres dimensiones fundamentales: el aprendizaje del alumnado, los procesos de enseñanza y la propia práctica docente."
+    },
+    {
+        "id": "PCEI-T4-03",
+        "num": 3,
+        "question": "¿Qué rasgo define específicamente a la evaluación en Educación Secundaria Obligatoria frente a la de Bachillerato?",
+        "options": {
+            "A": "En ESO es continua y formativa, mientras que en Bachillerato pierde el carácter continuo para ser únicamente sumativa.",
+            "B": "En ESO es diferenciada por materias, mientras que en Bachillerato es integradora en todos sus ámbitos.",
+            "C": "En ESO tiene carácter integrador, mientras que en Bachillerato tiene carácter diferenciado.",
+            "D": "En ESO se basa exclusivamente en resultados de aprendizaje, mientras que en Bachillerato utiliza competencias clave."
+        },
+        "correct": "C",
+        "justification": "En ESO la evaluación es continua, formativa e integradora, mientras que en Bachillerato es continua, diferenciada y formativa."
+    },
+    {
+        "id": "PCEI-T4-04",
+        "num": 4,
+        "question": "Según el Decreto 107/2022, ¿qué implica el carácter integrador de la evaluación en la ESO?",
+        "options": {
+            "A": "Recoger información durante todo el proceso para identificar fortalezas y dificultades del alumnado.",
+            "B": "Ofrecer retroalimentación específica y a tiempo para comprender errores y aclarar conceptos.",
+            "C": "Considerar de forma conjunta los conocimientos, habilidades y actitudes dentro del aprendizaje global, calificando los ámbitos de forma integrada.",
+            "D": "Difundir al inicio del curso los criterios de promoción y los planes de refuerzo a las familias."
+        },
+        "correct": "C",
+        "justification": "El rasgo integrador implica considerar de forma conjunta los conocimientos, habilidades y actitudes dentro del aprendizaje global, además de calificar los ámbitos de manera integrada."
+    },
+    {
+        "id": "PCEI-T4-05",
+        "num": 5,
+        "question": "¿Qué información debe constar en la certificación oficial expedida al finalizar la escolarización en la ESO?",
+        "options": {
+            "A": "La nota media exacta de cada materia cursada y las observaciones de conducta de la junta docente.",
+            "B": "El número de años cursados y el nivel de adquisición de las competencias clave, indicando si es alto, medio o bajo en caso de haberse adquirido.",
+            "C": "El porcentaje de asistencia a clase en el último curso y los planes de refuerzo superados.",
+            "D": "La relación de resultados de aprendizaje alcanzados y las horas de formación en empresa."
+        },
+        "correct": "B",
+        "justification": "Al concluir la ESO se expide una certificación con el número de años cursados y el nivel de adquisición de las competencias clave, indicando si se ha adquirido cada una y su grado (alto, medio o bajo)."
+    },
+    {
+        "id": "PCEI-T4-06",
+        "num": 6,
+        "question": "Un docente de informática plantea un proyecto complejo donde el alumnado debe resolver un problema de red aplicando conceptos teóricos, configurando equipos y manteniendo una actitud colaborativa en un entorno distinto al de las prácticas habituales. ¿Qué enfoque evaluativo está aplicando principalmente?",
+        "options": {
+            "A": "Evaluación por competencias, al comprobar la actuación y la transferencia del saber, saber hacer y saber estar a situaciones diferentes.",
+            "B": "Evaluación pronóstica, al anticipar qué puede suceder con los recursos disponibles antes de iniciar la unidad.",
+            "C": "Evaluación diferenciada, al calificar por separado los conocimientos teóricos de las actitudes personales.",
+            "D": "Evaluación diagnóstica inicial, al identificar exclusivamente los intereses previos del grupo antes de programar."
+        },
+        "correct": "A",
+        "justification": "Evaluar por competencias exige observar cómo se aplican y transfieren el saber, saber hacer y saber estar ante una situación concreta y en otros contextos distintos."
+    },
+    {
+        "id": "PCEI-T4-07",
+        "num": 7,
+        "question": "Para garantizar el derecho del alumnado a una evaluación objetiva al inicio del curso, ¿qué responsabilidad corresponde específicamente a cada docente?",
+        "options": {
+            "A": "Publicar en el diario oficial los criterios generales de promoción de etapa.",
+            "B": "Informar al alumnado y a las familias o representantes legales de la programación de aula, los planes de refuerzo y los criterios de calificación.",
+            "C": "Expedir la certificación académica de competencias clave al finalizar cada trimestre.",
+            "D": "Modificar los resultados de aprendizaje prescriptivos del currículo para adaptarlos al grupo."
+        },
+        "correct": "B",
+        "justification": "Mientras la dirección garantiza la difusión de los criterios de evaluación y promoción de la concreción curricular, cada docente debe informar al alumnado y a las familias de la programación de aula, los planes de refuerzo y los criterios de calificación."
+    },
+    {
+        "id": "PCEI-T4-08",
+        "num": 8,
+        "question": "En Formación Profesional, ¿qué función cumple la evaluación pronóstica?",
+        "options": {
+            "A": "Conocer los saberes previos, la motivación y los intereses del alumnado antes de comenzar una etapa.",
+            "B": "Comprobar el nivel y la calidad de lo aprendido al finalizar un proceso para determinar quién alcanza el nivel suficiente.",
+            "C": "Anticipar qué puede suceder con la información disponible y decidir si se mantienen o se cambian las estrategias.",
+            "D": "Estimular el esfuerzo del alumnado permitiéndole adecuar su estudio a las características de la prueba."
+        },
+        "correct": "C",
+        "justification": "La función pronóstica consiste en anticipar qué puede suceder a partir de la información disponible para decidir si se mantienen o modifican las estrategias de enseñanza y aprendizaje."
+    },
+    {
+        "id": "PCEI-T4-09",
+        "num": 9,
+        "question": "¿Cuál es la relación correcta entre los términos que clasifican la evaluación según el momento y según la finalidad?",
+        "options": {
+            "A": "Inicial, continua y final indican el momento; diagnóstica, formativa y sumativa indican la finalidad, y pueden coincidir en una misma evaluación.",
+            "B": "Diagnóstica, formativa y sumativa indican el momento; inicial, continua y final indican el agente evaluador.",
+            "C": "La evaluación inicial solo puede tener finalidad sumativa, mientras que la final tiene siempre finalidad diagnóstica.",
+            "D": "Momento y finalidad son términos sinónimos que describen únicamente cuándo se aplica un instrumento escrito."
+        },
+        "correct": "A",
+        "justification": "Inicial, continua y final responden al cuándo (momento), mientras que diagnóstica, formativa y sumativa responden al para qué (finalidad); ambas dimensiones describen aspectos distintos y pueden coincidir."
+    },
+    {
+        "id": "PCEI-T4-10",
+        "num": 10,
+        "question": "Al comenzar un módulo profesional, un profesor realiza un cuestionario sin nota para detectar los conocimientos previos del alumnado y, al mismo tiempo, pide a cada estudiante que valore su propio dominio inicial de las herramientas. ¿Cómo se clasifica esta actuación?",
+        "options": {
+            "A": "Evaluación final, con finalidad sumativa y mediante heteroevaluación.",
+            "B": "Evaluación inicial, con finalidad diagnóstica y que incluye autoevaluación.",
+            "C": "Evaluación procesual, con finalidad pronóstica y mediante coevaluación.",
+            "D": "Evaluación continua, con finalidad integradora y mediante observación espontánea."
+        },
+        "correct": "B",
+        "justification": "Una actividad realizada al comienzo de un proceso para conocer el punto de partida tiene un momento inicial y una finalidad diagnóstica, y cuando el propio estudiante valora su aprendizaje se trata de una autoevaluación."
+    },
+    {
+        "id": "PCEI-T4-11",
+        "num": 11,
+        "question": "¿Qué beneficios específicos aporta la coevaluación entre iguales en el aula?",
+        "options": {
+            "A": "Sustituye la calificación oficial del docente y elimina la necesidad de utilizar rúbricas o listas de cotejo.",
+            "B": "Favorece el aprendizaje activo, la corresponsabilidad y habilidades como la comunicación, negociación, justificación, tolerancia y autocrítica.",
+            "C": "Garantiza la objetividad administrativa ante reclamaciones formales de calificación final.",
+            "D": "Permite evaluar destrezas motrices sin necesidad de planificar previamente la observación."
+        },
+        "correct": "B",
+        "justification": "La coevaluación (evaluación entre iguales) favorece el aprendizaje activo, la corresponsabilidad y desarrolla habilidades y valores como comunicación, negociación, justificación, responsabilidad, tolerancia y autocrítica."
+    },
+    {
+        "id": "PCEI-T4-12",
+        "num": 12,
+        "question": "En el diseño de la evaluación, ¿cómo se diferencian los conceptos de criterio, técnica e instrumento?",
+        "options": {
+            "A": "El criterio es el medio para registrar datos, la técnica es el referente del juicio y el instrumento es la tarea que realiza el alumno.",
+            "B": "El criterio es el referente del juicio, la técnica es el procedimiento para obtener información y el instrumento es el medio para registrarla y conservarla.",
+            "C": "El criterio es la actividad práctica, la técnica es la escala numérica y el instrumento es el resultado de aprendizaje.",
+            "D": "El criterio es la calificación final, la técnica es la retroalimentación y el instrumento es la sesión de evaluación."
+        },
+        "correct": "B",
+        "justification": "El criterio es el referente del juicio evaluativo, la técnica es el procedimiento para obtener información sobre saberes o conductas, y el instrumento es el medio preparado para registrar y conservar dicha información."
+    },
+    {
+        "id": "PCEI-T4-13",
+        "num": 13,
+        "question": "Una docente observa a su alumnado montando un equipo informático en el taller y anota en una hoja con casillas de 'sí/no' si siguen los pasos de seguridad establecidos. En esta situación, ¿qué papel cumple cada elemento?",
+        "options": {
+            "A": "El montaje del equipo es el instrumento, la observación es el criterio y las casillas de 'sí/no' son la técnica.",
+            "B": "El montaje del equipo es la actividad, la observación es la técnica y la lista de cotejo es el instrumento.",
+            "C": "El montaje del equipo es la técnica, la observación es la actividad y las casillas de 'sí/no' son la rúbrica.",
+            "D": "El montaje del equipo es el criterio, la observación es el instrumento y la lista de cotejo es la finalidad."
+        },
+        "correct": "B",
+        "justification": "La actividad es lo que realiza el alumnado (montaje), la técnica es el procedimiento para obtener información (observación) y el instrumento es el medio para registrarla (lista de cotejo con sí/no)."
+    },
+    {
+        "id": "PCEI-T4-14",
+        "num": 14,
+        "question": "¿Cuál es una limitación propia de la técnica de evaluación oral señalada en el material de estudio?",
+        "options": {
+            "A": "No permite adaptar la prueba ni valorar la relación entre ideas.",
+            "B": "No deja evidencia revisable del proceso ni informa de destrezas motrices.",
+            "C": "Consume tiempo, puede resultar subjetiva o perjudicar por timidez y solo es reproducible si se graba.",
+            "D": "Impide que el alumnado demuestre el dominio de reglas, datos o técnicas."
+        },
+        "correct": "C",
+        "justification": "Aunque la técnica oral valora la expresión y permite adaptar la prueba, consume tiempo, puede ser subjetiva o perjudicar al alumnado tímido y su actuación solo queda reproducible si se graba."
+    },
+    {
+        "id": "PCEI-T4-15",
+        "num": 15,
+        "question": "¿Qué característica distingue a una escala descriptiva o rúbrica frente a una lista de cotejo?",
+        "options": {
+            "A": "La rúbrica registra únicamente con una X si un aspecto está presente o ausente (sí/no).",
+            "B": "La rúbrica describe con precisión cómo se ve cada nivel de logro en una producción o actuación mediante evidencias observables.",
+            "C": "La rúbrica se utiliza exclusivamente para evaluar exámenes escritos de respuesta cerrada.",
+            "D": "La rúbrica emplea siempre una serie de frecuencia como nunca, casi nunca, a veces y siempre."
+        },
+        "correct": "B",
+        "justification": "Mientras la lista de cotejo marca sí/no o sí/no/a veces, la rúbrica o escala descriptiva detalla con precisión cómo se manifiesta cada nivel de logro a partir de evidencias observables."
+    },
+    {
+        "id": "PCEI-T4-16",
+        "num": 16,
+        "question": "En el ejemplo de escala diferenciada de tensado expuesto en el material, ¿por qué el tensado tiene una estructura distinta a la de los aspectos sobre nudos?",
+        "options": {
+            "A": "Porque los aspectos sobre nudos se evalúan mediante una lista de cotejo dicotómica y el tensado mediante un examen oral.",
+            "B": "Porque el tensado tiene mayor peso (70 puntos) y mayor número de niveles de logro (seis niveles) ajustados a su importancia y complejidad frente a los nudos (10 puntos y tres o cuatro niveles).",
+            "C": "Porque en una escala diferenciada todos los criterios deben valer exactamente lo mismo pero con distinta descripción verbal.",
+            "D": "Porque el tensado solo se califica si el alumnado ha obtenido previamente la máxima puntuación en los tres nudos."
+        },
+        "correct": "B",
+        "justification": "En una escala diferenciada, el peso y el número de niveles se ajustan a la importancia y complejidad de cada aspecto: el tensado vale 70 puntos con seis niveles, mientras que cada aspecto de nudos vale 10 puntos con tres o cuatro niveles."
+    },
+    {
+        "id": "PCEI-T4-17",
+        "num": 17,
+        "question": "¿Qué normativa autonómica regula actualmente la evaluación del proceso de enseñanza-aprendizaje en ciclos formativos y cursos de especialización derivados de la Ley Orgánica 3/2022 en la Comunitat Valenciana?",
+        "options": {
+            "A": "La Orden 79/2010, de 27 de agosto.",
+            "B": "El Decreto 107/2022, de 5 de agosto.",
+            "C": "La Orden 8/2025, de 22 de abril.",
+            "D": "La Orden 46/2012, de 12 de julio."
+        },
+        "correct": "C",
+        "justification": "La Orden 8/2025, de 22 de abril, regula la evaluación en ciclos formativos y cursos de especialización derivados de la Ley Orgánica 3/2022, sustituyendo el régimen de la anterior Orden 79/2010."
+    },
+    {
+        "id": "PCEI-T4-18",
+        "num": 18,
+        "question": "Según la Orden 8/2025, ¿qué régimen de faltas de asistencia y plazos de evaluación inicial se establece en la Formación Profesional valenciana?",
+        "options": {
+            "A": "Aviso al superar el 15 % de faltas, pérdida al 25 % y evaluación inicial en la primera semana lectiva.",
+            "B": "Aviso al 10 % de faltas, pérdida del derecho a evaluación continua al superar el 15 % y evaluación inicial antes de terminar el segundo mes lectivo.",
+            "C": "Aviso al 5 % de faltas, pérdida al 10 % y evaluación inicial antes de finalizar el primer trimestre.",
+            "D": "Aviso al 20 % de faltas, pérdida al 30 % y evaluación inicial durante el primer mes lectivo."
+        },
+        "correct": "B",
+        "justification": "La Orden 8/2025 establece un aviso al alcanzar el 10 % de faltas, la pérdida al superar el 15 %, y fija la evaluación inicial antes de terminar el segundo mes lectivo."
+    },
+    {
+        "id": "PCEI-T4-19",
+        "num": 19,
+        "question": "Respecto a la evaluación del alumnado con necesidad específica de apoyo educativo o formativo en Formación Profesional, ¿qué dispone el artículo 2 de la Orden 8/2025?",
+        "options": {
+            "A": "Se deben adaptar metodología, tiempos y recursos, lo cual conlleva una minoración proporcional en la calificación máxima alcanzable.",
+            "B": "Se realizarán adaptaciones de metodología, tiempos y recursos sin minorar las calificaciones.",
+            "C": "Se eliminan los resultados de aprendizaje prácticos y se sustituyen por pruebas teóricas adaptadas.",
+            "D": "La calificación del módulo pasa a expresarse únicamente como 'apto' o 'no apto' sin calificación numérica."
+        },
+        "correct": "B",
+        "justification": "El artículo 2 de la Orden 8/2025 establece que se aplicarán adaptaciones de metodología, tiempos y recursos para necesidades específicas de apoyo educativo o formativo, sin minorar calificaciones."
+    },
+    {
+        "id": "PCEI-T4-20",
+        "num": 20,
+        "question": "En la formación en empresa u organismo equiparado dentro de la Formación Profesional, ¿cómo se reparten las funciones de valoración y calificación entre el tutor de empresa y el docente?",
+        "options": {
+            "A": "El tutor de empresa califica numéricamente del 1 al 10 los resultados de aprendizaje y el docente los promedia con el resto del módulo.",
+            "B": "El docente valora los resultados de aprendizaje como superados o no superados y el tutor de empresa emite la calificación final del acta.",
+            "C": "El tutor de empresa valora los resultados de aprendizaje trabajados allí como superados o no superados, y el docente es quien los califica.",
+            "D": "Ambos emiten de forma conjunta una única calificación cualitativa de 'apto' o 'no apto' para todo el ciclo formativo."
+        },
+        "correct": "C",
+        "justification": "En la formación en empresa u organismo equiparado, la tutoría de empresa valora los resultados de aprendizaje trabajados allí como superados o no superados, mientras que el docente es quien los califica."
+    }
+]

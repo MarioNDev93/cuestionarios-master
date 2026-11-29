@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCEI-T3-01",
+        "num": 1,
+        "question": "Según el planteamiento del diseño curricular por competencias recogido en los apuntes (citando a Zabala y Arnau, 2018), ¿qué tres componentes simultáneos conforman la intervención competencial?",
+        "options": {
+            "A": "Actitud, objetivo didáctico y calificación.",
+            "B": "Acción, objeto de aprendizaje y contexto.",
+            "C": "Aprendizaje, organización y criterio de evaluación.",
+            "D": "Actividad, orientación pedagógica y contenido básico."
+        },
+        "correct": "B",
+        "justification": "La intervención competencial combina tres componentes simultáneos vinculados a un desempeño (A + O + C): Acción (qué debe hacer), Objeto de aprendizaje (con qué contenido opera) y Contexto (cómo y para qué)."
+    },
+    {
+        "id": "PCEI-T3-02",
+        "num": 2,
+        "question": "En el diseño curricular por competencias, ¿qué diferencia al enfoque deductivo del enfoque inductivo según el material de estudio?",
+        "options": {
+            "A": "El deductivo parte del Perfil de salida y lo concretan la COCOPE y comisiones de trabajo, mientras que el inductivo parte de las materias y competencias específicas y lo concretan los departamentos didácticos.",
+            "B": "El deductivo parte de las situaciones de aprendizaje diseñadas por cada docente, mientras que el inductivo parte del Proyecto Educativo de Centro aprobado por el claustro.",
+            "C": "El deductivo se aplica exclusivamente en Educación Secundaria Obligatoria y Bachillerato, mientras que el inductivo es el único válido para los módulos de Formación Profesional.",
+            "D": "El deductivo parte de los saberes básicos mínimos de cada curso, mientras que el inductivo parte de los criterios de evaluación establecidos por la inspección educativa."
+        },
+        "correct": "A",
+        "justification": "El enfoque deductivo (de arriba abajo) toma como punto de partida el Perfil de salida y lo concretan la COCOPE y comisiones de trabajo; el inductivo parte de las materias y competencias específicas a cargo de los departamentos didácticos."
+    },
+    {
+        "id": "PCEI-T3-03",
+        "num": 3,
+        "question": "Al analizar una competencia mediante la fórmula A + O + C en el ejemplo de Digitalización ('Diseñar equipos y redes de comunicación de uso personal y doméstico, y administrarlos y utilizarlos de manera segura y sostenible'), ¿qué elemento corresponde al componente 'Contexto'?",
+        "options": {
+            "A": "Diseñar, administrar y utilizar.",
+            "B": "Equipos y redes de comunicación.",
+            "C": "La competencia específica vinculada al perfil de salida.",
+            "D": "El uso personal y doméstico, la seguridad y la sostenibilidad."
+        },
+        "correct": "D",
+        "justification": "En dicho ejemplo, la acción incluye diseñar, administrar y utilizar; el objeto de aprendizaje son los equipos y redes de comunicación; y el contexto incorpora las condiciones y finalidad: uso personal/doméstico, seguridad y sostenibilidad."
+    },
+    {
+        "id": "PCEI-T3-04",
+        "num": 4,
+        "question": "En ESO y Bachillerato, ¿qué órgano tiene atribuida la competencia de aprobar y evaluar la concreción curricular del centro en la que se incorporan las propuestas pedagógicas de los departamentos?",
+        "options": {
+            "A": "La jefatura de cada departamento didáctico.",
+            "B": "El claustro del profesorado.",
+            "C": "La Comisión de Coordinación Pedagógica (COCOPE).",
+            "D": "El equipo educativo de cada grupo y nivel."
+        },
+        "correct": "B",
+        "justification": "Las propuestas pedagógicas elaboradas y evaluadas por cada departamento didáctico se incorporan a la concreción curricular del centro, documento cuya aprobación y evaluación corresponde al claustro."
+    },
+    {
+        "id": "PCEI-T3-05",
+        "num": 5,
+        "question": "De acuerdo con el artículo 22 del Decreto 107/2022 citado en el material, ¿cuál de los siguientes conjuntos recoge elementos mínimos que deben concretarse en la programación de aula de ESO?",
+        "options": {
+            "A": "Situaciones de aprendizaje, criterios de evaluación, espacios, tiempo, recursos y materiales, y medidas de inclusión.",
+            "B": "Objetivos generales de etapa, unidades de competencia, ponderación de resultados de aprendizaje y memoria del curso anterior.",
+            "C": "Competencias profesionales, estándares de competencia, proyecto intermodular y distribución horaria semanal.",
+            "D": "Proyecto funcional del centro, bibliografía legislativa, criterios de calificación cualitativa y desdobles de taller."
+        },
+        "correct": "A",
+        "justification": "El artículo 22 del Decreto 107/2022 establece como elementos mínimos de la programación de aula: situaciones de aprendizaje, criterios de evaluación, espacios, tiempo, recursos y materiales, y medidas de atención y respuesta educativa para la inclusión."
+    },
+    {
+        "id": "PCEI-T3-06",
+        "num": 6,
+        "question": "En el guion orientativo de programación de aula (UMH) para ESO y Bachillerato, ¿qué diferencia se establece dentro del apartado de respuesta educativa para la inclusión entre las medidas de nivel III y las de nivel IV?",
+        "options": {
+            "A": "El nivel III recoge las medidas generales de centro del proyecto educativo y el nivel IV las actividades de ampliación para todo el grupo.",
+            "B": "El nivel III se aplica exclusivamente en Educación Secundaria Obligatoria y el nivel IV únicamente en la etapa de Bachillerato.",
+            "C": "El nivel III supone una respuesta diferenciada, individualmente o en grupo, mientras que el nivel IV implica una respuesta personalizada e individualizada.",
+            "D": "El nivel III afecta solo a los criterios de calificación cuantitativa y el nivel IV modifica los objetivos generales de la etapa."
+        },
+        "correct": "C",
+        "justification": "En el guion orientativo de programación de aula, el apartado de respuesta educativa para la inclusión distingue las medidas de nivel III (respuesta diferenciada, individualmente o en grupo) de las de nivel IV (respuesta personalizada e individualizada)."
+    },
+    {
+        "id": "PCEI-T3-07",
+        "num": 7,
+        "question": "En la ficha para integrar curricularmente una situación de aprendizaje (SA), ¿qué información debe describirse específicamente en el campo 'Descripción y desencadenantes'?",
+        "options": {
+            "A": "El título, la materia o módulo, el nivel, el número de SA, el trimestre y el número de clases.",
+            "B": "Las estrategias metodológicas, los agrupamientos, los espacios, los materiales y la respuesta educativa para la inclusión.",
+            "C": "Los instrumentos que recogerán evidencias del aprendizaje durante el desarrollo de las tareas previstas.",
+            "D": "El reto, problema o necesidad que la origina, su justificación, utilidad y finalidad, así como la relación con otras SA."
+        },
+        "correct": "D",
+        "justification": "El campo 'Descripción y desencadenantes' recoge el reto, problema o necesidad que origina la SA, su justificación, utilidad y finalidad, además de la relación de continuidad o ampliación con otras situaciones de aprendizaje."
+    },
+    {
+        "id": "PCEI-T3-08",
+        "num": 8,
+        "question": "Según las referencias históricas de las oposiciones de ESO y Bachillerato de 2025 recogidas en las diapositivas, ¿cuál es el tiempo máximo establecido para la defensa de la programación de aula dentro de la prueba?",
+        "options": {
+            "A": "Hasta 15 minutos, dentro de una prueba total de 45 minutos.",
+            "B": "No debe superar los 30 minutos, dentro de un tiempo total indicado de hasta una hora.",
+            "C": "Exactamente 45 minutos, seguidos de 15 minutos de exposición de la situación de aprendizaje.",
+            "D": "Hasta una hora completa exclusivamente para la programación, sin contar la exposición de la situación."
+        },
+        "correct": "B",
+        "justification": "En las indicaciones históricas de oposiciones de 2025 recogidas en el material, el tiempo total de la prueba es de hasta una hora, y la defensa de la programación de aula no debe superar los 30 minutos, exponiéndose después la situación de aprendizaje."
+    },
+    {
+        "id": "PCEI-T3-09",
+        "num": 9,
+        "question": "Un docente de la Comunitat Valenciana necesita consultar el currículo autonómico y la carga horaria oficial de los módulos de un ciclo formativo de Grado Medio o Grado Superior. ¿Qué norma autonómica debe revisar según el material?",
+        "options": {
+            "A": "El Decreto 114/2025, de 29 de julio, del Consell.",
+            "B": "El Decreto 107/2022, de 5 de agosto, del Consell.",
+            "C": "La Orden de 29 de julio de 2009 de la Conselleria.",
+            "D": "El Decreto 103/2026, de 26 de junio, del Consell."
+        },
+        "correct": "A",
+        "justification": "El Decreto 114/2025, de 29 de julio, del Consell establece los currículos de los ciclos formativos de Grado Medio y Grado Superior en la Comunitat Valenciana y fija su carga horaria, mientras que las órdenes y decretos previos aparecen como derogados."
+    },
+    {
+        "id": "PCEI-T3-10",
+        "num": 10,
+        "question": "Según la ampliación normativa recogida en los apuntes sobre Formación Profesional para el curso 2026-2027, ¿qué precisión debe tenerse en cuenta respecto a la Orden 8/2025 sobre evaluación?",
+        "options": {
+            "A": "Que quedó íntegramente derogada por el Real Decreto 659/2023 antes de entrar en vigor.",
+            "B": "Que se aplica exclusivamente a los ciclos de Grado Básico y no a los de Grado Medio ni Superior.",
+            "C": "Que sustituye a los reales decretos estatales de cada título en la fijación de los resultados de aprendizaje.",
+            "D": "Que fue modificada por la Orden 5/2026, de 1 de abril, contando además con una corrección de errores en el DOGV."
+        },
+        "correct": "D",
+        "justification": "La ampliación normativa indica que para el curso 2026-2027 la Orden 8/2025, de 22 de abril, sobre evaluación en ciclos y cursos de especialización fue modificada por la Orden 5/2026, de 1 de abril, existiendo además una corrección de errores publicada en el DOGV."
+    },
+    {
+        "id": "PCEI-T3-11",
+        "num": 11,
+        "question": "Al planificar un módulo profesional en un Centro Integrado de Formación Profesional (CIPFP), ¿qué documento de centro aporta el marco de actuación pedagógica y organizativa equivalente al Proyecto Educativo de Centro de un IES?",
+        "options": {
+            "A": "El Proyecto Funcional.",
+            "B": "La Memoria del curso anterior.",
+            "C": "La Propuesta Pedagógica de Departamento.",
+            "D": "El Plan de Acción Tutorial del ciclo."
+        },
+        "correct": "A",
+        "justification": "Mientras que en un IES las directrices de actuación pedagógica y organización se recogen en el Proyecto Educativo de Centro, en un Centro Integrado de Formación Profesional (CIPFP) ese marco corresponde al Proyecto Funcional."
+    },
+    {
+        "id": "PCEI-T3-12",
+        "num": 12,
+        "question": "¿Cuál es la función principal del Proyecto Curricular de Ciclo Formativo (PCCF) en la planificación de Formación Profesional según el material?",
+        "options": {
+            "A": "Establecer las enseñanzas mínimas estatales y los espacios formativos obligatorios del título.",
+            "B": "Acordar la propuesta del ciclo en el contexto del centro, orientando la coordinación entre módulos y la relación entre RA y competencias.",
+            "C": "Fijar el calendario escolar anual y los días no lectivos municipales de cada localidad.",
+            "D": "Sustituir a la programación didáctica individual de cada módulo profesional durante el primer curso."
+        },
+        "correct": "B",
+        "justification": "El PCCF es el acuerdo del equipo educativo que define la propuesta del ciclo en el contexto del centro, orientando la coordinación entre los distintos módulos y la relación entre los resultados de aprendizaje y las competencias."
+    },
+    {
+        "id": "PCEI-T3-13",
+        "num": 13,
+        "question": "¿Cómo se entiende y aplica el Diseño Universal para el Aprendizaje (DUA) en la programación didáctica según la ampliación conceptual del tema?",
+        "options": {
+            "A": "Como un conjunto de adaptaciones significativas que se diseñan únicamente tras detectar suspensos en la primera evaluación.",
+            "B": "Como un protocolo exclusivo para el alumnado matriculado en centros integrados de Formación Profesional en modalidad a distancia.",
+            "C": "Como la eliminación de los criterios de evaluación más complejos para el alumnado con necesidad específica de apoyo educativo.",
+            "D": "Como la anticipación de barreras desde el diseño inicial, planificando opciones variadas de implicación, acceso a la información y expresión del aprendizaje."
+        },
+        "correct": "D",
+        "justification": "El DUA propone anticipar barreras desde el diseño de la enseñanza y ofrecer opciones variadas desde el inicio para que el alumnado pueda implicarse, acceder a la información y expresar lo aprendido de distintas maneras, sin esperar a que surja una dificultad."
+    },
+    {
+        "id": "PCEI-T3-14",
+        "num": 14,
+        "question": "Un docente de Formación Profesional considera que uno de los criterios de evaluación establecidos en el Real Decreto del título para su módulo es poco relevante y decide suprimirlo en su programación didáctica. ¿Es correcta esta decisión según el material?",
+        "options": {
+            "A": "Sí, porque la autonomía pedagógica del departamento permite eliminar criterios de evaluación siempre que se mantengan los resultados de aprendizaje.",
+            "B": "Sí, siempre que dicha supresión quede aprobada previamente por el claustro del profesorado del centro.",
+            "C": "No, porque los resultados de aprendizaje y los criterios de evaluación fijados normativamente en el título no se crean ni se eliminan en la programación.",
+            "D": "No, salvo que se trate de un módulo impartido íntegramente en modalidad semipresencial o a distancia."
+        },
+        "correct": "C",
+        "justification": "Una regla fundamental de la programación en FP es no alterar el currículo oficial: los resultados de aprendizaje (RA) y los criterios de evaluación (CE) establecidos en la norma del título no se crean ni se eliminan en la programación."
+    },
+    {
+        "id": "PCEI-T3-15",
+        "num": 15,
+        "question": "En el diseño de la evaluación de un módulo de Formación Profesional, ¿qué relación debe existir entre los criterios de evaluación (CE), las actividades de evaluación y la ponderación?",
+        "options": {
+            "A": "Cada criterio de evaluación necesita al menos una actividad de evaluación, una misma actividad puede aportar evidencias para varios criterios y no es obligatorio ponderar individualmente cada criterio para calificar el RA.",
+            "B": "Cada actividad de evaluación debe valorar exclusivamente un único criterio de evaluación y todos los criterios deben tener exactamente el mismo peso porcentual por imperativo legal.",
+            "C": "Solo se evalúan los criterios de evaluación vinculados a contenidos conceptuales, dejando los procedimentales para la formación en empresa.",
+            "D": "Es obligatorio asignar una ponderación numérica distinta a cada criterio de evaluación, pero los resultados de aprendizaje deben promediarse siempre de forma aritmética simple."
+        },
+        "correct": "A",
+        "justification": "Según el material, cada criterio de evaluación requiere al menos una actividad de evaluación que recoja evidencias (pudiendo una actividad servir para varios criterios), y no es obligatorio ponderar individualmente cada criterio para calcular la calificación del RA, mientras que el módulo sí se califica ponderando los RA."
+    },
+    {
+        "id": "PCEI-T3-16",
+        "num": 16,
+        "question": "En el ejemplo trabajado del módulo profesional 'Aplicaciones ofimáticas' (código 0223) del ciclo de Técnico en Sistemas Microinformáticos y Redes, ¿qué carga horaria total y distribución semanal recoge el material?",
+        "options": {
+            "A": "160 horas totales distribuidas en 5 horas semanales.",
+            "B": "233 horas totales distribuidas en 7 horas semanales.",
+            "C": "260 horas totales distribuidas en 8 horas semanales.",
+            "D": "195 horas totales distribuidas en 6 horas semanales."
+        },
+        "correct": "B",
+        "justification": "En el paso de comprobación de la duración del módulo del ejemplo trabajado de Aplicaciones ofimáticas (código 0223), el material indica una duración de 233 horas distribuidas en 7 horas semanales."
+    },
+    {
+        "id": "PCEI-T3-17",
+        "num": 17,
+        "question": "En el índice orientativo de una programación didáctica de FP (UMH), ¿qué dos dimensiones diferencia el apartado 8 ('Evaluación')?",
+        "options": {
+            "A": "Evaluación diagnóstica inicial y evaluación externa de calidad del centro.",
+            "B": "Evaluación en el centro educativo y evaluación exclusivamente en la empresa.",
+            "C": "Evaluación del proceso de aprendizaje (alumnado) y evaluación del proceso de enseñanza (práctica docente).",
+            "D": "Evaluación de contenidos conceptuales y evaluación de competencias clave del perfil de salida."
+        },
+        "correct": "C",
+        "justification": "El apartado 8 del índice orientativo de programación didáctica de FP distingue explícitamente la evaluación del proceso de aprendizaje (carácter, criterios, técnicas e instrumentos, calificación, refuerzo y recuperación) y la evaluación del proceso de enseñanza (práctica docente, instrumentos, seguimiento y mejoras)."
+    },
+    {
+        "id": "PCEI-T3-18",
+        "num": 18,
+        "question": "¿Cómo se define la unidad de trabajo (UT o UdT) en el bloque dedicado a Formación Profesional y con qué otros términos se utiliza como equivalente en el material?",
+        "options": {
+            "A": "Como el documento institucional del ciclo formativo, equivalente al Proyecto Curricular de Ciclo Formativo y al Proyecto Funcional.",
+            "B": "Como el conjunto de estándares de competencia profesional de un título, equivalente a las unidades de competencia y a los módulos profesionales.",
+            "C": "Como la memoria final de evaluación del módulo, equivalente al informe de resultados y a la propuesta pedagógica.",
+            "D": "Como un microcurrículo que concreta el proceso de enseñanza-aprendizaje en un periodo determinado, utilizándose como equivalentes 'unidad didáctica' y 'unidad de programación'."
+        },
+        "correct": "D",
+        "justification": "Las diapositivas definen la unidad de trabajo como un microcurrículo que concreta los objetivos, competencias, criterios de evaluación y métodos pedagógicos en un periodo determinado, empleando como equivalentes 'unidad de trabajo', 'unidad didáctica' y 'unidad de programación'."
+    },
+    {
+        "id": "PCEI-T3-19",
+        "num": 19,
+        "question": "Al diseñar una unidad de trabajo (UT) en Formación Profesional, ¿qué tipo de contenidos deben seleccionarse y secuenciarse según la tabla de componentes del material?",
+        "options": {
+            "A": "Únicamente los saberes básicos transversales y los objetivos generales de la etapa.",
+            "B": "Conceptos (saber), procedimientos (saber hacer), actitudes (saber ser/estar) y contenidos mínimos para alcanzar la competencia profesional.",
+            "C": "Exclusivamente los contenidos teóricos que no puedan desarrollarse durante la fase de formación en empresa.",
+            "D": "Los descriptores operativos del perfil de salida y las competencias clave de aprendizaje permanente."
+        },
+        "correct": "B",
+        "justification": "Dentro de los componentes de la unidad de trabajo, el apartado de contenidos contempla la selección y secuenciación de conceptos (saber), procedimientos (saber hacer), actitudes (saber ser/estar) y los contenidos mínimos necesarios para alcanzar la competencia profesional."
+    },
+    {
+        "id": "PCEI-T3-20",
+        "num": 20,
+        "question": "En el estudio de este tema, la sigla 'CE' aparece tanto en el bloque de ESO/Bachillerato como en el de Formación Profesional, pero con significados distintos. ¿Qué representa en cada contexto según el glosario del material?",
+        "options": {
+            "A": "En ESO/Bachillerato significa 'Criterio de Evaluación' y en FP significa 'Competencia Específica'.",
+            "B": "En ESO/Bachillerato significa 'Currículo Estatal' y en FP significa 'Ciclo Especializado'.",
+            "C": "En ESO/Bachillerato significa 'Competencia Específica' y en FP se utiliza para 'Criterios de Evaluación'.",
+            "D": "En ESO/Bachillerato significa 'Concreción Educativa' y en FP significa 'Competencia Empleable'."
+        },
+        "correct": "C",
+        "justification": "El glosario del tema advierte expresamente de esta diferencia contextual: en el currículo LOMLOE de ESO/Bachillerato, CE puede significar competencia específica, mientras que en el bloque de Formación Profesional se emplea para referirse a los criterios de evaluación."
+    }
+]
