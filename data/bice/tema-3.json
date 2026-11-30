@@ -1,0 +1,262 @@
+[
+    {
+        "id": "BICE-T3-01",
+        "num": 1,
+        "question": "¿Cuál de los siguientes requisitos caracteriza a una pregunta de investigación de nivel experto frente a los niveles básico y avanzado?",
+        "options": {
+            "A": "Emplea un lenguaje coloquial para facilitar la comprensión general y suele resolverse mediante consulta documental básica.",
+            "B": "Utiliza conceptos y terminología propios del área de investigación y aborda una cuestión aún no resuelta en la documentación científica especializada.",
+            "C": "Formula interrogantes amplios en lenguaje específico de la materia que siempre encuentran respuesta directa en manuales generales de educación.",
+            "D": "Se centra exclusivamente en recoger opiniones del profesorado para validar decisiones pedagógicas sin necesidad de contraste empírico."
+        },
+        "correct": "B",
+        "justification": "La pregunta de nivel experto utiliza conceptos y terminología propios del área de investigación y su respuesta debe buscarse en documentación científica especializada o constituir una cuestión todavía no resuelta."
+    },
+    {
+        "id": "BICE-T3-02",
+        "num": 2,
+        "question": "En el esquema estructurado PICO / PICoR para formular preguntas de investigación, ¿qué elemento concreta el factor frente al que se contrasta la intervención en un estudio analítico?",
+        "options": {
+            "A": "El elemento P, que delimita exclusivamente los criterios de inclusión y exclusión de los sujetos.",
+            "B": "El elemento I, que define la exposición o factor principal de estudio que se evaluará.",
+            "C": "El elemento C, que establece la situación o factor de referencia y cuya elección modifica la pregunta.",
+            "D": "El elemento O / R, que especifica las variables de resultado que se registrarán al finalizar."
+        },
+        "correct": "C",
+        "justification": "En el esquema PICO / PICoR, la C (Comparación) concreta el factor frente al que se compara la intervención o exposición cuando el estudio es analítico, modificando el sentido de la pregunta según la comparación elegida."
+    },
+    {
+        "id": "BICE-T3-03",
+        "num": 3,
+        "question": "Un equipo docente desea investigar si un programa de tutoría entre iguales reduce el abandono escolar. ¿Qué enunciado corresponde a la hipótesis nula (H0) de este estudio?",
+        "options": {
+            "A": "No existen diferencias ni efecto alguno del programa de tutoría entre iguales sobre el abandono escolar.",
+            "B": "El programa de tutoría entre iguales disminuye significativamente las tasas de abandono escolar respecto al grupo habitual.",
+            "C": "La relación entre la tutoría entre iguales y el abandono escolar depende únicamente de variables extrañas no controladas.",
+            "D": "El alumnado participante en tutoría entre iguales presentará mayor motivación y menor abandono que el grupo de comparación."
+        },
+        "correct": "A",
+        "justification": "La hipótesis nula (H0) niega la hipótesis de investigación, estableciendo que no hay efecto ni relación entre las variables y que no existen diferencias entre los grupos."
+    },
+    {
+        "id": "BICE-T3-04",
+        "num": 4,
+        "question": "¿Cuál de las siguientes afirmaciones sobre la formulación de hipótesis en la investigación educativa es correcta?",
+        "options": {
+            "A": "Todas las investigaciones cuantitativas están obligadas a formular explícitamente una hipótesis de investigación previa.",
+            "B": "Una buena hipótesis debe referirse a abstracciones teóricas generales sin necesidad de incluir variables medibles.",
+            "C": "La inferencia estadística permite formular hipótesis sin necesidad de contrastarlas posteriormente con datos de una muestra.",
+            "D": "La hipótesis parte del problema y de la revisión de la literatura, predice una respuesta tentativa y debe poder probarse con herramientas disponibles."
+        },
+        "correct": "D",
+        "justification": "Una hipótesis es una proposición explicativa tentativa que parte del problema y la literatura, guía el estudio, incluye variables medibles y debe poder probarse con técnicas y herramientas disponibles; además, las investigaciones cuantitativas no siempre formulan hipótesis."
+    },
+    {
+        "id": "BICE-T3-05",
+        "num": 5,
+        "question": "Al seleccionar a los participantes de una investigación educativa, ¿qué diferencia al criterio de representatividad del criterio de idoneidad?",
+        "options": {
+            "A": "La representatividad garantiza que la muestra se parezca a la población para generalizar resultados, mientras que la idoneidad exige que los sujetos sean adecuados para la naturaleza del fenómeno estudiado.",
+            "B": "La representatividad evalúa la viabilidad temporal y económica de acceder al grupo, mientras que la idoneidad asegura que la muestra tenga un tamaño estadísticamente elevado.",
+            "C": "La representatividad se aplica únicamente en estudios cualitativos con muestras pequeñas, mientras que la idoneidad es exclusiva de los experimentos de laboratorio.",
+            "D": "La representatividad depende de las características secundarias del alumnado, mientras que la idoneidad se limita a comprobar si los participantes son humanos."
+        },
+        "correct": "A",
+        "justification": "La representatividad implica que la muestra se parece a la población de origen y facilita generalizar las observaciones, mientras que la idoneidad requiere que los participantes sean adecuados para la naturaleza del fenómeno y el objetivo del estudio."
+    },
+    {
+        "id": "BICE-T3-06",
+        "num": 6,
+        "question": "Una investigadora necesita estudiar experiencias de ciberacoso en adolescentes. Contacta con tres estudiantes que cumplen los criterios y les pide que la pongan en contacto con otros compañeros en una situación similar, repitiendo el proceso. ¿Qué modalidad de muestreo está empleando?",
+        "options": {
+            "A": "Muestreo probabilístico aleatorio estratificado.",
+            "B": "Muestreo no probabilístico por conveniencia.",
+            "C": "Muestreo probabilístico aleatorio simple.",
+            "D": "Muestreo no probabilístico de bola de nieve."
+        },
+        "correct": "D",
+        "justification": "El muestreo de bola de nieve es una modalidad no probabilística en la que se parte de un pequeño grupo que cumple los criterios y se le pide que ponga al investigador en contacto con otras personas con características similares de forma sucesiva."
+    },
+    {
+        "id": "BICE-T3-07",
+        "num": 7,
+        "question": "¿Cuál es la diferencia fundamental entre el muestreo probabilístico y el muestreo no probabilístico respecto al alcance de los resultados?",
+        "options": {
+            "A": "El muestreo no probabilístico mantiene un vínculo directo con la población de origen y elimina cualquier sesgo de selección.",
+            "B": "El muestreo probabilístico suele permitir afirmaciones más generalizables y menos sesgadas, mientras que el no probabilístico restringe la generalización a la población.",
+            "C": "El muestreo probabilístico requiere siempre muestras pequeñas para evitar costes elevados en tiempo y recursos económicos.",
+            "D": "El muestreo no probabilístico otorga a todos los elementos de la población exactamente la misma probabilidad conocida de ser incluidos."
+        },
+        "correct": "B",
+        "justification": "El muestreo probabilístico mantiene un vínculo directo con la población de origen y permite afirmaciones más generalizables y menos sesgadas, mientras que el no probabilístico es útil para grupos específicos pero restringe la generalización."
+    },
+    {
+        "id": "BICE-T3-08",
+        "num": 8,
+        "question": "Según el Código deontológico del psicólogo citado en el material, ¿qué exige el artículo 18 cuando se pretende probar una técnica o instrumento aún no contrastado suficientemente con el conocimiento científico vigente?",
+        "options": {
+            "A": "Prohibir de forma absoluta su aplicación en cualquier contexto educativo hasta que existan publicaciones internacionales que lo avalen.",
+            "B": "Aplicarlo únicamente en grupos de control anónimos sin informar a los participantes para evitar sesgos de reactividad.",
+            "C": "Comunicar expresamente esa circunstancia antes de utilizar la técnica o el instrumento.",
+            "D": "Sustituir el consentimiento informado por una evaluación posterior de los posibles daños causados."
+        },
+        "correct": "C",
+        "justification": "El artículo 18 del Código deontológico establece no utilizar procedimientos no contrastados suficientemente con el conocimiento científico vigente y exige que, si se prueban técnicas o instrumentos aún no contrastados, debe comunicarse antes de utilizarlos."
+    },
+    {
+        "id": "BICE-T3-09",
+        "num": 9,
+        "question": "En una investigación educativa con alumnado menor de 14 años en un centro escolar, ¿qué combinación de garantías éticas y legales establece el material respecto a su participación y el tratamiento de sus datos?",
+        "options": {
+            "A": "Basta con la firma de padres o tutores para el tratamiento de datos, ya que su obediencia en clase equivale automáticamente al asentimiento.",
+            "B": "El consentimiento parental para el tratamiento de datos de menores de 14 años no sustituye el resto de autorizaciones ni el asentimiento del menor, cuya voluntad debe atenderse tras explicarle el estudio con lenguaje adecuado.",
+            "C": "Si los datos se recogen inicialmente con finalidad docente ordinaria, el profesorado puede reutilizarlos libremente en una investigación sin revisión ética ni base jurídica adicional.",
+            "D": "La participación en el aula debe vincularse a la calificación de la asignatura para evitar la pérdida de muestra por abandono voluntario."
+        },
+        "correct": "B",
+        "justification": "La autorización para participar y la base jurídica para tratar datos son cuestiones distintas: el consentimiento parental exigido para menores de 14 años no resuelve por sí solo todos los requisitos, siendo necesario también explicar el estudio en lenguaje adecuado, recabar el asentimiento del menor (sin confundir silencio u obediencia con aceptación) y separar participación y evaluación."
+    },
+    {
+        "id": "BICE-T3-10",
+        "num": 10,
+        "question": "¿Cuál es la diferencia conceptual entre anonimato y seudonimización en el tratamiento de datos personales de una investigación?",
+        "options": {
+            "A": "En el anonimato los datos no permiten identificar a la persona, mientras que en la seudonimización se sustituye el nombre por un código conservando una tabla que permite recuperar la identidad, por lo que siguen siendo datos personales.",
+            "B": "En el anonimato se limita únicamente quién accede al archivo mediante contraseña, mientras que en la seudonimización se eliminan todos los datos sociodemográficos de forma irreversible.",
+            "C": "La seudonimización garantiza que los datos dejen de considerarse personales aunque exista una clave de reidentificación, mientras que el anonimato requiere conservar los nombres reales.",
+            "D": "Ambos procedimientos son equivalentes siempre que no se publique el nombre y apellidos del alumnado en el informe final."
+        },
+        "correct": "A",
+        "justification": "El anonimato implica que los datos no permiten identificar a la persona, mientras que la seudonimización sustituye el nombre por un código conservando una tabla u otro medio para recuperar la identidad, por lo que los datos siguen siendo personales."
+    },
+    {
+        "id": "BICE-T3-11",
+        "num": 11,
+        "question": "Al diseñar un estudio sobre ciberacoso en secundaria, ¿cómo debe gestionarse el compromiso de confidencialidad con el alumnado participante?",
+        "options": {
+            "A": "Debe garantizarse secreto absoluto en todos los casos para fomentar la sinceridad de víctimas y acosadores.",
+            "B": "Se deben solicitar las contraseñas e historial completo de navegación del alumnado para verificar objetivamente los mensajes sin informar a terceros.",
+            "C": "La confidencialidad solo debe aplicarse a los datos del profesorado, mientras que las citas textuales del alumnado pueden publicarse libremente si se omite su nombre.",
+            "D": "No debe prometerse secreto absoluto; hay que explicar desde el inicio los límites de confidencialidad vinculados a la protección de los participantes y activar el protocolo pertinente si surge una situación de riesgo."
+        },
+        "correct": "D",
+        "justification": "En investigaciones sobre acoso no debe prometerse secreto absoluto: desde el inicio hay que explicar los límites de confidencialidad relacionados con la protección de los participantes y aplicar el protocolo de protección si se detecta una situación de riesgo."
+    },
+    {
+        "id": "BICE-T3-12",
+        "num": 12,
+        "question": "En el ejemplo del material sobre el rendimiento académico en centros públicos y privados, ¿por qué el nivel socioeconómico familiar actúa como una variable enmascarada y no simplemente como una variable extraña aleatoria?",
+        "options": {
+            "A": "Porque es la variable dependiente principal cuyo cambio desea explicarse mediante la manipulación del tipo de centro.",
+            "B": "Porque ha sido neutralizada previamente mediante el procedimiento experimental para impedir que influya en el rendimiento.",
+            "C": "Porque covaría con la variable independiente (tipo de centro) y ejerce un efecto paralelo en el mismo sentido sobre la variable dependiente, pudiendo confundirse su efecto con el de la VI.",
+            "D": "Porque introduce ruido aleatorio sin mantener ninguna correlación con el tipo de centro educativo al que asiste el alumnado."
+        },
+        "correct": "C",
+        "justification": "Una variable enmascarada es un tipo particular de variable extraña que está asociada o covaría con la VI y afecta a la VD en el mismo sentido, de modo que si no se identifica y controla pueden atribuirse erróneamente las diferencias a la VI."
+    },
+    {
+        "id": "BICE-T3-13",
+        "num": 13,
+        "question": "Respecto a la relación entre variables independientes (VI) y dependientes (VD) en un estudio, ¿cuál de las siguientes afirmaciones es correcta?",
+        "options": {
+            "A": "Cada variable independiente debe emparejarse obligatoriamente con una única variable dependiente para mantener la validez del diseño.",
+            "B": "Una variable extraña identificada en una investigación nunca puede convertirse en variable independiente en un estudio posterior.",
+            "C": "Si al repetir un estudio se obtienen exactamente los mismos resultados, queda demostrado que no existe ninguna variable extraña en el fenómeno.",
+            "D": "Una variable independiente puede emparejarse con varias variables dependientes y viceversa, y el número de niveles de la VI depende de criterios del investigador, del problema y del nivel de medida."
+        },
+        "correct": "D",
+        "justification": "La VI y la VD no tienen por qué mantener una relación uno a uno (una VI puede asociarse a varias VD y viceversa), y la decisión sobre cuántos valores o niveles de la VI estudiar depende de los criterios del investigador, la naturaleza del problema y el nivel de medida."
+    },
+    {
+        "id": "BICE-T3-14",
+        "num": 14,
+        "question": "¿Qué diferencia a una escala de medida de intervalo de una escala de razón?",
+        "options": {
+            "A": "La escala de razón posee un cero absoluto que indica ausencia del atributo y permite establecer igualdad o desigualdad de razones, mientras que la de intervalo carece de cero absoluto.",
+            "B": "La escala de intervalo clasifica en categorías mutuamente excluyentes sin orden, mientras que la escala de razón ordena por rangos sin distancias iguales.",
+            "C": "La escala de intervalo se aplica exclusivamente a variables cualitativas dicotómicas, mientras que la de razón se emplea en variables cuasicuantitativas ordinales.",
+            "D": "La escala de razón utiliza números como meros códigos identificativos, mientras que la de intervalo mide magnitudes físicas como el peso y la altura."
+        },
+        "correct": "A",
+        "justification": "Ambas son escalas cuantitativas con unidades y diferencias iguales, pero la escala de razón (por ejemplo, longitud, peso o tiempo de reacción) cuenta con un cero absoluto que indica ausencia del atributo y permite comparar razones, a diferencia de la escala de intervalo (como la temperatura Celsius o la inteligencia)."
+    },
+    {
+        "id": "BICE-T3-15",
+        "num": 15,
+        "question": "En un estudio escolar se registran las siguientes variables: (1) diagnóstico clínico del alumnado, (2) posición obtenida en un ranking de lectura y (3) tiempo de reacción en milisegundos ante un estímulo. ¿A qué escalas de medida corresponden respectivamente?",
+        "options": {
+            "A": "1: ordinal; 2: nominal; 3: intervalo.",
+            "B": "1: nominal; 2: ordinal; 3: razón.",
+            "C": "1: nominal; 2: intervalo; 3: razón.",
+            "D": "1: ordinal; 2: razón; 3: intervalo."
+        },
+        "correct": "B",
+        "justification": "Según las clasificaciones y ejemplos del tema, el diagnóstico clínico corresponde a una escala cualitativa nominal, la posición en un ranking a una escala cuasicuantitativa ordinal y el tiempo de reacción a una escala cuantitativa de razón."
+    },
+    {
+        "id": "BICE-T3-16",
+        "num": 16,
+        "question": "¿En qué consiste la definición operacional de una variable y cuál es la secuencia de trabajo recomendada?",
+        "options": {
+            "A": "En sustituir los indicadores observables por definiciones teóricas abstractas siguiendo la secuencia: registrar datos → identificar variable → elegir instrumento.",
+            "B": "En seleccionar primero el test estandarizado disponible en el centro y adaptar después la pregunta de investigación a los ítems que incluye dicho instrumento.",
+            "C": "En precisar qué aspecto se estudiará y mediante qué operaciones e indicadores observables se registrará, siguiendo la secuencia: identificar la variable → definir su significado → decidir qué se observará y cómo → registrar los datos → establecer su papel y posible control.",
+            "D": "En equiparar directamente la puntuación numérica obtenida en una escala con un diagnóstico clínico o educativo definitivo."
+        },
+        "correct": "C",
+        "justification": "Definir operacionalmente una variable supone concretar su significado y las operaciones e indicadores observables para registrarla, siguiendo la secuencia: identificar la variable, definir su significado, decidir qué se observará y cómo, registrar los datos y establecer su papel y control."
+    },
+    {
+        "id": "BICE-T3-17",
+        "num": 17,
+        "question": "Un investigador necesita analizar la estructura de relaciones sociales y afinidades entre los miembros de un grupo-clase, y además recoger datos en una situación donde resulta difícil que él observe directamente las conductas del alumnado. ¿Qué instrumentos o técnicas del tema son más adecuados para cada necesidad?",
+        "options": {
+            "A": "Un cuestionario de preguntas cerradas para las relaciones grupales y un polígrafo para la observación indirecta.",
+            "B": "Un registro ad hoc para el análisis de redes grupales y una entrevista estructurada para sustituir la observación directa.",
+            "C": "Un test de aptitudes para mapear las interacciones sociales y un código arbitrario aplicado externamente por el investigador.",
+            "D": "Un sociograma para representar gráficamente las relaciones entre miembros del grupo y la autoobservación cuando es difícil que el investigador observe directamente."
+        },
+        "correct": "D",
+        "justification": "El tema define los sociogramas como la representación gráfica de las relaciones o acciones entre los miembros de un grupo, y señala que la autoobservación es útil cuando resulta difícil que el investigador observe directamente."
+    },
+    {
+        "id": "BICE-T3-18",
+        "num": 18,
+        "question": "Un cuestionario diseñado para medir ansiedad ante los exámenes arroja exactamente las mismas puntuaciones cada vez que se aplica al mismo grupo en condiciones similares, pero sus ítems evalúan en realidad conocimientos de matemáticas. ¿Cómo se valora la calidad de este registro?",
+        "options": {
+            "A": "Presenta fiabilidad (consistencia de la medida), pero carece de validez porque no refleja la cualidad que se pretendía medir.",
+            "B": "Posee alta validez de constructo pero carece de estabilidad temporal.",
+            "C": "Es tanto fiable como válido, puesto que la consistencia de los resultados garantiza que se mide el fenómeno correcto.",
+            "D": "Carece tanto de fiabilidad como de validez aparente al no utilizar formas paralelas."
+        },
+        "correct": "A",
+        "justification": "La fiabilidad es la consistencia o estabilidad de la medida cuando las condiciones no cambian, mientras que la validez indica que la medida refleje realmente lo que se quiere medir; la consistencia por sí sola no garantiza medir el fenómeno correcto."
+    },
+    {
+        "id": "BICE-T3-19",
+        "num": 19,
+        "question": "¿Qué diferencia a la validez predictiva de la validez concurrente dentro de la validez orientada a un criterio?",
+        "options": {
+            "A": "La validez predictiva evalúa si los ítems representan todos los contenidos del currículo, mientras que la concurrente comprueba si el instrumento parece adecuado a simple vista.",
+            "B": "La validez concurrente se refiere a la eficacia para relacionarse con una medida o criterio contemporáneo, mientras que la predictiva se refiere al pronóstico de un resultado futuro.",
+            "C": "La validez predictiva permite diferenciar entre grupos que se sabe que son distintos, mientras que la concurrente evalúa la coherencia interna entre dos aplicaciones.",
+            "D": "La validez concurrente verifica que el instrumento no se relacione con variables teóricamente independientes, mientras que la predictiva analiza la equivalencia entre dos versiones del test."
+        },
+        "correct": "B",
+        "justification": "Dentro de la validez orientada a un criterio, la validez concurrente se refiere a una medida o criterio contemporáneo, mientras que la validez predictiva se refiere a la predicción de un resultado futuro."
+    },
+    {
+        "id": "BICE-T3-20",
+        "num": 20,
+        "question": "En el caso práctico sobre el uso de tablets en el aula, un docente observa que el alumnado con tablet realiza tareas más breves que el grupo con papel y concluye que «el alumnado con tablet es más distraído». ¿Qué actuación metodológica y ética es coherente con los principios del tema?",
+        "options": {
+            "A": "Aceptar la conclusión porque contar interrupciones mide de forma completa y válida la calidad del aprendizaje.",
+            "B": "Utilizar los registros de actividad de las tablets recogidos para la evaluación ordinaria del curso sin consultar al centro ni al delegado de protección de datos.",
+            "C": "Evitar etiquetar al alumnado como «distraído», comparar tareas equivalentes en duración y dificultad, y analizar explicaciones alternativas como la experiencia previa o la dificultad de la tarea.",
+            "D": "Asignar las tablets únicamente al alumnado con mejores calificaciones previas para asegurar la accesibilidad y reducir el abandono."
+        },
+        "correct": "C",
+        "justification": "En la aplicación al caso de las tablets, el material indica que no se debe etiquetar al alumnado por los resultados, que deben compararse tareas equivalentes en duración y dificultad, y que deben considerarse otras explicaciones (dificultad de la tarea, experiencia previa, docente o composición del grupo)."
+    }
+]

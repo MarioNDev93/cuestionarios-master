@@ -1,0 +1,262 @@
+[
+    {
+        "id": "ADA-T3-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre la orientación cognitiva y la orientación sociocultural respecto a la relación entre desarrollo y aprendizaje?",
+        "options": {
+            "A": "La orientación cognitiva plantea que el desarrollo precede al aprendizaje, mientras que la sociocultural sostiene que el aprendizaje impulsa el desarrollo.",
+            "B": "La orientación cognitiva considera que ambos procesos son independientes entre sí, mientras que la sociocultural afirma que ocurren de forma simultánea.",
+            "C": "La orientación cognitiva prioriza el papel de las herramientas culturales en el aula, mientras que la sociocultural se centra en la maduración biológica individual.",
+            "D": "La orientación cognitiva sostiene que el aprendizaje genera el desequilibrio evolutivo, mientras que la sociocultural niega la influencia del entorno social."
+        },
+        "correct": "A",
+        "justification": "El material sintetiza ambas perspectivas indicando que en la orientación cognitiva el desarrollo conduce al aprendizaje (desarrollo → aprendizaje), mientras que en la orientación sociocultural el aprendizaje impulsa el desarrollo (aprendizaje → desarrollo)."
+    },
+    {
+        "id": "ADA-T3-02",
+        "num": 2,
+        "question": "¿Cómo define el material de estudio el concepto de desarrollo cognitivo?",
+        "options": {
+            "A": "Los cambios en las capacidades intelectuales y la formación progresiva de funciones cognitivas humanas como el lenguaje, el razonamiento, la memoria, la atención y la resolución de problemas.",
+            "B": "El cambio relativamente estable en la conducta observable producido exclusivamente por la asociación entre estímulos ambientales y respuestas fisiológicas involuntarias.",
+            "C": "La capacidad universal de formular hipótesis abstractas y contrastarlas de manera deductiva a partir de los doce años de edad en cualquier contexto cultural.",
+            "D": "El conjunto de transformaciones neurobiológicas de la corteza prefrontal que determinan de forma automática la adquisición de hábitos escolares."
+        },
+        "correct": "A",
+        "justification": "El desarrollo cognitivo se define explícitamente como los cambios en las capacidades intelectuales y la formación progresiva de funciones cognitivas humanas, tales como el lenguaje, el razonamiento, la memoria, la atención y la resolución de problemas."
+    },
+    {
+        "id": "ADA-T3-03",
+        "num": 3,
+        "question": "En el condicionamiento clásico de Pavlov, ¿qué papel desempeña inicialmente el sonido de la campana antes de asociarse con la comida?",
+        "options": {
+            "A": "Estímulo incondicionado (EI), porque provoca de manera automática una respuesta refleja de orientación.",
+            "B": "Estímulo condicionado (EC), porque genera salivación desde el primer momento en que se presenta al organismo.",
+            "C": "Estímulo neutro (EN), porque no produce por sí solo la respuesta de salivación antes del emparejamiento.",
+            "D": "Respuesta incondicionada (RI), porque constituye la reacción natural del organismo ante un evento ambiental."
+        },
+        "correct": "C",
+        "justification": "Antes del condicionamiento, la comida actúa como estímulo incondicionado (EI) que provoca salivación (RI), mientras que la campana es un estímulo neutro (EN) porque no produce esa respuesta hasta que se asocia repetidamente con la comida."
+    },
+    {
+        "id": "ADA-T3-04",
+        "num": 4,
+        "question": "En el experimento del pequeño Albert realizado por Watson y Rayner, el niño acabó sintiendo miedo no solo ante la rata blanca, sino también ante un conejo. ¿Qué fenómeno del condicionamiento clásico ilustra esta reacción?",
+        "options": {
+            "A": "Acomodación de esquemas previos.",
+            "B": "Determinismo recíproco.",
+            "C": "Generalización del estímulo.",
+            "D": "Refuerzo negativo."
+        },
+        "correct": "C",
+        "justification": "La generalización ocurre cuando un estímulo parecido al estímulo condicionado (en este caso, un conejo frente a la rata blanca asociada al ruido fuerte) también logra provocar la respuesta condicionada de miedo."
+    },
+    {
+        "id": "ADA-T3-05",
+        "num": 5,
+        "question": "Un docente expulsa repetidamente de clase a un alumno que interrumpe para evitar realizar las tareas, observando que las interrupciones aumentan en las semanas siguientes. Según el condicionamiento operante de Skinner, ¿cómo debe valorarse esa medida?",
+        "options": {
+            "A": "Como un castigo positivo, dado que la intención explícita del docente es suprimir la conducta disruptiva mediante una sanción.",
+            "B": "Como un refuerzo, porque la consecuencia se valora por su efecto real en la conducta y en este caso la aumenta.",
+            "C": "Como un castigo negativo, ya que retira al estudiante de un entorno valioso para su socialización con los iguales.",
+            "D": "Como un proceso de extinción, puesto que el estudiante deja de recibir atención directa por parte del grupo clase."
+        },
+        "correct": "B",
+        "justification": "Según Skinner, una consecuencia se valora por su efecto real sobre la conducta y no por la intención del docente: si aumenta la probabilidad de repetir la conducta, actúa en la práctica como un refuerzo aunque se haya aplicado con intención de castigo."
+    },
+    {
+        "id": "ADA-T3-06",
+        "num": 6,
+        "question": "¿Cuál es la diferencia técnica entre el refuerzo negativo y el castigo negativo en el enfoque conductista?",
+        "options": {
+            "A": "El refuerzo negativo retira algo aversivo para aumentar una conducta, mientras que el castigo negativo retira algo valioso para reducirla.",
+            "B": "El refuerzo negativo añade una consecuencia desagradable para frenar una acción, mientras que el castigo negativo ignora la conducta para extinguirla.",
+            "C": "El refuerzo negativo disminuye la probabilidad de respuesta mediante sanciones verbales, mientras que el castigo negativo la incrementa mediante premios.",
+            "D": "El refuerzo negativo se aplica únicamente en el condicionamiento clásico, mientras que el castigo negativo es exclusivo del condicionamiento operante."
+        },
+        "correct": "A",
+        "justification": "El glosario del tema distingue ambos conceptos por la naturaleza de lo que se retira y su efecto: el refuerzo negativo retira algo aversivo para aumentar una conducta, mientras que el castigo negativo retira algo valioso para reducirla."
+    },
+    {
+        "id": "ADA-T3-07",
+        "num": 7,
+        "question": "En la teoría del aprendizaje social de Albert Bandura, ¿qué implica el concepto de «determinismo recíproco»?",
+        "options": {
+            "A": "Que la maduración biológica de las estructuras cognitivas determina de forma unidireccional qué conductas sociales puede observar el adolescente.",
+            "B": "Que la persona influye en su entorno y, a su vez, el entorno influye en ella, contribuyendo a extender las conductas imitadas en su contexto.",
+            "C": "Que el observador reproduce de manera automática e indiscriminada todas las acciones realizadas por los modelos adultos de su entorno.",
+            "D": "Que las consecuencias externas de una conducta determinan por completo la personalidad sin intervención de procesos selectivos del individuo."
+        },
+        "correct": "B",
+        "justification": "Bandura define el determinismo recíproco como la influencia mutua entre persona y entorno: el entorno influye en la persona, pero esta también influye en su entorno y contribuye a extender una conducta en su contexto al imitarla."
+    },
+    {
+        "id": "ADA-T3-08",
+        "num": 8,
+        "question": "Según el material sobre aprendizaje social, ¿qué papel diferencial desempeña el grupo de iguales frente a la familia y el profesorado durante la adolescencia?",
+        "options": {
+            "A": "El grupo de iguales moldea valores profundos sobre la ética y el trabajo, mientras que los adultos determinan las modas estéticas cotidianas.",
+            "B": "El grupo de iguales influye en normas y decisiones cotidianas como vestir, hablar o cuánto se estudia, mientras que familia y profesorado influyen en valores profundos.",
+            "C": "El grupo de iguales actúa exclusivamente como modelo de consumo digital, mientras que los docentes sustituyen por completo la influencia familiar.",
+            "D": "El grupo de iguales reduce la probabilidad de imitación por falta de autoridad, mientras que los adultos provocan imitación automática por su poder."
+        },
+        "correct": "B",
+        "justification": "El material diferencia los modelos adolescentes señalando que familia y profesorado son referentes para valores profundos (trabajo, dinero, ética, gestión emocional), mientras que el grupo de iguales influye en normas cotidianas (hablar, vestir, gustos, qué es aceptable y cuánto se estudia)."
+    },
+    {
+        "id": "ADA-T3-09",
+        "num": 9,
+        "question": "De acuerdo con la teoría del aprendizaje social, ¿en qué circunstancias es más probable que un adolescente imite la conducta de un modelo?",
+        "options": {
+            "A": "Cuando posee amplia experiencia previa en la tarea y percibe al modelo como alguien distante o indiferente.",
+            "B": "Cuando se siente seguro de sus propias capacidades y el modelo carece de reconocimiento dentro del grupo.",
+            "C": "Cuando tiene poca experiencia o se siente inseguro, y el modelo es admirado, poderoso, afectuoso o afín a él.",
+            "D": "Cuando la conducta observada contradice sus esquemas previos sin generar ningún tipo de identificación personal."
+        },
+        "correct": "C",
+        "justification": "El modelado es selectivo y resulta más probable cuando el observador tiene poca experiencia o se siente inseguro, y cuando el modelo es admirado, poderoso, afectuoso o posee cualidades con las que se identifica."
+    },
+    {
+        "id": "ADA-T3-10",
+        "num": 10,
+        "question": "Un niño observa por primera vez un trozo de madera flotando en el río y lo llama «barco» porque lo encaja en su idea previa de los objetos que flotan. Según Jean Piaget, ¿qué proceso de adaptación está poniendo en marcha?",
+        "options": {
+            "A": "Acomodación.",
+            "B": "Andamiaje.",
+            "C": "Asimilación.",
+            "D": "Reversibilidad."
+        },
+        "correct": "C",
+        "justification": "En el ejemplo del material, la asimilación consiste en interpretar una experiencia nueva utilizando los esquemas que ya se poseen (interpretar un trozo de madera flotando como un barco según la idea previa)."
+    },
+    {
+        "id": "ADA-T3-11",
+        "num": 11,
+        "question": "¿Cuál es la secuencia correcta del proceso de equilibración propuesto en la teoría cognitiva de Piaget?",
+        "options": {
+            "A": "Equilibrio inicial → nueva experiencia → desequilibrio → adaptación mediante asimilación y/o acomodación → nuevo equilibrio.",
+            "B": "Desequilibrio inicial → asimilación pasiva → nueva experiencia → extinción de esquemas → equilibrio permanente.",
+            "C": "Nueva experiencia → acomodación automática → desequilibrio cognitivo → asimilación → retorno al esquema inicial.",
+            "D": "Equilibrio inicial → interiorización social → andamiaje externo → desequilibrio → autonomía cognitiva."
+        },
+        "correct": "A",
+        "justification": "El proceso de equilibración parte de un equilibrio inicial que se altera ante una nueva experiencia generando desequilibrio (duda o conflicto), el cual se resuelve mediante la adaptación por asimilación y/o acomodación hasta alcanzar un nuevo equilibrio."
+    },
+    {
+        "id": "ADA-T3-12",
+        "num": 12,
+        "question": "¿Qué logro cognitivo caracteriza de forma distintiva a la etapa sensoriomotora (0-2 años) en la teoría de Piaget?",
+        "options": {
+            "A": "El uso del juego simbólico para representar un objeto mediante otro diferente.",
+            "B": "La permanencia del objeto, al comprender que los objetos siguen existiendo aunque no estén a la vista.",
+            "C": "La reversibilidad mental para imaginar el proceso inverso de una transformación física.",
+            "D": "El razonamiento hipotético-deductivo para formular y contrastar múltiples posibilidades."
+        },
+        "correct": "B",
+        "justification": "Durante la etapa sensoriomotora (0-2 años), el bebé construye una imagen estable de los objetos y desarrolla la permanencia del objeto, comprendiendo que siguen existiendo aunque no los vea."
+    },
+    {
+        "id": "ADA-T3-13",
+        "num": 13,
+        "question": "¿Qué rasgo distingue el pensamiento de la etapa preoperacional (2-6/7 años) del propio de las operaciones concretas (7-11 años)?",
+        "options": {
+            "A": "En la etapa preoperacional predomina el pensamiento hipotético-deductivo, mientras que en las operaciones concretas aparece el juego simbólico.",
+            "B": "En la etapa preoperacional predomina el egocentrismo cognitivo y la función simbólica, mientras que en las operaciones concretas surge el razonamiento lógico y la reversibilidad.",
+            "C": "En la etapa preoperacional se domina el principio de identidad ante cambios de apariencia, mientras que en las operaciones concretas se inicia la permanencia del objeto.",
+            "D": "En la etapa preoperacional lo real es un subconjunto de lo posible, mientras que en las operaciones concretas la inteligencia depende exclusivamente del movimiento."
+        },
+        "correct": "B",
+        "justification": "La etapa preoperacional se caracteriza por la función simbólica y el egocentrismo cognitivo (dificultad para adoptar otras perspectivas), mientras que en las operaciones concretas disminuye el egocentrismo y aparecen la lógica concreta, la identidad y la reversibilidad."
+    },
+    {
+        "id": "ADA-T3-14",
+        "num": 14,
+        "question": "En la teoría de Piaget, la afirmación «lo real es un subconjunto de lo posible» describe el funcionamiento cognitivo de:",
+        "options": {
+            "A": "La etapa sensoriomotora, centrada en la manipulación directa.",
+            "B": "La etapa preoperacional, guiada por la representación simbólica.",
+            "C": "La etapa de las operaciones concretas, basada en el pensamiento empírico-inductivo.",
+            "D": "La etapa de las operaciones formales, propia del pensamiento abstracto e hipotético-deductivo."
+        },
+        "correct": "D",
+        "justification": "En las operaciones concretas «lo posible está subordinado a lo real» (pensamiento empírico-inductivo), mientras que en las operaciones formales (desde 11-12 años) «lo real es un subconjunto de lo posible», permitiendo razonar sobre hipótesis sin depender solo de lo observable."
+    },
+    {
+        "id": "ADA-T3-15",
+        "num": 15,
+        "question": "Ante un ordenador que no enciende, un estudiante se limita a pulsar repetidamente el botón de encendido, mientras que otra compañera formula varias hipótesis (batería descargada, falta de corriente, avería) y las comprueba sistemáticamente. ¿Cómo explica Piaget esta diferencia?",
+        "options": {
+            "A": "El primer estudiante emplea razonamiento de operaciones concretas y la compañera aplica pensamiento de operaciones formales.",
+            "B": "El primer estudiante realiza una acomodación completa y la compañera recurre únicamente a la asimilación de esquemas.",
+            "C": "El primer estudiante se encuentra en pensamiento postformal y la compañera manifiesta egocentrismo preoperacional.",
+            "D": "El primer estudiante aplica condicionamiento operante y la compañera utiliza el aprendizaje por observación."
+        },
+        "correct": "A",
+        "justification": "El material utiliza este ejemplo específico para ilustrar el paso de las operaciones concretas (limitarse a la acción directa sobre el objeto pulsando el botón) a las operaciones formales (formular y contrastar hipótesis sobre causas posibles)."
+    },
+    {
+        "id": "ADA-T3-16",
+        "num": 16,
+        "question": "¿Qué dos matizaciones introducen las investigaciones neo-piagetianas respecto a las etapas del desarrollo cognitivo?",
+        "options": {
+            "A": "Que las etapas se recorren en orden inverso en culturas no occidentales y que el pensamiento formal se alcanza siempre antes de los 10 años.",
+            "B": "Que el pensamiento formal no es universal y que en algunas personas aparece un pensamiento postformal más propio de la adultez.",
+            "C": "Que la permanencia del objeto surge en la adolescencia y que el pensamiento concreto desaparece por completo al llegar a la edad adulta.",
+            "D": "Que el desarrollo cognitivo no depende de factores sociales y que el pensamiento postformal sustituye al lenguaje como herramienta mental."
+        },
+        "correct": "B",
+        "justification": "Las investigaciones posteriores matizan a Piaget señalando que el pensamiento formal no es universal (depende de factores personales y socioculturales) y que en algunas personas surge un pensamiento postformal, situado normalmente a partir de los 20 años."
+    },
+    {
+        "id": "ADA-T3-17",
+        "num": 17,
+        "question": "Según el enfoque sociocultural de Lev Vygotsky, ¿cómo se construye el conocimiento en el desarrollo humano?",
+        "options": {
+            "A": "Surge primero en el plano individual mediante la maduración biológica y después se proyecta hacia el entorno social.",
+            "B": "Aparece primero en el plano social en interacción con otras personas y posteriormente se interioriza en el plano individual.",
+            "C": "Se adquiere exclusivamente mediante el ensayo y error individual reforzado por consecuencias externas agradables.",
+            "D": "Se desarrolla de forma espontánea sin necesidad de herramientas culturales ni mediación del lenguaje."
+        },
+        "correct": "B",
+        "justification": "Vygotsky sostiene que el desarrollo cognitivo está mediado por la interacción social y herramientas culturales como el lenguaje, de modo que el conocimiento aparece primero en el plano social (entre personas) y después se interioriza en el plano individual."
+    },
+    {
+        "id": "ADA-T3-18",
+        "num": 18,
+        "question": "¿Cómo se define con precisión la Zona de Desarrollo Próximo (ZDP) en el material de estudio?",
+        "options": {
+            "A": "El conjunto de contenidos curriculares que el estudiante ya domina de forma autónoma sin necesidad de supervisión docente.",
+            "B": "La distancia entre lo que el estudiante puede hacer por sí mismo (nivel de desarrollo real) y lo que puede lograr con ayuda ajustada (nivel de desarrollo potencial).",
+            "C": "El periodo evolutivo comprendido entre los 11 y los 20 años en el que madura definitivamente el pensamiento postformal.",
+            "D": "La diferencia entre los esquemas previos de un alumno y los conocimientos que es incapaz de comprender incluso con apoyo externo."
+        },
+        "correct": "B",
+        "justification": "La ZDP se define literalmente como la distancia entre el nivel de desarrollo real (lo que el estudiante puede hacer por sí mismo) y el nivel de desarrollo potencial (lo que puede lograr con una ayuda ajustada)."
+    },
+    {
+        "id": "ADA-T3-19",
+        "num": 19,
+        "question": "Respecto al concepto de «andamiaje», ¿qué aclaración histórica y conceptual destaca el material?",
+        "options": {
+            "A": "Fue creado por Jean Piaget para explicar cómo el docente acelera el paso de la etapa preoperacional a la formal.",
+            "B": "Fue acuñado por Vygotsky como sinónimo exacto de nivel de desarrollo real que debe mantenerse fijo todo el curso.",
+            "C": "Fue acuñado por otros autores posteriores a Vygotsky, aunque describe el apoyo temporal y graduado propio de su enfoque.",
+            "D": "Fue propuesto por Albert Bandura para designar la imitación permanente de un modelo experto sin retirada de ayuda."
+        },
+        "correct": "C",
+        "justification": "El tema señala como distinción importante que Vygotsky propuso la ZDP y el enfoque sociocultural, mientras que el término «andamiaje» fue acuñado posteriormente por otros autores para describir la ayuda temporal, específica y graduada asociada a dicho enfoque."
+    },
+    {
+        "id": "ADA-T3-20",
+        "num": 20,
+        "question": "En Lengua, una docente proporciona primero una plantilla con conectores («Sostengo que… / Porque… / Por ejemplo…») para redactar un párrafo argumentativo y la retira cuando la alumna logra estructurar el texto sin ayuda. ¿Qué criterio fundamenta esa retirada del andamiaje?",
+        "options": {
+            "A": "Que el apoyo debe retirarse gradualmente cuando aparecen señales de autonomía, como una planificación estable y la realización correcta sin ayuda.",
+            "B": "Que las plantillas generan condicionamiento clásico y bloquean la capacidad de generalizar argumentos a otras asignaturas.",
+            "C": "Que el andamiaje pierde toda utilidad una vez transcurridas las primeras sesiones, independientemente de si persisten dificultades.",
+            "D": "Que el docente debe sustituir el esfuerzo cognitivo del estudiante hasta que alcance la etapa de operaciones formales."
+        },
+        "correct": "A",
+        "justification": "El andamiaje es un apoyo temporal que no debe sustituir el esfuerzo cognitivo del alumnado y se retira progresivamente al observar señales de autonomía (menos dudas, planificación estable, explicación del procedimiento y ejecución autónoma), pudiendo reintroducirse puntualmente si resurge una dificultad."
+    }
+]

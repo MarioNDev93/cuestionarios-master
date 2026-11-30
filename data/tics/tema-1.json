@@ -1,0 +1,262 @@
+[
+    {
+        "id": "TICS-T1-01",
+        "num": 1,
+        "question": "¿Cómo se definen las Tecnologías de la Información y la Comunicación (TIC) en el material de estudio?",
+        "options": {
+            "A": "Conjunto de herramientas y recursos tecnológicos utilizados para procesar, almacenar, transmitir y compartir información.",
+            "B": "Dispositivos electrónicos conectados a Internet diseñados exclusivamente para la automatización de procesos administrativos escolares.",
+            "C": "Sistemas informáticos avanzados que garantizan por sí mismos la innovación metodológica y la competencia digital del alumnado.",
+            "D": "Plataformas digitales de entretenimiento y comunicación social destinadas a sustituir los materiales impresos en el aula."
+        },
+        "correct": "A",
+        "justification": "El documento define las TIC exactamente como el conjunto de herramientas y recursos tecnológicos utilizados para procesar, almacenar, transmitir y compartir información, destacando que han transformado la comunicación, el trabajo, el aprendizaje y el entretenimiento."
+    },
+    {
+        "id": "TICS-T1-02",
+        "num": 2,
+        "question": "Respecto a la evolución de las TIC en el sistema educativo español, ¿en qué décadas comenzó su incorporación y se produjo su aceleración?",
+        "options": {
+            "A": "Comenzó en la década de 1980 y se aceleró durante la década de 1990.",
+            "B": "Comenzó en la década de 1990 y se aceleró durante la década de 2000.",
+            "C": "Comenzó en la década de 2000 y se aceleró durante la década de 2010.",
+            "D": "Comenzó en la década de 1970 y se aceleró con la llegada de la pandemia de COVID-19."
+        },
+        "correct": "B",
+        "justification": "Según el material, la incorporación de las TIC a la educación española fue gradual y continua, empezando en la década de 1990 y acelerándose durante la década de 2000, además de experimentar un aumento posterior con la educación en línea durante la pandemia de COVID-19."
+    },
+    {
+        "id": "TICS-T1-03",
+        "num": 3,
+        "question": "¿Cuál de los siguientes beneficios educativos de las TIC se corresponde con la posibilidad de adaptar contenidos y actividades a las necesidades individuales del alumnado?",
+        "options": {
+            "A": "Acceso a información.",
+            "B": "Aprendizaje interactivo.",
+            "C": "Personalización del aprendizaje.",
+            "D": "Colaboración."
+        },
+        "correct": "C",
+        "justification": "La tabla de beneficios de integrar las TIC establece que la personalización del aprendizaje aporta la capacidad de adaptar contenidos y actividades a necesidades individuales, mientras que el acceso a información facilita investigar con rapidez, el aprendizaje interactivo emplea simulaciones o juegos y la colaboración impulsa proyectos conjuntos."
+    },
+    {
+        "id": "TICS-T1-04",
+        "num": 4,
+        "question": "¿Qué relación establece el material entre la condición de 'nativo digital' y la competencia digital?",
+        "options": {
+            "A": "Haber nacido en un entorno digital garantiza automáticamente un uso crítico, seguro y responsable de la tecnología.",
+            "B": "El dominio de aplicaciones de redes sociales y mensajería demuestra por sí solo un manejo avanzado de las TIC en el ámbito académico.",
+            "C": "Los nativos digitales carecen de capacidad de multitarea, a diferencia de los inmigrantes digitales que aprendieron más tarde.",
+            "D": "Ser nativo digital favorece la familiaridad con las herramientas, pero no equivale a saber buscar, valorar, crear y usar información de forma crítica."
+        },
+        "correct": "D",
+        "justification": "El documento subraya que ser nativo digital o utilizar herramientas como TikTok, Instagram o ChatGPT no demuestra por sí solo un dominio amplio de las TIC ni equivale a saber usar la tecnología de forma crítica, segura y responsable."
+    },
+    {
+        "id": "TICS-T1-05",
+        "num": 5,
+        "question": "¿Qué autor aparece asociado en el documento a la distinción conceptual entre 'nativos digitales' e 'inmigrantes digitales'?",
+        "options": {
+            "A": "Prensky.",
+            "B": "Ekberg.",
+            "C": "Castells.",
+            "D": "Siemens."
+        },
+        "correct": "A",
+        "justification": "En el glosario de síntesis del tema se señala explícitamente a Prensky como el autor asociado a la distinción entre nativos digitales (personas expuestas desde edad temprana a las tecnologías) e inmigrantes digitales (quienes tuvieron que aprender su uso más tarde)."
+    },
+    {
+        "id": "TICS-T1-06",
+        "num": 6,
+        "question": "Un docente desea integrar recursos tecnológicos en su asignatura y ya ha establecido los objetivos pedagógicos. Según la secuencia de pasos propuesta en el tema, ¿cuál debe ser su actuación inmediata antes de diseñar las actividades?",
+        "options": {
+            "A": "Garantizar el acceso del alumnado a los dispositivos y evaluar el rendimiento en la plataforma.",
+            "B": "Investigar y seleccionar las herramientas tecnológicas adecuadas y formarse en ellas si no las domina.",
+            "C": "Integrar directamente las tareas en la programación habitual y fomentar la interacción en el aula.",
+            "D": "Revisar regularmente el funcionamiento de las TIC y ajustar la programación del curso siguiente."
+        },
+        "correct": "B",
+        "justification": "El orden de los diez pasos para aplicar las TIC en la docencia sitúa en primer lugar establecer objetivos, seguido de investigar y seleccionar herramientas (paso 2) y formarse en su uso si no se dominan (paso 3), antes de pasar a diseñar actividades y contenidos (paso 4)."
+    },
+    {
+        "id": "TICS-T1-07",
+        "num": 7,
+        "question": "En el marco de la integración docente de las TIC, ¿en qué consiste el paso denominado 'Garantizar el acceso'?",
+        "options": {
+            "A": "Publicar todos los materiales didácticos del curso bajo una licencia de dominio público para evitar restricciones legales.",
+            "B": "Comprobar que el alumnado dispone de las herramientas necesarias y buscar alternativas cuando no sea así.",
+            "C": "Permitir el uso libre de teléfonos móviles personales en el aula durante toda la jornada lectiva.",
+            "D": "Sustituir las pruebas presenciales por cuestionarios en línea accesibles desde cualquier dispositivo."
+        },
+        "correct": "B",
+        "justification": "El sexto paso para aplicar las TIC en la docencia, 'Garantizar el acceso', consiste específicamente en comprobar que el alumnado dispone de las herramientas tecnológicas necesarias y buscar alternativas en caso de que no disponga de ellas."
+    },
+    {
+        "id": "TICS-T1-08",
+        "num": 8,
+        "question": "De acuerdo con los retos actuales de las TIC en educación, ¿qué diferencia existe entre 'brecha digital' y 'sobrecarga de información'?",
+        "options": {
+            "A": "La brecha digital refiere a la falta de formación del profesorado, mientras que la sobrecarga de información alude al plagio académico.",
+            "B": "La brecha digital se vincula exclusivamente a problemas de privacidad de datos, mientras que la sobrecarga de información trata sobre la velocidad de conexión.",
+            "C": "La brecha digital implica diferencias en el acceso y oportunidades de uso de las tecnologías, mientras que la sobrecarga de información consiste en gestionar el exceso de datos y aprender a seleccionarlos.",
+            "D": "La brecha digital afecta únicamente a los inmigrantes digitales y la sobrecarga de información solo a los nativos digitales."
+        },
+        "correct": "C",
+        "justification": "En la tabla de retos educativos del tema, la brecha digital se define como las diferencias en acceso y oportunidades de uso de las tecnologías, mientras que la sobrecarga de información implica gestionar el exceso de información disponible y aprender a seleccionarla."
+    },
+    {
+        "id": "TICS-T1-09",
+        "num": 9,
+        "question": "Un profesor incorpora una aplicación digital muy llamativa en sus clases, pero lo hace únicamente por novedad tecnológica, sin haber definido qué aprendizaje espera lograr con ella. ¿Qué reto educativo de los enumerados en el tema ilustra esta situación?",
+        "options": {
+            "A": "Integridad académica.",
+            "B": "Seguridad y privacidad.",
+            "C": "Sobrecarga de información.",
+            "D": "Desafíos pedagógicos."
+        },
+        "correct": "D",
+        "justification": "El documento define el reto de los 'Desafíos pedagógicos' precisamente como la necesidad de evitar que la tecnología se incorpore sin una finalidad educativa clara, recordando que la tecnología por sí sola no constituye innovación."
+    },
+    {
+        "id": "TICS-T1-10",
+        "num": 10,
+        "question": "Según la Resolución de 17/04/2024 recogida en el material sobre los centros educativos de la Comunitat Valenciana, ¿en qué dos supuestos excepcionales se permite el uso de dispositivos móviles en las aulas desde mayo de 2024?",
+        "options": {
+            "A": "En actividades didácticas supervisadas por el personal docente y por razones individuales específicas de salud u otras debidamente justificadas autorizadas por la dirección.",
+            "B": "Durante los periodos de descanso entre clases y para la consulta de diccionarios digitales sin necesidad de supervisión docente.",
+            "C": "En etapas educativas postobligatorias por decisión del alumnado y en emergencias meteorológicas comunicadas por las familias.",
+            "D": "Para el registro de asistencia por parte del alumnado y en actividades extraescolares fuera del horario lectivo sin autorización directiva."
+        },
+        "correct": "A",
+        "justification": "El tema indica que, desde mayo de 2024, la Resolución de 17/04/2024 limita como norma general el uso de móviles en las aulas de la Comunitat Valenciana a dos excepciones: actividades didácticas supervisadas por el docente y razones individuales de salud u otras debidamente justificadas y autorizadas por la dirección del centro."
+    },
+    {
+        "id": "TICS-T1-11",
+        "num": 11,
+        "question": "¿Con qué aspecto se vincula el Decreto 193/2025 en la presentación del tema?",
+        "options": {
+            "A": "Con la regulación de las licencias Creative Commons en los repositorios públicos universitarios.",
+            "B": "Con la convivencia en el sistema educativo valenciano, la autoridad docente y las normas internas sobre el uso indebido del móvil.",
+            "C": "Con la dotación presupuestaria del Plan Escuela 2.0 para la compra de pizarras digitales.",
+            "D": "Con la obligación de emplear software de código abierto en todos los centros sostenidos con fondos públicos."
+        },
+        "correct": "B",
+        "justification": "En el glosario del tema se recoge que el Decreto 193/2025 de convivencia en el sistema educativo valenciano se vincula a la autoridad docente y a las normas internas sobre el uso indebido del teléfono móvil."
+    },
+    {
+        "id": "TICS-T1-12",
+        "num": 12,
+        "question": "¿Qué disposición legal regula el uso de citas, reseñas e ilustraciones con fines educativos dentro del ámbito de la propiedad intelectual según el material?",
+        "options": {
+            "A": "La Resolución de 17/04/2024, en su disposición adicional primera.",
+            "B": "El Decreto 193/2025, en su capítulo sobre recursos digitales.",
+            "C": "La Ley 21/2014, de 4 de noviembre, en su artículo 32.",
+            "D": "La Licencia Pública General de GNU (GPL), en su cláusula educativa."
+        },
+        "correct": "C",
+        "justification": "El documento identifica expresamente el artículo 32 de la Ley 21/2014, de 4 de noviembre, como la norma que regula el uso de citas, reseñas e ilustraciones con fines educativos, buscando equilibrar los derechos de autor con las necesidades educativas."
+    },
+    {
+        "id": "TICS-T1-13",
+        "num": 13,
+        "question": "¿Cuáles son los cuatro aspectos en los que el material organiza el contenido relativo a la Ley 21/2014 sobre propiedad intelectual en educación?",
+        "options": {
+            "A": "Atribución, uso comercial, obras derivadas y compartir igual.",
+            "B": "Acceso, modificación, distribución y cierre del código fuente.",
+            "C": "Citas y reseñas, ilustración con fines educativos, mención a la fuente y derecho a remuneración.",
+            "D": "Dominio público, uso personal, software propietario y contenido específico."
+        },
+        "correct": "C",
+        "justification": "El apartado sobre la Ley 21/2014 organiza explícitamente su contenido en cuatro aspectos: citas y reseñas, ilustración con fines educativos, mención a la fuente y derecho a remuneración."
+    },
+    {
+        "id": "TICS-T1-14",
+        "num": 14,
+        "question": "¿Qué combinación de condiciones caracteriza a las licencias Creative Commons según el resumen del tema?",
+        "options": {
+            "A": "Atribución, uso comercial, obras derivadas y compartir igual.",
+            "B": "Mención a la fuente, derecho a remuneración, cita textual y reseña crítica.",
+            "C": "Acceso al código fuente, compilación libre, patente abierta y distribución comercial.",
+            "D": "Renuncia total de autoría, gratuidad obligatoria, uso privado y prohibición de copia."
+        },
+        "correct": "A",
+        "justification": "En las ideas clave del tema se indica que las licencias Creative Commons son licencias flexibles que permiten a los creadores especificar cómo utilizar su contenido combinando condiciones como atribución, uso comercial, obras derivadas y compartir igual."
+    },
+    {
+        "id": "TICS-T1-15",
+        "num": 15,
+        "question": "Un desarrollador de software educativo desea publicar su programa bajo una licencia de código abierto que sea simple y permisiva, permitiendo el uso, la modificación y la distribución con pocos requisitos y restricciones. ¿Qué licencia descrita en el tema se ajusta a esta descripción?",
+        "options": {
+            "A": "Licencia de software propietario.",
+            "B": "MIT License.",
+            "C": "Licencia de uso personal.",
+            "D": "Licencia de contenido específico."
+        },
+        "correct": "B",
+        "justification": "La tabla de tipos de licencias describe la MIT License precisamente como una licencia de software de código abierto simple y permisiva que permite el uso, modificación y distribución con pocos requisitos y restricciones."
+    },
+    {
+        "id": "TICS-T1-16",
+        "num": 16,
+        "question": "¿Qué diferencia fundamental existe entre una licencia de software propietario y una licencia de código abierto como GPL o Apache?",
+        "options": {
+            "A": "El software propietario siempre es gratuito para centros educativos, mientras que el código abierto exige pago por licencia.",
+            "B": "El software propietario restringe el acceso y la modificación del código fuente, mientras que el código abierto promueve el acceso al código fuente, su modificación y distribución.",
+            "C": "El software propietario se aplica exclusivamente a obras musicales y visuales, mientras que el código abierto solo regula textos académicos.",
+            "D": "El software propietario implica la renuncia del autor a sus derechos de propiedad intelectual, mientras que el código abierto los mantiene bloqueados."
+        },
+        "correct": "B",
+        "justification": "Según el cuadro de licencias del tema, la licencia de software propietario restringe el acceso y la modificación del código fuente, en contraste con las licencias de código abierto (como GPL, MIT o Apache) que promueven el acceso al código fuente y las libertades de uso, modificación y distribución."
+    },
+    {
+        "id": "TICS-T1-17",
+        "num": 17,
+        "question": "Cuando un creador opta por una 'Public Domain Dedication', ¿qué efecto produce sobre su obra?",
+        "options": {
+            "A": "Autoriza únicamente el uso personal y no comercial de la obra dentro de entornos escolares.",
+            "B": "Obliga a quienes modifiquen la obra a mantener exactamente la misma licencia restrictiva.",
+            "C": "Renuncia a sus derechos de autor y pone la obra en el dominio público.",
+            "D": "Restringe el acceso al código o formato original para evitar obras derivadas."
+        },
+        "correct": "C",
+        "justification": "El material define 'Public Domain Dedication' como la modalidad en la que el creador opta por renunciar a sus derechos de autor y poner la obra en el dominio público."
+    },
+    {
+        "id": "TICS-T1-18",
+        "num": 18,
+        "question": "En el contexto del software libre y el código abierto abordado en el tema, ¿cómo se define el concepto de 'libre'?",
+        "options": {
+            "A": "Exclusivamente como ausencia de coste económico o gratuidad en la descarga.",
+            "B": "Como la ausencia total de normas legales o condiciones de atribución al autor.",
+            "C": "En términos de libertad de uso, modificación y distribución, y no simplemente como ausencia de precio.",
+            "D": "Como la posibilidad de utilizar programas sin necesidad de conexión a Internet ni hardware específico."
+        },
+        "correct": "C",
+        "justification": "El texto destaca como idea importante que, en este tema, 'libre' se explica en términos de libertad de uso, modificación y distribución, no simplemente como ausencia de precio."
+    },
+    {
+        "id": "TICS-T1-19",
+        "num": 19,
+        "question": "¿Cuál es la primera fase o línea de trabajo en el desarrollo de un proyecto de innovación educativa según el tema?",
+        "options": {
+            "A": "Evaluación y ajuste de las herramientas digitales empleadas.",
+            "B": "Identificación de la necesidad para reconocer el problema o aspecto que se quiere mejorar.",
+            "C": "Formación técnica del profesorado en plataformas multimedia.",
+            "D": "Selección de licencias abiertas para los recursos generados."
+        },
+        "correct": "B",
+        "justification": "En el apartado de innovación académica y educativa se señala que el desarrollo de un proyecto de innovación educativa comprende diez fases, siendo la primera la identificación de la necesidad, consistente en reconocer el problema o aspecto que se quiere mejorar."
+    },
+    {
+        "id": "TICS-T1-20",
+        "num": 20,
+        "question": "Según los datos estadísticos del Estudio FAD (2018) incluidos en el glosario del tema, ¿a quién recurrieron en mayor proporción las personas que necesitaron ayuda con la tecnología?",
+        "options": {
+            "A": "Al profesorado (78,1 %).",
+            "B": "A la familia (78,1 %).",
+            "C": "A las amistades (78,1 %).",
+            "D": "A tutoriales en línea (43 %)."
+        },
+        "correct": "C",
+        "justification": "El glosario recoge los datos del Estudio FAD (2018), según los cuales un 43 % necesitó ayuda y recurrió principalmente a amistades (78,1 %), seguidas de la familia (29,6 %) y, en último lugar, del profesorado (10,1 %)."
+    }
+]

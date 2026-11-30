@@ -1,0 +1,262 @@
+[
+    {
+        "id": "BICE-T4-01",
+        "num": 1,
+        "question": "¿Cuál es la finalidad principal de revisar los estudios previos antes de iniciar una nueva investigación?",
+        "options": {
+            "A": "Sustituir la recogida de datos empíricos mediante el consenso de opiniones expertas del centro educativo",
+            "B": "Evitar investigaciones redundantes, orientar el diseño metodológico, comparar resultados y fundamentar la pregunta",
+            "C": "Garantizar que los hallazgos futuros coincidan exactamente con las conclusiones de la literatura publicada",
+            "D": "Descartar de manera sistemática cualquier información relevante que no haya sido publicada en revistas científicas"
+        },
+        "correct": "B",
+        "justification": "La revisión de la literatura permite evitar estudios redundantes o irrelevantes, orientar el diseño metodológico, comparar los resultados propios con la evidencia previa y fundamentar la pregunta de investigación con referencias actualizadas."
+    },
+    {
+        "id": "BICE-T4-02",
+        "num": 2,
+        "question": "¿Qué diferencia fundamental distingue a una 'umbrella review' frente a una revisión sistemática convencional?",
+        "options": {
+            "A": "Ofrece una explicación general de la literatura sin seguir un protocolo exhaustivo ni reproducible",
+            "B": "Combina estadísticamente resultados cuantitativos de estudios primarios para obtener una estimación conjunta",
+            "C": "Sintetiza resultados de revisiones sistemáticas ya publicadas, siendo estas su unidad de análisis",
+            "D": "Excluye el establecimiento de criterios de inclusión y exclusión para abarcar cualquier documento disponible"
+        },
+        "correct": "C",
+        "justification": "La 'umbrella review' es una 'revisión de revisiones' cuya unidad de análisis son las revisiones sistemáticas ya publicadas, a diferencia de la revisión sistemática convencional que analiza directamente estudios primarios."
+    },
+    {
+        "id": "BICE-T4-03",
+        "num": 3,
+        "question": "En el ejemplo educativo sobre cómo afecta la implementación de tecnologías educativas interactivas en el compromiso y rendimiento académico en matemáticas de estudiantes de secundaria, ¿qué elemento de la pregunta de investigación no aparece especificado en el enunciado original?",
+        "options": {
+            "A": "La población sobre la que se investiga",
+            "B": "La intervención o exposición estudiada",
+            "C": "El grupo de comparación o situación de referencia",
+            "D": "El resultado o variable que se pretende medir"
+        },
+        "correct": "C",
+        "justification": "Al descomponer la pregunta educativa del material, se identifican la población (estudiantes de secundaria), la intervención (tecnologías educativas interactivas) y el resultado (compromiso y rendimiento académico en matemáticas), mientras que la comparación no se especifica en la pregunta original."
+    },
+    {
+        "id": "BICE-T4-04",
+        "num": 4,
+        "question": "¿Qué función cumplen los descriptores dentro de una estrategia de búsqueda bibliográfica?",
+        "options": {
+            "A": "Son términos normalizados de vocabularios controlados que representan conceptos y recuperan documentos aunque los autores usen expresiones distintas",
+            "B": "Son comodines ortográficos que se añaden al final de una raíz léxica para recuperar todas sus variantes gramaticales",
+            "C": "Son operadores lógicos que exigen la aparición simultánea de dos conceptos distintos dentro de un mismo registro",
+            "D": "Son filtros metodológicos diseñados exclusivamente para restringir el idioma y el ámbito geográfico de publicación"
+        },
+        "correct": "A",
+        "justification": "Los descriptores son términos estandarizados o normalizados procedentes de vocabularios controlados (como MeSH) que representan conceptos y permiten recuperar documentos independientemente de las distintas expresiones empleadas por los autores."
+    },
+    {
+        "id": "BICE-T4-05",
+        "num": 5,
+        "question": "Dentro del vocabulario controlado MeSH (Medical Subject Headings), ¿para qué se utilizan los subdescriptores?",
+        "options": {
+            "A": "Para sustituir los encabezamientos jerárquicos por lenguaje natural y abreviaturas",
+            "B": "Para precisar el aspecto concreto del concepto que interesa, como etiología, diagnóstico o tratamiento",
+            "C": "Para eliminar automáticamente los registros duplicados procedentes de distintas bases de datos",
+            "D": "Para combinar búsquedas parciales numeradas dentro del historial de una misma sesión"
+        },
+        "correct": "B",
+        "justification": "En el vocabulario controlado MeSH, los subdescriptores (subheadings) permiten especificar una dimensión o aspecto concreto del concepto principal que interesa investigar, como su etiología, diagnóstico, tratamiento o pronóstico."
+    },
+    {
+        "id": "BICE-T4-06",
+        "num": 6,
+        "question": "Un equipo docente desea realizar una revisión exhaustiva para no dejar fuera ningún estudio pertinente sobre el uso de tablets en secundaria, asumiendo que tendrá que cribar muchos resultados poco relevantes. ¿Qué estrategia debe aplicar?",
+        "options": {
+            "A": "Una búsqueda reducida y específica, usando solo descriptores estándar y límites temporales estrictos",
+            "B": "Una búsqueda amplia y sensible, combinando sinónimos, variantes, truncamientos y varias bases de datos sin límites iniciales",
+            "C": "Una búsqueda narrativa concentrada exclusivamente en una única base de datos y en libros de texto",
+            "D": "Una búsqueda restrictiva basada en el uso reiterado del operador NOT y en filtros de idioma desde el inicio"
+        },
+        "correct": "B",
+        "justification": "La búsqueda amplia y sensible busca minimizar el riesgo de perder estudios pertinentes utilizando términos relacionados, sinónimos, variantes y truncamientos en varias bases de datos sin aplicar límites iniciales de fecha o idioma, aunque genere más trabajo de cribado."
+    },
+    {
+        "id": "BICE-T4-07",
+        "num": 7,
+        "question": "¿Cuál de las siguientes bases de datos se caracteriza en el material por ofrecer una cobertura amplia específica de literatura educativa?",
+        "options": {
+            "A": "PubMed",
+            "B": "CINAHL",
+            "C": "ERIC",
+            "D": "CUIDEN"
+        },
+        "correct": "C",
+        "justification": "En la relación de recursos y bases de datos presentada en el tema, ERIC se define específicamente como una base de datos amplia de literatura educativa."
+    },
+    {
+        "id": "BICE-T4-08",
+        "num": 8,
+        "question": "Según la clasificación de fuentes de información recogida en el material, ¿cómo se categorizan la Colaboración Cochrane, las guías de práctica clínica y los metabuscadores como Epistemonikos?",
+        "options": {
+            "A": "Fuentes primarias",
+            "B": "Fuentes secundarias nacionales",
+            "C": "Fuentes secundarias internacionales",
+            "D": "Fuentes terciarias"
+        },
+        "correct": "D",
+        "justification": "El material clasifica como fuentes terciarias a la Colaboración Cochrane, las guías de práctica clínica (GuíaSalud y National Guideline Clearinghouse) y los metabuscadores (Tripdatabase y Epistemonikos)."
+    },
+    {
+        "id": "BICE-T4-09",
+        "num": 9,
+        "question": "Al planificar el Paso 5 (elegir los tipos de documentos), ¿qué tres procedimientos se indican para recuperar un tipo documental concreto?",
+        "options": {
+            "A": "Incluir términos propios del diseño buscado, aplicar filtros metodológicos y buscar en repertorios especializados",
+            "B": "Redactar un manual de codificación, realizar una prueba piloto y efectuar una doble extracción",
+            "C": "Aplicar el operador NOT, eliminar registros duplicados y calcular el acuerdo intraevaluador",
+            "D": "Consultar únicamente libros de texto, restringir el ámbito geográfico y evaluar el riesgo de sesgo"
+        },
+        "correct": "A",
+        "justification": "Para localizar un tipo documental específico (como ensayos clínicos o revisiones sistemáticas), el material señala tres vías: incluir términos propios del diseño o documento, aplicar filtros metodológicos y buscar selectivamente en repertorios especializados."
+    },
+    {
+        "id": "BICE-T4-10",
+        "num": 10,
+        "question": "Si en una ecuación de búsqueda se introduce la expresión '(tablet OR 'digital device') AND students', ¿qué efecto producen los paréntesis y los operadores empleados?",
+        "options": {
+            "A": "Exigen que aparezcan simultáneamente los tres términos en cada documento recuperado",
+            "B": "Agrupan los sinónimos alternativos para que se combinen con el término 'students', exigiendo ambos conceptos",
+            "C": "Excluyen los documentos sobre dispositivos digitales y priorizan únicamente los que tratan sobre tablets",
+            "D": "Buscan los términos 'tablet' y 'students' a una distancia máxima predeterminada de palabras"
+        },
+        "correct": "B",
+        "justification": "Los paréntesis agrupan los términos unidos por OR ('tablet' o 'digital device', ampliando sinónimos) para controlar el orden lógico y combinarlos mediante AND con 'students', exigiendo que aparezcan ambos conceptos."
+    },
+    {
+        "id": "BICE-T4-11",
+        "num": 11,
+        "question": "¿Cuál es el principal riesgo asociado al uso del operador booleano NOT al construir una sintaxis de búsqueda?",
+        "options": {
+            "A": "Ampliar excesivamente el número de resultados irrelevantes al unir sinónimos",
+            "B": "Eliminar registros pertinentes si el término excluido aparece mencionado de forma secundaria en un estudio válido",
+            "C": "Alterar la jerarquía de los paréntesis e impedir el uso de truncamientos en la misma ecuación",
+            "D": "Limitar la búsqueda exclusivamente a documentos publicados en idioma inglés"
+        },
+        "correct": "B",
+        "justification": "El operador NOT excluye el término que le sigue, por lo que su uso inadecuado puede eliminar estudios pertinentes que simplemente mencionen el término excluido (por ejemplo, al comparar grupos)."
+    },
+    {
+        "id": "BICE-T4-12",
+        "num": 12,
+        "question": "Tras ejecutar una primera ecuación de búsqueda en una base de datos, un investigador obtiene un número excesivamente alto de documentos poco manejables. Según el procedimiento de depuración de la estrategia, ¿qué ajuste debe realizar?",
+        "options": {
+            "A": "Extender los descriptores a términos subordinados y añadir variantes en lenguaje natural",
+            "B": "Ampliar el periodo temporal de publicación y sustituir los operadores AND por operadores OR",
+            "C": "Reducir el periodo temporal, incluir solo los descriptores principales y aplicar límites pertinentes",
+            "D": "Eliminar los filtros metodológicos e incorporar nuevas bases de datos internacionales"
+        },
+        "correct": "C",
+        "justification": "Cuando la búsqueda devuelve demasiados documentos, la depuración iterativa consiste en acotar los resultados reduciendo el periodo temporal, conservando solo los descriptores principales y aplicando límites pertinentes."
+    },
+    {
+        "id": "BICE-T4-13",
+        "num": 13,
+        "question": "En el proceso de evaluación de los estudios, ¿en qué consiste una estrategia 'a priori'?",
+        "options": {
+            "A": "En comparar los resultados obtenidos atendiendo a criterios de calidad una vez leídos y revisados todos los estudios",
+            "B": "En establecer los criterios de inclusión y exclusión antes de iniciar la selección de los estudios",
+            "C": "En calcular estadísticamente la heterogeneidad de los estudios incluidos antes de redactar el informe final",
+            "D": "En modificar la pregunta de investigación después de comprobar qué documentos están disponibles a texto completo"
+        },
+        "correct": "B",
+        "justification": "Las estrategias 'a priori' consisten en fijar explícitamente los criterios de inclusión y exclusión (como idioma, edad de la muestra o tipo de estudio) antes de proceder a seleccionar los documentos."
+    },
+    {
+        "id": "BICE-T4-14",
+        "num": 14,
+        "question": "¿Cuál es la función específica de la guía PRISMA 2020 dentro de una revisión sistemática?",
+        "options": {
+            "A": "Actuar como una escala numérica automática que puntúa la validez interna de cada estudio primario",
+            "B": "Proporcionar una lista de verificación y diagramas de flujo para informar con transparencia el proceso de la revisión",
+            "C": "Sustituir la lectura crítica de los textos completos mediante un algoritmo de cribado automatizado",
+            "D": "Gestionar e insertar automáticamente las citas bibliográficas en el procesador de textos"
+        },
+        "correct": "B",
+        "justification": "PRISMA es una guía de presentación de revisiones sistemáticas que incluye una lista de verificación y diagramas de flujo para describir con transparencia cuántos registros se identificaron, excluyeron e incluyeron y sus motivos, sin ser por sí sola una escala de calidad de estudios primarios."
+    },
+    {
+        "id": "BICE-T4-15",
+        "num": 15,
+        "question": "¿Qué diferencia funcional existe entre las herramientas CASP y la Herramienta Cochrane de Riesgo de Sesgo?",
+        "options": {
+            "A": "CASP es un gestor de referencias gratuito y la herramienta Cochrane es un metabuscador de guías clínicas",
+            "B": "CASP ofrece guías de lectura crítica para valorar validez, resultados y relevancia, mientras que la herramienta Cochrane valora específicamente el riesgo de sesgo de los estudios incluidos",
+            "C": "CASP se aplica exclusivamente a revisiones narrativas y la herramienta Cochrane únicamente a estudios cualitativos",
+            "D": "CASP sirve para construir sintaxis con operadores booleanos y la herramienta Cochrane para elaborar diagramas de flujo"
+        },
+        "correct": "B",
+        "justification": "Las listas CASP son guías para la lectura crítica que permiten valorar la validez, los resultados y la relevancia de los estudios, mientras que la Herramienta Cochrane de Riesgo de Sesgo se centra específicamente en evaluar posibles sesgos en los estudios incluidos."
+    },
+    {
+        "id": "BICE-T4-16",
+        "num": 16,
+        "question": "En un diagrama de flujo de una revisión sistemática, ¿qué fase tiene lugar inmediatamente después de la eliminación de duplicados y registros descartados antes del cribado?",
+        "options": {
+            "A": "La inclusión final de los estudios en la síntesis cuantitativa o metaanálisis",
+            "B": "El cribado inicial de títulos y resúmenes junto con el registro de los excluidos",
+            "C": "La identificación inicial de registros en bases de datos y otras fuentes",
+            "D": "La prueba piloto del formulario de extracción de datos entre dos revisores"
+        },
+        "correct": "B",
+        "justification": "Según la secuencia del diagrama de flujo descrita en el tema, tras la identificación (1) y la eliminación de duplicados (2), se realiza el cribado inicial de títulos y resúmenes registrando los excluidos (3), antes de pasar a la lectura del texto completo (4)."
+    },
+    {
+        "id": "BICE-T4-17",
+        "num": 17,
+        "question": "Un investigador utiliza un programa gratuito que funciona mediante aplicación de escritorio y conectores de navegador para capturar, organizar e insertar citas bibliográficas. ¿A qué gestor de referencias de los citados en el material corresponde esta descripción?",
+        "options": {
+            "A": "RefWorks",
+            "B": "EndNote Online",
+            "C": "Zotero",
+            "D": "Epistemonikos"
+        },
+        "correct": "C",
+        "justification": "Zotero es el gestor gratuito de referencias citado en el material (mencionado originalmente en la diapositiva en relación con Firefox y aclarado como aplicación de escritorio con conectores para navegadores)."
+    },
+    {
+        "id": "BICE-T4-18",
+        "num": 18,
+        "question": "¿Cuál es la finalidad de realizar una prueba piloto del formulario de extracción de datos antes de aplicarlo a todos los estudios seleccionados?",
+        "options": {
+            "A": "Verificar que la plantilla recoge toda la información necesaria y puede utilizarse con eficiencia",
+            "B": "Calcular el tamaño del efecto estadístico global para decidir si procede un metaanálisis",
+            "C": "Establecer los criterios de exclusión idiomática que se aplicarán en el cribado de títulos",
+            "D": "Sustituir la necesidad de redactar un manual de codificación con códigos únicos"
+        },
+        "correct": "A",
+        "justification": "La prueba piloto consiste en ensayar el formulario de extracción de datos con unos pocos estudios para comprobar que recoge toda la información relevante de forma ordenada y que resulta eficiente antes de su uso generalizado."
+    },
+    {
+        "id": "BICE-T4-19",
+        "num": 19,
+        "question": "En el Paso 9 (extracción y análisis de datos), ¿cómo se denomina el grado de consistencia de un mismo revisor cuando realiza la codificación o extracción de datos en dos momentos temporales diferentes?",
+        "options": {
+            "A": "Acuerdo interevaluadores",
+            "B": "Acuerdo intraevaluador",
+            "C": "Estrategia post hoc",
+            "D": "Sensibilidad documental"
+        },
+        "correct": "B",
+        "justification": "El acuerdo intraevaluador mide la consistencia de un mismo revisor al codificar o extraer datos en momentos distintos, mientras que el acuerdo interevaluadores evalúa el grado de coincidencia entre revisores diferentes."
+    },
+    {
+        "id": "BICE-T4-20",
+        "num": 20,
+        "question": "¿Por qué se recomienda aplicar la técnica de doble extracción y verificación durante la recopilación de información de los estudios incluidos en una revisión?",
+        "options": {
+            "A": "Para duplicar el número de referencias bibliográficas incluidas en la síntesis cualitativa",
+            "B": "Para reducir errores y sesgos mediante el trabajo independiente y el posterior contraste entre dos revisores",
+            "C": "Para evitar tener que consultar el texto completo de los artículos recuperados en el cribado",
+            "D": "Para transformar automáticamente una revisión narrativa en una revisión metaanalítica"
+        },
+        "correct": "B",
+        "justification": "La doble extracción consiste en que dos revisores extraigan los datos de manera independiente y luego comparen sus registros con el objetivo de minimizar errores de transcripción y sesgos de interpretación."
+    }
+]

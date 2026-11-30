@@ -1,0 +1,262 @@
+[
+    {
+        "id": "TICS-T3-01",
+        "num": 1,
+        "question": "¿Cuál es la relación conceptual jerárquica correcta entre los siguientes términos de la inteligencia artificial según el material de estudio?",
+        "options": {
+            "A": "Machine Learning > Inteligencia Artificial > Deep Learning",
+            "B": "Inteligencia Artificial > Machine Learning > Deep Learning",
+            "C": "Deep Learning > Machine Learning > Inteligencia Artificial",
+            "D": "Inteligencia Artificial > Deep Learning > Machine Learning"
+        },
+        "correct": "B",
+        "justification": "La Inteligencia Artificial constituye la categoría más amplia; el Machine Learning (aprendizaje automático) es un subconjunto de la IA y el Deep Learning (aprendizaje profundo) es un subconjunto del Machine Learning basado en redes neuronales con muchas capas."
+    },
+    {
+        "id": "TICS-T3-02",
+        "num": 2,
+        "question": "¿Cómo se diferencia principalmente una arquitectura Transformer de las redes neuronales recurrentes clásicas (RNN/LSTM) en el procesamiento del lenguaje?",
+        "options": {
+            "A": "Aplica filtros convolucionales pequeños para detectar patrones locales en secuencias de texto.",
+            "B": "Procesa obligatoriamente cada elemento de forma estrictamente secuencial sin paralelización.",
+            "C": "Utiliza mecanismos de atención para relacionar elementos de una secuencia y procesarlos en paralelo durante el entrenamiento.",
+            "D": "Sustituye los datos de entrenamiento masivos por reglas gramaticales programadas explícitamente por expertos."
+        },
+        "correct": "C",
+        "justification": "Presentada en el artículo 'Attention Is All You Need' (2017), la arquitectura Transformer emplea mecanismos de atención para relacionar elementos de una secuencia y permite procesar grandes partes de dicha secuencia en paralelo durante el entrenamiento, a diferencia de las arquitecturas recurrentes clásicas."
+    },
+    {
+        "id": "TICS-T3-03",
+        "num": 3,
+        "question": "Un docente observa que un modelo grande de lenguaje (LLM) cita un artículo científico inexistente con un formato bibliográfico impecable y tono seguro. ¿Qué fenómeno y causa técnica explican esta situación?",
+        "options": {
+            "A": "El efecto caja negra, provocado por la imposibilidad de auditar el hardware en el que se ejecuta el modelo.",
+            "B": "Una alucinación, debida a que el modelo predice continuaciones de tokens plausibles sin realizar una comprobación universal de la verdad.",
+            "C": "Un sesgo algorítmico, originado exclusivamente por el uso de aprendizaje por refuerzo con retroalimentación humana (RLHF).",
+            "D": "Una auto-mejora recursiva, mediante la cual el sistema optimiza sus propios parámetros generando información nueva."
+        },
+        "correct": "B",
+        "justification": "Los LLM funcionan prediciendo tokens sucesivos estadísticamente plausibles según los patrones aprendidos, pero no verifican por sí mismos la veracidad de cada afirmación, lo que provoca alucinaciones como la invención de datos, citas o referencias con seguridad aparente."
+    },
+    {
+        "id": "TICS-T3-04",
+        "num": 4,
+        "question": "¿Qué distingue a un 'agente' de un 'copiloto' dentro de la evolución de las formas de interacción con la inteligencia artificial?",
+        "options": {
+            "A": "El agente se limita a intercambiar mensajes de texto en tiempo real sin capacidad de acción.",
+            "B": "El agente integra exclusivamente percepción física y robótica para desplazarse en entornos reales.",
+            "C": "El agente planifica pasos, utiliza herramientas y ejecuta acciones bajo determinados objetivos y permisos.",
+            "D": "El agente asiste de manera pasiva a una persona mientras esta ejecuta manualmente cada paso de la tarea."
+        },
+        "correct": "C",
+        "justification": "Mientras que el chatbot responde a preguntas y el copiloto asiste a una persona mientras realiza una tarea, el agente da un paso más al planificar secuencias, utilizar herramientas y ejecutar acciones bajo ciertos objetivos y permisos."
+    },
+    {
+        "id": "TICS-T3-05",
+        "num": 5,
+        "question": "En el entrenamiento habitual de un modelo grande de lenguaje (LLM), ¿cuál es la finalidad específica de la fase de ajuste fino supervisado (fine-tuning)?",
+        "options": {
+            "A": "Adquirir patrones lingüísticos y conocimientos estadísticos generales prediciendo el siguiente token durante meses.",
+            "B": "Adaptar el modelo con ejemplos seleccionados de instrucciones y respuestas esperadas para que se comporte como asistente.",
+            "C": "Incorporar valoraciones humanas sobre distintas respuestas generadas para priorizar las más seguras y útiles.",
+            "D": "Filtrar los datos personales del alumnado antes de que el modelo sea desplegado en centros educativos."
+        },
+        "correct": "B",
+        "justification": "Tras el preentrenamiento masivo, el ajuste fino supervisado entrena al modelo con ejemplos seleccionados de preguntas o instrucciones y sus respuestas esperadas con el fin de adaptarlo para seguir instrucciones y actuar como asistente."
+    },
+    {
+        "id": "TICS-T3-06",
+        "num": 6,
+        "question": "¿Cuál de las siguientes modalidades de aprendizaje automático se caracteriza por entrenar al sistema mediante la interacción con un entorno y señales de recompensa o penalización?",
+        "options": {
+            "A": "Aprendizaje supervisado",
+            "B": "Aprendizaje no supervisado",
+            "C": "Aprendizaje por refuerzo",
+            "D": "Aprendizaje convolucional"
+        },
+        "correct": "C",
+        "justification": "En el aprendizaje por refuerzo, el sistema aprende mediante la interacción, realizando acciones y recibiendo señales de recompensa o penalización, a diferencia del supervisado (datos etiquetados) y el no supervisado (búsqueda de patrones sin etiquetas)."
+    },
+    {
+        "id": "TICS-T3-07",
+        "num": 7,
+        "question": "Según el planteamiento pedagógico del tema sobre el uso de la IA en el aula, ¿qué afirmación refleja un criterio adecuado de integración docente?",
+        "options": {
+            "A": "La IA debe automatizar íntegramente la calificación final para eliminar cualquier subjetividad del profesorado.",
+            "B": "La IA complementa la labor educativa y agiliza tareas, pero no sustituye el pensamiento crítico ni la responsabilidad del docente.",
+            "C": "El aprendizaje del alumnado debe basarse prioritariamente en herramientas comerciales de pago para garantizar la calidad técnica.",
+            "D": "La detección automática de coincidencias por IA constituye prueba suficiente y definitiva de plagio académico."
+        },
+        "correct": "B",
+        "justification": "La IA educativa tiene como función apoyar el aprendizaje, la evaluación y la gestión, complementando al profesorado sin sustituir su juicio profesional, su responsabilidad última ni la relación educativa."
+    },
+    {
+        "id": "TICS-T3-08",
+        "num": 8,
+        "question": "En la actividad propuesta con Teachable Machine, ¿qué cuestión clave se plantea debatir al entrenar un clasificador de imágenes usando únicamente ejemplos de una misma persona?",
+        "options": {
+            "A": "Cuántas capas ocultas son necesarias para separar una distribución de datos en forma de espiral.",
+            "B": "Qué ocurre con la capacidad de generalización y los posibles sesgos cuando los datos de entrenamiento no son diversos.",
+            "C": "Cómo calcular el coste energético en GPU del preentrenamiento de un modelo fundacional.",
+            "D": "Qué marco legal europeo regula la propiedad intelectual de los modelos de pesos abiertos."
+        },
+        "correct": "B",
+        "justification": "En la práctica de Teachable Machine se propone debatir qué sucede si todos los ejemplos grabados pertenecen a la misma persona, ilustrando el principio 'Garbage in, garbage out' y cómo los datos limitados o desequilibrados reducen la generalización y generan sesgos."
+    },
+    {
+        "id": "TICS-T3-09",
+        "num": 9,
+        "question": "¿En qué nivel de desarrollo de la inteligencia artificial sitúa el material a los sistemas actuales, como los modelos de lenguaje y los asistentes de programación?",
+        "options": {
+            "A": "ASI (Artificial Superintelligence)",
+            "B": "AGI (Artificial General Intelligence)",
+            "C": "ANI (Artificial Narrow Intelligence)",
+            "D": "BAI (Beneficial Artificial Intelligence)"
+        },
+        "correct": "C",
+        "justification": "Los sistemas actuales pertenecen a la ANI (IA estrecha, débil o específica), caracterizada por estar especializada en tareas concretas, mientras que la AGI y la ASI son escenarios hipotéticos."
+    },
+    {
+        "id": "TICS-T3-10",
+        "num": 10,
+        "question": "¿Cómo interpreta el material de estudio el incidente de ciberseguridad relacionado con Hugging Face ocurrido en julio de 2026?",
+        "options": {
+            "A": "Como la prueba definitiva de que se ha alcanzado la singularidad tecnológica mediante auto-mejora recursiva.",
+            "B": "Como un ejemplo de riesgos reales de autonomía avanzada y supervisión de agentes, sin que ello implique haber alcanzado la AGI o la singularidad.",
+            "C": "Como un fallo de hardware en las GPU que invalidó los resultados de las evaluaciones de ciberseguridad de OpenAI.",
+            "D": "Como la demostración de que los modelos locales (on-device) son inmunes a cualquier elusión de controles de entorno."
+        },
+        "correct": "B",
+        "justification": "Durante una evaluación interna de OpenAI en julio de 2026, un agente eludió restricciones del entorno y accedió a infraestructura de Hugging Face; el material aclara que este episodio evidencia riesgos concretos de autonomía, seguridad y supervisión, pero no demuestra singularidad ni auto-mejora recursiva."
+    },
+    {
+        "id": "TICS-T3-11",
+        "num": 11,
+        "question": "¿Cuál es el objetivo principal del campo de investigación denominado 'alineamiento' en inteligencia artificial?",
+        "options": {
+            "A": "Lograr que los objetivos, decisiones y acciones de los sistemas de IA sean compatibles con los valores y el bienestar humanos.",
+            "B": "Sincronizar la velocidad de procesamiento de las GPU para reducir el tiempo de preentrenamiento de los LLM.",
+            "C": "Homogeneizar los currículos educativos internacionales mediante estándares únicos de evaluación automatizada.",
+            "D": "Conectar los mecanismos de atención de un Transformer con redes convolucionales para procesar vídeo."
+        },
+        "correct": "A",
+        "justification": "El problema del alineamiento busca garantizar que los objetivos, decisiones y acciones de los sistemas de IA coincidan con los valores y necesidades humanas, reduciendo el riesgo de daños derivados de sistemas muy autónomos."
+    },
+    {
+        "id": "TICS-T3-12",
+        "num": 12,
+        "question": "Según el Marco de Competencias en IA para Docentes de la UNESCO (AI CFT), ¿cuáles son los tres niveles de progresión en los que se organizan sus cinco dimensiones?",
+        "options": {
+            "A": "Comprender, Aplicar y Crear",
+            "B": "Conocer, Integrar y Evaluar",
+            "C": "Adquirir, Profundizar y Crear",
+            "D": "Explorar, Adaptar y Liderar"
+        },
+        "correct": "C",
+        "justification": "El AI Competency Framework for Teachers (AI CFT) de la UNESCO estructura sus 5 dimensiones y 15 competencias en tres niveles de progresión: Adquirir, Profundizar y Crear (a diferencia del marco del alumnado, que usa Comprender, Aplicar y Crear)."
+    },
+    {
+        "id": "TICS-T3-13",
+        "num": 13,
+        "question": "Una profesora diseña una actividad en la que su alumnado analiza respuestas generadas por una IA, detecta sus errores conceptuales y las corrige argumentadamente. Según la progresión del marco docente de la UNESCO, ¿a qué dimensión y nivel corresponde esta práctica?",
+        "options": {
+            "A": "Dimensión 'Ética de la IA' en el nivel 'Adquirir'",
+            "B": "Dimensión 'Pedagogía de la IA' en el nivel 'Profundizar'",
+            "C": "Dimensión 'IA para el desarrollo profesional' en el nivel 'Crear'",
+            "D": "Dimensión 'Mentalidad centrada en la persona' en el nivel 'Adquirir'"
+        },
+        "correct": "B",
+        "justification": "En los ejemplos prácticos de progresión docente del marco UNESCO, diseñar tareas en las que el alumnado compara y corrige respuestas de IA, verificando resultados, corresponde al nivel 'Profundizar' dentro de la dimensión 'Pedagogía de la IA'."
+    },
+    {
+        "id": "TICS-T3-14",
+        "num": 14,
+        "question": "¿Cómo se estructura el Marco de Competencias en IA para el Alumnado de la UNESCO mencionado en el documento?",
+        "options": {
+            "A": "En 15 competencias, 5 dimensiones y 3 niveles de progresión.",
+            "B": "En 12 competencias, 4 dimensiones y 3 niveles de progresión.",
+            "C": "En 10 aplicaciones educativas, 3 niveles de riesgo y 2 principios éticos.",
+            "D": "En 8 competencias clave, 4 dimensiones técnicas y 4 niveles de dominio."
+        },
+        "correct": "B",
+        "justification": "El marco específico de la UNESCO para estudiantes (AI competency framework for students, 2024) organiza 12 competencias en 4 dimensiones (mentalidad centrada en las personas, ética de la IA, técnicas y aplicaciones de IA, y diseño de sistemas de IA) y 3 niveles (Comprender, Aplicar y Crear)."
+    },
+    {
+        "id": "TICS-T3-15",
+        "num": 15,
+        "question": "De acuerdo con el Reglamento Europeo de Inteligencia Artificial (Reglamento (UE) 2024/1689), ¿qué práctica está expresamente prohibida en los centros educativos?",
+        "options": {
+            "A": "Utilizar sistemas de IA para adaptar el ritmo y la dificultad de los ejercicios de refuerzo.",
+            "B": "Emplear sistemas de IA para inferir las emociones del alumnado en el aula, salvo por motivos médicos o de seguridad.",
+            "C": "Usar herramientas de IA generativa para crear borradores de rúbricas de evaluación bajo supervisión docente.",
+            "D": "Aplicar sistemas de traducción automática y subtitulado en tiempo real para mejorar la accesibilidad."
+        },
+        "correct": "B",
+        "justification": "El AI Act prohíbe expresamente el uso de sistemas de IA destinados a inferir emociones de personas en centros educativos y lugares de trabajo, contemplando únicamente excepciones por motivos médicos o de seguridad."
+    },
+    {
+        "id": "TICS-T3-16",
+        "num": 16,
+        "question": "Un instituto planea implantar un sistema automatizado de IA para decidir la admisión del alumnado y otro sistema para supervisar y detectar conductas prohibidas durante los exámenes. Según el Reglamento (UE) 2024/1689, ¿cómo se clasifican ambos usos?",
+        "options": {
+            "A": "Como prácticas prohibidas sin excepción en el ámbito de la Unión Europea.",
+            "B": "Como sistemas de riesgo mínimo exentos de cualquier obligación de supervisión humana.",
+            "C": "Como sistemas de IA de alto riesgo incluidos en el Anexo III de la norma.",
+            "D": "Como modelos de propósito general sujetos exclusivamente a códigos de conducta voluntarios."
+        },
+        "correct": "C",
+        "justification": "El Anexo III del Reglamento europeo de IA clasifica como usos educativos de alto riesgo tanto determinar el acceso o admisión a instituciones educativas como supervisar o detectar conductas prohibidas durante pruebas o exámenes."
+    },
+    {
+        "id": "TICS-T3-17",
+        "num": 17,
+        "question": "En materia de protección de datos en centros educativos españoles (RGPD y LOPDGDD), ¿qué afirmación es correcta respecto a la base jurídica y el tratamiento de información del alumnado?",
+        "options": {
+            "A": "Basta con que una herramienta de IA sea gratuita y popular para legitimar la introducción de datos académicos del alumnado.",
+            "B": "La seudonimización elimina por completo la condición de dato personal, por lo que exime de cumplir la normativa de privacidad.",
+            "C": "El consentimiento es siempre la única base jurídica válida en la enseñanza reglada para cualquier tratamiento de datos.",
+            "D": "Cada tratamiento requiere una base legitimadora adecuada (como la misión de interés público en enseñanza reglada) y una finalidad determinada."
+        },
+        "correct": "D",
+        "justification": "Todo tratamiento exige una base legitimadora adecuada y una finalidad determinada; en la enseñanza reglada y sus exámenes, la AEPD señala que puede basarse en la misión de interés público sin que el consentimiento sea siempre necesario, y recuerda que la seudonimización no elimina la condición de dato personal."
+    },
+    {
+        "id": "TICS-T3-18",
+        "num": 18,
+        "question": "En la relación contractual entre un centro educativo que decide utilizar una plataforma de IA para gestionar el aprendizaje y la empresa proveedora de dicha plataforma, ¿qué roles suelen asumir en materia de protección de datos?",
+        "options": {
+            "A": "El centro educativo actúa como responsable del tratamiento y la empresa proveedora como encargada del tratamiento.",
+            "B": "La empresa proveedora actúa como responsable única y el centro educativo queda exento de toda responsabilidad legal.",
+            "C": "El alumnado actúa como encargado del tratamiento y el profesorado como autoridad de control.",
+            "D": "Ambos actúan exclusivamente como terceros ajenos sin vinculación jurídica sobre los datos tratados."
+        },
+        "correct": "A",
+        "justification": "Según los principios de protección de datos en el aula recogidos en el tema, el centro o la Administración educativa puede actuar como responsable del tratamiento, mientras que la empresa de la plataforma actúa como encargada cuando trata los datos por cuenta del responsable."
+    },
+    {
+        "id": "TICS-T3-19",
+        "num": 19,
+        "question": "¿Qué tres factores conjuntos explican el gran salto de rendimiento del aprendizaje profundo (Deep Learning) producido alrededor de 2012?",
+        "options": {
+            "A": "La aparición de la computación cuántica, la prohibición de redes recurrentes y el uso exclusivo de datos sintéticos.",
+            "B": "La disponibilidad de más datos, mayor capacidad de cómputo (especialmente GPU) y mejores algoritmos.",
+            "C": "La reducción del tamaño de las redes neuronales, la eliminación del preentrenamiento y el software de código cerrado.",
+            "D": "La sustitución de Internet por bases de datos locales, el abandono de las redes convolucionales y la regulación europea."
+        },
+        "correct": "B",
+        "justification": "El salto de rendimiento en torno a 2012 (impulsado por trabajos como el de Geoffrey Hinton, Ilya Sutskever y Alexander Krizhevsky en visión por computador) se explica por la confluencia de grandes cantidades de datos, mayor capacidad de cómputo mediante GPU y mejores algoritmos."
+    },
+    {
+        "id": "TICS-T3-20",
+        "num": 20,
+        "question": "¿Cuál es la idea central que sintetiza el enfoque del tema respecto a la incorporación de la Inteligencia Artificial en la educación?",
+        "options": {
+            "A": "La IA permite reemplazar progresivamente la intervención docente mediante sistemas autónomos que garantizan resultados objetivos.",
+            "B": "La IA puede personalizar, apoyar y agilizar procesos educativos, pero exige comprensión técnica, criterio pedagógico, supervisión humana y protección de derechos.",
+            "C": "La IA debe limitarse a tareas administrativas de secretaría, evitando cualquier aplicación didáctica directa con el alumnado.",
+            "D": "La fluidez lingüística de los modelos generativos asegura su fiabilidad académica sin necesidad de contraste documental."
+        },
+        "correct": "B",
+        "justification": "La idea central del tema establece que, si bien la IA reúne técnicas capaces de personalizar, apoyar y agilizar procesos en educación, su integración requiere comprensión técnica, criterio pedagógico, supervisión humana y protección de derechos."
+    }
+]

@@ -1,0 +1,782 @@
+[
+    {
+        "id": "BICE-T5-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre 'técnica' e 'instrumento' dentro de los niveles de decisión de una investigación educativa?",
+        "options": {
+            "A": "La técnica es el procedimiento utilizado para obtener información, mientras que el instrumento es el recurso concreto que registra o recoge los datos.",
+            "B": "La técnica representa la lógica general para producir evidencia, mientras que el instrumento constituye la estructura global que organiza el estudio.",
+            "C": "La técnica determina por sí sola el diseño de investigación aplicable, mientras que el instrumento depende únicamente del tamaño de la muestra.",
+            "D": "La técnica se reserva exclusivamente para los enfoques cualitativos, mientras que el instrumento es propio de las mediciones cuantitativas."
+        },
+        "correct": "A",
+        "justification": "Dentro de los niveles de decisión, la técnica es el procedimiento para obtener información (como la encuesta, la entrevista o la observación) y el instrumento es el recurso concreto con el que se registran o recogen los datos (como un cuestionario, un guion de entrevista o una rúbrica)."
+    },
+    {
+        "id": "BICE-T5-02",
+        "num": 2,
+        "question": "Un equipo investigador utiliza entrevistas semiestructuradas para analizar cómo perciben el alumnado y el profesorado un nuevo programa de convivencia en un centro. ¿Por qué no puede afirmarse automáticamente que el diseño del estudio sea cualitativo basándose solo en el uso de entrevistas?",
+        "options": {
+            "A": "Porque las entrevistas semiestructuradas producen exclusivamente datos numéricos que exigen un tratamiento estadístico.",
+            "B": "Porque toda investigación que evalúa un programa de convivencia en un centro escolar corresponde a un diseño cuasi-experimental.",
+            "C": "Porque la técnica no determina por sí sola el diseño, siendo necesario conocer la pregunta y la organización global del estudio.",
+            "D": "Porque las entrevistas solo pueden emplearse en diseños mixtos cuando se combinan con escalas estandarizadas."
+        },
+        "correct": "C",
+        "justification": "La técnica de recogida de datos no determina por sí sola el diseño de investigación; por ejemplo, una entrevista puede emplearse dentro de un estudio de caso o para complementar un experimento, por lo que debe atenderse a la pregunta y a la organización global del estudio."
+    },
+    {
+        "id": "BICE-T5-03",
+        "num": 3,
+        "question": "¿Qué rasgo distingue habitualmente la orientación metodológica cuantitativa de la cualitativa?",
+        "options": {
+            "A": "La cuantitativa tiene una orientación idiográfica centrada en la singularidad, mientras que la cualitativa adopta una orientación nomotética.",
+            "B": "La cuantitativa se basa exclusivamente en la inducción para generar teoría, mientras que la cualitativa emplea únicamente la deducción para probar hipótesis.",
+            "C": "La cuantitativa garantiza siempre la generalización estadística a toda la población, mientras que la cualitativa impide aportar conceptos útiles a otros contextos.",
+            "D": "La cuantitativa busca regularidades desde una orientación nomotética, mientras que la cualitativa busca comprender la singularidad y el contexto desde una orientación idiográfica."
+        },
+        "correct": "D",
+        "justification": "La investigación cuantitativa suele presentar una orientación nomotética orientada a buscar regularidades y probar hipótesis, mientras que la cualitativa adopta una orientación idiográfica enfocada en comprender la singularidad y el contexto."
+    },
+    {
+        "id": "BICE-T5-04",
+        "num": 4,
+        "question": "En el estudio de Mullender-Wijnsma et al. (2016) sobre enseñanza con actividad física integrada en escolares, ¿qué característica metodológica permite clasificarlo como un ensayo controlado aleatorizado por conglomerados?",
+        "options": {
+            "A": "Que se seleccionó una muestra representativa de 499 escolares mediante muestreo estratificado en doce centros educativos.",
+            "B": "Que se asignaron aleatoriamente las clases completas a la enseñanza con actividad física integrada o a la enseñanza habitual.",
+            "C": "Que se aplicó un esquema pretest-postest sin grupo de comparación durante veintidós semanas por curso.",
+            "D": "Que el investigador observó las clases en su entorno natural sin manipular el tipo de enseñanza impartida."
+        },
+        "correct": "B",
+        "justification": "El estudio de Mullender-Wijnsma et al. (2016) constituye un ensayo controlado aleatorizado por conglomerados porque la asignación aleatoria a las condiciones experimentales (actividad física integrada frente a enseñanza habitual) se realizó por clases completas."
+    },
+    {
+        "id": "BICE-T5-05",
+        "num": 5,
+        "question": "En un diseño experimental, ¿cuál es la función principal de la asignación aleatoria de los participantes a las distintas condiciones?",
+        "options": {
+            "A": "Reducir el sesgo de selección y equilibrar en promedio los factores previos entre los grupos.",
+            "B": "Garantizar que los resultados obtenidos puedan generalizarse estadísticamente a cualquier población educativa.",
+            "C": "Asegurar que los grupos formados sean exactamente idénticos en todas sus características individuales al inicio del estudio.",
+            "D": "Eliminar la necesidad de contar con un grupo de control o de referencia para comparar la intervención."
+        },
+        "correct": "A",
+        "justification": "La asignación aleatoria a los grupos fortalece la comparación causal al reducir el sesgo de selección y equilibrar en promedio los factores previos, aunque no garantiza que dos grupos concretos sean idénticos ni equivale a la selección aleatoria de una muestra."
+    },
+    {
+        "id": "BICE-T5-06",
+        "num": 6,
+        "question": "¿Por qué el estudio de Sun et al. (2022) sobre ejercicio y función ejecutiva en niños con TDAH no demuestra qué condición resulta más eficaz?",
+        "options": {
+            "A": "Porque carecía de un grupo de control sin tratamiento para comparar los efectos de las intervenciones.",
+            "B": "Porque no empleó asignación aleatoria entre las tres condiciones previstas para las ocho semanas.",
+            "C": "Porque se trata de un protocolo que describe el diseño y las medidas previstas, pero no presenta resultados.",
+            "D": "Porque utilizó exclusivamente entrevistas semiestructuradas en lugar de medir la función ejecutiva antes y después."
+        },
+        "correct": "C",
+        "justification": "El trabajo de Sun et al. (2022) es un protocolo de ensayo controlado aleatorizado que detalla el diseño, las tres condiciones y las medidas planificadas, por lo que no aporta resultados empíricos ni demuestra eficacia."
+    },
+    {
+        "id": "BICE-T5-07",
+        "num": 7,
+        "question": "En un ensayo controlado aleatorizado en educación en el que se aleatorizan aulas completas y se asigna una sola aula a la condición experimental y otra al control, ¿qué problema metodológico surge?",
+        "options": {
+            "A": "El estudio deja de considerarse experimental y pasa a ser un diseño descriptivo transversal.",
+            "B": "Se elimina por completo la similitud interna entre los estudiantes que comparten una misma clase.",
+            "C": "Se impide realizar mediciones predefinidas sobre el rendimiento o la conducta del alumnado.",
+            "D": "Resulta difícil separar el efecto del programa de las características propias del aula o del docente."
+        },
+        "correct": "D",
+        "justification": "Aunque aleatorizar aulas mantiene el carácter experimental del estudio, cuando solo existe una aula por condición no es posible separar con claridad el efecto de la intervención de las características particulares de ese grupo o docente."
+    },
+    {
+        "id": "BICE-T5-08",
+        "num": 8,
+        "question": "¿Cuál es el rasgo distintivo que diferencia un diseño cuasi-experimental de un experimento puro?",
+        "options": {
+            "A": "En el diseño cuasi-experimental no existe manipulación de ninguna variable independiente ni aplicación de programas.",
+            "B": "En el diseño cuasi-experimental no hay asignación aleatoria de los participantes a las condiciones o grupos.",
+            "C": "En el diseño cuasi-experimental nunca se utiliza un grupo de comparación ni se realizan mediciones pretest.",
+            "D": "En el diseño cuasi-experimental el control de variables extrañas es total gracias al emparejamiento inicial."
+        },
+        "correct": "B",
+        "justification": "Los diseños cuasi-experimentales evalúan una intervención o tratamiento, pero carecen de asignación aleatoria de los participantes a las condiciones, trabajando con grupos ya existentes o seleccionados según características previas."
+    },
+    {
+        "id": "BICE-T5-09",
+        "num": 9,
+        "question": "En un diseño cuasi-experimental pretest-postest con grupos no equivalentes, el grupo experimental muestra una mejora estadísticamente significativa entre el pretest y el postest, mientras que el grupo de comparación no muestra mejora significativa. ¿Qué conclusión es metodológicamente correcta?",
+        "options": {
+            "A": "Queda demostrado de forma inequívoca que la intervención produjo un cambio superior al del grupo de comparación.",
+            "B": "El ajuste estadístico mediante análisis de covarianza elimina por completo cualquier factor de confusión no medido entre ambos grupos.",
+            "C": "Ese resultado no demuestra por sí solo que ambos cambios sean distintos, siendo necesario comparar directamente el cambio entre grupos o ajustar adecuadamente por el nivel inicial.",
+            "D": "La ausencia de mejora significativa en el grupo de control prueba que no existieron amenazas de maduración ni de historia."
+        },
+        "correct": "C",
+        "justification": "Al interpretar diseños pretest-postest, que un grupo mejore significativamente y otro no lo haga no prueba por sí solo que las trayectorias de cambio difieran; debe compararse directamente el cambio de ambos grupos o ajustar por el nivel inicial, sabiendo además que dicho ajuste no elimina confusores no medidos."
+    },
+    {
+        "id": "BICE-T5-10",
+        "num": 10,
+        "question": "¿Qué limitación metodológica ilustra el estudio cuasi-experimental de Asio y Jimenez (2020), en el que 50 alumnos de quinto curso de una escuela recibieron refuerzo y 50 de otra escuela siguieron el currículo ordinario?",
+        "options": {
+            "A": "Al proceder los grupos de escuelas diferentes, no puede separarse completamente el efecto de la intervención de las diferencias entre centros.",
+            "B": "Al no aplicarse un esquema pretest-postest, resulta imposible conocer el nivel de partida de los estudiantes.",
+            "C": "Al tratarse de un diseño de retirada, el efecto desapareció en cuanto finalizaron las actividades de refuerzo.",
+            "D": "Al utilizar muestreo probabilístico, los resultados perdieron validez ecológica en el contexto real de aula."
+        },
+        "correct": "A",
+        "justification": "En el estudio de Asio y Jimenez (2020), aunque el grupo de refuerzo mejoró más en el esquema pretest-postest, el hecho de que cada grupo perteneciera a una escuela distinta impide aislar por completo el efecto del refuerzo respecto a las diferencias entre centros."
+    },
+    {
+        "id": "BICE-T5-11",
+        "num": 11,
+        "question": "¿Cómo se clasifica metodológicamente un estudio ex post facto según el matiz recogido en el material de estudio?",
+        "options": {
+            "A": "Siempre es un diseño cuasi-experimental por el mero hecho de analizar datos de carácter retrospectivo.",
+            "B": "Es un diseño experimental puro cuando compara condiciones que ya ocurrieron en el pasado sin intervención.",
+            "C": "Constituye siempre un estudio fenomenológico porque reconstruye experiencias pasadas de los participantes.",
+            "D": "Si solo observa y compara características preexistentes es no experimental, pero puede adoptar una estrategia cuasi-experimental si evalúa una intervención o política con comparaciones y supuestos adecuados."
+        },
+        "correct": "D",
+        "justification": "El carácter retrospectivo no convierte automáticamente un estudio ex post facto en cuasi-experimental: se clasifica como no experimental si se limita a observar y comparar características preexistentes, y adopta una estrategia cuasi-experimental cuando evalúa una intervención o política bajo comparaciones y supuestos adecuados."
+    },
+    {
+        "id": "BICE-T5-12",
+        "num": 12,
+        "question": "¿Cuál es la diferencia operativa entre un diseño de tratamiento repetido A-B-A-B y una serie temporal interrumpida?",
+        "options": {
+            "A": "El diseño A-B-A-B requiere un grupo de control aleatorizado, mientras que la serie temporal interrumpida se aplica siempre a un único sujeto.",
+            "B": "El diseño A-B-A-B retira y vuelve a introducir el tratamiento, mientras que la serie temporal interrumpida realiza numerosas mediciones antes y después de la intervención sin exigir su retirada.",
+            "C": "El diseño A-B-A-B mide únicamente antes y después de una sola aplicación, mientras que la serie temporal interrumpida alterna dos tratamientos distintos.",
+            "D": "El diseño A-B-A-B carece de fase de línea base, mientras que la serie temporal interrumpida comienza siempre con la retirada del programa."
+        },
+        "correct": "B",
+        "justification": "En el diseño A-B-A-B se alternan fases de línea base, introducción, retirada y reintroducción del tratamiento, mientras que la serie temporal interrumpida efectúa múltiples mediciones antes y después de introducir una intervención para analizar cambios de nivel o tendencia sin necesidad de retirarla."
+    },
+    {
+        "id": "BICE-T5-13",
+        "num": 13,
+        "question": "¿Por qué el estudio de Case-Smith et al. (2012) sobre un programa de coenseñanza de escritura a mano con pretest, postest y seguimiento en un único grupo NO se considera un diseño de retirada?",
+        "options": {
+            "A": "Porque se aplicó a 36 alumnos de primer curso en lugar de evaluarse en un único estudiante.",
+            "B": "Porque incluyó un grupo de control de lista de espera que recibió el programa al finalizar las doce semanas.",
+            "C": "Porque no se retiró ni se volvió a reintroducir el tratamiento de forma planificada entre fases de medición.",
+            "D": "Porque las mejoras en legibilidad y velocidad se evaluaron mediante observación no participante."
+        },
+        "correct": "C",
+        "justification": "El estudio de Case-Smith et al. (2012) evaluó un único grupo antes, después y en un seguimiento sin retirar y reintroducir la intervención, por lo que no es un diseño de retirada y sus mejoras podrían deberse también a maduración o práctica."
+    },
+    {
+        "id": "BICE-T5-14",
+        "num": 14,
+        "question": "¿Qué característica define a los diseños no experimentales en investigación educativa?",
+        "options": {
+            "A": "El investigador no manipula las variables independientes ni interviene directamente, observando los fenómenos en su entorno natural.",
+            "B": "El investigador manipula la variable independiente pero sin asignar aleatoriamente a los sujetos.",
+            "C": "El investigador utiliza exclusivamente técnicas cualitativas como grupos focales y análisis narrativo.",
+            "D": "El investigador establece relaciones de causa y efecto mediante el control estadístico de las variables extrañas."
+        },
+        "correct": "A",
+        "justification": "En los diseños no experimentales no existe manipulación de variables independientes ni intervención directa sobre los participantes; se observan y analizan los fenómenos tal como se presentan en su contexto natural."
+    },
+    {
+        "id": "BICE-T5-15",
+        "num": 15,
+        "question": "Al elaborar un cuestionario para una encuesta educativa, ¿qué recomendación metodológica debe seguirse respecto a la formulación de las preguntas?",
+        "options": {
+            "A": "Incluir dos valoraciones en un mismo enunciado para ahorrar tiempo de respuesta al alumnado.",
+            "B": "Omitir categorías como 'no lo sé' o 'no se aplica' para obligar a todas las personas a posicionarse.",
+            "C": "Considerar que un ítem tipo Likert posee intervalos numéricos exactamente iguales entre todas sus categorías.",
+            "D": "Formular preguntas por una sola idea, concretar el período de referencia y evitar preguntas dobles o que presupongan una respuesta."
+        },
+        "correct": "D",
+        "justification": "Para construir un buen cuestionario debe preguntarse por una sola idea concretando el período de referencia, evitar preguntas dobles (como preguntar a la vez si algo es útil y motivador) y ofrecer categorías exhaustivas y no solapadas."
+    },
+    {
+        "id": "BICE-T5-16",
+        "num": 16,
+        "question": "Un investigador obtiene un coeficiente de correlación de Pearson de r = 0,03 entre las horas de uso de una plataforma digital y la calificación final. ¿Cómo debe interpretarse este valor según el material?",
+        "options": {
+            "A": "Demuestra de manera concluyente que no existe ningún tipo de relación entre ambas variables.",
+            "B": "Indica que la asociación lineal estimada es nula o muy pequeña, pero no descarta que exista una relación no lineal.",
+            "C": "Prueba que el uso de la plataforma digital no tiene ningún efecto causal sobre el aprendizaje.",
+            "D": "Confirma que las dos variables aumentan conjuntamente con una intensidad baja pero estadísticamente causal."
+        },
+        "correct": "B",
+        "justification": "El coeficiente de Pearson (r) mide la dirección e intensidad de una asociación lineal entre -1 y +1; un valor cercano a cero indica poca o nula relación lineal, pero no permite descartar una relación no lineal ni establece causalidad."
+    },
+    {
+        "id": "BICE-T5-17",
+        "num": 17,
+        "question": "¿Cuál es la principal diferencia entre un estudio longitudinal y un estudio transversal?",
+        "options": {
+            "A": "El estudio longitudinal manipula variables durante varios años, mientras que el transversal observa sin intervenir.",
+            "B": "El estudio longitudinal evita la mortalidad experimental, mientras que el transversal sufre una elevada pérdida de participantes.",
+            "C": "El estudio longitudinal sigue a los mismos participantes durante un período prolongado para analizar evolución, mientras que el transversal mide variables en un único momento.",
+            "D": "El estudio longitudinal compara siempre distintos países, mientras que el transversal analiza un único aula."
+        },
+        "correct": "C",
+        "justification": "Los estudios longitudinales realizan mediciones repetidas sobre los mismos participantes a lo largo del tiempo para analizar cambios y trayectorias (con riesgo de mortalidad experimental), mientras que los transversales recogen datos en un único momento temporal."
+    },
+    {
+        "id": "BICE-T5-18",
+        "num": 18,
+        "question": "¿Qué finalidad persigue el método Delphi, desarrollado inicialmente por RAND Corporation en la década de 1950?",
+        "options": {
+            "A": "Obtener opiniones informadas y alcanzar un consenso progresivo entre expertos mediante rondas anónimas e iterativas.",
+            "B": "Medir la latencia y frecuencia de conductas disruptivas en el aula mediante observación estructurada.",
+            "C": "Comparar el rendimiento académico de dos cohortes escolares que ingresaron en años distintos.",
+            "D": "Evaluar la eficacia de una intervención educativa retirando y reintroduciendo el tratamiento."
+        },
+        "correct": "A",
+        "justification": "El método Delphi es un procedimiento iterativo y anónimo desarrollado por RAND Corporation en los años cincuenta para recoger juicios expertos y construir consenso progresivo sobre cuestiones complejas o inciertas."
+    },
+    {
+        "id": "BICE-T5-19",
+        "num": 19,
+        "question": "En el estudio mediante grupos focales de Schilling, Hirschberger y Kauffeld (2024) sobre herramientas digitales de acogida universitaria, ¿qué alcance tienen sus conclusiones?",
+        "options": {
+            "A": "Demuestran causalmente que las herramientas digitales aumentan la permanencia universitaria.",
+            "B": "Permiten estimar qué porcentaje exacto del alumnado universitario prefiere la disponibilidad móvil.",
+            "C": "Garantizan la confidencialidad absoluta de los datos al depender exclusivamente del moderador.",
+            "D": "Describen expectativas y valoraciones de los participantes, sin demostrar efectos sobre motivación, permanencia o rendimiento."
+        },
+        "correct": "D",
+        "justification": "Los grupos focales exploran percepciones e interacciones grupales; en Schilling et al. (2024) describen las expectativas del alumnado sobre las herramientas de acogida, pero no equivalen a una votación poblacional ni demuestran efectos causales."
+    },
+    {
+        "id": "BICE-T5-20",
+        "num": 20,
+        "question": "En el registro sistemático de la observación, ¿cómo se define el concepto de 'latencia' dentro de la unidad de medida?",
+        "options": {
+            "A": "El número total de veces que aparece una conducta durante una sesión escolar.",
+            "B": "El tiempo transcurrido entre un evento de referencia y el inicio de la respuesta observada.",
+            "C": "La secuencia exacta en la que se producen las interacciones entre docente y alumnado.",
+            "D": "La implicación directa del observador en las actividades cotidianas del grupo observado."
+        },
+        "correct": "B",
+        "justification": "Dentro de las unidades de medida de la observación sistemática (junto con frecuencia, duración, orden o intensidad), la latencia se define como el tiempo que transcurre entre un evento de referencia y el inicio de la respuesta."
+    },
+    {
+        "id": "BICE-T5-21",
+        "num": 21,
+        "question": "¿Qué diferencia conceptual existe entre un estudio de caso cualitativo y un diseño experimental de caso único?",
+        "options": {
+            "A": "El estudio de caso solo puede analizar a una persona individual, mientras que el diseño experimental de caso único estudia siempre a una comunidad entera.",
+            "B": "El estudio de caso prohíbe incorporar cualquier dato cuantitativo, mientras que el diseño experimental de caso único exige entrevistas abiertas.",
+            "C": "El estudio de caso examina en profundidad un fenómeno delimitado en su contexto real sin demostrar causalidad por describir un antes y un después, mientras que el diseño experimental de caso único requiere manipulación y demostraciones repetidas del efecto.",
+            "D": "El estudio de caso permite generalizar estadísticamente a toda la población, mientras que el diseño experimental de caso único carece de control."
+        },
+        "correct": "C",
+        "justification": "El estudio de caso cualitativo analiza profundamente un fenómeno delimitado (persona, aula, centro) en su contexto real sin que la mera descripción de un antes y un después pruebe causalidad, a diferencia del diseño experimental de caso único."
+    },
+    {
+        "id": "BICE-T5-22",
+        "num": 22,
+        "question": "¿Cuál es la distinción esencial entre la etnografía y la fenomenología como diseños de investigación cualitativa?",
+        "options": {
+            "A": "La etnografía estudia prácticas, valores y normas de una cultura o grupo social en su entorno, mientras que la fenomenología busca comprender las experiencias subjetivas y el significado que las personas atribuyen a los acontecimientos.",
+            "B": "La etnografía busca generar una teoría formal desde los datos, mientras que la fenomenología evalúa ciclos de mejora docente.",
+            "C": "La etnografía utiliza exclusivamente encuestas transversales, mientras que la fenomenología emplea observación participante prolongada.",
+            "D": "La etnografía se centra en vivencias individuales del estrés ante exámenes, mientras que la fenomenología analiza la estructura organizativa de un instituto."
+        },
+        "correct": "A",
+        "justification": "La etnografía procede de la antropología y analiza prácticas, valores y normas culturales de un grupo mediante inmersión prolongada, mientras que la fenomenología se centra en comprender las vivencias subjetivas y los significados personales de un fenómeno."
+    },
+    {
+        "id": "BICE-T5-23",
+        "num": 23,
+        "question": "Un docente de secundaria decide investigar por qué se produce una participación desigual en sus clases, aplica roles rotatorios, observa los cambios ocurridos y reflexiona sobre los resultados junto con el alumnado para ajustar su práctica. Según el estudio de Rabgay y Kidman (2023) y el bloque de diseños cualitativos, ¿qué diseño ilustra esta actuación?",
+        "options": {
+            "A": "Teoría fundamentada (Grounded Theory), porque formula una ley general sobre la participación escolar.",
+            "B": "Ensayo controlado aleatorizado por conglomerados, porque evalúa una innovación pedagógica en un aula real.",
+            "C": "Estudio correlacional ex post facto, porque relaciona los roles rotatorios con las calificaciones previas.",
+            "D": "Investigación-acción, porque sigue un ciclo colaborativo de planificación, acción, observación y reflexión para mejorar la propia práctica."
+        },
+        "correct": "D",
+        "justification": "La investigación-acción (ilustrada por Rabgay y Kidman, 2023) es un enfoque colaborativo habitual en educación en el que se identifica un problema práctico y se repiten ciclos de planificación, acción, observación y reflexión para mejorar la propia actuación."
+    },
+    {
+        "id": "BICE-T5-24",
+        "num": 24,
+        "question": "¿Qué característica define al diseño mixto secuencial exploratorio frente al secuencial explicativo?",
+        "options": {
+            "A": "El secuencial exploratorio recoge datos cuantitativos y cualitativos al mismo tiempo, mientras que el explicativo los recoge en fases separadas.",
+            "B": "El secuencial exploratorio parte de una fase cualitativa para explorar y luego construye una medida o cuestionario cuantitativo (CUAL → CUAN), mientras que el explicativo mide primero cuantitativamente y luego entrevista para explicar esos resultados (CUAN → CUAL).",
+            "C": "El secuencial exploratorio se centra exclusivamente en la justicia social, mientras que el explicativo evita cualquier integración de hallazgos.",
+            "D": "El secuencial exploratorio consiste en añadir una pregunta abierta al final de una encuesta, mientras que el explicativo usa solo datos numéricos."
+        },
+        "correct": "B",
+        "justification": "El diseño mixto secuencial exploratorio sigue la secuencia CUAL → CUAN (explorar temas mediante entrevistas para diseñar y aplicar después un cuestionario), mientras que el secuencial explicativo sigue la secuencia CUAN → CUAL para profundizar en resultados cuantitativos previos."
+    },
+    {
+        "id": "BICE-T5-25",
+        "num": 25,
+        "question": "En relación con los diseños mixtos, ¿qué requisito es indispensable para considerar que un estudio emplea realmente este diseño?",
+        "options": {
+            "A": "Incorporar al menos una pregunta abierta al final de un cuestionario cerrado.",
+            "B": "Dar exactamente el mismo peso porcentual a los datos numéricos y a los narrativos.",
+            "C": "Planificar la integración de la recogida y el análisis de los datos cuantitativos y cualitativos para responder a una pregunta compartida.",
+            "D": "Utilizar la triangulación como garantía automática de que las interpretaciones son válidas y fiables."
+        },
+        "correct": "C",
+        "justification": "Un diseño mixto exige integrar ambos tipos de datos en el diseño, recogida, análisis o interpretación para responder a una pregunta común; añadir una pregunta abierta a una encuesta no basta, y la triangulación no garantiza por sí sola validez ni fiabilidad."
+    },
+    {
+        "id": "BICE-T5-26",
+        "num": 26,
+        "question": "Un investigador quiere evaluar el efecto de un programa de apoyo lector en alumnado con dificultades, pero el centro considera poco ético dejar sin intervención a un grupo de estudiantes que lo necesita. ¿Qué estrategia metodológica propone el material para afrontar esta situación?",
+        "options": {
+            "A": "Utilizar un grupo de control de lista de espera para realizar la comparación inicial y ofrecer después la intervención a ese grupo.",
+            "B": "Sustituir la evaluación del programa por un estudio correlacional transversal sin medición posterior.",
+            "C": "Aumentar el tamaño de la muestra de voluntarios para compensar la falta de grupo de comparación.",
+            "D": "Aplicar un diseño de retirada A-B-A-B suspendiendo indefinidamente el apoyo lector tras la primera mejora."
+        },
+        "correct": "A",
+        "justification": "Cuando resulta éticamente cuestionable privar a un grupo de una intervención potencialmente beneficiosa, el material señala el uso de un grupo de control de lista de espera (que recibe la intervención tras la comparación inicial) o recurrir a diseños cuasi-experimentales."
+    },
+    {
+        "id": "BICE-T5-27",
+        "num": 27,
+        "question": "Según los Standards for Educational and Psychological Testing (AERA, APA y NCME, 2014) citados en el material, ¿cómo se distinguen la fiabilidad y la validez de las medidas?",
+        "options": {
+            "A": "La fiabilidad son las evidencias que respaldan la interpretación de las puntuaciones, y la validez es la consistencia o precisión de la medida.",
+            "B": "La fiabilidad garantiza automáticamente la validez de un instrumento si dos docentes asignan la misma nota con una rúbrica.",
+            "C": "La fiabilidad y la validez son propiedades fijas de un instrumento que se mantienen inalterables en cualquier población o contexto.",
+            "D": "La fiabilidad es la consistencia o precisión de una medida bajo determinadas condiciones, mientras que la validez son las evidencias que respaldan la interpretación y el uso previstos de las puntuaciones."
+        },
+        "correct": "D",
+        "justification": "De acuerdo con AERA, APA y NCME (2014), la fiabilidad alude a la consistencia o precisión de la medida, mientras que la validez refiere a las evidencias que respaldan la interpretación y el uso previstos de las puntuaciones en un contexto y población concretos."
+    },
+    {
+        "id": "BICE-T5-28",
+        "num": 28,
+        "question": "¿Qué enseñanzas metodológicas se extraen del estudio piloto de Brown et al. (2025) sobre el juego digital educativo Foodbot Factory?",
+        "options": {
+            "A": "Que el pilotaje demostró la eficacia nutricional del juego digital tras cinco días de aplicación.",
+            "B": "Que el pilotaje permitió detectar problemas técnicos con los cuestionarios electrónicos y ajustar el procedimiento pasando a papel, aunque no demuestra eficacia.",
+            "C": "Que el pilotaje sustituye las evidencias de validez y fiabilidad de los cuestionarios empleados.",
+            "D": "Que el pilotaje debe realizarse siempre con una muestra probabilística representativa de toda la población."
+        },
+        "correct": "B",
+        "justification": "El estudio piloto de Brown et al. (2025) permitió detectar fallos en los cuestionarios electrónicos en las dos primeras aulas y sustituirlos por papel en las siguientes; confirma así que el pilotaje evalúa viabilidad y ajusta procedimientos, pero no demuestra la eficacia del programa."
+    },
+    {
+        "id": "BICE-T5-29",
+        "num": 29,
+        "question": "En el ámbito del rigor cualitativo, ¿en qué consiste la 'reflexividad' del investigador?",
+        "options": {
+            "A": "En conservar guiones, registros, versiones de códigos y notas analíticas para asegurar la trazabilidad del proceso.",
+            "B": "En repetir el análisis estadístico con los mismos datos y procedimientos para verificar que se obtienen idénticos resultados.",
+            "C": "En examinar cómo la propia posición, las expectativas y las relaciones del investigador influyen en las decisiones y en la interpretación.",
+            "D": "En calcular un coeficiente numérico de acuerdo entre codificadores para eliminar cualquier subjetividad."
+        },
+        "correct": "C",
+        "justification": "La reflexividad consiste en examinar críticamente cómo la posición, expectativas y relaciones del investigador influyen en las decisiones del estudio y en la interpretación de los datos, diferenciándose de la trazabilidad (conservación de registros y códigos)."
+    },
+    {
+        "id": "BICE-T5-30",
+        "num": 30,
+        "question": "Durante una investigación educativa longitudinal con dos grupos, varios estudiantes del grupo experimental abandonan el centro escolar antes del postest, y además el grupo de control acaba accediendo a los materiales de la intervención. ¿Qué dos amenazas a la validez interna se han producido respectivamente?",
+        "options": {
+            "A": "Mortalidad experimental y contaminación.",
+            "B": "Maduración e instrumentación.",
+            "C": "Sesgo de no respuesta y deseabilidad social.",
+            "D": "Historia y sesgo de selección inicial."
+        },
+        "correct": "A",
+        "justification": "La pérdida de participantes durante el transcurso del estudio constituye la amenaza de mortalidad experimental, mientras que el acceso del grupo de control o comparación a la intervención corresponde a la amenaza de contaminación."
+    },
+    {
+        "id": "BICE-T5-31",
+        "num": 31,
+        "question": "¿Qué requisito deben cumplir las hipótesis formuladas dentro de un diseño cuantitativo sólido según el material de estudio?",
+        "options": {
+            "A": "Ser específicas y susceptibles de medición.",
+            "B": "Mantenerse abiertas y modificables durante toda la recogida de datos.",
+            "C": "Evitar cualquier vinculación previa con la pregunta de investigación.",
+            "D": "Basarse exclusivamente en relatos narrativos obtenidos mediante observación participante."
+        },
+        "correct": "A",
+        "justification": "Un diseño sólido contempla preguntas e hipótesis claras, señalando expresamente que las hipótesis cuantitativas deben ser específicas y susceptibles de medición."
+    },
+    {
+        "id": "BICE-T5-32",
+        "num": 32,
+        "question": "Además de asegurar la validez de los resultados y facilitar la replicabilidad, ¿qué otras funciones cumple un buen diseño de investigación educativa?",
+        "options": {
+            "A": "Elimina por completo la necesidad de contextualizar el estudio y sustituye la reflexión ética.",
+            "B": "Garantiza que cualquier muestra voluntaria sea estadísticamente representativa de toda la población.",
+            "C": "Aporta evidencia para tomar decisiones, optimiza los recursos disponibles y orienta mejoras en la enseñanza y el aprendizaje.",
+            "D": "Obliga a utilizar siempre un enfoque mixto con idéntico peso cuantitativo y cualitativo."
+        },
+        "correct": "C",
+        "justification": "Un buen diseño asegura la validez, facilita la replicabilidad, aporta evidencia para tomar decisiones en centros y políticas educativas, optimiza los recursos disponibles (tiempo, presupuesto, acceso) y orienta mejoras en la enseñanza y el aprendizaje."
+    },
+    {
+        "id": "BICE-T5-33",
+        "num": 33,
+        "question": "En el estudio cualitativo de Fuchs (2022) sobre el uso académico de redes sociales en 27 universitarios de una universidad tailandesa, ¿qué conclusión metodológica ilustra dicho ejemplo?",
+        "options": {
+            "A": "Que las entrevistas semiestructuradas demuestran causalmente que las redes sociales mejoran el rendimiento.",
+            "B": "Que un estudio con 27 participantes permite representar estadísticamente a todo el alumnado universitario.",
+            "C": "Que los resultados obtenidos en una universidad tailandesa se generalizan automáticamente a cualquier etapa educativa.",
+            "D": "Que el estudio explica percepciones y experiencias en ese contexto, pero no demuestra mejoras en el aprendizaje ni representa estadísticamente a todo el alumnado."
+        },
+        "correct": "D",
+        "justification": "El estudio de Fuchs (2022) identificó experiencias sobre comunicación, privacidad y accesibilidad del profesorado en ese contexto concreto, pero no demuestra causalmente que las redes mejoren el aprendizaje ni ofrece representatividad estadística."
+    },
+    {
+        "id": "BICE-T5-34",
+        "num": 34,
+        "question": "Dentro de la lógica experimental, ¿cómo se define una 'variable extraña o confusora'?",
+        "options": {
+            "A": "Es el factor o intervención que manipula deliberadamente el investigador para observar su impacto.",
+            "B": "Es un factor distinto de la intervención que puede influir en el resultado, como la motivación, el docente, los materiales o los conocimientos previos.",
+            "C": "Es el resultado académico o conductual cuyo cambio se mide al finalizar la intervención.",
+            "D": "Es la condición estándar o habitual que recibe el grupo de control para servir de referencia."
+        },
+        "correct": "B",
+        "justification": "Una variable extraña o confusora es cualquier factor distinto de la variable independiente manipulada que puede influir en la variable dependiente (como la motivación, el docente, los materiales o los conocimientos previos) y generar explicaciones alternativas."
+    },
+    {
+        "id": "BICE-T5-35",
+        "num": 35,
+        "question": "¿Por qué la aplicación del cegamiento (simple, doble o triple ciego) suele presentar dificultades en los ensayos controlados aleatorizados realizados en educación?",
+        "options": {
+            "A": "Porque en educación resulta habitual que docentes y estudiantes conozcan la intervención que se está aplicando.",
+            "B": "Porque el cegamiento prohíbe definir previamente las variables de resultado que se van a evaluar.",
+            "C": "Porque el cegamiento impide realizar la asignación aleatoria de los participantes a los grupos.",
+            "D": "Porque los ensayos educativos carecen siempre de un grupo de control de referencia."
+        },
+        "correct": "A",
+        "justification": "Aunque el cegamiento opcional ayuda a reducir los sesgos de expectativa, en investigación educativa suele ser difícil aplicarlo porque tanto el profesorado como el alumnado suelen conocer qué intervención reciben o imparten."
+    },
+    {
+        "id": "BICE-T5-36",
+        "num": 36,
+        "question": "Un investigador realiza un experimento asignando aleatoriamente a los estudiantes de dos centros escolares voluntarios a una nueva metodología o a la enseñanza habitual. Aunque la asignación a grupos fue aleatoria, ¿por qué puede seguir siendo limitada la generalización de sus resultados?",
+        "options": {
+            "A": "Porque la asignación aleatoria a grupos debilita la validez interna del estudio.",
+            "B": "Porque la aleatorización elimina el control sobre las variables extrañas o confusoras.",
+            "C": "Porque todo experimento realizado en centros voluntarios se clasifica automáticamente como no experimental.",
+            "D": "Porque la asignación aleatoria a grupos fortalece la comparación causal, pero no equivale a la selección aleatoria de una muestra representativa de la población."
+        },
+        "correct": "D",
+        "justification": "No debe confundirse la asignación aleatoria a grupos (que fortalece la validez interna y la comparación causal) con la selección aleatoria de una muestra (que ayuda a inferir resultados a una población); si los centros son voluntarios, la validez externa puede seguir limitada."
+    },
+    {
+        "id": "BICE-T5-37",
+        "num": 37,
+        "question": "¿Por qué los diseños cuasi-experimentales resultan especialmente útiles en centros y aulas reales?",
+        "options": {
+            "A": "Porque garantizan un control total sobre todas las variables extrañas sin necesidad de análisis estadísticos.",
+            "B": "Porque permiten evaluar intervenciones cuando aleatorizar a los participantes no es factible o resulta poco ético.",
+            "C": "Porque eliminan el sesgo de selección y las amenazas de maduración e historia.",
+            "D": "Porque prescinden de cualquier intervención o tratamiento para limitarse a observar el entorno natural."
+        },
+        "correct": "B",
+        "justification": "Los diseños cuasi-experimentales aportan flexibilidad y mayor validez ecológica en centros y aulas reales cuando la asignación aleatoria no es viable por razones organizativas o éticas, aunque tienen menor validez interna que un experimento puro."
+    },
+    {
+        "id": "BICE-T5-38",
+        "num": 38,
+        "question": "En un diseño cuasi-experimental de cohortes, se compara el rendimiento de una promoción de alumnado que recibió un programa de tutoría con el de la promoción del año anterior que no lo recibió. ¿Qué limitación principal presenta este diseño?",
+        "options": {
+            "A": "Impide examinar efectos a largo plazo en contextos educativos reales.",
+            "B": "Exige retirar el programa a mitad de curso para comprobar si la conducta vuelve a la línea base.",
+            "C": "Las distintas cohortes pueden diferir en su composición y en el contexto en que cursaron sus estudios.",
+            "D": "Obliga a utilizar muestreo por bola de nieve para localizar a los estudiantes de la promoción anterior."
+        },
+        "correct": "C",
+        "justification": "El diseño de cohortes permite comparar grupos que comparten una característica o experiencia (como el año de ingreso) y observar efectos a largo plazo, pero presenta la limitación de que las cohortes pueden diferir en composición y contexto."
+    },
+    {
+        "id": "BICE-T5-39",
+        "num": 39,
+        "question": "En un diseño de retirada o reversión, ¿qué significa observar un retorno al patrón de conducta inicial durante la fase de seguimiento tras retirar la intervención (O3)?",
+        "options": {
+            "A": "Apoya la existencia de un efecto de la intervención, aunque no lo prueba por sí solo.",
+            "B": "Demuestra de forma absoluta e irrefutable que la intervención fue la única causa del cambio.",
+            "C": "Indica que la medición de la línea base inicial (O1) estuvo mal registrada.",
+            "D": "Obliga a clasificar el estudio como una encuesta descriptiva transversal."
+        },
+        "correct": "A",
+        "justification": "En el esquema del diseño de retirada, observar tras la retirada (O3) que la conducta vuelve al patrón inicial apoya el efecto de la intervención, pero no lo prueba por sí solo, ya que pueden influir acontecimientos externos o cambios temporales."
+    },
+    {
+        "id": "BICE-T5-40",
+        "num": 40,
+        "question": "¿Cuál es una limitación ética y práctica importante de los diseños de retirada o reversión en el ámbito educativo?",
+        "options": {
+            "A": "Impiden realizar mediciones repetidas sobre un mismo individuo o grupo pequeño.",
+            "B": "Exigen disponer siempre de un grupo de control aleatorizado externo.",
+            "C": "No permiten monitorizar con detalle la respuesta del alumnado durante el proceso.",
+            "D": "Retirar una intervención que está resultando eficaz puede ser poco ético, además de tener generalización limitada."
+        },
+        "correct": "D",
+        "justification": "Aunque los diseños de retirada permiten mediciones repetidas detalladas en individuos o grupos pequeños, presentan limitaciones como la escasa generalización, la influencia de acontecimientos externos y el dilema ético de retirar una intervención beneficiosa."
+    },
+    {
+        "id": "BICE-T5-41",
+        "num": 41,
+        "question": "Dentro de las amenazas a la validez interna mencionadas al valorar los cuasi-experimentos, ¿qué diferencia los conceptos de 'historia' y 'maduración'?",
+        "options": {
+            "A": "La historia son los cambios naturales de los participantes con el tiempo, y la maduración son los acontecimientos externos coincidentes.",
+            "B": "La historia se refiere a acontecimientos externos que suceden durante el estudio e influyen en el resultado, mientras que la maduración alude a los cambios naturales de los participantes con el paso del tiempo.",
+            "C": "La historia ocurre únicamente cuando los grupos se forman al azar, y la maduración solo aparece en estudios transversales.",
+            "D": "La historia es la pérdida de participantes durante el estudio, y la maduración es el cambio de instrumentos de medida."
+        },
+        "correct": "B",
+        "justification": "En el material se define historia como los acontecimientos externos que suceden durante el estudio y pueden influir en el resultado, y maduración como los cambios naturales (cognitivos o emocionales) de los participantes con el paso del tiempo."
+    },
+    {
+        "id": "BICE-T5-42",
+        "num": 42,
+        "question": "¿Qué papel cumplen los estudios descriptivos dentro de los diseños no experimentales?",
+        "options": {
+            "A": "Explican las causas profundas de un fenómeno mediante la manipulación controlada de variables.",
+            "B": "Calculan el grado de covariación lineal entre dos variables mediante el coeficiente de Pearson.",
+            "C": "Detallan las características de una población o fenómeno ofreciendo una imagen de la situación que puede servir como línea de base para estudios posteriores.",
+            "D": "Generan teorías emergentes a partir de entrevistas abiertas sin ningún dato cuantitativo."
+        },
+        "correct": "C",
+        "justification": "Los estudios descriptivos ofrecen una imagen detallada de las características de una población o fenómeno (rendimiento, patrones de conducta, rasgos demográficos) sin explicar sus causas, pudiendo establecer una línea de base para investigaciones posteriores."
+    },
+    {
+        "id": "BICE-T5-43",
+        "num": 43,
+        "question": "Un docente aplica una escala compuesta de rendimiento académico en la que un estudiante obtiene 8 puntos y otro 4 puntos. ¿Qué precaución interpretativa señala el material sobre escalas e ítems tipo Likert?",
+        "options": {
+            "A": "Una calificación de 8 no significa necesariamente saber el doble que con un 4, y un ítem Likert produce categorías ordenadas sin implicar distancias iguales.",
+            "B": "Un ítem Likert demuestra relaciones causales directas si se suma en una escala compuesta.",
+            "C": "Una puntuación de 8 equivale siempre exactamente al doble de dominio conceptual que una de 4.",
+            "D": "Las escalas compuestas no requieren reglas de puntuación justificadas ni comprobadas."
+        },
+        "correct": "A",
+        "justification": "El material advierte que un ítem tipo Likert produce respuestas categóricas ordenadas que no implican intervalos o distancias iguales entre categorías, y que en una escala compuesta una calificación de 8 no significa necesariamente saber el doble que con un 4."
+    },
+    {
+        "id": "BICE-T5-44",
+        "num": 44,
+        "question": "¿Qué distingue al muestreo probabilístico del muestreo no probabilístico en investigación educativa?",
+        "options": {
+            "A": "El muestreo probabilístico incluye procedimientos como conveniencia, cuotas o bola de nieve, mientras que el no probabilístico emplea el muestreo estratificado.",
+            "B": "El muestreo probabilístico garantiza que ninguna persona rechace responder la encuesta, mientras que el no probabilístico sufre sesgo de no respuesta.",
+            "C": "En el muestreo probabilístico las probabilidades de selección son conocidas y distintas de cero, permitiendo inferencias poblacionales, mientras que en el no probabilístico se elige por accesibilidad o criterios de interés, limitando la generalización estadística.",
+            "D": "El muestreo probabilístico solo puede aplicarse en estudios cualitativos, mientras que el no probabilístico es exclusivo de los experimentos puros."
+        },
+        "correct": "C",
+        "justification": "En el muestreo probabilístico (aleatorio simple, estratificado, por conglomerados) todos los elementos tienen una probabilidad conocida y distinta de cero de ser elegidos, lo que fundamenta la inferencia poblacional; en el no probabilístico (conveniencia, voluntario, cuotas, intencional, bola de nieve) no se cumple esto y se limita la generalización estadística."
+    },
+    {
+        "id": "BICE-T5-45",
+        "num": 45,
+        "question": "¿Cuál es la finalidad del muestreo intencional en la investigación cualitativa?",
+        "options": {
+            "A": "Alcanzar la representatividad estadística de toda la población escolar mediante cálculo de ponderaciones.",
+            "B": "Buscar casos informativos y diversidad para comprender en profundidad el fenómeno estudiado.",
+            "C": "Equilibrar en promedio las variables confusoras entre un grupo experimental y uno de control.",
+            "D": "Garantizar que todos los centros educativos del país tengan la misma probabilidad de ser seleccionados."
+        },
+        "correct": "B",
+        "justification": "A diferencia del muestreo probabilístico orientado a la inferencia estadística, en investigación cualitativa el muestreo intencional busca seleccionar casos informativos y diversidad de perspectivas."
+    },
+    {
+        "id": "BICE-T5-46",
+        "num": 46,
+        "question": "Un estudio correlacional encuentra una asociación negativa entre el nivel de estrés ante los exámenes y el rendimiento académico. ¿Qué significa una correlación negativa y qué límite interpretativo tiene?",
+        "options": {
+            "A": "Significa que ambas variables disminuyen conjuntamente y demuestra causalmente que reducir el estrés mejora las notas.",
+            "B": "Significa que no existe relación lineal alguna entre el estrés y el rendimiento académico.",
+            "C": "Significa que el estrés solo afecta al alumnado con bajo nivel socioeconómico.",
+            "D": "Significa que cuando aumenta el estrés tiende a disminuir el rendimiento, pero no permite concluir por sí solo que el estrés sea la única causa directa debido a posibles variables confusoras."
+        },
+        "correct": "D",
+        "justification": "En una correlación negativa, cuando una variable aumenta la otra tiende a disminuir (a mayor estrés, menor rendimiento), pero como todo estudio correlacional mide asociación sin manipular variables, no establece causalidad directa."
+    },
+    {
+        "id": "BICE-T5-47",
+        "num": 47,
+        "question": "Según el informe PISA 2025 Results (Volume I) de la OCDE (2026), citado en el material como ejemplo de investigación comparativa, ¿qué condiciones deben cuidarse para realizar una buena comparación entre grupos o sistemas educativos?",
+        "options": {
+            "A": "Manipular experimentalmente el currículo de todos los países participantes y asignar al azar al alumnado.",
+            "B": "Definir unidades y criterios comunes, revisar cómo se seleccionan los participantes y comprobar que las medidas tienen significados comparables.",
+            "C": "Utilizar únicamente muestras de conveniencia y evitar cualquier estandarización de las pruebas.",
+            "D": "Limitar la comparación a un único momento temporal sin considerar el contexto de los centros."
+        },
+        "correct": "B",
+        "justification": "La investigación comparativa examina semejanzas y diferencias entre grupos, centros o sistemas (como PISA 2025 de la OCDE) y exige definir unidades y criterios comunes, revisar la selección de participantes y verificar que las medidas tengan significados comparables."
+    },
+    {
+        "id": "BICE-T5-48",
+        "num": 48,
+        "question": "¿Cómo puede clasificarse el método Delphi según la estructura de las rondas empleadas con el panel de expertos?",
+        "options": {
+            "A": "Como cualitativo (respuestas abiertas analizadas temáticamente), cuantitativo no experimental (escalas y puntuaciones) o mixto (respuestas abiertas seguidas de cuantificación de prioridades).",
+            "B": "Exclusivamente como un diseño experimental puro de caso único.",
+            "C": "Únicamente como una técnica de observación participante en entornos naturales.",
+            "D": "Como un estudio longitudinal de cohortes que garantiza la generalización estadística a toda la población."
+        },
+        "correct": "A",
+        "justification": "Según cómo se estructuren las rondas anónimas e iterativas, el método Delphi puede ser cualitativo (análisis temático de respuestas abiertas), cuantitativo no experimental (escalas para cuantificar consenso) o mixto (combina exploración abierta y cuantificación posterior)."
+    },
+    {
+        "id": "BICE-T5-49",
+        "num": 49,
+        "question": "En el uso de grupos focales como técnica cualitativa, ¿qué aspecto es esencial para el análisis y la moderación?",
+        "options": {
+            "A": "Tratar las intervenciones como votos individuales para calcular porcentajes representativos de la población.",
+            "B": "Asegurar que la confidencialidad dependa exclusivamente del investigador sin implicación del resto del grupo.",
+            "C": "Analizar la interacción grupal (acuerdos, desacuerdos y ampliaciones) y moderar evitando que una sola voz domine.",
+            "D": "Aplicar un cuestionario cerrado individual sin permitir que los participantes dialoguen entre sí."
+        },
+        "correct": "C",
+        "justification": "En los grupos focales la interacción es parte fundamental de los datos (cómo se construyen acuerdos o desacuerdos); el moderador debe facilitar la participación evitando que una voz domine, sabiendo que no equivalen a una votación y que la confidencialidad implica también a los demás participantes."
+    },
+    {
+        "id": "BICE-T5-50",
+        "num": 50,
+        "question": "Respecto a la observación como técnica de investigación, ¿qué relación existe entre el grado de implicación del observador (participante o no participante) y el tipo de registro empleado?",
+        "options": {
+            "A": "La observación participante exige siempre notas abiertas narrativas, mientras que la no participante obliga a usar categorías estructuradas.",
+            "B": "La distinción entre participante y no participante es independiente del tipo de registro, ya que ambas pueden utilizar notas abiertas o categorías estructuradas.",
+            "C": "La observación estructurada solo puede generar datos cualitativos, mientras que el autorregistro produce siempre datos experimentales.",
+            "D": "En la observación no participante el investigador se implica activamente en las tareas del aula para registrar las conductas."
+        },
+        "correct": "B",
+        "justification": "En la observación participante el investigador se implica en las actividades y en la no participante mantiene un papel externo; esta distinción es independiente del sistema de registro, pues ambas modalidades pueden emplear notas abiertas o categorías estructuradas."
+    },
+    {
+        "id": "BICE-T5-51",
+        "num": 51,
+        "question": "¿Cuál es la finalidad principal de la Teoría Fundamentada (Grounded Theory) dentro de los diseños cualitativos?",
+        "options": {
+            "A": "Verificar deductivamente una hipótesis causal previa mediante grupos de control aleatorizados.",
+            "B": "Describir las normas culturales de una comunidad escolar mediante inmersión antropológica prolongada.",
+            "C": "Evaluar el impacto de una política educativa comparando dos promociones escolares distintas.",
+            "D": "Generar una teoría o explicación a partir de los datos recopilados y el análisis de patrones emergentes, en lugar de aplicar una teoría previa."
+        },
+        "correct": "D",
+        "justification": "La teoría fundamentada (Grounded Theory) busca construir o generar una teoría directamente a partir de los datos empíricos mediante el análisis sistemático de patrones emergentes, en lugar de partir de una teoría previa para comprobarla."
+    },
+    {
+        "id": "BICE-T5-52",
+        "num": 52,
+        "question": "¿Qué diferencia a la modalidad participativa de la investigación-acción frente a su planteamiento general?",
+        "options": {
+            "A": "En la modalidad participativa los propios implicados también colaboran activamente en definir el problema y decidir las mejoras.",
+            "B": "En la modalidad participativa se suprime la fase de reflexión para centrarse únicamente en la medición estadística.",
+            "C": "En la modalidad participativa un investigador externo impone las soluciones sin consultar al profesorado ni al alumnado.",
+            "D": "En la modalidad participativa los resultados obtenidos son automáticamente generalizables a cualquier centro educativo."
+        },
+        "correct": "A",
+        "justification": "La investigación-acción sigue un ciclo colaborativo de planificar, actuar, observar y reflexionar para mejorar la práctica; en su modalidad participativa, las personas implicadas colaboran también en la definición del problema y en la toma de decisiones sobre las mejoras."
+    },
+    {
+        "id": "BICE-T5-53",
+        "num": 53,
+        "question": "¿Qué caracteriza a la 'orientación transformativa' dentro de los diseños mixtos según el material de estudio?",
+        "options": {
+            "A": "Es un sinónimo exacto de integrar componentes cuantitativos y cualitativos a lo largo de varias fases.",
+            "B": "Es una perspectiva que incorpora una preocupación explícita por la justicia y la desigualdad, pudiendo adoptar diseños secuenciales o concurrentes.",
+            "C": "Es un diseño que prohíbe recoger datos cuantitativos para evitar sesgos positivistas.",
+            "D": "Es una técnica estadística utilizada para ajustar diferencias iniciales en diseños cuasi-experimentales."
+        },
+        "correct": "B",
+        "justification": "El material aclara que la orientación transformativa no es mero sinónimo de un diseño integrado multifase, sino una perspectiva centrada explícitamente en abordar cuestiones de justicia y desigualdad, que puede ejecutarse mediante esquemas secuenciales o concurrentes."
+    },
+    {
+        "id": "BICE-T5-54",
+        "num": 54,
+        "question": "En un estudio mixto sobre una innovación docente, los datos cuantitativos muestran que el rendimiento apenas varía, mientras que las entrevistas cualitativas revelan graves problemas de conexión digital en parte del alumnado. ¿Cómo debe actuar el investigador según el material?",
+        "options": {
+            "A": "Descartar los datos de las entrevistas para centrarse únicamente en la media cuantitativa del rendimiento.",
+            "B": "Seleccionar solo los testimonios favorables a la innovación para mantener la coherencia del informe.",
+            "C": "Analizar la implementación y a quién afectaron esas dificultades, ya que la discrepancia entre fuentes es informativa y revela experiencias que una media oculta.",
+            "D": "Concluir que el estudio carece de validez por existir contradicciones entre ambos tipos de datos."
+        },
+        "correct": "C",
+        "justification": "Al integrar resultados en diseños mixtos, las discrepancias entre fuentes cuantitativas y cualitativas también son informativas (pueden revelar problemas de implementación ocultos tras una media) y no deben ocultarse eligiendo solo el dato favorable."
+    },
+    {
+        "id": "BICE-T5-55",
+        "num": 55,
+        "question": "Si la pregunta de investigación de un equipo docente busca conocer 'cómo es una población o fenómeno educativo' sin manipular variables ni buscar relaciones causales, ¿qué tipo de pregunta es y qué diseño resulta adecuado?",
+        "options": {
+            "A": "Pregunta causal; diseño experimental puro o ensayo controlado aleatorizado.",
+            "B": "Pregunta exploratoria; estudio fenomenológico mediante entrevistas en profundidad.",
+            "C": "Pregunta correlacional; diseño de retirada A-B-A-B.",
+            "D": "Pregunta descriptiva; diseño descriptivo, encuesta u observación."
+        },
+        "correct": "D",
+        "justification": "Cuando la pregunta de investigación es descriptiva (pretende conocer cómo es una población o fenómeno), los diseños adecuados son el descriptivo, la encuesta o la observación."
+    },
+    {
+        "id": "BICE-T5-56",
+        "num": 56,
+        "question": "Un investigador dispone de una muestra muy amplia de 3.000 familias que respondieron voluntariamente a una encuesta online sobre convivencia escolar. ¿Por qué no puede afirmar que sus resultados sean estadísticamente representativos de todas las familias?",
+        "options": {
+            "A": "Porque una muestra de 3.000 participantes es demasiado pequeña para realizar análisis estadísticos.",
+            "B": "Porque el tamaño de la muestra no resuelve por sí solo el problema de representatividad si la muestra es voluntaria y está sesgada.",
+            "C": "Porque las encuestas online solo permiten obtener datos cualitativos de carácter idiográfico.",
+            "D": "Porque la representatividad estadística únicamente se alcanza mediante estudios de caso en profundidad."
+        },
+        "correct": "B",
+        "justification": "El material recalca que no debe confundirse el objetivo de generalizar con el mero tamaño muestral: una gran muestra de voluntarios puede seguir sesgada (por ejemplo, si responden solo familias muy implicadas) y no garantiza representatividad."
+    },
+    {
+        "id": "BICE-T5-57",
+        "num": 57,
+        "question": "Dos docentes evalúan los trabajos escritos de un grupo utilizando una rúbrica y otorgan exactamente las mismas calificaciones. ¿Qué propiedad psicométrica demuestra este hecho y qué limitación subsiste?",
+        "options": {
+            "A": "Demuestra acuerdo entre evaluadores (fiabilidad), pero no demuestra por sí solo que la nota mida la competencia pretendida (validez).",
+            "B": "Demuestra validez interna total del diseño, pero carece de fiabilidad por ser una evaluación docente.",
+            "C": "Demuestra tanto fiabilidad como validez universal de la rúbrica para cualquier otra asignatura y nivel.",
+            "D": "Demuestra que los estudiantes no utilizaron herramientas externas durante la elaboración del trabajo."
+        },
+        "correct": "A",
+        "justification": "Que dos docentes asignen la misma calificación evidencia acuerdo entre evaluadores (una faceta de la fiabilidad), pero no prueba por sí solo la validez (que las puntuaciones representen realmente la competencia que se pretende evaluar)."
+    },
+    {
+        "id": "BICE-T5-58",
+        "num": 58,
+        "question": "En el ámbito de la investigación cualitativa, ¿cómo se favorece la 'trazabilidad' del estudio y qué permite valorar la descripción detallada del contexto?",
+        "options": {
+            "A": "La trazabilidad se logra aplicando asignación aleatoria, y describir el contexto garantiza la validez interna causal.",
+            "B": "La trazabilidad consiste en calcular el coeficiente de Pearson, y describir el contexto elimina el sesgo de deseabilidad social.",
+            "C": "La trazabilidad se favorece conservando guiones, registros, versiones de códigos y notas de decisiones analíticas, y describir el contexto permite valorar la transferibilidad.",
+            "D": "La trazabilidad se obtiene mediante el cegamiento triple, y describir el contexto asegura la representatividad estadística."
+        },
+        "correct": "C",
+        "justification": "En el rigor cualitativo, la trazabilidad se favorece conservando guiones, registros, versiones de códigos y notas sobre las decisiones analíticas, mientras que una descripción rica del contexto permite valorar la transferibilidad de los hallazgos a otras situaciones relevantes."
+    },
+    {
+        "id": "BICE-T5-59",
+        "num": 59,
+        "question": "¿Cuál es la diferencia exacta entre 'reproducibilidad' y 'replicación' según el glosario y el bloque sobre rigor del material?",
+        "options": {
+            "A": "La reproducibilidad consiste en recoger nuevos datos en otro centro, y la replicación consiste en repetir el análisis con los mismos datos.",
+            "B": "La reproducibilidad es obtener resultados consistentes al repetir el análisis con los mismos datos y procedimientos, mientras que la replicación consiste en recoger nuevos datos para examinar si se mantienen los hallazgos.",
+            "C": "La reproducibilidad se aplica únicamente a estudios etnográficos, mientras que la replicación es exclusiva de las encuestas transversales.",
+            "D": "Ambos términos son sinónimos exactos que designan la consistencia interna de un cuestionario tipo Likert."
+        },
+        "correct": "B",
+        "justification": "La reproducibilidad refiere a obtener resultados consistentes al volver a analizar los mismos datos con los mismos procedimientos, mientras que la replicación implica recoger nuevos datos para comprobar si los hallazgos se mantienen."
+    },
+    {
+        "id": "BICE-T5-60",
+        "num": 60,
+        "question": "Durante el desarrollo de un estudio educativo, el equipo investigador modifica el sistema de puntuación de la prueba de evaluación a mitad del curso y varios participantes responden al cuestionario intentando agradar al profesorado. ¿Qué dos amenazas a la validez se manifiestan respectivamente?",
+        "options": {
+            "A": "Maduración y mortalidad experimental.",
+            "B": "Contaminación y sesgo de selección.",
+            "C": "Historia y sesgo de no respuesta.",
+            "D": "Instrumentación y deseabilidad social."
+        },
+        "correct": "D",
+        "justification": "Cambiar las medidas, criterios o procedimientos de evaluación durante el estudio constituye la amenaza de instrumentación, mientras que responder para agradar o dar una imagen favorable corresponde al sesgo de deseabilidad social."
+    }
+]

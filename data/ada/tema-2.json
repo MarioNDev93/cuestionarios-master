@@ -1,0 +1,262 @@
+[
+    {
+        "id": "ADA-T2-01",
+        "num": 1,
+        "question": "¿Qué ejes fisiológicos se activan de manera coordinada durante el proceso de la pubertad?",
+        "options": {
+            "A": "El eje hipotálamo-hipófisis-gonadal y el eje del crecimiento.",
+            "B": "El eje hipotálamo-hipófisis-adrenal y el eje tiroideo.",
+            "C": "El eje simpático-suprarrenal y el eje metabólico-nutricional.",
+            "D": "El eje cortical-prefrontal y el eje endocrino-pancreático."
+        },
+        "correct": "A",
+        "justification": "La pubertad se define como un proceso de activación coordinada del eje hipotálamo-hipófisis-gonadal y del eje del crecimiento, en el que intervienen la hormona del crecimiento y las hormonas sexuales."
+    },
+    {
+        "id": "ADA-T2-02",
+        "num": 2,
+        "question": "En la secuencia habitual de maduración puberal en las chicas, ¿qué evento suele producirse en primer lugar?",
+        "options": {
+            "A": "La menarquia.",
+            "B": "El pico de velocidad de crecimiento.",
+            "C": "La telarquia.",
+            "D": "La pubarquia."
+        },
+        "correct": "C",
+        "justification": "En las chicas, los primeros cambios habituales comienzan con la telarquia (desarrollo mamario), seguida posteriormente de la pubarquia, el pico de velocidad de crecimiento y, más tarde, la menarquia."
+    },
+    {
+        "id": "ADA-T2-03",
+        "num": 3,
+        "question": "¿Cuál de los siguientes elementos constituye un carácter sexual primario?",
+        "options": {
+            "A": "La modulación o cambio en el tono de la voz.",
+            "B": "El ensanchamiento de las caderas.",
+            "C": "La maduración de la próstata y los testículos.",
+            "D": "La aparición de vello púbico y corporal."
+        },
+        "correct": "C",
+        "justification": "Los caracteres sexuales primarios son los órganos reproductores cuya maduración hace posible la reproducción (ovarios, útero, vagina, testículos, pene y próstata), mientras que el vello, la voz o la forma de caderas y hombros son secundarios."
+    },
+    {
+        "id": "ADA-T2-04",
+        "num": 4,
+        "question": "Respecto a la menarquia en las adolescentes, ¿qué precisión clínica recoge el material de estudio?",
+        "options": {
+            "A": "Suele aparecer entre los 10 y 11 años y marca el inicio del estirón puberal.",
+            "B": "Aparece habitualmente entre los 12 y 13 años y no implica necesariamente ovulación regular inmediata.",
+            "C": "Precede siempre a la telarquia y a la aparición del vello púbico.",
+            "D": "Determina la finalización completa del aumento proporcional de grasa subcutánea."
+        },
+        "correct": "B",
+        "justification": "La menarquia suele presentarse entre los 12 y 13 años como un signo posterior a la telarquia, la pubarquia y el pico de crecimiento, y el material aclara expresamente que no implica necesariamente una ovulación regular inmediata."
+    },
+    {
+        "id": "ADA-T2-05",
+        "num": 5,
+        "question": "¿Qué diferencia principal existe en la evolución de la composición corporal entre chicos y chicas durante la pubertad?",
+        "options": {
+            "A": "En los chicos aumenta proporcionalmente más la grasa subcutánea hacia caderas y muslos, mientras que en las chicas predomina la densidad mineral ósea.",
+            "B": "En ambos sexos se produce exactamente el mismo incremento relativo de masa libre de grasa y silueta ginecoide.",
+            "C": "En las chicas disminuye la proporción de grasa corporal desde el inicio de la telarquia, mientras que en los chicos se detiene el crecimiento óseo tras la espermaquia.",
+            "D": "En las chicas aumenta proporcionalmente la grasa subcutánea hacia caderas y muslos, mientras que en los chicos hay mayor incremento de talla, masa libre de grasa, fuerza y densidad mineral ósea."
+        },
+        "correct": "D",
+        "justification": "Durante la pubertad, en las chicas aumenta proporcionalmente la grasa subcutánea redistribuida hacia caderas y muslos (silueta ginecoide), mientras que los chicos experimentan un mayor incremento de talla, masa libre de grasa, fuerza y densidad mineral ósea."
+    },
+    {
+        "id": "ADA-T2-06",
+        "num": 6,
+        "question": "En relación con las tendencias psicológicas asociadas a la pubertad en chicas y chicos, ¿qué postura sostiene el material?",
+        "options": {
+            "A": "Son tendencias generales no deterministas que interactúan con variables culturales, socioeconómicas, de género y experiencias personales.",
+            "B": "Son reglas biológicas deterministas causadas únicamente por los niveles de andrógenos y estrógenos.",
+            "C": "Los chicos presentan mayor afectación anímica por la ganancia muscular, mientras que las chicas nunca sufren presión estética.",
+            "D": "Las oscilaciones emocionales desaparecen por completo en cuanto se alcanza el pico de velocidad de crecimiento."
+        },
+        "correct": "A",
+        "justification": "El material subraya que las diferencias observadas entre chicas y chicos constituyen tendencias y no reglas deterministas, ya que interactúan con variables culturales, socioeconómicas, de género y trayectorias personales."
+    },
+    {
+        "id": "ADA-T2-07",
+        "num": 7,
+        "question": "Un alumno de 14 años muestra un desarrollo físico notablemente más lento que sus compañeros de clase, se percibe como débil en educación física y siente que encaja peor en su grupo. Según el material, ¿a qué responde esta situación?",
+        "options": {
+            "A": "A los efectos de la pubertad precoz en varones, que siempre reduce el estatus entre iguales.",
+            "B": "A los efectos de la pubertad tardía en chicos, donde la comparación con iguales más desarrollados puede erosionar la autoestima y la pertenencia al grupo.",
+            "C": "A una alteración exclusiva del eje tiroideo propia de la adolescencia tardía.",
+            "D": "A la presión cultural por alcanzar el prototipo de modelo asociado a la delgadez extrema."
+        },
+        "correct": "B",
+        "justification": "En los chicos, la maduración o pubertad tardía favorece comparaciones desfavorables con compañeros más desarrollados, lo que puede hacer que se perciban como pequeños o débiles y erosione su autoestima y sentimiento de pertenencia."
+    },
+    {
+        "id": "ADA-T2-08",
+        "num": 8,
+        "question": "¿Cuál es la diferencia en el impacto de la pubertad precoz entre chicas y chicos según el documento?",
+        "options": {
+            "A": "En chicas mejora inicialmente el estatus social sin riesgos asociados, mientras que en chicos aumenta directamente los trastornos alimentarios.",
+            "B": "En ambos sexos produce exactamente las mismas consecuencias emocionales y académicas sin distinción por sexo.",
+            "C": "En chicas puede aumentar la vulnerabilidad afectiva y la exposición temprana a sexualización o riesgos, mientras que en chicos la ventaja física inicial puede mejorar el estatus entre iguales pero también exponerlos a riesgos y expectativas para las que no están preparados.",
+            "D": "En chicos provoca rechazo inmediato por parte del grupo de iguales, mientras que en chicas protege frente al consumo de sustancias."
+        },
+        "correct": "C",
+        "justification": "La pubertad precoz en chicas se asocia a mayor vulnerabilidad afectiva, baja autoestima, TCA, consumo de sustancias y sexualización temprana; en chicos, la ventaja física inicial puede elevar su estatus y reducir ciertos problemas emocionales, aunque incrementa la exposición a riesgos y expectativas prematuras."
+    },
+    {
+        "id": "ADA-T2-09",
+        "num": 9,
+        "question": "¿De qué tres factores principales depende el impacto psicológico de los cambios puberales en el adolescente?",
+        "options": {
+            "A": "De la genética, del nivel socioeconómico familiar y de la edad exacta de la espermaquia o menarquia.",
+            "B": "Del índice de masa corporal, del rendimiento deportivo y del horario de sueño.",
+            "C": "De la maduración prefrontal, del consumo de sustancias y del historial académico previo.",
+            "D": "De la interpretación personal, de la interpretación del entorno y de los estereotipos de belleza."
+        },
+        "correct": "D",
+        "justification": "El impacto psicológico de la pubertad depende de cómo interpreta el propio adolescente sus cambios corporales (interpretación personal), cómo los valoran la familia, el centro y los iguales (interpretación del entorno) y los ideales culturales o subculturales (estereotipos de belleza)."
+    },
+    {
+        "id": "ADA-T2-10",
+        "num": 10,
+        "question": "¿Qué medidas se destacan como protección educativa frente a la presión estética de los ideales corporales en la adolescencia?",
+        "options": {
+            "A": "La educación afectivo-sexual basada en evidencias, la alfabetización mediática y el respeto a la diversidad corporal.",
+            "B": "El control semanal del peso corporal en el centro y la separación por sexos en actividad física.",
+            "C": "La prohibición del uso de dispositivos digitales y la aplicación de dietas estandarizadas en el comedor escolar.",
+            "D": "La derivación automática a salud mental de todo alumnado que manifieste preocupación por su aspecto."
+        },
+        "correct": "A",
+        "justification": "Frente a los estereotipos de belleza (prototipo atlético en chicos y de modelo en chicas), el material señala como factores de protección educativa la educación afectivo-sexual basada en evidencias, la alfabetización mediática y el respeto a la diversidad corporal."
+    },
+    {
+        "id": "ADA-T2-11",
+        "num": 11,
+        "question": "¿Cómo se define la homeostasis en el apartado dedicado a la nutrición y la imagen corporal?",
+        "options": {
+            "A": "Como el balance energético positivo derivado de consumir más calorías de las que se gastan.",
+            "B": "Como el equilibrio interno de nutrientes, vitaminas y minerales necesario para mantener el organismo estable y saludable.",
+            "C": "Como la redistribución hormonal de la grasa subcutánea durante la adolescencia.",
+            "D": "Como la capacidad de regular las emociones negativas sin recurrir a conductas compensatorias."
+        },
+        "correct": "B",
+        "justification": "La homeostasis se define como el equilibrio de nutrientes, vitaminas y minerales —como calcio, hierro y potasio— necesario para mantener el organismo estable y saludable, el cual puede alterarse por malnutrición por exceso o por defecto."
+    },
+    {
+        "id": "ADA-T2-12",
+        "num": 12,
+        "question": "Además de la diabetes y la hipertensión, ¿qué otros riesgos físicos asocia el documento al sobrepeso y la obesidad en la adolescencia?",
+        "options": {
+            "A": "Erosión dental, bradicardia y fragilidad capilar.",
+            "B": "Alteraciones electrolíticas por purgas y esofagitis.",
+            "C": "Riesgos cardiometabólicos, osteoarticulares y del sueño.",
+            "D": "Desnutrición proteica e hipotensión ortostática."
+        },
+        "correct": "C",
+        "justification": "Junto a la diabetes y la hipertensión mencionadas en las diapositivas, el documento añade riesgos cardiometabólicos, osteoarticulares y del sueño, además de consecuencias psicológicas como depresión, ansiedad, baja autoestima y aislamiento."
+    },
+    {
+        "id": "ADA-T2-13",
+        "num": 13,
+        "question": "¿Cuáles son los tres componentes destacados para la prevención y el tratamiento del sobrepeso y la obesidad en la etapa escolar?",
+        "options": {
+            "A": "Farmacoterapia anorexígena, pesaje mensual en tutoría y restricción calórica estricta.",
+            "B": "Terapia familiar sistémica exclusiva, suplementación vitamínica y exención de educación física.",
+            "C": "Cribado diagnóstico docente, entrevista motivacional y derivación inmediata a psiquiatría.",
+            "D": "Reeducación nutricional del menor y su familia, apoyo psicológico orientado a hábitos y bienestar, e incremento de la actividad física junto con entornos escolares saludables."
+        },
+        "correct": "D",
+        "justification": "La intervención debe implicar al adolescente, la familia y el centro educativo mediante tres ejes: reeducación nutricional del menor y su familia, apoyo psicológico orientado a hábitos y bienestar, y aumento de la actividad física con entornos escolares que faciliten elecciones saludables."
+    },
+    {
+        "id": "ADA-T2-14",
+        "num": 14,
+        "question": "¿Qué criterio permite diferenciar clínicamente la bulimia nerviosa del trastorno por atracones?",
+        "options": {
+            "A": "La presencia recurrente de conductas compensatorias inadecuadas para evitar ganar peso en la bulimia nerviosa, ausentes en el trastorno por atracones.",
+            "B": "La presencia de episodios de ingesta excesiva con sensación de pérdida de control.",
+            "C": "La existencia de un peso corporal significativamente bajo como requisito diagnóstico exclusivo del trastorno por atracones.",
+            "D": "La ausencia total de malestar psicológico o comorbilidad afectiva en el trastorno por atracones."
+        },
+        "correct": "A",
+        "justification": "Ambos trastornos comparten episodios recurrentes de atracones con pérdida de control, pero se distinguen porque en la bulimia nerviosa existen conductas compensatorias inadecuadas (vómitos, laxantes, ayuno o ejercicio excesivo), mientras que en el trastorno por atracones no se presentan."
+    },
+    {
+        "id": "ADA-T2-15",
+        "num": 15,
+        "question": "Según los criterios del DSM-5 recogidos en el tema para la bulimia nerviosa, ¿qué frecuencia promedio mínima deben tener los atracones y las conductas compensatorias?",
+        "options": {
+            "A": "Al menos tres veces a la semana durante un mes.",
+            "B": "Al menos una vez a la semana durante tres meses.",
+            "C": "Al menos dos veces al mes durante seis meses.",
+            "D": "Diariamente durante al menos cuatro semanas consecutivas."
+        },
+        "correct": "B",
+        "justification": "El material recoge que, según el DSM-5, los episodios de atracón y las conductas compensatorias inadecuadas en la bulimia nerviosa deben producirse, de promedio, al menos una vez a la semana durante tres meses."
+    },
+    {
+        "id": "ADA-T2-16",
+        "num": 16,
+        "question": "Una alumna presenta episodios recurrentes de atracones seguidos de vómitos autoprovocados, aunque mantiene un normopeso aparente. ¿Qué conclusión es coherente con el material de estudio?",
+        "options": {
+            "A": "Se descarta la bulimia nerviosa porque este trastorno exige un IMC inferior a 14.",
+            "B": "Se trata necesariamente de anorexia nerviosa de gravedad leve al no existir obesidad.",
+            "C": "El aspecto externo o un peso normal no permiten descartar la bulimia nerviosa, en la que además suele existir conciencia del problema.",
+            "D": "No conlleva riesgos médicos relevantes mientras el peso se mantenga dentro de la normalidad."
+        },
+        "correct": "C",
+        "justification": "En la bulimia nerviosa el peso puede ser normal o corresponder a sobrepeso, por lo que el aspecto externo no permite descartarla; además, suele existir conciencia del problema y conlleva riesgos médicos graves como alteraciones electrolíticas, arritmias y erosión dental."
+    },
+    {
+        "id": "ADA-T2-17",
+        "num": 17,
+        "question": "Un docente observa que un estudiante evita sistemáticamente desayunar en el recreo, muestra ansiedad ante las clases de educación física que requieren ropa deportiva y acude al baño inmediatamente después de comer. ¿Cuál debe ser la pauta de actuación inicial del profesorado?",
+        "options": {
+            "A": "Confrontar al alumno delante de sus compañeros para que reconozca si padece un trastorno alimentario.",
+            "B": "Aplicar directamente terapia cognitivo-conductual específica (TCC-E) desde la tutoría semanal.",
+            "C": "Esperar a confirmar un descenso extremo del IMC antes de comunicar nada a orientación o a la familia.",
+            "D": "Registrar los hechos observables de manera objetiva sin emitir diagnósticos, mantener una conversación empática y no confrontativa, e informar a tutoría y orientación según los protocolos del centro."
+        },
+        "correct": "D",
+        "justification": "Ante un conjunto de señales de alerta, el profesorado no diagnostica; su pauta consiste en registrar hechos objetivos sin etiquetas, conversar de forma empática y no confrontativa, informar a tutoría y orientación según protocolo y coordinar la comunicación con la familia y la eventual derivación."
+    },
+    {
+        "id": "ADA-T2-18",
+        "num": 18,
+        "question": "¿Qué factores neurobiológicos y psicosociales convergen en la adolescencia aumentando la vulnerabilidad al consumo de sustancias?",
+        "options": {
+            "A": "La maduración prefrontal aún en curso, la sensibilidad a la recompensa, la búsqueda de sensaciones y la influencia de los iguales.",
+            "B": "La maduración completa de la corteza prefrontal, la baja sensibilidad a la recompensa y el rechazo a la novedad.",
+            "C": "El cierre temprano de los ejes hormonales, la disminución del interés social y la rigidez cognitiva.",
+            "D": "La ausencia de respuesta dopaminérgica y la independencia emocional total respecto al grupo de pares."
+        },
+        "correct": "A",
+        "justification": "El documento señala que el consumo en la adolescencia puede interferir con el desarrollo biológico y cognitivo porque convergen una maduración prefrontal aún en curso, alta sensibilidad a la recompensa, búsqueda de sensaciones e influencia del grupo de iguales."
+    },
+    {
+        "id": "ADA-T2-19",
+        "num": 19,
+        "question": "En la clasificación del consumo de sustancias, ¿cómo se define el 'consumo problemático o abuso' y qué respuesta orientativa requiere?",
+        "options": {
+            "A": "Contacto esporádico o experimental sin deterioro funcional; requiere únicamente prevención y educación universal.",
+            "B": "Consumo que interfiere con responsabilidades académicas, familiares o sociales, aumenta riesgos o causa daño observable sin cumplir criterios de trastorno; requiere intervenciones breves y trabajo con la familia.",
+            "C": "Patrón persistente con pérdida de control, tolerancia y abstinencia; requiere derivación inmediata a hospitalización psiquiátrica.",
+            "D": "Cualquier contacto único con sustancias legales como el alcohol o el tabaco; requiere sanción disciplinaria y expulsión temporal."
+        },
+        "correct": "B",
+        "justification": "El consumo problemático o abuso interfiere con responsabilidades académicas, familiares o sociales, incrementa riesgos o provoca daño físico/psicológico observable sin llegar a cumplir los criterios de trastorno por consumo, por lo que orienta hacia intervenciones breves y trabajo con la familia."
+    },
+    {
+        "id": "ADA-T2-20",
+        "num": 20,
+        "question": "Dentro de los factores de riesgo y protección frente al consumo de sustancias, ¿cuál de las siguientes combinaciones corresponde exclusivamente al nivel contextual?",
+        "options": {
+            "A": "Baja percepción del riesgo y búsqueda intensa de sensaciones como riesgos; habilidades socioemocionales como protección.",
+            "B": "Consumo en el grupo de iguales y estilos parentales muy permisivos o punitivos como riesgos; vínculos familiares seguros como protección.",
+            "C": "Alta disponibilidad, ocio centrado en el alcohol y redes que glamurizan el consumo como riesgos; entornos escolares que favorezcan pertenencia y participación como protección.",
+            "D": "Historia familiar de psicopatología como riesgo; proyectos de vida realistas y regulación emocional como protección."
+        },
+        "correct": "C",
+        "justification": "El nivel contextual incluye como riesgos la alta disponibilidad, el ocio centrado en el alcohol, las redes que glamurizan el consumo y la desigualdad socioeconómica, y como protección los entornos escolares que fomentan pertenencia y participación junto con una prevención actualizada."
+    }
+]

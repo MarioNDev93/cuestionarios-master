@@ -1,0 +1,262 @@
+[
+    {
+        "id": "ADA-T4-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre el autoconcepto y la autoestima en el desarrollo emocional?",
+        "options": {
+            "A": "El autoconcepto constituye el sistema de creencias descriptivas sobre uno mismo, mientras que la autoestima representa la valoración afectiva y los sentimientos asociados a dicha identidad.",
+            "B": "El autoconcepto responde a la pregunta «¿cómo me siento por ser así?», mientras que la autoestima responde a la cuestión descriptiva «¿cómo soy?».",
+            "C": "El autoconcepto es una valoración estática que se consolida en la infancia, mientras que la autoestima es un componente cognitivo que varía según la retroalimentación social.",
+            "D": "El autoconcepto recoge únicamente la percepción de los rasgos físicos, mientras que la autoestima integra exclusivamente los rasgos cognitivos y emocionales."
+        },
+        "correct": "A",
+        "justification": "El autoconcepto es el sistema de creencias que la persona considera verdaderas sobre sí misma (componente descriptivo o cognitivo), mientras que la autoestima es la valoración afectiva de la propia identidad, incluyendo juicios y sentimientos sobre uno mismo."
+    },
+    {
+        "id": "ADA-T4-02",
+        "num": 2,
+        "question": "¿A qué componente del autoconcepto corresponde la autoimagen?",
+        "options": {
+            "A": "Al componente afectivo o evaluativo.",
+            "B": "Al componente descriptivo o cognitivo.",
+            "C": "Al componente moral o normativo.",
+            "D": "Al componente motivacional o conductual."
+        },
+        "correct": "B",
+        "justification": "El autoconcepto es el sistema de creencias sobre uno mismo y su componente descriptivo o cognitivo corresponde específicamente a la autoimagen."
+    },
+    {
+        "id": "ADA-T4-03",
+        "num": 3,
+        "question": "¿Cuáles son los cinco ámbitos que integran el esquema del autoconcepto multidimensional y jerárquico presentado en el material?",
+        "options": {
+            "A": "Familiar, académico, social, personal y emocional, y físico.",
+            "B": "Familiar, escolar, interpersonal, afectivo-sexual y corporal.",
+            "C": "Cognitivo, emocional, conductual, social y profesional.",
+            "D": "Académico, laboral, familiar, psicológico y estético."
+        },
+        "correct": "A",
+        "justification": "El esquema de clase presenta un autoconcepto multidimensional y jerárquico compuesto exactamente por cinco ámbitos: familiar, académico, social, personal y emocional, y físico."
+    },
+    {
+        "id": "ADA-T4-04",
+        "num": 4,
+        "question": "¿Qué rasgo caracteriza la evolución del autoconcepto durante la adolescencia media?",
+        "options": {
+            "A": "El predominio exclusivo de los rasgos corporales debido a los cambios puberales iniciales.",
+            "B": "La integración definitiva y armoniosa de todos los rasgos contradictorios en una identidad plenamente coherente.",
+            "C": "La descripción mediante creencias, pensamientos, sentimientos y aspiraciones gracias al pensamiento formal, pudiendo surgir malestar al percibir rasgos opuestos entre los distintos «yoes».",
+            "D": "La desaparición de la introspección en favor de una evaluación centrada únicamente en las normas externas fijadas por los adultos."
+        },
+        "correct": "C",
+        "justification": "En la adolescencia media, la introspección y el pensamiento formal permiten describirse mediante creencias, pensamientos, sentimientos, aspiraciones, deseos y relaciones, pero percibir rasgos opuestos entre los «yoes» puede generar confusión o malestar."
+    },
+    {
+        "id": "ADA-T4-05",
+        "num": 5,
+        "question": "¿Cómo evoluciona generalmente la autoestima a lo largo de la adolescencia?",
+        "options": {
+            "A": "Aumenta de forma constante desde el inicio de la pubertad y desciende bruscamente en la adolescencia tardía.",
+            "B": "Se mantiene invariable en todos los ámbitos vitales una vez superada la infancia.",
+            "C": "Desciende progresivamente durante toda la etapa hasta estabilizarse únicamente en la adultez media.",
+            "D": "Suele descender al inicio de la adolescencia y repuntar posteriormente con la adaptación a los nuevos roles."
+        },
+        "correct": "D",
+        "justification": "La autoestima varía por ámbitos, fluctúa con las circunstancias y suele descender al inicio de la adolescencia para repuntar más adelante con la adaptación a los nuevos roles."
+    },
+    {
+        "id": "ADA-T4-06",
+        "num": 6,
+        "question": "Un estudiante de Secundaria se valora muy positivamente en sus estudios y en su relación familiar, pero presenta una baja valoración en su aspecto corporal y en sus relaciones con iguales. ¿Qué característica de la autoestima ilustra este caso?",
+        "options": {
+            "A": "Su carácter global e indiferenciado durante la adolescencia temprana.",
+            "B": "Su variabilidad por ámbitos, pudiendo una misma persona valorarse de forma distinta según la dimensión evaluada.",
+            "C": "La supremacía absoluta del ámbito académico sobre el resto de dimensiones en la orientación profesional.",
+            "D": "La ausencia de influencia de la retroalimentación de las personas significativas en la autoimagen."
+        },
+        "correct": "B",
+        "justification": "La autoestima varía por ámbitos y fluctúa con las circunstancias; una misma persona puede valorarse de manera diferente en lo físico, lo académico o en sus relaciones familiares y con iguales."
+    },
+    {
+        "id": "ADA-T4-07",
+        "num": 7,
+        "question": "¿Qué instrumento cuantitativo y validado se cita en el material para medir la autoestima global mediante 10 afirmaciones y 4 opciones de respuesta?",
+        "options": {
+            "A": "El cuestionario multidimensional de H. W. Marsh.",
+            "B": "La escala de estrategias de Joan Vaello.",
+            "C": "La Escala de Rosenberg.",
+            "D": "El inventario de dilemas morales de Lawrence Kohlberg."
+        },
+        "correct": "C",
+        "justification": "La Escala de Rosenberg es el instrumento cuantitativo y validado citado en el material que consta de 10 afirmaciones y 4 opciones de respuesta para estimar la autoestima global."
+    },
+    {
+        "id": "ADA-T4-08",
+        "num": 8,
+        "question": "¿Qué autor propone diez estrategias específicas para potenciar la autoestima en el aula?",
+        "options": {
+            "A": "Joan Vaello.",
+            "B": "Gonzalo Musitu.",
+            "C": "H. W. Marsh.",
+            "D": "Jean Piaget."
+        },
+        "correct": "A",
+        "justification": "Joan Vaello es el autor que propone diez estrategias de aula orientadas a potenciar la autoestima del alumnado."
+    },
+    {
+        "id": "ADA-T4-09",
+        "num": 9,
+        "question": "¿Qué aportación realizan M.ª Jesús Cava y Gonzalo Musitu en relación con el trabajo de la autoestima?",
+        "options": {
+            "A": "Un modelo jerárquico que divide el autoconcepto en cinco dimensiones independientes.",
+            "B": "Un manual con 53 actividades de autoestima que incluye dinámicas como «Los éxitos del día».",
+            "C": "Una escala de diez ítems para diagnosticar el descenso de la autoestima en la pubertad.",
+            "D": "Una clasificación de seis estadios sobre la relación entre autoestima y juicio moral."
+        },
+        "correct": "B",
+        "justification": "M.ª Jesús Cava y Gonzalo Musitu son los autores de un manual con 53 actividades para trabajar la autoestima, entre las que se incluye «Los éxitos del día»."
+    },
+    {
+        "id": "ADA-T4-10",
+        "num": 10,
+        "question": "¿Cómo contribuye el pensamiento formal al desarrollo moral durante la adolescencia?",
+        "options": {
+            "A": "Refuerza la obediencia unilateral a las normas externas fijadas por la autoridad adulta.",
+            "B": "Limita el razonamiento moral a la evaluación objetiva del daño material producido.",
+            "C": "Permite construir ideales y valores propios, comparar alternativas ante un dilema, anticipar consecuencias mediante la lógica condicional y adoptar la perspectiva ajena.",
+            "D": "Sustituye la empatía y el altruismo por criterios exclusivamente centrados en evitar el castigo inmediato."
+        },
+        "correct": "C",
+        "justification": "El pensamiento formal permite mirar hacia dentro, construir ideales y valores, comparar alternativas ante un dilema, anticipar consecuencias (lógica condicional) y favorecer la toma de perspectiva ajena, el altruismo y la empatía."
+    },
+    {
+        "id": "ADA-T4-11",
+        "num": 11,
+        "question": "Según la teoría del desarrollo moral de Jean Piaget, ¿qué cambio decisivo se produce alrededor de los 7-8 años?",
+        "options": {
+            "A": "La aparición de la responsabilidad objetiva, centrada exclusivamente en la magnitud del daño.",
+            "B": "La incorporación de la intencionalidad de quien actúa como criterio decisivo en el juicio moral.",
+            "C": "La consideración de las normas sociales como reglas sagradas, externas e inmodificables.",
+            "D": "El paso del relativismo moral hacia el realismo moral basado en la autoridad."
+        },
+        "correct": "B",
+        "justification": "Piaget identifica una transición hacia los 7-8 años en la que el niño pasa de la moral heterónoma a la autónoma, incorporando la intencionalidad de quien actúa (responsabilidad subjetiva) en el juicio."
+    },
+    {
+        "id": "ADA-T4-12",
+        "num": 12,
+        "question": "¿Qué diferencia establece Piaget entre el origen de las normas en la moral heterónoma y en la moral autónoma?",
+        "options": {
+            "A": "En la moral heterónoma las normas se acuerdan entre iguales, mientras que en la autónoma las impone la autoridad adulta.",
+            "B": "En la moral heterónoma las normas son flexibles según el contexto, mientras que en la autónoma poseen legitimidad absoluta.",
+            "C": "En la moral heterónoma las normas son fijadas por la autoridad adulta como externas e intocables, mientras que en la autónoma se interiorizan, se acuerdan y pueden modificarse.",
+            "D": "En la moral heterónoma prevalece el respeto mutuo y la reciprocidad, mientras que en la autónoma predomina la cooperación solidaria."
+        },
+        "correct": "C",
+        "justification": "En la moral heterónoma las normas las fija la autoridad adulta y se perciben como externas, intocables y de legitimidad absoluta; en la autónoma se comprenden, interiorizan, acuerdan y pueden modificarse."
+    },
+    {
+        "id": "ADA-T4-13",
+        "num": 13,
+        "question": "Un niño de 6 años afirma que quien rompe accidentalmente diez platos al abrir una puerta es «más malo» que quien rompe un solo plato a propósito mientras intenta coger algo prohibido. Desde la teoría de Piaget, este razonamiento refleja:",
+        "options": {
+            "A": "Responsabilidad subjetiva propia de la moral autónoma.",
+            "B": "Relativismo moral basado en la reciprocidad.",
+            "C": "Responsabilidad ciudadana orientada al bien común.",
+            "D": "Realismo moral o responsabilidad objetiva propia de la moral heterónoma."
+        },
+        "correct": "D",
+        "justification": "El juicio basado exclusivamente en la magnitud del daño material producido sin tener en cuenta la intención corresponde al realismo moral o responsabilidad objetiva, característico de la moral heterónoma hasta los 7-8 años."
+    },
+    {
+        "id": "ADA-T4-14",
+        "num": 14,
+        "question": "En el modelo de desarrollo moral de Lawrence Kohlberg, ¿qué elemento permite clasificar el nivel y estadio en el que se sitúa una persona ante un dilema?",
+        "options": {
+            "A": "El contenido concreto de la decisión tomada, independientemente de los motivos alegados.",
+            "B": "La justificación o razones que aporta para actuar y su relación con las reglas sociales.",
+            "C": "La edad cronológica exacta del sujeto en el momento de resolver el dilema.",
+            "D": "El grado de conocimiento literal que posee sobre las leyes vigentes en su país."
+        },
+        "correct": "B",
+        "justification": "Kohlberg clasifica el razonamiento en tres niveles y seis estadios según cómo se relaciona la persona con las reglas sociales y qué razones o justificaciones da para actuar, lo que permite distinguir el nivel aunque la decisión coincida."
+    },
+    {
+        "id": "ADA-T4-15",
+        "num": 15,
+        "question": "¿Cuál es la motivación principal que guía la decisión moral en el estadio 2 («Recompensa e interés propio») de Kohlberg?",
+        "options": {
+            "A": "Obedecer estrictamente por miedo a recibir una sanción de la autoridad.",
+            "B": "Agradar y cumplir las expectativas de las personas próximas para encajar en el grupo.",
+            "C": "Seguir la norma si aporta un beneficio personal o permite un intercambio conveniente.",
+            "D": "Cumplir el deber cívico para proteger el funcionamiento y el bien común de la sociedad."
+        },
+        "correct": "C",
+        "justification": "Dentro del nivel preconvencional, el estadio 2 (recompensa e interés propio) se caracteriza por seguir la norma cuando aporta un beneficio personal o facilita un intercambio conveniente."
+    },
+    {
+        "id": "ADA-T4-16",
+        "num": 16,
+        "question": "¿Qué estadio de Kohlberg es frecuente entre los adolescentes y se basa en agradar, encajar y cumplir las expectativas de las personas próximas?",
+        "options": {
+            "A": "Estadio 1: Evitación del castigo.",
+            "B": "Estadio 3: Aceptación y aprobación.",
+            "C": "Estadio 4: Responsabilidad ciudadana.",
+            "D": "Estadio 5: Consenso social y derechos."
+        },
+        "correct": "B",
+        "justification": "El estadio 3 (aceptación y aprobación), perteneciente al nivel convencional, es frecuente entre adolescentes y se guía por el deseo de agradar, encajar y cumplir las expectativas del entorno próximo."
+    },
+    {
+        "id": "ADA-T4-17",
+        "num": 17,
+        "question": "Un alumno decide no copiar en un examen porque considera que es su deber dominar los contenidos evaluados para cumplir con las normas que garantizan el bien común educativo. Según Kohlberg, ¿en qué estadio se sitúa esta justificación?",
+        "options": {
+            "A": "Estadio 1 (Evitación del castigo), porque teme suspender la asignatura.",
+            "B": "Estadio 2 (Recompensa e interés propio), porque busca obtener una ventaja individual.",
+            "C": "Estadio 4 (Responsabilidad ciudadana), considerado por Kohlberg como el inicio de la verdadera autonomía moral.",
+            "D": "Estadio 6 (Principios éticos universales), porque cuestiona la legitimidad de las leyes escolares."
+        },
+        "correct": "C",
+        "justification": "Evitar copiar por el deber de dominar lo que se evalúa corresponde al estadio 4 (responsabilidad ciudadana), donde se cumple el deber para proteger el bien común y que Kohlberg considera el inicio de la verdadera autonomía moral."
+    },
+    {
+        "id": "ADA-T4-18",
+        "num": 18,
+        "question": "¿Qué diferencia existe entre los estadios 5 y 6 dentro del nivel postconvencional de Kohlberg?",
+        "options": {
+            "A": "El estadio 5 respeta las leyes acordadas pero propone cambiarlas si vulneran derechos fundamentales, mientras que el estadio 6 compromete a actuar por principios éticos universales incluso frente a leyes que los vulneran.",
+            "B": "El estadio 5 se caracteriza por la obediencia ciega a la autoridad gubernamental, mientras que el estadio 6 se centra en la búsqueda de aprobación del grupo social cercano.",
+            "C": "El estadio 5 es propio de la adolescencia temprana, mientras que el estadio 6 es alcanzado por la gran mayoría de la población adulta.",
+            "D": "El estadio 5 se fundamenta en el intercambio de favores individuales, mientras que el estadio 6 se basa en el cumplimiento estricto del orden legal."
+        },
+        "correct": "A",
+        "justification": "En el estadio 5 (consenso social y derechos) se respetan las leyes acordadas y se cuestionan o intentan cambiar si vulneran derechos fundamentales; en el estadio 6 (principios éticos universales) la persona se compromete con principios como la dignidad humana incluso frente a leyes injustas."
+    },
+    {
+        "id": "ADA-T4-19",
+        "num": 19,
+        "question": "¿Cuál es la principal crítica o limitación señalada en el material respecto a la universalidad del modelo de Kohlberg?",
+        "options": {
+            "A": "Que el modelo evalúa exclusivamente conductas observables y omite por completo las justificaciones verbales ante dilemas.",
+            "B": "Que sus criterios de evaluación se apoyan en instituciones legales occidentales, por lo que diferencias en culturas basadas en la tradición, la religión o los vínculos comunitarios deben interpretarse en su contexto y no como inferioridad moral.",
+            "C": "Que sitúa a la mayoría de los niños pequeños en el nivel postconvencional antes de desarrollar el pensamiento formal.",
+            "D": "Que ignora cualquier relación entre el desarrollo cognitivo propuesto por Piaget y la evolución del juicio moral."
+        },
+        "correct": "B",
+        "justification": "El material señala que el criterio de evaluación de Kohlberg se apoya en leyes, tribunales e instituciones propias de contextos occidentalizados, por lo que las diferencias en comunidades articuladas en torno a la tradición, la religión o los vínculos comunitarios deben interpretarse en su contexto sin tomarse como inferioridad moral."
+    },
+    {
+        "id": "ADA-T4-20",
+        "num": 20,
+        "question": "¿Qué actuaciones definen al docente como modelo ético en el aula según el material?",
+        "options": {
+            "A": "Imponer normas unilaterales sin diálogo para evitar conflictos y exigir obediencia estricta.",
+            "B": "Centrarse únicamente en los contenidos académicos, delegando la educación en valores exclusivamente en la familia.",
+            "C": "Mantener coherencia entre lo que dice y hace, actuar con justicia y honestidad, enseñar resolución pacífica de conflictos y promover tolerancia, igualdad y empatía.",
+            "D": "Evaluar el comportamiento del alumnado aplicando sanciones basadas únicamente en la responsabilidad objetiva."
+        },
+        "correct": "C",
+        "justification": "El docente actúa como modelo ético mediante la coherencia (actuar según lo que dice), un comportamiento justo y honesto, la enseñanza de estrategias pacíficas de resolución de conflictos y la creación de un ambiente de tolerancia, igualdad y empatía."
+    }
+]

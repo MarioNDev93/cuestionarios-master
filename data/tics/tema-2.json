@@ -1,0 +1,262 @@
+[
+    {
+        "id": "TICS-T2-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental que distingue la inclusión de la integración en el ámbito educativo?",
+        "options": {
+            "A": "La inclusión exige proporcionar adaptaciones individuales paralelas a cada estudiante, mientras que la integración mantiene un currículo único.",
+            "B": "La inclusión se limita a garantizar la presencia física del alumnado en el aula ordinaria, mientras que la integración promueve su autonomía.",
+            "C": "La inclusión busca la participación y relación con el grupo desde el diseño inicial de las actividades, mientras que la integración puede mantener al alumno aislado.",
+            "D": "La inclusión se centra exclusivamente en la discapacidad física y sensorial, mientras que la integración abarca también la diversidad socioeconómica."
+        },
+        "correct": "C",
+        "justification": "La diferencia entre ambos conceptos no radica en la presencia física, sino en el grado de participación y relación: la inclusión concibe actividades para todo el grupo considerando la diversidad desde el inicio, mientras que en la integración el alumno puede permanecer dentro del grupo haciendo tareas distintas o aislado."
+    },
+    {
+        "id": "TICS-T2-02",
+        "num": 2,
+        "question": "Un docente incorpora a su aula a un estudiante con discapacidad visual y decide diseñarle tareas alternativas individuales separadas de las dinámicas del resto de sus compañeros. ¿Cómo interpreta el material esta actuación?",
+        "options": {
+            "A": "Como un modelo pleno de diseño inclusivo, porque responde de manera personalizada a la necesidad específica detectada.",
+            "B": "Como una medida propia de la integración o adaptación individual posterior, que resuelve la necesidad pero mantiene una dinámica paralela.",
+            "C": "Como una aplicación directa del Diseño Universal para el Aprendizaje (DUA), al ajustar los objetivos curriculares al estudiante.",
+            "D": "Como un ejemplo de accesibilidad cognitiva, puesto que adapta los contenidos a un formato comprensible para el alumno."
+        },
+        "correct": "B",
+        "justification": "Organizar actividades diferentes para un alumno concreto supone una adaptación individual que puede mantener una dinámica paralela respecto al grupo, mientras que el diseño inclusivo prevé la diversidad desde el inicio para que todo el alumnado participe en la actividad común."
+    },
+    {
+        "id": "TICS-T2-03",
+        "num": 3,
+        "question": "Respecto al papel de las Tecnologías de la Información y la Comunicación (TIC) en la educación inclusiva, ¿qué afirmación refleja fielmente el planteamiento del material?",
+        "options": {
+            "A": "La mera incorporación de dispositivos digitales en el aula garantiza de forma automática la eliminación de las barreras de aprendizaje.",
+            "B": "Las TIC actúan como un medio facilitador, pero pueden generar nuevas barreras si no se atienden factores como la brecha digital y la privacidad de los datos.",
+            "C": "Su principal aportación inclusiva consiste en sustituir la educación presencial por modalidades en línea para todo el alumnado con diversidad funcional.",
+            "D": "La eficacia inclusiva de las TIC depende únicamente de que el software utilizado disponga de licencia de código abierto."
+        },
+        "correct": "B",
+        "justification": "Las TIC constituyen un medio y no una garantía automática de inclusión; para que esta sea real y sostenible es necesario abordar desafíos éticos como la brecha digital y la protección adecuada de los datos personales."
+    },
+    {
+        "id": "TICS-T2-04",
+        "num": 4,
+        "question": "¿Qué norma legal española es utilizada en el material de estudio para definir el concepto de accesibilidad universal?",
+        "options": {
+            "A": "El Real Decreto Legislativo 1/2013, de 29 de noviembre.",
+            "B": "La Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE).",
+            "C": "El Decreto 195/2022, de 11 de noviembre, del Consell.",
+            "D": "La Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE)."
+        },
+        "correct": "A",
+        "justification": "El Real Decreto Legislativo 1/2013, de 29 de noviembre, que aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, es la referencia legal empleada para definir la accesibilidad universal."
+    },
+    {
+        "id": "TICS-T2-05",
+        "num": 5,
+        "question": "¿Cuál es el objeto regulador del Decreto 195/2022, de 11 de noviembre, del Consell, recogido en el bloque legislativo?",
+        "options": {
+            "A": "Los requisitos técnicos de accesibilidad aplicables a los productos y servicios TIC de las administraciones públicas.",
+            "B": "La igualdad y la convivencia en el sistema educativo valenciano.",
+            "C": "La ordenación curricular básica de las enseñanzas mínimas en la Educación Secundaria Obligatoria.",
+            "D": "Las definiciones y conceptos internacionales sobre ergonomía y usabilidad de sistemas interactivos."
+        },
+        "correct": "B",
+        "justification": "El Decreto 195/2022, de 11 de noviembre, del Consell se incorpora como referencia normativa autonómica encargada de regular la igualdad y la convivencia en el sistema educativo valenciano."
+    },
+    {
+        "id": "TICS-T2-06",
+        "num": 6,
+        "question": "Según la definición de accesibilidad universal del Real Decreto Legislativo 1/2013, ¿qué tres cualidades deben cumplir los entornos, procesos, bienes, productos y servicios para todas las personas?",
+        "options": {
+            "A": "Ser efectivos, eficientes y satisfactorios.",
+            "B": "Ser perceptibles, operables y robustos.",
+            "C": "Ser comprensibles, utilizables y practicables.",
+            "D": "Ser gratuitos, interoperables y personalizables."
+        },
+        "correct": "C",
+        "justification": "El Real Decreto Legislativo 1/2013 establece que la accesibilidad universal es la condición que deben cumplir entornos, procesos, bienes, productos, servicios, objetos, instrumentos, herramientas y dispositivos para ser comprensibles, utilizables y practicables por todas las personas."
+    },
+    {
+        "id": "TICS-T2-07",
+        "num": 7,
+        "question": "Un docente adapta una guía didáctica empleando lectura fácil, vocabulario sencillo y apoyos visuales para facilitar que el alumnado entienda las instrucciones. ¿Qué dimensión de la accesibilidad está trabajando principalmente?",
+        "options": {
+            "A": "Accesibilidad física.",
+            "B": "Accesibilidad ambiental.",
+            "C": "Accesibilidad robusta.",
+            "D": "Accesibilidad cognitiva."
+        },
+        "correct": "D",
+        "justification": "La accesibilidad cognitiva tiene como finalidad facilitar la comprensión de la información mediante recursos como el lenguaje sencillo, la lectura fácil, las palabras simples y los apoyos visuales."
+    },
+    {
+        "id": "TICS-T2-08",
+        "num": 8,
+        "question": "Durante una clase en un aula con exceso de luz solar que provoca reflejos en las pantallas, el profesor facilita una pista de audio alternativa para que el alumnado pueda seguir el contenido. ¿Qué perspectiva de la accesibilidad digital está atendiendo?",
+        "options": {
+            "A": "Diversidad ambiental.",
+            "B": "Diversidad tecnológica.",
+            "C": "Diversidad humana.",
+            "D": "Diversidad cultural."
+        },
+        "correct": "A",
+        "justification": "La diversidad ambiental contempla cómo factores físicos del entorno, como el ruido o la iluminación del aula, condicionan el uso de las TIC, recomendando alternativas de audio cuando el exceso de luz dificulta la visión de la pantalla."
+    },
+    {
+        "id": "TICS-T2-09",
+        "num": 9,
+        "question": "¿Cuál de las siguientes actuaciones docentes responde directamente a la vía de «actividades accesibles desde casa» propuesta para garantizar la accesibilidad educativa?",
+        "options": {
+            "A": "Solicitar al alumnado que imprima las fichas en papel, las complete a mano, las escanee y las suba a la plataforma.",
+            "B": "Permitir realizar y entregar las tareas íntegramente en formato digital, evitando la obligación de imprimir y escanear documentos.",
+            "C": "Sustituir todos los documentos textuales por vídeos explicativos sin subtítulos ni transcripción.",
+            "D": "Restringir el acceso a la plataforma educativa a un único navegador web específico para evitar incompatibilidades."
+        },
+        "correct": "B",
+        "justification": "Para garantizar actividades accesibles desde casa, se propone permitir que el alumnado realice y entregue sus tareas digitalmente, sin obligarle a imprimir, escanear y devolver documentos."
+    },
+    {
+        "id": "TICS-T2-10",
+        "num": 10,
+        "question": "En las Pautas de Accesibilidad para el Contenido Web (WCAG), ¿a qué principio pertenece la pauta que exige que toda la funcionalidad pueda utilizarse mediante teclado y con tiempo suficiente?",
+        "options": {
+            "A": "Perceptible.",
+            "B": "Operable.",
+            "C": "Comprensible.",
+            "D": "Robusto."
+        },
+        "correct": "B",
+        "justification": "El principio Operable establece que todo usuario debe poder utilizar la interfaz y navegar por el contenido, agrupando entre sus pautas el acceso mediante teclado (2.1) y el tiempo suficiente para leer y usar el contenido (2.2)."
+    },
+    {
+        "id": "TICS-T2-11",
+        "num": 11,
+        "question": "¿Qué diferencia fundamental existe en cuanto a su alcance entre las pautas WCAG y la norma EN 301 549?",
+        "options": {
+            "A": "WCAG regula exclusivamente el hardware educativo, mientras que EN 301 549 se limita al diseño de páginas web.",
+            "B": "WCAG se centra en la accesibilidad del contenido web, mientras que EN 301 549 abarca requisitos funcionales para productos y servicios TIC en general (web, software, hardware y servicios).",
+            "C": "WCAG es una norma europea de obligado cumplimiento legal y EN 301 549 es una recomendación informal sin relación con la accesibilidad web.",
+            "D": "WCAG establece únicamente criterios de usabilidad subjetiva, mientras que EN 301 549 mide exclusivamente el contraste cromático."
+        },
+        "correct": "B",
+        "justification": "Las pautas WCAG del W3C se enfocan específicamente en la accesibilidad del contenido web, mientras que EN 301 549 posee un alcance más amplio al fijar requisitos funcionales para productos y servicios TIC (incluyendo web, software, hardware y servicios)."
+    },
+    {
+        "id": "TICS-T2-12",
+        "num": 12,
+        "question": "Para que un documento PDF sea accesible para usuarios que emplean productos de apoyo, ¿qué requisito estructural debe cumplir respecto a su texto?",
+        "options": {
+            "A": "Guardar todas las páginas como imágenes escaneadas de alta resolución para preservar el diseño visual original.",
+            "B": "Evitar el uso de estilos y etiquetas estructurales para que los lectores de pantalla lean el documento de forma lineal sin interrupciones.",
+            "C": "Contar con texto generado por ordenador (seleccionable y buscable), estar etiquetado y mantener un orden lógico de lectura.",
+            "D": "Aplicar restricciones máximas de seguridad que bloqueen la copia o extracción de texto por cualquier software externo."
+        },
+        "correct": "C",
+        "justification": "Un PDF accesible no debe utilizar imágenes escaneadas como sustituto del texto; requiere texto generado por ordenador que sea seleccionable y procesable, además de estar correctamente etiquetado y seguir un orden lógico de lectura."
+    },
+    {
+        "id": "TICS-T2-13",
+        "num": 13,
+        "question": "Al insertar un hipervínculo en un documento digital accesible para el alumnado, ¿cuál de las siguientes prácticas es la recomendada?",
+        "options": {
+            "A": "Mostrar la URL completa y extensa como texto visible para que el estudiante conozca la ruta exacta del servidor.",
+            "B": "Utilizar expresiones genéricas como «haz clic aquí» acompañadas de un color diferente como único indicador.",
+            "C": "Redactar un texto de enlace descriptivo que identifique con claridad el destino o la función, evitando URL largas.",
+            "D": "Reducir al mínimo el área de activación del enlace para evitar pulsaciones accidentales en pantallas táctiles."
+        },
+        "correct": "C",
+        "justification": "Los enlaces deben ser útiles y describir claramente su destino o función (por ejemplo, indicando si abre una descarga y su tamaño), evitando mostrar URL largas porque los lectores de pantalla las leen carácter a carácter de forma incómoda."
+    },
+    {
+        "id": "TICS-T2-14",
+        "num": 14,
+        "question": "¿Cuál de las siguientes recomendaciones específicas corresponde a la creación de presentaciones de PowerPoint accesibles?",
+        "options": {
+            "A": "Asignar un título único a cada diapositiva y utilizar letra grande (18 puntos o más) con fuentes sans serif.",
+            "B": "Utilizar exclusivamente el color para diferenciar los conceptos clave dentro de gráficos y esquemas complejos.",
+            "C": "Omitir el texto alternativo en los objetos visuales para evitar redundancias con la explicación oral del docente.",
+            "D": "Emplear tablas con múltiples celdas combinadas y anidadas para condensar toda la información en una sola vista."
+        },
+        "correct": "A",
+        "justification": "Entre las pautas de accesibilidad en PowerPoint se incluyen asignar un título único a cada diapositiva, usar fuentes sans serif de 18 puntos o más con suficiente espacio en blanco, estructurar tablas sencillas y añadir texto alternativo a los objetos visuales."
+    },
+    {
+        "id": "TICS-T2-15",
+        "num": 15,
+        "question": "Según la norma ISO 9241-11:2018 recogida en el tema, ¿qué tres dimensiones definen la usabilidad de un sistema, producto o servicio?",
+        "options": {
+            "A": "Perceptibilidad, operabilidad y comprensibilidad.",
+            "B": "Efectividad, eficiencia y satisfacción.",
+            "C": "Compromiso, representación y expresión.",
+            "D": "Accesibilidad, interoperabilidad y seguridad."
+        },
+        "correct": "B",
+        "justification": "La norma ISO 9241-11:2018 define la usabilidad como el grado en que un sistema, producto o servicio puede ser utilizado por usuarios específicos para alcanzar objetivos específicos con efectividad, eficiencia y satisfacción en un contexto de uso concreto."
+    },
+    {
+        "id": "TICS-T2-16",
+        "num": 16,
+        "question": "Un estudiante que utiliza un lector de pantalla logra localizar un verso concreto en un libro electrónico compatible, pero como el archivo carece de índice o secciones debe recorrerlo entero desde el principio, invirtiendo mucho tiempo y esfuerzo. ¿Qué dimensión de la usabilidad se ve principalmente afectada en este caso?",
+        "options": {
+            "A": "La efectividad, porque el estudiante no consigue finalmente acceder al contenido.",
+            "B": "La accesibilidad física, porque el dispositivo no dispone de salida en braille.",
+            "C": "La eficiencia, porque aunque completa la tarea con precisión, requiere una cantidad excesiva de recursos (tiempo y esfuerzo).",
+            "D": "La robustez, porque el lector de pantalla es incompatible con el formato del libro electrónico."
+        },
+        "correct": "C",
+        "justification": "En este ejemplo del material, la efectividad se cumple porque el alumno logra acceder al verso, pero la eficiencia disminuye al necesitar mucho tiempo y esfuerzo por la ausencia de estructura en secciones."
+    },
+    {
+        "id": "TICS-T2-17",
+        "num": 17,
+        "question": "¿Qué relación conceptual establece el material entre accesibilidad, usabilidad y diseño universal?",
+        "options": {
+            "A": "La accesibilidad sustituye a la usabilidad cuando el recurso digital está destinado a alumnado con discapacidad.",
+            "B": "Son dimensiones complementarias que confluyen en el diseño universal, orientado a crear recursos utilizables por el mayor número posible de personas sin necesidad de adaptaciones especializadas.",
+            "C": "La usabilidad se ocupa exclusivamente de eliminar barreras sensoriales, mientras que la accesibilidad evalúa la satisfacción estética del usuario.",
+            "D": "El diseño universal rechaza cualquier tipo de ajuste razonable posterior, delegando toda la respuesta educativa en la usabilidad del software."
+        },
+        "correct": "B",
+        "justification": "Accesibilidad (eliminar barreras de acceso, percepción y uso) y usabilidad (alcanzar objetivos con efectividad, eficiencia y satisfacción) son complementarias y confluyen en el diseño para todos o diseño universal, formulado por autores como J. Ekberg (1998)."
+    },
+    {
+        "id": "TICS-T2-18",
+        "num": 18,
+        "question": "¿En qué tres principios fundamentales organizan sus propuestas las Directrices del Diseño Universal para el Aprendizaje (DUA), versión 3.0 de CAST?",
+        "options": {
+            "A": "Múltiples medios de compromiso, representación, y acción y expresión.",
+            "B": "Múltiples canales de percepción, navegación y compatibilidad técnica.",
+            "C": "Múltiples niveles de conformidad A, AA y AAA.",
+            "D": "Múltiples dimensiones de accesibilidad física, cognitiva y ambiental."
+        },
+        "correct": "A",
+        "justification": "El DUA anticipa la variabilidad del alumnado al planificar currículo, enseñanza y evaluación organizando sus propuestas en múltiples medios de compromiso, múltiples medios de representación y múltiples medios de acción y expresión."
+    },
+    {
+        "id": "TICS-T2-19",
+        "num": 19,
+        "question": "¿Cuál de las siguientes herramientas citadas en el material está diseñada específicamente como un ampliador de pantalla para aumentar el tamaño de los elementos visuales?",
+        "options": {
+            "A": "NVDA.",
+            "B": "Proloquo2Go.",
+            "C": "ZoomText.",
+            "D": "LanguageTool."
+        },
+        "correct": "C",
+        "justification": "ZoomText se clasifica como ampliador de pantalla destinado a aumentar el tamaño de los elementos visuales para facilitar su lectura, mientras que NVDA es un lector de pantalla, Proloquo2Go es una aplicación de CAA y LanguageTool un corrector gramatical y ortográfico."
+    },
+    {
+        "id": "TICS-T2-20",
+        "num": 20,
+        "question": "Un docente necesita seleccionar una aplicación de Comunicación Aumentativa y Alternativa (CAA) que permita a un estudiante expresar sus pensamientos mediante pictogramas y voz sintetizada. ¿Qué herramienta del material cumple esta función?",
+        "options": {
+            "A": "Proloquo2Go.",
+            "B": "GeoGebra.",
+            "C": "VoiceOver.",
+            "D": "Bee-Bots."
+        },
+        "correct": "A",
+        "justification": "Proloquo2Go (junto con Sono Flex) es una herramienta de Comunicación Aumentativa y Alternativa (CAA) que permite al usuario expresar pensamientos mediante pictogramas y voz sintetizada."
+    }
+]
