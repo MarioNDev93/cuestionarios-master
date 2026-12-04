@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCE-T3-01",
+        "num": 1,
+        "question": "¿Cuál fue el enfoque inicial con el que nació la orientación psicopedagógica a comienzos del siglo XX?",
+        "options": {
+            "A": "La atención terapéutica individualizada a trastornos graves de conducta en la infancia.",
+            "B": "La selección vocacional ligada a los cambios industriales y a la incorporación juvenil al mundo laboral.",
+            "C": "El asesoramiento colaborativo a equipos docentes para eliminar barreras en el currículo escolar.",
+            "D": "La intervención preventiva y comunitaria dirigida a las familias en situación de vulnerabilidad."
+        },
+        "correct": "B",
+        "justification": "La orientación psicopedagógica nació a comienzos del siglo XX vinculada a los cambios industriales y a la incorporación de la juventud al mercado de trabajo, incorporando posteriormente las dimensiones personales, académicas y sociales."
+    },
+    {
+        "id": "PCE-T3-02",
+        "num": 2,
+        "question": "¿Qué limitación principal se señala respecto a un diagnóstico centrado únicamente en tests psicométricos rígidos?",
+        "options": {
+            "A": "Puede etiquetar al alumnado y dejar en segundo plano las barreras del contexto.",
+            "B": "Impide conocer las aptitudes individuales necesarias para elegir una ocupación.",
+            "C": "Obliga a intervenir siempre de forma grupal sin atender demandas individuales.",
+            "D": "Elimina la participación de los equipos externos especializados en los centros."
+        },
+        "correct": "A",
+        "justification": "El modelo actual supera el enfoque psicométrico rígido porque un diagnóstico basado exclusivamente en pruebas estandarizadas corre el riesgo de etiquetar al estudiante y desatender las barreras presentes en el entorno educativo."
+    },
+    {
+        "id": "PCE-T3-03",
+        "num": 3,
+        "question": "¿En qué consiste el enfoque de 'rasgos y factores' dentro de la evolución de la orientación?",
+        "options": {
+            "A": "En la creación de una relación de ayuda no directiva basada en la empatía y la autenticidad.",
+            "B": "En el desarrollo de tres fases secuenciales: exploración, personalización y acción.",
+            "C": "En el autoanálisis del sujeto, el análisis de las ocupaciones y su emparejamiento razonado.",
+            "D": "En la planificación de programas preventivos integrados en las unidades didácticas."
+        },
+        "correct": "C",
+        "justification": "El enfoque de rasgos y factores se fundamenta en analizar las características personales del sujeto, estudiar las opciones u ocupaciones disponibles y realizar un emparejamiento razonado entre ambos elementos."
+    },
+    {
+        "id": "PCE-T3-04",
+        "num": 4,
+        "question": "¿Qué tres actitudes profesionales caracterizan la relación de ayuda no directiva del counseling?",
+        "options": {
+            "A": "Directividad, objetividad diagnóstica y neutralidad afectiva.",
+            "B": "Empatía, aceptación incondicional y autenticidad o congruencia.",
+            "C": "Planificación sistemática, evaluación continua y coordinación institucional.",
+            "D": "Exploración psicométrica, interpretación vocacional y prescripción educativa."
+        },
+        "correct": "B",
+        "justification": "El counseling o relación de ayuda centrada en el cliente se sustenta en tres actitudes profesionales esenciales del orientador: la empatía, la aceptación incondicional y la autenticidad o congruencia."
+    },
+    {
+        "id": "PCE-T3-05",
+        "num": 5,
+        "question": "¿Cuál es la secuencia correcta de fases en el 'Helping Model' propuesto por Carkhuff?",
+        "options": {
+            "A": "Diagnóstico, intervención clínica y seguimiento individual.",
+            "B": "Autoanálisis, información profesional y emparejamiento vocacional.",
+            "C": "Detección de barreras, diseño de programas y evaluación institucional.",
+            "D": "Exploración, comprensión o personalización y acción."
+        },
+        "correct": "D",
+        "justification": "El modelo de ayuda (Helping Model) formulado por Carkhuff estructura el proceso de orientación en tres etapas progresivas: exploración, comprensión o personalización y acción."
+    },
+    {
+        "id": "PCE-T3-06",
+        "num": 6,
+        "question": "¿Qué concepto alude a la confianza en la capacidad de la persona para crecer, comprenderse y tomar decisiones?",
+        "options": {
+            "A": "Tendencia actualizante.",
+            "B": "Emparejamiento razonado.",
+            "C": "Acción tutorial transversal.",
+            "D": "Compensación de desigualdades."
+        },
+        "correct": "A",
+        "justification": "La tendencia actualizante se define como la confianza en la capacidad intrínseca de cada persona para desarrollarse, comprenderse a sí misma y tomar sus propias decisiones de manera autónoma."
+    },
+    {
+        "id": "PCE-T3-07",
+        "num": 7,
+        "question": "¿En qué hito normativo español sitúa el material el inicio de la etapa psicopedagógica e inclusiva de la orientación?",
+        "options": {
+            "A": "El Estatuto de Enseñanza Industrial de 1927.",
+            "B": "La Ley General de Educación (LGE) de 1970.",
+            "C": "La Ley Orgánica General del Sistema Educativo (LOGSE) de 1990.",
+            "D": "La creación del Instituto de Orientación y Selección Profesional de Madrid en 1924."
+        },
+        "correct": "C",
+        "justification": "Mientras que la LGE de 1970 integró la orientación y la tutoría en el sistema educativo, el material sitúa en la LOGSE de 1990 el comienzo de la etapa psicopedagógica e inclusiva."
+    },
+    {
+        "id": "PCE-T3-08",
+        "num": 8,
+        "question": "¿Cuál es una característica fundamental del modelo teórico de intervención por 'consulta o asesoramiento'?",
+        "options": {
+            "A": "El orientador interviene de forma directa y terapéutica con el alumno tras aparecer un problema.",
+            "B": "El orientador trabaja indirectamente con el alumnado a través de docentes, familias o equipos directivos.",
+            "C": "Un equipo externo al centro atiende exclusivamente las demandas individuales derivadas por el profesorado.",
+            "D": "Se centra en aplicar baterías de pruebas estandarizadas al finalizar cada etapa educativa."
+        },
+        "correct": "B",
+        "justification": "En el modelo de consulta, el orientador no interviene directamente sobre el estudiante, sino de forma indirecta asesorando a otros agentes (profesorado, familias, equipo directivo), lo que amplía el alcance y fomenta la autonomía docente."
+    },
+    {
+        "id": "PCE-T3-09",
+        "num": 9,
+        "question": "Un departamento de orientación diseña, aplica y evalúa junto al profesorado un plan anual de prevención del acoso escolar y educación emocional dirigido a todos los grupos del instituto. ¿A qué modelo de intervención corresponde esta actuación?",
+        "options": {
+            "A": "Modelo clínico o counseling.",
+            "B": "Modelo de servicios.",
+            "C": "Modelo de programas.",
+            "D": "Modelo psicométrico."
+        },
+        "correct": "C",
+        "justification": "El modelo de programas consiste en actuaciones planificadas, sistemáticas y evaluables dirigidas a grupos o a todo el centro con un carácter preventivo y global, como un plan de convivencia o educación emocional."
+    },
+    {
+        "id": "PCE-T3-10",
+        "num": 10,
+        "question": "¿Cuál es la principal limitación atribuida al modelo de intervención de 'servicios'?",
+        "options": {
+            "A": "Carece de profesionales con conocimiento técnico especializado en evaluación psicopedagógica.",
+            "B": "Puede resultar reactivo, centrarse en casos individuales derivados y tener menor impacto preventivo.",
+            "C": "Impide cualquier tipo de intervención individual cuando surge una dificultad concreta en un alumno.",
+            "D": "Exige que todos los especialistas formen parte exclusivamente de la plantilla interna del centro."
+        },
+        "correct": "B",
+        "justification": "Aunque el modelo de servicios aporta conocimiento técnico especializado, su principal limitación es que suele actuar de forma reactiva ante demandas derivadas, centrándose en casos individuales con menor alcance preventivo."
+    },
+    {
+        "id": "PCE-T3-11",
+        "num": 11,
+        "question": "¿Qué modelo teórico de intervención es considerado el más aceptado y utilizado en los centros educativos según el material?",
+        "options": {
+            "A": "Servicios actuando por programas.",
+            "B": "Clínico o counseling.",
+            "C": "Servicios externos puros.",
+            "D": "Diagnóstico psicométrico individual."
+        },
+        "correct": "A",
+        "justification": "El modelo de servicios actuando por programas es el más aceptado y utilizado en los centros porque integra el trabajo preventivo global con el asesoramiento docente y la atención individualizada cuando es necesaria."
+    },
+    {
+        "id": "PCE-T3-12",
+        "num": 12,
+        "question": "¿Qué describen principalmente los modelos organizativos de la orientación (institucionales y particulares)?",
+        "options": {
+            "A": "Las técnicas de escucha activa y entrevista empleadas durante el consejo individual.",
+            "B": "Las fases evolutivas de la toma de decisiones vocacionales en la adolescencia.",
+            "C": "Cómo se estructura y distribuye la orientación, la ubicación de los orientadores y la asignación de recursos.",
+            "D": "Los criterios diagnósticos para clasificar las necesidades específicas de apoyo educativo."
+        },
+        "correct": "C",
+        "justification": "Los modelos organizativos determinan la estructura y distribución de la orientación: dónde se ubican los profesionales, cómo se asignan los recursos, qué apoyos reciben los centros y su relación con la administración."
+    },
+    {
+        "id": "PCE-T3-13",
+        "num": 13,
+        "question": "¿Cuál es la fortaleza principal de un sistema de orientación interno frente a uno externo?",
+        "options": {
+            "A": "Una mayor especialización técnica al atender exclusivamente casos clínicos complejos fuera del aula.",
+            "B": "La presencia permanente en el centro y un mayor conocimiento del alumnado y profesorado, facilitando la prevención.",
+            "C": "La independencia total respecto al proyecto educativo y a las dinámicas cotidianas del centro.",
+            "D": "La capacidad de atender simultáneamente a decenas de centros desde una sede administrativa central."
+        },
+        "correct": "B",
+        "justification": "En los sistemas internos, los profesionales forman parte de la plantilla del centro, lo que proporciona presencia continua, mejor conocimiento de la comunidad educativa y mayor facilidad para la prevención y el seguimiento."
+    },
+    {
+        "id": "PCE-T3-14",
+        "num": 14,
+        "question": "En la estructura valenciana de orientación (Decreto 72/2021), ¿qué estructura actúa en los centros de Educación Infantil y Primaria?",
+        "options": {
+            "A": "Departamentos de Orientación Educativa y Profesional (DOEP).",
+            "B": "Unidades Especializadas de Orientación (UEO).",
+            "C": "Agrupaciones de Orientación de Zona (AOZ).",
+            "D": "Equipos de Orientación Educativa (EOE)."
+        },
+        "correct": "D",
+        "justification": "Según el esquema organizativo de la Comunitat Valenciana basado en el Decreto 72/2021, los Equipos de Orientación Educativa (EOE) son las estructuras que prestan apoyo y asesoramiento en centros de Educación Infantil y Primaria."
+    },
+    {
+        "id": "PCE-T3-15",
+        "num": 15,
+        "question": "¿Cuál es la función principal de las Agrupaciones de Orientación de Zona (AOZ) en el sistema educativo valenciano?",
+        "options": {
+            "A": "Realizar reuniones sistemáticas y periódicas entre orientadores de centros adscritos a un mismo IES público para acordar criterios comunes.",
+            "B": "Sustituir a los tutores en la elaboración de las programaciones didácticas de los ciclos formativos.",
+            "C": "Prestar intervención directa altamente especializada en trastornos graves cuando los EOE y DOEP no pueden hacerlo.",
+            "D": "Gestionar el presupuesto económico y las contrataciones de personal de los centros privados concertados."
+        },
+        "correct": "A",
+        "justification": "Las AOZ reúnen periódicamente al profesorado de orientación que atiende centros públicos adscritos a un mismo IES para coordinarse y acordar criterios comunes adaptados a las características de cada centro y su contexto socio-comunitario."
+    },
+    {
+        "id": "PCE-T3-16",
+        "num": 16,
+        "question": "Un equipo docente de Secundaria detecta un caso de alta complejidad que supera los recursos ordinarios de proximidad de su DOEP y solicita apoyo técnico altamente especializado. ¿A qué estructura del modelo valenciano corresponde intervenir?",
+        "options": {
+            "A": "A la Agrupación de Orientación de Zona (AOZ).",
+            "B": "A la Unidad Especializada de Orientación (UEO).",
+            "C": "Al Equipo de Orientación Educativa (EOE).",
+            "D": "Al Museo Pedagógico Nacional."
+        },
+        "correct": "B",
+        "justification": "Las Unidades Especializadas de Orientación (UEO) son equipos interprofesionales encargados de ofrecer asesoramiento, recursos e intervención directa especializada en situaciones complejas, complementando los apoyos de proximidad de EOE y DOEP."
+    },
+    {
+        "id": "PCE-T3-17",
+        "num": 17,
+        "question": "Respecto a la orientación como parte de la función docente, ¿qué afirmación es coherente con los principios del material?",
+        "options": {
+            "A": "La orientación educativa y profesional corresponde exclusivamente al especialista en orientación, limitándose el docente a impartir su materia.",
+            "B": "La orientación solo debe activarse al finalizar 4.º de ESO y Bachillerato para ayudar al alumnado a elegir estudios superiores.",
+            "C": "Todos los docentes orientan, colaboran con las familias, detectan barreras y desarrollan actuaciones de orientación de forma transversal.",
+            "D": "La detección de barreras para el aprendizaje debe realizarse únicamente mediante pruebas psicométricas aplicadas sin participación familiar."
+        },
+        "correct": "C",
+        "justification": "La orientación forma parte de la función docente y se desarrolla cooperativamente: el profesorado y la tutoría detectan barreras a la inclusión, colaboran con las familias y el entorno e integran actividades orientadoras en el currículo."
+    },
+    {
+        "id": "PCE-T3-18",
+        "num": 18,
+        "question": "¿Cómo se define al alumnado con Necesidades Educativas Especiales (NEE) según la referencia al artículo 73.1 de la LOE-LOMLOE recogida en el tema?",
+        "options": {
+            "A": "Alumnado que presenta altas capacidades intelectuales o incorporación tardía al sistema educativo.",
+            "B": "Alumnado que afronta barreras de acceso, presencia, participación o aprendizaje por discapacidad o trastornos graves de conducta, comunicación y lenguaje.",
+            "C": "Alumnado que únicamente requiere refuerzo ordinario por desconocimiento leve de una segunda lengua extranjera.",
+            "D": "Cualquier estudiante en situación de vulnerabilidad socioeducativa derivada exclusivamente de factores económicos."
+        },
+        "correct": "B",
+        "justification": "De acuerdo con el art. 73.1 LOE-LOMLOE citado en el material, el alumnado con NEE es aquel que afronta barreras de acceso, presencia, participación o aprendizaje (durante parte o toda su escolarización) derivadas de discapacidad o trastornos graves de conducta, de la comunicación y del lenguaje."
+    },
+    {
+        "id": "PCE-T3-19",
+        "num": 19,
+        "question": "¿Cuál es la relación conceptual correcta entre NEAE, NEE y Necesidades de Compensación de Desigualdades (NCD) según el material?",
+        "options": {
+            "A": "Las NEE constituyen la categoría general que engloba tanto a las NEAE como a las NCD.",
+            "B": "Las NEAE representan la categoría amplia (art. 71.2) dentro de la cual se incluyen las NEE, las dificultades de aprendizaje, las altas capacidades o la vulnerabilidad socioeducativa.",
+            "C": "Las NCD se refieren exclusivamente a discapacidades sensoriales y motoras graves.",
+            "D": "Son tres términos sinónimos que designan exactamente el mismo perfil de alumnado."
+        },
+        "correct": "B",
+        "justification": "Las Necesidades Específicas de Apoyo Educativo (NEAE, art. 71.2) constituyen el marco amplio para el alumnado que requiere atención diferente a la ordinaria, englobando entre otros supuestos a las NEE, las altas capacidades, los trastornos de atención o aprendizaje y la vulnerabilidad socioeducativa (vinculada a las NCD)."
+    },
+    {
+        "id": "PCE-T3-20",
+        "num": 20,
+        "question": "Al analizar un caso práctico para determinar el nivel de respuesta educativa correspondiente, ¿qué dos criterios indica el material que deben observarse en orden?",
+        "options": {
+            "A": "Primero el cociente intelectual del estudiante y después su historial médico familiar.",
+            "B": "Primero la etapa educativa en la que está matriculado y después la titularidad pública o privada del centro.",
+            "C": "Primero a quién se dirige la medida (centro, grupo o persona) y después si la respuesta es ordinaria o extraordinaria.",
+            "D": "Primero el número de suspensos acumulados y después la disponibilidad horaria del departamento de orientación."
+        },
+        "correct": "C",
+        "justification": "Para resolver casos prácticos sobre niveles de respuesta educativa, el material indica fijarse en primer lugar en el destinatario de la medida (centro, grupo o persona) y, en segundo lugar, en el carácter ordinario o extraordinario de dicha respuesta."
+    }
+]

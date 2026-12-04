@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCE-T4-01",
+        "num": 1,
+        "question": "¿Cuál es la idea central de la Teoría General de Sistemas formulada por Ludwig von Bertalanffy aplicada al ámbito educativo?",
+        "options": {
+            "A": "La escuela funciona como una máquina lineal cuyos resultados pueden anticiparse si se controlan sus variables internas.",
+            "B": "La educación debe analizarse como un sistema abierto, dinámico e interdependiente que se relaciona con su entorno social, político y cultural.",
+            "C": "El rendimiento del alumnado se explica principalmente sumando las características individuales de cada estudiante y docente por separado.",
+            "D": "Los centros educativos deben aislarse de las influencias políticas y culturales externas para garantizar aprendizajes significativos."
+        },
+        "correct": "B",
+        "justification": "Según la Teoría General de Sistemas de Ludwig von Bertalanffy, la educación no debe analizarse como una suma de elementos aislados, sino como un sistema abierto, dinámico e interdependiente que interactúa con su entorno social, político y cultural."
+    },
+    {
+        "id": "PCE-T4-02",
+        "num": 2,
+        "question": "De acuerdo con la Teoría del Caos aplicada a los centros educativos, ¿qué actitud resulta adecuada para gestionar las situaciones inciertas o cambiantes?",
+        "options": {
+            "A": "La rigidez normativa y la estandarización estricta de todos los procesos escolares.",
+            "B": "La eliminación de cualquier factor externo que pueda alterar la planificación anual del centro.",
+            "C": "La flexibilidad y la confianza para gestionar situaciones inciertas o caóticas.",
+            "D": "La fragmentación del centro en unidades independientes que funcionen de manera lineal."
+        },
+        "correct": "C",
+        "justification": "La Teoría del Caos concibe los centros como sistemas dinámicos complejos donde la incertidumbre y el cambio forman parte del proceso educativo, por lo que la respuesta adecuada requiere flexibilidad y confianza para gestionar situaciones inciertas o caóticas."
+    },
+    {
+        "id": "PCE-T4-03",
+        "num": 3,
+        "question": "¿Qué rasgo distingue al liderazgo distribuido frente a modelos jerárquicos tradicionales en la comunidad educativa?",
+        "options": {
+            "A": "La responsabilidad del liderazgo se comparte entre distintos miembros de la comunidad educativa.",
+            "B": "La dirección asume de manera exclusiva la toma de decisiones pedagógicas y organizativas.",
+            "C": "Las familias delegan completamente la gestión de la convivencia en el departamento de orientación.",
+            "D": "El liderazgo se centra únicamente en el cumplimiento administrativo de las normas del centro."
+        },
+        "correct": "A",
+        "justification": "El liderazgo distribuido implica que la responsabilidad del liderazgo se comparte entre distintos miembros de la comunidad educativa, en consonancia con un enfoque colaborativo."
+    },
+    {
+        "id": "PCE-T4-04",
+        "num": 4,
+        "question": "¿Cuál es la finalidad principal de las Comunidades Profesionales de Aprendizaje (CPA) en un centro educativo?",
+        "options": {
+            "A": "Sustituir la participación de las familias en la toma de decisiones escolares.",
+            "B": "Permitir que el profesorado colabore, indague, comparta prácticas y aprenda para mejorar el centro y el aprendizaje del alumnado.",
+            "C": "Centralizar la evaluación estandarizada del rendimiento académico mediante pruebas externas.",
+            "D": "Fomentar el trabajo individual del docente para evitar interferencias metodológicas entre materias."
+        },
+        "correct": "B",
+        "justification": "Las Comunidades Profesionales de Aprendizaje (CPA) son comunidades docentes que colaboran, indagan, comparten prácticas y aprenden conjuntamente para mejorar el centro y el aprendizaje del alumnado."
+    },
+    {
+        "id": "PCE-T4-05",
+        "num": 5,
+        "question": "Según Michael Fullan, ¿cuáles son las tres dimensiones que intervienen en el cambio educativo?",
+        "options": {
+            "A": "Currículo, liderazgo y evaluación.",
+            "B": "Alumnado, familia y entorno sociocultural.",
+            "C": "Contenido, contexto y proceso.",
+            "D": "Formal, informal y no formal."
+        },
+        "correct": "C",
+        "justification": "Michael Fullan identifica tres dimensiones del cambio educativo: contenido (qué), contexto (dónde o en qué entorno) y proceso (cómo se implementa)."
+    },
+    {
+        "id": "PCE-T4-06",
+        "num": 6,
+        "question": "¿Qué autor citado en el material señala que la escuela debe tejer redes tecnológicas, colaborativas y organizativas para garantizar el acceso a la educación y el éxito de todos?",
+        "options": {
+            "A": "Ludwig von Bertalanffy.",
+            "B": "Azorín (2022).",
+            "C": "Senge (2020).",
+            "D": "Timmermans et al. (2018)."
+        },
+        "correct": "B",
+        "justification": "En el apartado sobre por qué es necesario cambiar la escuela, se cita a Azorín (2022) para señalar que la escuela debe tejer redes tecnológicas, colaborativas y organizativas con el fin de garantizar el acceso a la educación y el éxito de todos."
+    },
+    {
+        "id": "PCE-T4-07",
+        "num": 7,
+        "question": "¿Cuál es la diferencia fundamental entre el contexto educativo informal y el contexto educativo no formal?",
+        "options": {
+            "A": "El contexto informal se desarrolla dentro del centro escolar reglado y el no formal se produce exclusivamente en el ámbito familiar.",
+            "B": "El contexto informal comprende aprendizajes no intencionados fuera del centro, mientras que el no formal abarca actividades educativas organizadas fuera del sistema escolar oficial.",
+            "C": "El contexto informal conduce a titulaciones oficiales como la ESO y el no formal se limita a actividades extracurriculares deportivas.",
+            "D": "El contexto informal requiere siempre la intervención de entidades externas y el no formal surge espontáneamente en las relaciones cotidianas."
+        },
+        "correct": "B",
+        "justification": "El contexto informal consiste en actividades o aprendizajes no intencionados fuera del centro educativo (como aprender pautas de convivencia cotidianas), mientras que el no formal incluye actividades educativas organizadas fuera del sistema escolar oficial (como talleres o programas de entidades)."
+    },
+    {
+        "id": "PCE-T4-08",
+        "num": 8,
+        "question": "Un adolescente participa por las tardes en un taller de robótica organizado por una asociación juvenil municipal ajena al instituto. ¿A qué tipo de contexto educativo corresponde esta actividad?",
+        "options": {
+            "A": "Contexto educativo formal o reglado.",
+            "B": "Contexto educativo informal.",
+            "C": "Contexto educativo no formal.",
+            "D": "Contexto curricular obligatorio."
+        },
+        "correct": "C",
+        "justification": "El contexto educativo no formal comprende actividades educativas organizadas fuera del sistema escolar oficial, como talleres o programas formativos impulsados por entidades externas al centro."
+    },
+    {
+        "id": "PCE-T4-09",
+        "num": 9,
+        "question": "¿En qué tres ámbitos relacionados organiza el material los contextos que influyen directamente en el alumnado?",
+        "options": {
+            "A": "Escolar, familiar y sociocultural.",
+            "B": "Local, autonómico y estatal.",
+            "C": "Cognitivo, emocional y conductual.",
+            "D": "Directivo, docente y administrativo."
+        },
+        "correct": "A",
+        "justification": "El material organiza los contextos que influyen en el alumnado en tres ámbitos relacionados que se afectan mutuamente: escolar, familiar y sociocultural."
+    },
+    {
+        "id": "PCE-T4-10",
+        "num": 10,
+        "question": "En el análisis del contexto escolar, ¿en qué consiste el efecto Pigmalión?",
+        "options": {
+            "A": "En la influencia que ejercen las actividades extracurriculares sobre el sentido de pertenencia del alumnado.",
+            "B": "En cómo las expectativas del profesorado pueden modificar su propia conducta y contribuir a influir en el desempeño del alumnado.",
+            "C": "En la pérdida de motivación que experimentan los docentes cuando falta liderazgo distribuido en el centro.",
+            "D": "En la adaptación automática del currículo a las características físicas y materiales del aula."
+        },
+        "correct": "B",
+        "justification": "El efecto Pigmalión hace referencia a cómo las expectativas del profesorado sobre sus estudiantes pueden modificar la conducta docente y contribuir a influir en el desempeño del alumnado."
+    },
+    {
+        "id": "PCE-T4-11",
+        "num": 11,
+        "question": "Una docente considera de antemano que un grupo de alumnos tiene bajas capacidades y, sin advertirlo, les dedica menos tiempo de respuesta y les plantea tareas menos exigentes, lo que acaba reduciendo su rendimiento. ¿Qué fenómeno del contexto escolar ilustra esta situación?",
+        "options": {
+            "A": "La evaluación formativa.",
+            "B": "El liderazgo para el aprendizaje.",
+            "C": "El efecto Pigmalión.",
+            "D": "La disciplina inteligente."
+        },
+        "correct": "C",
+        "justification": "La situación ejemplifica el efecto Pigmalión, ya que las expectativas previas de la docente modifican su conducta en el aula y terminan influyendo en el rendimiento real del alumnado."
+    },
+    {
+        "id": "PCE-T4-12",
+        "num": 12,
+        "question": "Dentro de los diez factores de un ambiente de aprendizaje positivo y eficaz, ¿qué función cumple la evaluación formativa?",
+        "options": {
+            "A": "Clasificar al alumnado según su rendimiento en pruebas estandarizadas internacionales.",
+            "B": "Ayudar al alumnado a reflexionar sobre su aprendizaje y al docente a ajustar la enseñanza.",
+            "C": "Garantizar la dotación de materiales, tecnología y espacios físicos apropiados.",
+            "D": "Sustituir las actividades extracurriculares mediante tareas académicas complementarias."
+        },
+        "correct": "B",
+        "justification": "Entre los diez factores de un ambiente de aprendizaje positivo y eficaz, la evaluación formativa se define porque ayuda al alumnado a reflexionar sobre su propio aprendizaje y permite al docente ajustar la enseñanza."
+    },
+    {
+        "id": "PCE-T4-13",
+        "num": 13,
+        "question": "¿Cuál de las siguientes afirmaciones describe correctamente el enfoque holístico de la Teoría General de Sistemas en la escuela?",
+        "options": {
+            "A": "El comportamiento global del centro puede explicarse analizando cada componente por separado.",
+            "B": "Para comprender y mejorar la enseñanza hay que considerar el conjunto y las relaciones entre sus elementos.",
+            "C": "El aprendizaje es independiente de la realidad social y cultural en la que se desarrolla el centro.",
+            "D": "La estructura escolar permanece estable sin transformar al alumnado ni al profesorado."
+        },
+        "correct": "B",
+        "justification": "El enfoque holístico sostiene que el comportamiento global no se explica estudiando cada componente por separado, sino que para comprender y mejorar la enseñanza es necesario considerar el conjunto y las relaciones entre sus elementos."
+    },
+    {
+        "id": "PCE-T4-14",
+        "num": 14,
+        "question": "Antes de intervenir en el contexto escolar, ¿qué aspectos evalúa específicamente la Escala de Clima Social (CES) citada en el material?",
+        "options": {
+            "A": "Las competencias de estudiantes de 15 años en lectura, matemáticas y ciencias.",
+            "B": "El estilo educativo familiar y el grado de paternidad positiva en el hogar.",
+            "C": "El clima socioescolar, atendiendo especialmente a las relaciones alumnado-profesorado, profesorado-alumnado y la organización de la clase.",
+            "D": "La frecuencia de participación del profesorado en comunidades profesionales de aprendizaje."
+        },
+        "correct": "C",
+        "justification": "El material presenta la Escala de Clima Social (CES) como un instrumento para evaluar el clima socioescolar, centrándose especialmente en las relaciones entre alumnado y profesorado y en la organización de la clase."
+    },
+    {
+        "id": "PCE-T4-15",
+        "num": 15,
+        "question": "Un equipo directivo desea obtener datos comparables sobre el rendimiento de sus estudiantes de 15 años en lectura, matemáticas y ciencias, junto con información sobre clima escolar, motivación y factores socioeconómicos asociados. ¿Qué instrumento mencionado en el material responde a esta necesidad?",
+        "options": {
+            "A": "La Escala de Clima Social (CES).",
+            "B": "PISA para Centros Educativos (OCDE).",
+            "C": "La Teoría del Caos aplicada a la gestión escolar.",
+            "D": "El registro de disciplina inteligente."
+        },
+        "correct": "B",
+        "justification": "El material señala que PISA para Centros Educativos (OCDE) evalúa competencias de estudiantes de 15 años en lectura, matemáticas y ciencias y aporta información sobre rendimiento, clima escolar, motivación y factores sociales, económicos y culturales asociados."
+    },
+    {
+        "id": "PCE-T4-16",
+        "num": 16,
+        "question": "¿Cómo caracteriza el glosario del material el estilo educativo familiar democrático?",
+        "options": {
+            "A": "Como la ausencia de límites claros para priorizar exclusivamente el afecto y la espontaneidad.",
+            "B": "Como el equilibrio entre afecto, comunicación y límites claros.",
+            "C": "Como la imposición estricta de normas basada en el miedo al castigo.",
+            "D": "Como la delegación de la educación emocional en el contexto escolar formal."
+        },
+        "correct": "B",
+        "justification": "El glosario del material define el estilo democrático familiar precisamente como el equilibrio entre afecto, comunicación y límites claros."
+    },
+    {
+        "id": "PCE-T4-17",
+        "num": 17,
+        "question": "¿Qué rasgo define el concepto de «disciplina inteligente» recogido en el material?",
+        "options": {
+            "A": "El cumplimiento inmediato de las órdenes adultas mediante sistemas de premios materiales.",
+            "B": "La aceptación razonada de normas, no basada principalmente en el miedo o el premio.",
+            "C": "La supresión de normas en el ámbito familiar para fomentar la autonomía sin restricciones.",
+            "D": "La aplicación uniforme de sanciones estandarizadas ante cualquier conflicto escolar."
+        },
+        "correct": "B",
+        "justification": "Según el glosario del tema, la disciplina inteligente consiste en la aceptación razonada de las normas, sin basarse principalmente en el miedo o en el premio."
+    },
+    {
+        "id": "PCE-T4-18",
+        "num": 18,
+        "question": "¿Qué elementos caracteriza el material bajo el concepto de «paternidad positiva»?",
+        "options": {
+            "A": "Responder a las necesidades, favorecer la autonomía y el desarrollo integral, y transmitir valoración.",
+            "B": "Priorizar el rendimiento académico sobre el desarrollo emocional y social del menor.",
+            "C": "Mantener una comunicación unidireccional centrada en la supervisión de las tareas escolares.",
+            "D": "Limitar la participación familiar en la escuela para reforzar la independencia del alumnado."
+        },
+        "correct": "A",
+        "justification": "El material define la paternidad positiva como aquella que responde a las necesidades, favorece la autonomía y el desarrollo integral, y transmite valoración al hijo o hija."
+    },
+    {
+        "id": "PCE-T4-19",
+        "num": 19,
+        "question": "Según Senge (2020), citado en el material, ¿qué caracteriza a las organizaciones que aprenden y creadoras de conocimiento?",
+        "options": {
+            "A": "La separación estricta entre la gestión administrativa y la práctica docente.",
+            "B": "La existencia de una identidad y una visión compartidas.",
+            "C": "El control individualizado de los resultados mediante pruebas externas.",
+            "D": "La reducción de la incertidumbre mediante protocolos cerrados e invariables."
+        },
+        "correct": "B",
+        "justification": "En la tabla de autores del material, Senge (2020) aparece vinculado a las organizaciones creadoras de conocimiento y organizaciones que aprenden, destacando la importancia de contar con una identidad y una visión compartidas."
+    },
+    {
+        "id": "PCE-T4-20",
+        "num": 20,
+        "question": "Un centro educativo detecta dificultades de convivencia y bajo rendimiento en un grupo. Siguiendo las pautas de intervención del material, ¿cuál debe ser el punto de partida antes de aplicar medidas?",
+        "options": {
+            "A": "Modificar directamente las actividades extracurriculares sin consultar al equipo docente.",
+            "B": "Recoger información sobre el clima del aula y el proceso de enseñanza mediante cuestionarios, registros, pruebas o protocolos pertinentes para detectar necesidades.",
+            "C": "Sustituir las metodologías activas por enseñanza tradicional para eliminar la incertidumbre en el aula.",
+            "D": "Aislar la intervención en el aula evitando coordinar recursos externos con las familias o el entorno."
+        },
+        "correct": "B",
+        "justification": "El material establece que la intervención educativa debe partir de la recogida de información (mediante cuestionarios, registros, pruebas estandarizadas o protocolos como los de la GVA) sobre el clima del aula y el proceso de enseñanza para detectar necesidades y coordinar recursos internos y externos."
+    }
+]
