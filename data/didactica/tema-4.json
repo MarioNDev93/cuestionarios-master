@@ -1,0 +1,262 @@
+[
+    {
+        "id": "DIDA-T4-01",
+        "num": 1,
+        "question": "¿Cuál es la relación fundamental entre el currículum y la didáctica según el enfoque del diseño y desarrollo curricular?",
+        "options": {
+            "A": "El currículum determina qué, para qué y con qué fines se enseña, mientras que la didáctica se ocupa principalmente de cómo se enseña y aprende.",
+            "B": "El currículum establece los métodos e instrumentos de aula, mientras que la didáctica fija exclusivamente el marco normativo legal.",
+            "C": "El currículum sustituye a la didáctica en la etapa de Educación Secundaria al centrarse únicamente en la selección de contenidos disciplinares.",
+            "D": "La didáctica organiza las competencias oficiales de cada etapa y el currículum se limita a evaluar los resultados finales del alumnado."
+        },
+        "correct": "A",
+        "justification": "El currículum establece el sentido, las finalidades y qué se enseña, mientras que la didáctica, como ciencia aplicada, se ocupa principalmente de cómo se enseña y aprende en el aula; ambos son complementarios."
+    },
+    {
+        "id": "DIDA-T4-02",
+        "num": 2,
+        "question": "¿Cómo se define el currículum en su sentido y función dentro del proceso educativo?",
+        "options": {
+            "A": "Como el conjunto cerrado de manuales escolares que garantizan la uniformidad metodológica en todos los centros educativos.",
+            "B": "Como la traducción institucional de las intenciones educativas en experiencias de aprendizaje concretas, actuando como puente entre teoría pedagógica y práctica escolar.",
+            "C": "Como un formulario administrativo diseñado exclusivamente para fiscalizar el cumplimiento burocrático de los horarios lectivos.",
+            "D": "Como la secuencia de técnicas de evaluación sumativa aplicadas al término de cada trimestre académico."
+        },
+        "correct": "B",
+        "justification": "El currículum se define como la traducción institucional de las intenciones educativas en experiencias de aprendizaje concretas, organizando objetivos, contenidos y competencias como puente entre teoría y práctica."
+    },
+    {
+        "id": "DIDA-T4-03",
+        "num": 3,
+        "question": "¿Qué riesgo conlleva abordar la didáctica sin el marco de referencia que proporciona el currículum?",
+        "options": {
+            "A": "Que la enseñanza se reduzca a elegir métodos sin atender a la finalidad educativa global.",
+            "B": "Que el Proyecto Educativo de Centro pierda su carácter normativo frente a los Reales Decretos.",
+            "C": "Que desaparezca la fuente epistemológica en favor de la fuente exclusivamente sociológica.",
+            "D": "Que la evaluación adquiera un carácter excesivamente formativo e inclusivo en el aula."
+        },
+        "correct": "A",
+        "justification": "El currículum establece el sentido y la orientación de la enseñanza; sin él, la didáctica podría reducirse a seleccionar métodos de forma aislada sin atender a la finalidad educativa global."
+    },
+    {
+        "id": "DIDA-T4-04",
+        "num": 4,
+        "question": "¿Cuáles son las cuatro concepciones curriculares identificadas en el estudio del diseño y desarrollo curricular?",
+        "options": {
+            "A": "Normativa, institucional, departamental y de aula.",
+            "B": "Sociológica, psicológica, epistemológica y pedagógica.",
+            "C": "Tradicional, técnica, práctica y crítica.",
+            "D": "Diagnóstica, formativa, inclusiva y competencial."
+        },
+        "correct": "C",
+        "justification": "El material identifica explícitamente cuatro concepciones curriculares: tradicional, técnica, práctica y crítica."
+    },
+    {
+        "id": "DIDA-T4-05",
+        "num": 5,
+        "question": "Según Coll (1987), ¿qué aporta la fuente sociológica al diseño curricular?",
+        "options": {
+            "A": "La estructura interna y la organización del conocimiento propio de cada disciplina científica.",
+            "B": "El conocimiento científico sobre los procesos de desarrollo y aprendizaje del alumnado.",
+            "C": "La experiencia acumulada por el profesorado y las distintas teorías educativas vigentes.",
+            "D": "Las demandas y los valores propios de la sociedad en la que se inserta la educación."
+        },
+        "correct": "D",
+        "justification": "En la clasificación de las fuentes del currículum de Coll (1987), la fuente sociológica es la encargada de aportar las demandas y valores de la sociedad."
+    },
+    {
+        "id": "DIDA-T4-06",
+        "num": 6,
+        "question": "Un equipo docente está revisando la lógica interna de su materia para decidir en qué orden secuenciar los conceptos fundamentales antes de impartirlos. ¿Qué fuente del currículum de Coll (1987) está aplicando principalmente?",
+        "options": {
+            "A": "La fuente epistemológica.",
+            "B": "La fuente psicológica.",
+            "C": "La fuente sociológica.",
+            "D": "La fuente pedagógica."
+        },
+        "correct": "A",
+        "justification": "La fuente epistemológica es la que aporta la estructura y organización del conocimiento de cada disciplina, orientando cómo secuenciar sus saberes."
+    },
+    {
+        "id": "DIDA-T4-07",
+        "num": 7,
+        "question": "¿Qué diferencia a la fuente psicológica de la fuente pedagógica en el modelo de Coll (1987)?",
+        "options": {
+            "A": "La psicológica atiende a las demandas sociales, mientras que la pedagógica define los Reales Decretos.",
+            "B": "La psicológica aporta el conocimiento de los procesos de desarrollo y aprendizaje del alumnado, mientras que la pedagógica recoge la experiencia docente y las teorías educativas.",
+            "C": "La psicológica organiza los contenidos disciplinares, mientras que la pedagógica determina exclusivamente los estándares de evaluación.",
+            "D": "La psicológica se aplica únicamente en el nivel macro de concreción y la pedagógica se restringe al nivel meso."
+        },
+        "correct": "B",
+        "justification": "Según Coll (1987), la fuente psicológica aporta el conocimiento sobre los procesos de desarrollo y aprendizaje del alumnado, mientras que la pedagógica integra la experiencia docente y las teorías educativas."
+    },
+    {
+        "id": "DIDA-T4-08",
+        "num": 8,
+        "question": "¿Cómo se relacionan entre sí las cuatro fuentes del currículum propuestas por Coll (1987) durante el diseño curricular?",
+        "options": {
+            "A": "Interactúan dinámicamente al elaborar el diseño curricular.",
+            "B": "Se aplican de manera estrictamente secuencial y excluyente según la etapa educativa.",
+            "C": "Se subordinan jerárquicamente a la fuente sociológica, que anula a las demás en caso de conflicto.",
+            "D": "Operan únicamente en el primer nivel de concreción normativa sin repercusión en el aula."
+        },
+        "correct": "A",
+        "justification": "Coll (1987) señala que las cuatro fuentes (sociológica, psicológica, epistemológica y pedagógica) interactúan dinámicamente al elaborar el diseño curricular."
+    },
+    {
+        "id": "DIDA-T4-09",
+        "num": 9,
+        "question": "¿Cuáles son los tres niveles de concreción curricular y sus respectivas escalas?",
+        "options": {
+            "A": "Normativo (macro), centro (meso) y aula (micro).",
+            "B": "Estatal (micro), autonómico (meso) y familiar (macro).",
+            "C": "Teórico (macro), disciplinar (meso) y evaluativo (micro).",
+            "D": "Pedagógico (micro), sociológico (meso) y epistemológico (macro)."
+        },
+        "correct": "A",
+        "justification": "El currículum se concreta progresivamente en tres niveles: el nivel normativo (escala macro), el nivel de centro (escala meso) y el nivel de aula (escala micro)."
+    },
+    {
+        "id": "DIDA-T4-10",
+        "num": 10,
+        "question": "¿Qué documentos o referentes corresponden al segundo nivel de concreción curricular (nivel de centro o meso)?",
+        "options": {
+            "A": "Los Reales Decretos y los marcos legales generales.",
+            "B": "El Proyecto Educativo de Centro (PEC) y el Proyecto Curricular de Centro (PCC).",
+            "C": "La programación didáctica y la programación de aula.",
+            "D": "Los estándares de aprendizaje evaluables y las rúbricas individuales."
+        },
+        "correct": "B",
+        "justification": "En el segundo nivel de concreción curricular (centro, escala meso), los referentes indicados son el Proyecto Educativo de Centro (PEC) y el Proyecto Curricular de Centro (PCC)."
+    },
+    {
+        "id": "DIDA-T4-11",
+        "num": 11,
+        "question": "¿En qué nivel de concreción curricular se sitúan la programación didáctica y la programación de aula?",
+        "options": {
+            "A": "En el primer nivel (normativo / macro).",
+            "B": "En el segundo nivel (centro / meso).",
+            "C": "En el tercer nivel (aula / micro).",
+            "D": "En el nivel transversal externo al diseño curricular."
+        },
+        "correct": "C",
+        "justification": "La programación didáctica y la programación de aula constituyen los referentes del tercer nivel de concreción curricular, correspondiente a la escala micro (aula)."
+    },
+    {
+        "id": "DIDA-T4-12",
+        "num": 12,
+        "question": "¿Qué doble exigencia debe cumplir el tránsito progresivo entre los distintos niveles de concreción curricular?",
+        "options": {
+            "A": "Garantizar la literalidad normativa absoluta y suprimir cualquier adaptación al contexto del centro.",
+            "B": "Conservar la coherencia entre niveles y, al mismo tiempo, permitir flexibilidad para adaptar las propuestas.",
+            "C": "Priorizar las decisiones individuales del aula sobre los marcos legales y el Proyecto Educativo de Centro.",
+            "D": "Sustituir los objetivos generales por criterios de calificación exclusivamente cuantitativos."
+        },
+        "correct": "B",
+        "justification": "Cada nivel de concreción curricular traduce el anterior y debe conservar la coherencia con él, a la vez que permite la flexibilidad necesaria para contextualizar la enseñanza."
+    },
+    {
+        "id": "DIDA-T4-13",
+        "num": 13,
+        "question": "Dentro de la evaluación en el diseño curricular, ¿qué función cumplen los criterios de evaluación frente a los estándares?",
+        "options": {
+            "A": "Los criterios definen qué se espera del alumnado, mientras que los estándares concretan esas expectativas.",
+            "B": "Los criterios miden únicamente la asistencia a clase, mientras que los estándares regulan los horarios del centro.",
+            "C": "Los criterios establecen las leyes educativas generales, mientras que los estándares diseñan los métodos didácticos.",
+            "D": "Los criterios se aplican solo en la evaluación inicial y los estándares únicamente en las pruebas extraordinarias."
+        },
+        "correct": "A",
+        "justification": "En el diseño curricular, los criterios de evaluación definen qué se espera del alumnado y los estándares concretan esas expectativas para valorar el aprendizaje."
+    },
+    {
+        "id": "DIDA-T4-14",
+        "num": 14,
+        "question": "¿Qué rasgos deben caracterizar a la evaluación dentro del diseño curricular?",
+        "options": {
+            "A": "Debe ser exclusivamente sumativa, selectiva y centrada de forma prioritaria en los contenidos memorísticos.",
+            "B": "Debe ser formativa, inclusiva y vinculada a las competencias, sin centrarse únicamente en los contenidos.",
+            "C": "Debe aplicarse al margen de los objetivos y métodos para garantizar su objetividad administrativa.",
+            "D": "Debe limitarse a comprobar el cumplimiento literal de los Reales Decretos sin adaptarse al aula."
+        },
+        "correct": "B",
+        "justification": "La evaluación garantiza la coherencia entre objetivos, competencias, contenidos y métodos, y debe ser formativa, inclusiva y vinculada a las competencias, evitando centrarse solo en contenidos."
+    },
+    {
+        "id": "DIDA-T4-15",
+        "num": 15,
+        "question": "¿Qué diferencia existe entre el currículum oculto y el currículum transversal?",
+        "options": {
+            "A": "El currículum oculto transmite aprendizajes implícitos, mientras que el transversal incorpora valores y temas que atraviesan la práctica educativa.",
+            "B": "El currículum oculto recoge los Reales Decretos estatales, mientras que el transversal contiene las programaciones de aula.",
+            "C": "El currículum oculto se evalúa mediante exámenes oficiales, mientras que el transversal queda excluido de la práctica docente.",
+            "D": "El currículum oculto corresponde a la fuente epistemológica y el transversal a la fuente exclusivamente psicológica."
+        },
+        "correct": "A",
+        "justification": "El currículum oculto transmite aprendizajes implícitos en la vida escolar, mientras que el currículum transversal incorpora de forma intencionada valores y temas que atraviesan la práctica."
+    },
+    {
+        "id": "DIDA-T4-16",
+        "num": 16,
+        "question": "¿Cuál es la secuencia lógica de actuación que sigue el profesorado para concretar el currículum en su práctica docente?",
+        "options": {
+            "A": "1) Implementar la clase; 2) redactar el Proyecto Educativo de Centro; 3) evaluar; 4) consultar el marco curricular.",
+            "B": "1) Analizar el marco curricular; 2) contextualizar en el centro (PEC y PCC); 3) diseñar una programación de aula coherente; 4) implementar, evaluar y revisar la práctica.",
+            "C": "1) Aplicar estándares de evaluación; 2) seleccionar libros de texto; 3) modificar los Reales Decretos; 4) elaborar el PEC.",
+            "D": "1) Diseñar la programación de aula; 2) prescindir del PCC; 3) aplicar el currículum oculto; 4) calificar los contenidos."
+        },
+        "correct": "B",
+        "justification": "El proceso de concreción docente sigue cuatro pasos: analizar el marco curricular (competencias, objetivos, saberes y criterios), contextualizar en el centro (PEC y PCC), diseñar una programación de aula coherente e implementar, evaluar y revisar la práctica."
+    },
+    {
+        "id": "DIDA-T4-17",
+        "num": 17,
+        "question": "Un profesor de Secundaria diseña su programación de aula partiendo directamente de los Reales Decretos estatales, pero ignora las directrices del PEC y del PCC de su instituto. ¿Qué fallo comete respecto al desarrollo curricular?",
+        "options": {
+            "A": "Omite el segundo nivel de concreción (meso) y rompe la coherencia entre el marco normativo y la contextualización en el centro.",
+            "B": "Confunde la fuente sociológica de Coll con los estándares de evaluación de la etapa.",
+            "C": "Invierte el orden entre la evaluación formativa y la concepción curricular tradicional.",
+            "D": "Sustituye la didáctica por el currículum oculto al programar sus unidades didácticas."
+        },
+        "correct": "A",
+        "justification": "Para diseñar una programación de aula coherente (nivel micro), el docente debe contextualizar previamente el marco normativo (macro) teniendo en cuenta el PEC y el PCC del centro (nivel meso)."
+    },
+    {
+        "id": "DIDA-T4-18",
+        "num": 18,
+        "question": "En un departamento didáctico se debate si el profesorado debe limitarse a ejecutar sin cambios los documentos oficiales o adaptarlos a su realidad educativa. ¿Qué postura respalda el desarrollo curricular?",
+        "options": {
+            "A": "El docente debe actuar como mero aplicador técnico de los documentos legales para evitar desviaciones normativas.",
+            "B": "El docente no se limita a aplicar documentos: interpreta las exigencias legales, contextualiza, programa, implementa, evalúa y revisa.",
+            "C": "El docente debe sustituir los objetivos oficiales por sus propias preferencias disciplinares sin considerar el centro.",
+            "D": "El docente solo interviene en la fase de calificación final, dejando la planificación a las instancias administrativas."
+        },
+        "correct": "B",
+        "justification": "El profesorado asume un papel activo: no se limita a aplicar documentos, sino que interpreta las exigencias legales, contextualiza, programa, implementa, evalúa y revisa para convertir el currículum en una acción pedagógica viva."
+    },
+    {
+        "id": "DIDA-T4-19",
+        "num": 19,
+        "question": "¿Qué metáfora sintetiza la actitud que debe adoptar el futuro docente frente al currículum para evitar una visión meramente burocrática?",
+        "options": {
+            "A": "El currículum es una brújula, no un formulario.",
+            "B": "El currículum es un reglamento cerrado, no una propuesta abierta.",
+            "C": "El currículum es un inventario de contenidos, no una guía metodológica.",
+            "D": "El currículum es un examen estandarizado, no un proceso de aprendizaje."
+        },
+        "correct": "A",
+        "justification": "Para evitar una visión meramente burocrática y convertir el currículum en una acción pedagógica viva, el docente debe entender que el currículum es una brújula que orienta la práctica, no un simple formulario."
+    },
+    {
+        "id": "DIDA-T4-20",
+        "num": 20,
+        "question": "Al planificar una unidad didáctica, una docente observa que sus actividades fomentan el trabajo colaborativo, pero su evaluación consiste únicamente en una prueba escrita memorística de conceptos. ¿Qué principio del diseño curricular está vulnerando?",
+        "options": {
+            "A": "La coherencia curricular entre objetivos, competencias, contenidos, métodos y evaluación.",
+            "B": "La separación estricta entre el nivel normativo macro y el Proyecto Educativo de Centro.",
+            "C": "La primacía de la fuente epistemológica sobre el desarrollo psicológico del alumnado.",
+            "D": "La exclusión de los valores transversales dentro de la programación de aula."
+        },
+        "correct": "A",
+        "justification": "La evaluación debe mantener la coherencia curricular entre objetivos, competencias, contenidos y métodos, siendo formativa, inclusiva y vinculada a competencias en lugar de centrarse únicamente en contenidos."
+    }
+]

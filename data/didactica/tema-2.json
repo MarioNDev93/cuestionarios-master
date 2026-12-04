@@ -1,0 +1,262 @@
+[
+    {
+        "id": "DIDA-T2-01",
+        "num": 1,
+        "question": "¿Cuál es la idea central que define a la didáctica contemporánea?",
+        "options": {
+            "A": "Un sistema estático basado exclusivamente en la instrucción directa y la cobertura sistemática del temario oficial.",
+            "B": "Un entramado dinámico de tradiciones históricas, teorías sobre cómo aprende el alumnado y modelos de enseñanza integrables según el contexto.",
+            "C": "Una disciplina dedicada únicamente a la planificación curricular anglosajona y a la evaluación estandarizada de resultados.",
+            "D": "Un conjunto cerrado de técnicas conductistas orientadas a garantizar la transmisión unidireccional de conocimientos."
+        },
+        "correct": "B",
+        "justification": "La didáctica contemporánea se concibe como un entramado dinámico de tradiciones históricas, teorías sobre el aprendizaje y modelos de enseñanza que deben integrarse según el contexto, los objetivos y las características del alumnado."
+    },
+    {
+        "id": "DIDA-T2-02",
+        "num": 2,
+        "question": "¿Qué evolución histórica experimenta la didáctica respecto a sus enfoques pedagógicos?",
+        "options": {
+            "A": "Pasa de modelos centrados en la instrucción y la transmisión hacia enfoques activos, reflexivos, críticos y transformadores.",
+            "B": "Evoluciona desde enfoques constructivistas y cooperativos hacia sistemas centrados en el control técnico de la conducta.",
+            "C": "Avanza desde la planificación curricular anglosajona hacia la separación estricta entre los factores afectivos y cognitivos.",
+            "D": "Se desplaza desde el aprendizaje basado en competencias hacia la enseñanza magistral unidireccional."
+        },
+        "correct": "A",
+        "justification": "La evolución de la didáctica transita desde modelos centrados en la instrucción y la transmisión de contenidos hacia enfoques activos, reflexivos, críticos y transformadores."
+    },
+    {
+        "id": "DIDA-T2-03",
+        "num": 3,
+        "question": "¿En qué aspectos ponen respectivamente el acento las tradiciones didácticas europea y anglosajona?",
+        "options": {
+            "A": "La europea en la planificación curricular y la anglosajona en el acto didáctico y la formación integral.",
+            "B": "La europea en el enfoque tecnológico y conductista y la anglosajona en el aprendizaje por descubrimiento guiado.",
+            "C": "La europea en el acto didáctico y la formación integral, y la anglosajona en la planificación curricular.",
+            "D": "La europea en la evaluación auténtica de competencias y la anglosajona en la clase magistral expositiva."
+        },
+        "correct": "C",
+        "justification": "La tradición europea pone el acento en el acto didáctico y la formación integral, mientras que la anglosajona se centra en la planificación curricular, confluyendo ambas en la didáctica actual."
+    },
+    {
+        "id": "DIDA-T2-04",
+        "num": 4,
+        "question": "¿Qué teorías y enfoques orientan las decisiones didácticas en el aula contemporánea?",
+        "options": {
+            "A": "Únicamente las teorías conductistas y el enfoque tecnológico aplicado a la repetición de ejercicios.",
+            "B": "Las teorías cognitivas, socioculturales, la neuroeducación, las inteligencias múltiples y los estilos de aprendizaje.",
+            "C": "Exclusivamente las teorías hedonistas centradas en la búsqueda inmediata de bienestar en el aula.",
+            "D": "Los modelos de transmisión unidireccional basados en la separación entre emoción y cognición."
+        },
+        "correct": "B",
+        "justification": "Las decisiones didácticas se orientan por las teorías cognitivas, las teorías socioculturales, la neuroeducación, las inteligencias múltiples y los estilos de aprendizaje."
+    },
+    {
+        "id": "DIDA-T2-05",
+        "num": 5,
+        "question": "Según la Teoría de la Autodeterminación, ¿qué tres elementos fundamentales se destacan en relación con la motivación?",
+        "options": {
+            "A": "Memoria, repetición y disciplina.",
+            "B": "Hedonía, eudaimonía y transmisión.",
+            "C": "Autonomía, competencia y relación.",
+            "D": "Instrucción, cobertura y evaluación."
+        },
+        "correct": "C",
+        "justification": "La Teoría de la Autodeterminación destaca tres necesidades o pilares fundamentales vinculados a la motivación: autonomía, competencia y relación."
+    },
+    {
+        "id": "DIDA-T2-06",
+        "num": 6,
+        "question": "¿Cómo se aborda la relación entre los factores afectivos, la motivación y los procesos cognitivos en el aprendizaje?",
+        "options": {
+            "A": "Se consideran dimensiones independientes que deben trabajarse en momentos distintos de la secuencia didáctica.",
+            "B": "Se establece que la motivación y los factores afectivos son inseparables de lo cognitivo.",
+            "C": "Se afirma que los factores afectivos solo influyen en los modelos cooperativos, pero no en los constructivistas.",
+            "D": "Se sostiene que lo cognitivo determina el aprendizaje sin necesidad de atender a los aspectos motivacionales."
+        },
+        "correct": "B",
+        "justification": "La motivación y los factores afectivos se conciben como elementos inseparables de lo cognitivo dentro de los fundamentos psicopedagógicos del aprendizaje."
+    },
+    {
+        "id": "DIDA-T2-07",
+        "num": 7,
+        "question": "¿Qué distinción se establece entre hedonía y eudaimonía en el ámbito de los fundamentos psicopedagógicos?",
+        "options": {
+            "A": "Representan dos formas de entender la felicidad, destacándose especialmente el valor duradero del propósito.",
+            "B": "Son dos estrategias de aprendizaje cooperativo basadas en la interdependencia positiva y la responsabilidad individual.",
+            "C": "Constituyen las dos corrientes principales de la tradición didáctica europea frente a la anglosajona.",
+            "D": "Definen dos tipos de contenidos escolares: los conceptuales y los actitudinales."
+        },
+        "correct": "A",
+        "justification": "Hedonía y eudaimonía representan dos maneras de entender la felicidad, subrayándose de forma especial el valor duradero que aporta el propósito."
+    },
+    {
+        "id": "DIDA-T2-08",
+        "num": 8,
+        "question": "¿Cuál es la principal ventaja del modelo de enseñanza tradicional, técnico o transmisivo?",
+        "options": {
+            "A": "Fomenta aprendizajes profundos y el desarrollo del pensamiento crítico mediante el descubrimiento guiado.",
+            "B": "Promueve la inclusión y las habilidades sociales gracias a la interdependencia positiva entre iguales.",
+            "C": "Aporta claridad, orden y facilita la cobertura del temario.",
+            "D": "Garantiza la transferencia de los aprendizajes a situaciones reales y complejas del entorno."
+        },
+        "correct": "C",
+        "justification": "El modelo tradicional/transmisivo ofrece como ventajas principales la claridad, el orden y la cobertura del temario mediante la clase magistral y los ejercicios repetitivos."
+    },
+    {
+        "id": "DIDA-T2-09",
+        "num": 9,
+        "question": "¿Qué limitación o riesgo caracteriza al modelo didáctico tradicional o transmisivo?",
+        "options": {
+            "A": "Exige un diseño excesivamente complejo y una alta coordinación docente para evaluar de forma auténtica.",
+            "B": "Genera aprendizaje memorístico, poca reflexión y riesgo de aprendizaje superficial, ignorando la diversidad y el pensamiento crítico.",
+            "C": "Provoca una resistencia inicial del alumnado debido a la exigencia de responsabilidad individual en grupo.",
+            "D": "Requiere demasiados recursos materiales y un tiempo prolongado para que el alumno descubra los conceptos."
+        },
+        "correct": "B",
+        "justification": "Entre las limitaciones del modelo tradicional/transmisivo destacan el aprendizaje memorístico, la escasa reflexión, el riesgo de aprendizaje superficial y el hecho de ignorar la diversidad y el pensamiento crítico."
+    },
+    {
+        "id": "DIDA-T2-10",
+        "num": 10,
+        "question": "En el modelo constructivista o por descubrimiento, ¿qué papel desempeña el docente?",
+        "options": {
+            "A": "Actúa como transmisor unidireccional de información mediante exposiciones magistrales.",
+            "B": "Se limita a supervisar la distribución de roles en técnicas como jigsaw o 1-2-4.",
+            "C": "Ejerce como mediador y guía mediante el andamiaje, apoyándose en autores como Vygotsky.",
+            "D": "Aplica ejercicios repetitivos asociados al conductismo para asegurar la fijación del temario."
+        },
+        "correct": "C",
+        "justification": "En el modelo constructivista, el alumnado construye activamente el conocimiento y el docente actúa como mediador y guía proporcionando andamiaje (Vygotsky)."
+    },
+    {
+        "id": "DIDA-T2-11",
+        "num": 11,
+        "question": "¿Qué retos o limitaciones presenta la aplicación del modelo constructivista en el aula?",
+        "options": {
+            "A": "El riesgo de fomentar un aprendizaje superficial y puramente memorístico.",
+            "B": "La necesidad de tiempo, recursos y formación docente adecuada.",
+            "C": "La ausencia de participación activa por parte del alumnado durante el proceso.",
+            "D": "La imposibilidad de aplicarlo mediante metodologías como proyectos o aprendizaje basado en problemas."
+        },
+        "correct": "B",
+        "justification": "Aunque favorece aprendizajes profundos y el pensamiento crítico, el modelo constructivista tiene como limitaciones que requiere tiempo, recursos y formación docente."
+    },
+    {
+        "id": "DIDA-T2-12",
+        "num": 12,
+        "question": "¿Qué principios fundamentales articulan el modelo cooperativo o colaborativo?",
+        "options": {
+            "A": "La transmisión unidireccional y la repetición individual de ejercicios.",
+            "B": "El descubrimiento autónomo sin intervención ni guía por parte del profesorado.",
+            "C": "La interdependencia positiva y la responsabilidad individual al aprender juntos como motor.",
+            "D": "La separación de las habilidades sociales respecto a la adquisición de contenidos."
+        },
+        "correct": "C",
+        "justification": "El modelo cooperativo/colaborativo toma el aprender juntos como motor y se sustenta en la interdependencia positiva y la responsabilidad individual."
+    },
+    {
+        "id": "DIDA-T2-13",
+        "num": 13,
+        "question": "Un docente organiza su clase formando grupos donde cada estudiante domina una parte de la información para enseñársela después a sus compañeros, y combina esta dinámica con la estructura 1-2-4. ¿Qué modelo didáctico está aplicando?",
+        "options": {
+            "A": "Modelo tradicional o técnico.",
+            "B": "Modelo cooperativo o colaborativo.",
+            "C": "Modelo conductista unidireccional.",
+            "D": "Modelo exclusivamente magistral."
+        },
+        "correct": "B",
+        "justification": "Estrategias como el jigsaw (rompecabezas), el 1-2-4 y los equipos de aprendizaje son propias del modelo cooperativo/colaborativo."
+    },
+    {
+        "id": "DIDA-T2-14",
+        "num": 14,
+        "question": "¿Qué caracteriza principalmente al modelo didáctico competencial o funcional?",
+        "options": {
+            "A": "Centrarse en el saber hacer en contexto mediante aprendizajes aplicables a situaciones reales.",
+            "B": "Priorizar la memorización de conceptos teóricos al margen de su utilidad práctica.",
+            "C": "Sustituir la evaluación auténtica por pruebas repetitivas de carácter conductista.",
+            "D": "Reducir la enseñanza al desarrollo de la competencia digital de forma aislada."
+        },
+        "correct": "A",
+        "justification": "El modelo competencial o funcional se define por el saber hacer en contexto y por buscar un aprendizaje transferible y aplicable a situaciones reales (comunicación, digital, social, aprender a aprender)."
+    },
+    {
+        "id": "DIDA-T2-15",
+        "num": 15,
+        "question": "¿Cuáles son las principales dificultades o retos asociados al modelo competencial?",
+        "options": {
+            "A": "La falta de utilidad práctica de los aprendizajes y su escasa transferibilidad.",
+            "B": "La resistencia inicial del alumnado a trabajar en equipos heterogéneos.",
+            "C": "Su diseño complejo, la necesidad de coordinación docente y la evaluación auténtica.",
+            "D": "La excesiva dependencia de la clase magistral y la cobertura rígida del temario."
+        },
+        "correct": "C",
+        "justification": "Frente a su ventaja de generar aprendizajes transferibles y útiles, el modelo competencial plantea como retos el diseño complejo, la coordinación docente y la evaluación auténtica."
+    },
+    {
+        "id": "DIDA-T2-16",
+        "num": 16,
+        "question": "¿De qué estructura básica parte el acto didáctico antes de ampliarse con otros componentes interrelacionados?",
+        "options": {
+            "A": "Del triángulo didáctico formado por profesor, alumno y contenido.",
+            "B": "De la tríada compuesta por metodología, recursos y evaluación.",
+            "C": "Del eje formado por contexto educativo, neuroeducación y motivación.",
+            "D": "De la relación exclusiva entre objetivos, competencias y contenidos conceptuales."
+        },
+        "correct": "A",
+        "justification": "El acto didáctico se concibe como un sistema que parte del triángulo didáctico —profesor, alumno y contenido— y lo amplía con otros elementos que interactúan entre sí."
+    },
+    {
+        "id": "DIDA-T2-17",
+        "num": 17,
+        "question": "Dentro de los elementos del acto didáctico, ¿qué función cumplen los objetivos y las competencias?",
+        "options": {
+            "A": "Definen cómo enseñar y aprender en el aula.",
+            "B": "Definen el para qué de la enseñanza.",
+            "C": "Representan los materiales y herramientas disponibles.",
+            "D": "Constituyen el entorno educativo y social de referencia."
+        },
+        "correct": "B",
+        "justification": "En el sistema del acto didáctico, los objetivos y las competencias tienen la función de definir el para qué de la enseñanza, mientras que la metodología define el cómo."
+    },
+    {
+        "id": "DIDA-T2-18",
+        "num": 18,
+        "question": "En el marco del acto didáctico, ¿qué dimensiones abarca el elemento denominado «contenido»?",
+        "options": {
+            "A": "Autonomía, competencia y relación.",
+            "B": "Conceptos, procedimientos y actitudes.",
+            "C": "Docente, alumnado y contexto.",
+            "D": "Claridad, orden y cobertura del temario."
+        },
+        "correct": "B",
+        "justification": "Dentro de los componentes del acto didáctico, el contenido integra tres dimensiones: conceptos, procedimientos y actitudes."
+    },
+    {
+        "id": "DIDA-T2-19",
+        "num": 19,
+        "question": "¿Qué concepción sobre la educación aporta Freire en relación con las implicaciones para el futuro docente?",
+        "options": {
+            "A": "Educar consiste en garantizar la transmisión ordenada y neutral de los contenidos científicos.",
+            "B": "Educar no consiste solo en transmitir conocimientos, sino en crear condiciones para transformar la realidad.",
+            "C": "Educar implica aplicar exclusivamente técnicas conductistas para asegurar la eficacia instructiva.",
+            "D": "Educar supone priorizar la planificación curricular burocrática sobre la interacción en el aula."
+        },
+        "correct": "B",
+        "justification": "Entre las implicaciones para el futuro docente se recoge la idea de Freire según la cual educar no consiste únicamente en transmitir conocimientos, sino en crear condiciones para transformar la realidad."
+    },
+    {
+        "id": "DIDA-T2-20",
+        "num": 20,
+        "question": "Un profesor de secundaria diseña una unidad didáctica combinando explicaciones breves para estructurar los conceptos clave, trabajo mediante resolución de problemas con apoyo gradual y dinámicas en equipo para fomentar la inclusión y la autonomía del alumnado. ¿Con qué implicación docente es coherente esta actuación?",
+        "options": {
+            "A": "Con la necesidad de aplicar un único modelo didáctico puro sin mezclar enfoques distintos.",
+            "B": "Con la integración de enfoques según el contexto, el alumnado y los objetivos, combinando rigor y creatividad.",
+            "C": "Con la reducción del acto didáctico exclusivamente al triángulo tradicional profesor-alumno-contenido.",
+            "D": "Con la primacía del modelo transmisivo como única vía para lograr aprendizajes profundos."
+        },
+        "correct": "B",
+        "justification": "Las implicaciones para el futuro docente señalan la importancia de integrar distintos enfoques según el contexto, el alumnado y los objetivos, fundamentando la práctica en teorías del aprendizaje y diseñando propuestas innovadoras que combinen rigor y creatividad."
+    }
+]
