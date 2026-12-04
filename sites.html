@@ -313,7 +313,7 @@
 
       Didáctica: {
         id: "Didáctica",
-        code: "DIDA",
+        code: "Didáctica",
         name: "Didáctica e Innovación Docente",
         folder: "didactica",
         totalSubjectQuestions: 80,
@@ -353,8 +353,8 @@
         code: "BICE",
         name: "Bases de la Investigación y Calidad Educativa",
         folder: "bice",
-        totalSubjectQuestions: 140,
-        globalQuestions: 0,
+        totalSubjectQuestions: 180,
+        globalQuestions: 120,
         description: "Paradigmas, diseños metodológicos, instrumentos de recogida de datos, indicadores de calidad y ética en investigación educativa.",
         badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
         themes: [
@@ -387,6 +387,18 @@
             number: 5,
             title: "Tema 5, 6 y 7",
             questions: 60,
+          },
+          {
+            id: "tema-8",
+            number: 6,
+            title: "Tema 8",
+            questions: 20,
+          },
+          {
+            id: "tema-9",
+            number: 7,
+            title: "Tema 9",
+            questions: 20,
           },
         ]
       },
@@ -427,7 +439,7 @@
         code: "Programación (Informática)",
         name: "Programación y Diseño Curricular",
         folder: "pcei",
-        totalSubjectQuestions: 196,
+        totalSubjectQuestions: 116,
         globalQuestions: 80,
         description: "Niveles de concreción curricular, perfil de salida, competencias específicas, saberes básicos, criterios de evaluación y situaciones de aprendizaje.",
         badgeColor: "bg-indigo-50 text-indigo-700 border-indigo-200",
@@ -1056,6 +1068,7 @@
       const subjectCardsHtml = SUBJECT_ORDER.map((subjId, idx) => {
         const subj = SUBJECTS_DB[subjId];
         const totalQuestions = subj.totalSubjectQuestions;
+        const totalGlobalQuestions = subj.globalQuestions;
 
         return `
           <article
@@ -1088,7 +1101,7 @@
 
             <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
               <span class="text-xs font-medium text-slate-500">
-                ${subj.themes.length} temas · ${totalQuestions} preguntas
+                ${subj.themes.length} temas · ${totalQuestions} preguntas · ${totalGlobalQuestions} preguntas global 
               </span>
               <span class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 group-hover:translate-x-0.5 transition-transform">
                 Entrar

@@ -1,0 +1,262 @@
+[
+    {
+        "id": "BICE-T8-01",
+        "num": 1,
+        "question": "En el contexto del análisis de datos cuantitativos en investigación educativa, ¿qué diferencia fundamental existe entre un parámetro y un estadístico?",
+        "options": {
+            "A": "El parámetro describe una característica de toda la población estudiada, mientras que el estadístico resume esa medida en la muestra seleccionada.",
+            "B": "El parámetro se obtiene mediante estadística descriptiva sobre los casos observados, mientras que el estadístico estima el valor poblacional.",
+            "C": "El parámetro representa el valor observado en cada estudiante de la matriz de datos, mientras que el estadístico corresponde a la media grupal.",
+            "D": "El parámetro cuantifica la incertidumbre de la estimación muestral, mientras que el estadístico mide la dispersión individual de las puntuaciones."
+        },
+        "correct": "A",
+        "justification": "La población abarca todos los elementos con la característica estudiada y se describe mediante parámetros (como la media poblacional μ), mientras que la muestra es el subconjunto observado y se describe mediante estadísticos (como la media muestral x̄)."
+    },
+    {
+        "id": "BICE-T8-02",
+        "num": 2,
+        "question": "¿Cuál es la diferencia conceptual entre un dato perdido y un dato atípico dentro de una matriz de datos?",
+        "options": {
+            "A": "El dato perdido corresponde a un valor imputado estadísticamente, mientras que el dato atípico es un registro que se sitúa dentro de los bigotes del diagrama de caja.",
+            "B": "El dato perdido es un valor sin registrar en la matriz, mientras que el dato atípico sí está registrado pero se aleja mucho del resto de observaciones.",
+            "C": "El dato perdido ocurre únicamente en variables nominales dicotómicas, mientras que el dato atípico aparece exclusivamente en variables continuas.",
+            "D": "El dato perdido altera el cálculo de la mediana grupal, mientras que el dato atípico únicamente modifica el recuento de frecuencias absolutas."
+        },
+        "correct": "B",
+        "justification": "En una matriz de datos (filas para estudiantes y columnas para variables), un dato perdido es una casilla sin valor registrado, mientras que un dato atípico es un valor efectivamente registrado que se distancia notablemente del resto de puntuaciones."
+    },
+    {
+        "id": "BICE-T8-03",
+        "num": 3,
+        "question": "Un investigador registra el nivel de satisfacción del alumnado con una actividad en tres categorías: baja (4 estudiantes), media (9 estudiantes) y alta (7 estudiantes). ¿Qué tipo de variable es y qué frecuencia relativa acumulada corresponde a la categoría «media o baja»?",
+        "options": {
+            "A": "Variable nominal politómica, con una frecuencia relativa acumulada de 0,45.",
+            "B": "Variable ordinal, con una frecuencia relativa acumulada de 0,65.",
+            "C": "Variable cuantitativa discreta, con una frecuencia relativa acumulada de 0,65.",
+            "D": "Variable ordinal, con una frecuencia relativa acumulada de 0,45."
+        },
+        "correct": "B",
+        "justification": "La satisfacción (baja, media, alta) es una variable ordinal porque establece categorías con un orden interno, lo que permite acumular frecuencias sumando hasta la categoría incluida: (4 + 9) / 20 = 13 / 20 = 0,65."
+    },
+    {
+        "id": "BICE-T8-04",
+        "num": 4,
+        "question": "Al agrupar una variable cuantitativa en intervalos de clase, como el intervalo «de 5 a menos de 10 horas» con 8 casos registrados, ¿qué consecuencia metodológica implica esta agrupación y cuál es su marca de clase?",
+        "options": {
+            "A": "Se conserva el valor exacto de cada observación individual y su marca de clase es 5.",
+            "B": "Se pierde el valor exacto de cada caso individual y su marca de clase es 7,5.",
+            "C": "Se incrementa la precisión de la desviación típica y su marca de clase es 8.",
+            "D": "Se eliminan los límites exactos del intervalo y su marca de clase es 2,5."
+        },
+        "correct": "B",
+        "justification": "Agrupar datos en intervalos conlleva perder el valor exacto de cada caso individual; la marca de clase es el punto medio del intervalo, que entre 5 y 10 corresponde a 7,5 (con amplitud 5)."
+    },
+    {
+        "id": "BICE-T8-05",
+        "num": 5,
+        "question": "¿Cuál de las siguientes medidas de dispersión expresa la anchura del 50 % central de una distribución ordenada y resulta especialmente adecuada junto con la mediana?",
+        "options": {
+            "A": "El rango o recorrido total.",
+            "B": "La varianza muestral.",
+            "C": "El rango intercuartílico (RIC).",
+            "D": "El coeficiente de variación."
+        },
+        "correct": "C",
+        "justification": "El rango intercuartílico (RIC = Q3 − Q1) mide la distancia entre el tercer y el primer cuartil, delimitando exactamente la amplitud del 50 % central de las puntuaciones ordenadas."
+    },
+    {
+        "id": "BICE-T8-06",
+        "num": 6,
+        "question": "Dos grupos de cinco estudiantes obtienen exactamente la misma media de 6 puntos en una prueba, pero el grupo A presenta una desviación típica muestral de 0,71 y el grupo B de 3,16. ¿Qué interpretación correcta se desprende de estos resultados?",
+        "options": {
+            "A": "El grupo A es más homogéneo en sus puntuaciones que el grupo B, mostrando que la media por sí sola oculta diferencias de variabilidad.",
+            "B": "El grupo B presenta un rendimiento promedio superior al del grupo A al tener mayor dispersión respecto al centro.",
+            "C": "El grupo A tiene una distribución con asimetría positiva pronunciada, mientras que el grupo B es perfectamente simétrico.",
+            "D": "El grupo B tiene un error estándar menor que el grupo A debido a la mayor amplitud de sus puntuaciones extremas."
+        },
+        "correct": "A",
+        "justification": "Una desviación típica menor indica que las puntuaciones se agrupan más cerca de la media (mayor homogeneidad en el grupo A frente a mayor heterogeneidad en el B), lo que demuestra que dos grupos con igual media pueden diferir notablemente en dispersión."
+    },
+    {
+        "id": "BICE-T8-07",
+        "num": 7,
+        "question": "En un examen normativo de grupo, la calificación de una estudiante se sitúa en el percentil 75 (P75) y su puntuación típica es z = +1. ¿Cómo deben interpretarse ambos indicadores?",
+        "options": {
+            "A": "La estudiante ha acertado el 75 % de las preguntas del examen y su nota supera en 1 punto bruto la mediana del grupo.",
+            "B": "La estudiante iguala o supera aproximadamente al 75 % de las puntuaciones del grupo y su nota se sitúa una desviación típica por encima de la media.",
+            "C": "La estudiante se encuentra en el 25 % inferior de la clase y su puntuación equivale al límite exterior superior del diagrama de caja.",
+            "D": "La estudiante iguala exactamente al cuartil 1 (Q1) de la distribución y su nota coincide con el promedio del 50 % central."
+        },
+        "correct": "B",
+        "justification": "El percentil P75 equivale a Q3 e indica que la puntuación iguala o supera aproximadamente al 75 % del grupo (con independencia del porcentaje de aciertos), mientras que z = (x − x̄)/s = +1 sitúa el valor una desviación típica por encima de la media."
+    },
+    {
+        "id": "BICE-T8-08",
+        "num": 8,
+        "question": "En la construcción de un diagrama de caja y bigotes (boxplot), ¿cómo se determinan los límites habituales para identificar valores atípicos y dónde termina cada bigote?",
+        "options": {
+            "A": "Los límites se calculan mediante x̄ ± 2 × DT, y cada bigote se extiende exactamente hasta esos dos valores teóricos.",
+            "B": "Los límites se calculan como Q1 − 1,5 × RIC y Q3 + 1,5 × RIC, y cada bigote termina en el dato observado más extremo dentro de dichos límites.",
+            "C": "Los límites corresponden al mínimo y al máximo absolutos de la muestra, y cada bigote representa el 25 % de los casos atípicos.",
+            "D": "Los límites se fijan en P10 y P90, y cada bigote se prolonga hasta los valores que superan Q3 + 3 × RIC."
+        },
+        "correct": "B",
+        "justification": "En el diagrama de caja, las cercas interiores se sitúan en Q1 − 1,5 × RIC y Q3 + 1,5 × RIC; cada bigote finaliza en el dato observado más extremo que aún permanece dentro de esos límites, señalándose por separado los puntos exteriores."
+    },
+    {
+        "id": "BICE-T8-09",
+        "num": 9,
+        "question": "¿Qué efecto produce una distribución con asimetría positiva marcada sobre la forma y las medidas de tendencia central?",
+        "options": {
+            "A": "Presenta una cola alargada hacia los valores bajos, desplazando la media hacia la izquierda respecto a la mediana.",
+            "B": "Presenta una cola alargada hacia los valores altos, lo que puede desplazar la media hacia la derecha.",
+            "C": "Muestra ambos lados con una forma simétrica pero con colas mucho más ligeras que la distribución normal.",
+            "D": "Hace que la media, la mediana y la moda coincidan exactamente en el centro de la caja intercuartílica."
+        },
+        "correct": "B",
+        "justification": "La asimetría positiva se caracteriza por una cola extendida hacia los valores altos de la distribución, lo cual atrae y desplaza la media aritmética hacia la derecha."
+    },
+    {
+        "id": "BICE-T8-10",
+        "num": 10,
+        "question": "¿Cuál es la diferencia esencial entre la desviación típica (DT) y el error estándar (EE) en el análisis estadístico?",
+        "options": {
+            "A": "La DT se utiliza exclusivamente en contrastes de hipótesis no paramétricos, mientras que el EE se emplea en variables nominales.",
+            "B": "La DT describe la dispersión de los datos individuales en la muestra, mientras que el EE cuantifica cuánto puede variar una estimación entre muestras.",
+            "C": "La DT aumenta conforme crece el tamaño de la muestra, mientras que el EE permanece constante independientemente de n.",
+            "D": "La DT mide la magnitud del efecto poblacional en unidades brutas, mientras que el EE expresa la probabilidad de que H₀ sea verdadera."
+        },
+        "correct": "B",
+        "justification": "La desviación típica refleja la variabilidad o dispersión de las puntuaciones individuales respecto a su media, mientras que el error estándar mide la incertidumbre o variabilidad esperada de un estadístico estimador a través de distintas muestras."
+    },
+    {
+        "id": "BICE-T8-11",
+        "num": 11,
+        "question": "Al realizar un contraste de hipótesis con un nivel de significación α = 0,05, se obtiene un p-valor de 0,03. ¿Cuál es la interpretación correcta de este p-valor?",
+        "options": {
+            "A": "Existe un 3 % de probabilidad de que la hipótesis nula (H₀) sea verdadera en la población.",
+            "B": "Existe un 97 % de probabilidad de que los resultados se deban exclusivamente al azar muestral.",
+            "C": "Si H₀ y los supuestos del modelo fueran ciertos, la probabilidad de obtener un resultado tan extremo como el observado o más es del 3 %, por lo que se rechaza H₀.",
+            "D": "La magnitud práctica de la diferencia entre los grupos es pequeña, ya que el valor obtenido es inferior al umbral de 0,05."
+        },
+        "correct": "C",
+        "justification": "El p-valor indica la probabilidad de observar un resultado igual o más extremo que el obtenido asumiendo que H₀ y los supuestos del modelo se cumplen (no es la probabilidad de que H₀ sea cierta). Al ser p < 0,05, se rechaza H₀."
+    },
+    {
+        "id": "BICE-T8-12",
+        "num": 12,
+        "question": "En un estudio educativo se calcula un intervalo de confianza (IC) del 95 % para la diferencia de medias entre dos metodologías en un contraste bilateral, obteniendo el intervalo [−0,16; 0,66]. ¿Qué conclusión debe extraerse al nivel α = 0,05?",
+        "options": {
+            "A": "Se rechaza la hipótesis nula porque el extremo superior del intervalo es positivo y supera el valor de 0,50.",
+            "B": "No se rechaza la hipótesis nula al 5 % porque el intervalo de confianza incluye el valor 0 dentro de sus límites.",
+            "C": "Hay un 95 % de probabilidad de que el parámetro poblacional varíe aleatoriamente dentro de ese intervalo en cada medición.",
+            "D": "La estimación posee una precisión máxima porque el intervalo abarca tanto diferencias negativas como positivas."
+        },
+        "correct": "B",
+        "justification": "En un contraste bilateral y un IC del 95 % calculados con el mismo método, si el intervalo de confianza de la diferencia incluye el 0, los datos son compatibles con ausencia de efecto y no se rechaza H₀ al 5 %."
+    },
+    {
+        "id": "BICE-T8-13",
+        "num": 13,
+        "question": "Si en dos estudios distintos se observa exactamente la misma correlación positiva (r = 0,30), pero el primero cuenta con una muestra de n = 20 estudiantes y el segundo con n = 100, ¿qué ocurre al aumentar el tamaño muestral?",
+        "options": {
+            "A": "Aumenta la magnitud del coeficiente r y se ensancha el intervalo de confianza al incrementarse los grados de libertad.",
+            "B": "Se mantiene la magnitud observada (r = 0,30), pero aumenta la precisión de la estimación (IC más estrecho) y disminuye el p-valor.",
+            "C": "Disminuye el tamaño del efecto observado hasta acercarse a cero, manteniendo inalterado el error estándar de la correlación.",
+            "D": "Se duplica la dispersión de las puntuaciones individuales y aumenta la probabilidad de incluir el cero en el intervalo de confianza."
+        },
+        "correct": "B",
+        "justification": "Al aumentar el tamaño muestral manteniendo constante la magnitud observada (r = 0,30), mejora la precisión de la estimación (se reduce la anchura del IC, pasando de [−0,16; 0,66] a [0,11; 0,47]) y baja el p-valor (de 0,199 a 0,002), cambiando la decisión sobre la significación."
+    },
+    {
+        "id": "BICE-T8-14",
+        "num": 14,
+        "question": "En una tabla de contingencia de 2 × 2 con N = 40 estudiantes que relaciona recibir tutoría (20 con tutoría y 20 sin tutoría) con aprobar (23 aprobados y 17 suspensos), ¿cuál es la frecuencia esperada (E) de estudiantes con tutoría que aprueban bajo la hipótesis de independencia?",
+        "options": {
+            "A": "14,0",
+            "B": "11,5",
+            "C": "8,5",
+            "D": "10,0"
+        },
+        "correct": "B",
+        "justification": "Bajo la hipótesis de independencia, la frecuencia esperada de una celda se calcula como (total de fila × total de columna) / N. En este caso: (20 × 23) / 40 = 460 / 40 = 11,5."
+    },
+    {
+        "id": "BICE-T8-15",
+        "num": 15,
+        "question": "Al analizar una tabla de contingencia de 2 × 2 con recuentos pequeños donde alguna celda presenta una frecuencia esperada inferior a 5, ¿qué decisión metodológica recomienda el temario?",
+        "options": {
+            "A": "Calcular el coeficiente r de Pearson tras codificar las filas como 1 y 2.",
+            "B": "Valorar el uso de una prueba exacta, como la prueba exacta de Fisher, en lugar de depender únicamente de χ².",
+            "C": "Aplicar un análisis de varianza (ANOVA) de un factor para compensar los recuentos bajos.",
+            "D": "Sumar una constante a todas las frecuencias observadas hasta que superen el umbral de 10 casos por celda."
+        },
+        "correct": "B",
+        "justification": "La regla habitual para usar χ² exige que ninguna frecuencia esperada sea menor que 1 y al menos el 80 % sean iguales o superiores a 5; cuando los recuentos son pequeños en una tabla 2 × 2, se valora un método exacto como Fisher."
+    },
+    {
+        "id": "BICE-T8-16",
+        "num": 16,
+        "question": "¿Por qué resulta necesario acompañar el estadístico chi-cuadrado (χ²) con medidas como la V de Cramér o |φ| al analizar la relación entre variables categóricas?",
+        "options": {
+            "A": "Porque χ² solo indica si la relación entre las categorías es lineal o curvilínea, pero no detecta asociaciones monótonas.",
+            "B": "Porque χ² depende del tamaño muestral N y de los grados de libertad, por lo que una asociación pequeña puede resultar significativa en muestras grandes.",
+            "C": "Porque la V de Cramér corrige los sesgos de muestreo cuando los mismos estudiantes participan en medidas repetidas.",
+            "D": "Porque |φ| permite calcular el intervalo de confianza de la diferencia de medias en tablas de cualquier dimensión."
+        },
+        "correct": "B",
+        "justification": "El valor de χ² aumenta con el tamaño muestral N y su distribución depende de los grados de libertad; coeficientes como V de Cramér o |φ| permiten cuantificar la intensidad real de la asociación independientemente del tamaño de la muestra."
+    },
+    {
+        "id": "BICE-T8-17",
+        "num": 17,
+        "question": "Un investigador estudia la relación entre el tiempo de estudio (medido inicialmente en horas) y la calificación en un examen (en puntos), obteniendo una covarianza sxy = 3 y una correlación de Pearson r = 0,949. Si transforma el tiempo de estudio a minutos, ¿cómo cambian ambos estadísticos?",
+        "options": {
+            "A": "Tanto la covarianza como la correlación de Pearson se multiplican por 60 al cambiar la escala de medición.",
+            "B": "La covarianza cambia de magnitud y unidades (pasa a 180 minutos × puntos), mientras que la correlación de Pearson se mantiene invariable en r = 0,949.",
+            "C": "La covarianza permanece invariable en 3, mientras que la correlación de Pearson se reduce proporcionalmente al cambio de unidad.",
+            "D": "Ambos estadísticos cambian de signo si la media de minutos supera a la desviación típica de las calificaciones."
+        },
+        "correct": "B",
+        "justification": "La covarianza muestral depende de las unidades de medida de las variables (pasa de 3 horas × puntos a 180 minutos × puntos), mientras que la correlación de Pearson divide la covarianza por ambas desviaciones típicas, siendo adimensional e invariante ante cambios lineales de escala (r = 0,949)."
+    },
+    {
+        "id": "BICE-T8-18",
+        "num": 18,
+        "question": "Al inspeccionar un diagrama de dispersión entre dos variables cuantitativas se observa claramente una relación en forma de U (primero desciende y luego asciende) y se obtiene una correlación de Pearson r = 0. ¿Qué conclusión es correcta?",
+        "options": {
+            "A": "Existe independencia estadística total entre ambas variables, ya que r = 0 descarta cualquier patrón funcional.",
+            "B": "La correlación de Spearman resolvería adecuadamente el problema al captar con precisión relaciones cuadráticas en forma de U.",
+            "C": "Un valor r = 0 indica ausencia de tendencia lineal, pero no demuestra independencia; además, ni Pearson ni Spearman resumen bien un patrón en U.",
+            "D": "La covarianza entre ambas variables debe ser necesariamente positiva debido al tramo ascendente de la curva."
+        },
+        "correct": "C",
+        "justification": "Una correlación de Pearson igual a cero puede corresponder tanto a una nube sin relación como a una curva simétrica en U; por ello r = 0 no implica independencia, y ni Pearson (lineal) ni Spearman (monótona) describen bien relaciones que cambian de sentido."
+    },
+    {
+        "id": "BICE-T8-19",
+        "num": 19,
+        "question": "Una docente desea comparar el rendimiento académico medio de dos grupos independientes de estudiantes que han seguido metodologías distintas, pero observa que ambos grupos tienen tamaños diferentes y varianzas claramente desiguales. ¿Qué prueba estadística es especialmente recomendable?",
+        "options": {
+            "A": "La prueba t de Student clásica con estimación conjunta de la varianza.",
+            "B": "La prueba t de Welch, que estima las varianzas por separado y ajusta los grados de libertad.",
+            "C": "La prueba t para muestras relacionadas, analizando la diferencia dentro de cada pareja.",
+            "D": "La prueba de Friedman basada en rangos para medidas repetidas."
+        },
+        "correct": "B",
+        "justification": "Mientras que la t de Student clásica asume igualdad de varianzas, la t de Welch admite varianzas distintas estimándolas por separado y ajustando los grados de libertad, resultando especialmente útil cuando los grupos difieren en dispersión y tamaño."
+    },
+    {
+        "id": "BICE-T8-20",
+        "num": 20,
+        "question": "¿Cuál de las siguientes correspondencias entre diseño de investigación y prueba alternativa basada en rangos es correcta?",
+        "options": {
+            "A": "Dos medidas relacionadas (antes y después en el mismo alumnado) → Prueba U de Mann–Whitney.",
+            "B": "Tres o más grupos independientes → Prueba de Kruskal–Wallis.",
+            "C": "Tres o más medidas relacionadas en las mismas personas → Prueba de Wilcoxon de rangos con signo.",
+            "D": "Dos grupos independientes → Prueba de Friedman."
+        },
+        "correct": "B",
+        "justification": "Según la correspondencia de diseños y pruebas basadas en rangos: U de Mann–Whitney corresponde a 2 grupos independientes; Wilcoxon de rangos con signo a 2 medidas relacionadas; Kruskal–Wallis a 3 o más grupos independientes; y Friedman a 3 o más medidas relacionadas."
+    }
+]
