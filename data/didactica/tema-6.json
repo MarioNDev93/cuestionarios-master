@@ -1,0 +1,262 @@
+[
+    {
+        "id": "DIDA-T6-01",
+        "num": 1,
+        "question": "¿Cuál es la idea principal que define el papel del docente y la comprobación del aprendizaje en los métodos transmisivos?",
+        "options": {
+            "A": "El docente organiza y transmite el conocimiento, y la comprensión se verifica cuando el alumnado puede explicar o aplicar lo aprendido.",
+            "B": "El docente actúa exclusivamente como guía del descubrimiento y la comprensión se evalúa mediante la observación de proyectos autónomos.",
+            "C": "El docente facilita recursos manipulativos y la comprensión se demuestra únicamente mediante la reproducción exacta de secuencias.",
+            "D": "El docente plantea problemas abiertos desde el inicio y la comprensión se mide por el grado de participación oral del grupo."
+        },
+        "correct": "A",
+        "justification": "En el enfoque transmisivo, el docente organiza y transmite el conocimiento, comprobándose la comprensión cuando el estudiante es capaz de explicar o aplicar lo aprendido."
+    },
+    {
+        "id": "DIDA-T6-02",
+        "num": 2,
+        "question": "¿Qué criterio permite distinguir entre sí los cinco métodos transmisivos (expositivo, demostrativo, memorístico, algorítmico y dialógico limitado)?",
+        "options": {
+            "A": "El nivel educativo en el que se imparte la asignatura.",
+            "B": "La acción que predomina en cada momento de la clase.",
+            "C": "El tipo de soporte tecnológico utilizado en el aula.",
+            "D": "La duración total de la sesión lectiva programada."
+        },
+        "correct": "B",
+        "justification": "Los cinco métodos transmisivos se diferencian atendiendo a la acción que predomina en cada momento de la clase, fijándose en qué hace el docente y qué se pide al alumnado."
+    },
+    {
+        "id": "DIDA-T6-03",
+        "num": 3,
+        "question": "¿En qué situaciones resulta especialmente útil emplear una guía clara propia del enfoque transmisivo?",
+        "options": {
+            "A": "En fases avanzadas de investigación autónoma donde se busca fomentar la creatividad divergente.",
+            "B": "En el primer contacto con contenidos complejos y en el aprendizaje de procedimientos que exigen precisión o seguridad.",
+            "C": "En sesiones destinadas exclusivamente al debate abierto y a la resolución colaborativa de conflictos.",
+            "D": "En actividades de evaluación entre iguales donde el grupo debe diseñar sus propios criterios."
+        },
+        "correct": "B",
+        "justification": "Una guía clara facilita el primer contacto con contenidos complejos y resulta adecuada para el aprendizaje de procedimientos que requieren precisión o seguridad."
+    },
+    {
+        "id": "DIDA-T6-04",
+        "num": 4,
+        "question": "¿Cuál es el principal problema o fallo asociado al uso exclusivo de métodos transmisivos?",
+        "options": {
+            "A": "Impide cubrir el temario dentro del tiempo establecido en la programación.",
+            "B": "Genera una sobrecarga emocional que bloquea la retención de datos básicos.",
+            "C": "El alumnado puede repetir una definición o secuencia pero tener dificultades para usarla ante un problema distinto.",
+            "D": "Obliga al profesorado a improvisar continuamente el orden de los contenidos."
+        },
+        "correct": "C",
+        "justification": "El límite fundamental del enfoque transmisivo es que el estudiante puede reproducir una definición o secuencia mecánica sin lograr transferirla o aplicarla a un problema diferente."
+    },
+    {
+        "id": "DIDA-T6-05",
+        "num": 5,
+        "question": "¿Cuál es la diferencia conceptual entre los términos «transmisivo» y «pasivo» en el contexto del aula?",
+        "options": {
+            "A": "«Transmisivo» se refiere a las clases teóricas y «pasivo» a las sesiones prácticas de laboratorio.",
+            "B": "«Transmisivo» describe cómo se enseña, mientras que «pasivo» describe una participación limitada de quien aprende.",
+            "C": "«Transmisivo» alude a la evaluación final y «pasivo» a la ausencia de retroalimentación docente.",
+            "D": "«Transmisivo» indica el uso de recursos digitales y «pasivo» el empleo exclusivo de la pizarra."
+        },
+        "correct": "B",
+        "justification": "El término «transmisivo» caracteriza la forma en que el docente enseña (organizando y presentando la información), mientras que «pasivo» describe el rol de participación limitada del estudiante."
+    },
+    {
+        "id": "DIDA-T6-06",
+        "num": 6,
+        "question": "¿Qué rasgo del enfoque transmisivo se manifiesta cuando la información circula principalmente del docente al grupo con un intercambio limitado?",
+        "options": {
+            "A": "Alta dirección docente.",
+            "B": "Estandarización procedimental.",
+            "C": "Comunicación unidireccional.",
+            "D": "Evaluación formativa continua."
+        },
+        "correct": "C",
+        "justification": "La comunicación unidireccional se reconoce cuando la información fluye mayoritariamente desde el profesor hacia el alumnado, existiendo únicamente preguntas puntuales."
+    },
+    {
+        "id": "DIDA-T6-07",
+        "num": 7,
+        "question": "¿Qué limitación conlleva una exposición prolongada en el método expositivo o clase magistral y cómo se recomienda mejorarla?",
+        "options": {
+            "A": "Favorece la pasividad y la comprensión superficial; conviene acotar su duración, incluir ejemplos y cerrar con una actividad de consolidación.",
+            "B": "Dificulta la síntesis de conceptos complejos; se mejora eliminando los ejemplos prácticos y ampliando el tiempo de disertación.",
+            "C": "Reduce el aprovechamiento del tiempo lectivo; se soluciona sustituyendo la explicación oral por la lectura silenciosa del manual.",
+            "D": "Provoca aprendizaje inerte por exceso de práctica; requiere suprimir cualquier actividad posterior a la exposición."
+        },
+        "correct": "A",
+        "justification": "Aunque el método expositivo permite sintetizar mucha información en poco tiempo, una duración excesiva genera pasividad y comprensión superficial, por lo que debe acotarse, apoyarse en ejemplos y cerrarse con una tarea de consolidación."
+    },
+    {
+        "id": "DIDA-T6-08",
+        "num": 8,
+        "question": "En el método demostrativo, ¿qué paso didáctico debe seguir a la observación por parte del alumnado para superar la mera imitación?",
+        "options": {
+            "A": "Memorizar en silencio el listado teórico de los materiales empleados.",
+            "B": "Que el estudiante pruebe la técnica por sí mismo y justifique sus decisiones.",
+            "C": "Responder a un cuestionario de preguntas cerradas sobre el orden de los pasos.",
+            "D": "Observar una segunda demostración idéntica realizada por otro compañero."
+        },
+        "correct": "B",
+        "justification": "La observación en el método demostrativo aporta una referencia visual, pero para evitar que se quede en simple imitación es necesario que el alumno ejecute la técnica y justifique sus decisiones."
+    },
+    {
+        "id": "DIDA-T6-09",
+        "num": 9,
+        "question": "¿Qué riesgo didáctico se asocia directamente al método memorístico o de repetición si no se vincula con la comprensión y un uso concreto?",
+        "options": {
+            "A": "La aparición de sobrecarga cognitiva por exceso de autonomía.",
+            "B": "La generación de aprendizaje inerte, dificultando aplicar lo recordado.",
+            "C": "La pérdida del control del ritmo de la clase por parte del profesorado.",
+            "D": "La imposibilidad de fijar vocabulario básico o sintaxis de un lenguaje."
+        },
+        "correct": "B",
+        "justification": "El método memorístico fija datos, reglas o vocabulario mediante la repetición, pero conlleva el riesgo de producir aprendizaje inerte (olvidar lo memorizado o no saber aplicarlo) si no se conecta con la comprensión y el uso."
+    },
+    {
+        "id": "DIDA-T6-10",
+        "num": 10,
+        "question": "¿Cómo se define el funcionamiento del método algorítmico o mecánico y cuál es su principal limitación?",
+        "options": {
+            "A": "El alumnado debate soluciones abiertas; su límite es la falta de precisión técnica.",
+            "B": "El alumnado sigue una secuencia fija de operaciones para automatizarla; su límite es que resulta insuficiente cuando cambian las condiciones.",
+            "C": "El docente formula preguntas con respuesta prevista; su límite es que no permite comprobar si el grupo recuerda los datos.",
+            "D": "El profesor realiza un experimento frente al grupo; su límite es que impide ofrecer una referencia visual clara."
+        },
+        "correct": "B",
+        "justification": "En el método algorítmico el estudiante sigue una secuencia fija de operaciones cuya repetición automatiza el procedimiento, pero esta rutina falla si cambian las condiciones del problema."
+    },
+    {
+        "id": "DIDA-T6-11",
+        "num": 11,
+        "question": "¿Qué mejora didáctica se propone para superar las limitaciones del método algorítmico o mecánico?",
+        "options": {
+            "A": "Aumentar el número de ejercicios idénticos hasta eliminar cualquier error.",
+            "B": "Explicar el porqué de cada paso y comparar distintas estrategias.",
+            "C": "Evitar que el alumnado conozca la finalidad de la secuencia hasta finalizarla.",
+            "D": "Sustituir la práctica procedimental por una exposición teórica magistral."
+        },
+        "correct": "B",
+        "justification": "Para evitar que la rutina mecánica sea insuficiente ante cambios de contexto, se recomienda explicar la razón de cada paso y comparar estrategias diferentes."
+    },
+    {
+        "id": "DIDA-T6-12",
+        "num": 12,
+        "question": "En el método dialógico limitado, ¿por qué acertar las preguntas del docente aporta poca información sobre el aprendizaje real?",
+        "options": {
+            "A": "Porque las preguntas son demasiado abiertas y admiten múltiples interpretaciones.",
+            "B": "Porque son preguntas cerradas con una respuesta prevista que solo comprueban el recuerdo, no el razonamiento.",
+            "C": "Porque el alumnado responde de forma anónima sin que el docente pueda identificar quién acierta.",
+            "D": "Porque se formulan antes de haber presentado los contenidos básicos del tema."
+        },
+        "correct": "B",
+        "justification": "El método dialógico limitado emplea preguntas cerradas con respuesta prevista para verificar qué recuerda el grupo, por lo que el acierto no revela el razonamiento subyacente."
+    },
+    {
+        "id": "DIDA-T6-13",
+        "num": 13,
+        "question": "Un docente de Informática proyecta en la pantalla cómo introducir una fórmula en una hoja de cálculo y pide después al alumnado que repita exactamente esos mismos pasos. ¿Qué combinación de métodos está aplicando?",
+        "options": {
+            "A": "Expositivo y dialógico limitado.",
+            "B": "Demostrativo y algorítmico.",
+            "C": "Memorístico y expositivo.",
+            "D": "Dialógico limitado y memorístico."
+        },
+        "correct": "B",
+        "justification": "Proyectar cómo se introduce la fórmula y se seleccionan referencias corresponde al método demostrativo, mientras que reproducir la secuencia de pasos mostrada corresponde al método algorítmico."
+    },
+    {
+        "id": "DIDA-T6-14",
+        "num": 14,
+        "question": "En una clase de Informática, ¿qué actuación docente ejemplifica el método dialógico limitado?",
+        "options": {
+            "A": "Presentar oralmente las diferencias estructurales entre una red LAN y una red WAN.",
+            "B": "Preguntar al grupo «¿Qué función se utiliza para sumar un rango?» esperando el nombre exacto de la función.",
+            "C": "Pedir al alumnado que recite de memoria la lista de comandos básicos del sistema operativo.",
+            "D": "Solicitar que justifiquen por qué han seleccionado unas celdas concretas en una hoja de cálculo."
+        },
+        "correct": "B",
+        "justification": "Formular una pregunta cerrada como «¿Qué función se utiliza para sumar un rango?» esperando una única respuesta prevista ilustra el método dialógico limitado."
+    },
+    {
+        "id": "DIDA-T6-15",
+        "num": 15,
+        "question": "Según la investigación de Stockard et al. (2018) recogida en el material, ¿qué conclusión se extrae sobre la Instrucción Directa?",
+        "options": {
+            "A": "Resulta ineficaz en las etapas iniciales del aprendizaje de cualquier disciplina.",
+            "B": "Ofrece buenos resultados en la adquisición rápida y precisa de conocimientos básicos.",
+            "C": "Sustituye con ventaja al aprendizaje activo en la resolución de problemas complejos.",
+            "D": "Equivale exactamente a impartir una clase magistral aislada sin estructuración previa."
+        },
+        "correct": "B",
+        "justification": "El metaanálisis de Stockard et al. (2018) señala que los programas estructurados de Instrucción Directa logran buenos resultados en la adquisición rápida y precisa de conocimientos básicos."
+    },
+    {
+        "id": "DIDA-T6-16",
+        "num": 16,
+        "question": "¿Qué fundamentación aporta Sweller et al. (2019) desde la teoría de la carga cognitiva respecto al uso de la guía docente?",
+        "options": {
+            "A": "La memoria de trabajo es ilimitada, por lo que el principiante debe explorar sin ayuda desde el principio.",
+            "B": "Guiar al principiante y estudiar ejemplos resueltos reduce la sobrecarga mental al iniciar un tema o procedimiento complejo.",
+            "C": "La sobrecarga cognitiva solo ocurre cuando se utilizan métodos de repetición y repaso guiado.",
+            "D": "Eliminar la guía docente en las primeras fases acelera la automatización de esquemas mentales."
+        },
+        "correct": "B",
+        "justification": "Según Sweller et al. (2019), dado que la memoria de trabajo tiene capacidad limitada, guiar al principiante (por ejemplo, mediante ejemplos resueltos) reduce la sobrecarga cognitiva al abordar contenidos complejos."
+    },
+    {
+        "id": "DIDA-T6-17",
+        "num": 17,
+        "question": "¿Qué hallazgo aporta el estudio de Kooloos et al. (2020) sobre la repetición y el repaso?",
+        "options": {
+            "A": "La repetición estructurada y el repaso guiado favorecen la retención de información a largo plazo, incluso cuando el repaso es receptivo.",
+            "B": "El repaso receptivo no produce ninguna mejora en la retención frente a la omisión total del repaso.",
+            "C": "Solo el repaso activo sin guía docente permite retener conocimientos conceptuales a largo plazo.",
+            "D": "La repetición perjudica la memoria a largo plazo si se realiza en las fases iniciales del aprendizaje."
+        },
+        "correct": "A",
+        "justification": "Kooloos et al. (2020) demostraron que quienes realizaron repetición estructurada y repaso guiado retuvieron más información a largo plazo que quienes no repasaron, obteniendo resultados similares entre modalidades de repaso."
+    },
+    {
+        "id": "DIDA-T6-18",
+        "num": 18,
+        "question": "¿En qué momentos del proceso educativo sitúa el material la principal utilidad de la transmisión docente?",
+        "options": {
+            "A": "En la evaluación final de proyectos abiertos y en el debate crítico.",
+            "B": "En las fases iniciales y en la estandarización, cuando interesa que todos aprendan una misma secuencia con precisión.",
+            "C": "Exclusivamente en el cierre de las unidades didácticas para sustituir la evaluación formativa.",
+            "D": "En las sesiones donde se busca que cada estudiante descubra un procedimiento distinto."
+        },
+        "correct": "B",
+        "justification": "Aunque el aprendizaje activo ofrece mejores resultados globales, la transmisión es especialmente útil en las fases iniciales del aprendizaje y en la estandarización de secuencias que requieren precisión."
+    },
+    {
+        "id": "DIDA-T6-19",
+        "num": 19,
+        "question": "Según la conclusión de Juan Antonio Moreno Murcia recogida en el tema, ¿cómo se transforma la transmisión en verdadera comprensión?",
+        "options": {
+            "A": "Aumentando el tiempo de exposición magistral y reduciendo las preguntas del alumnado.",
+            "B": "Pidiendo al alumnado que explique o justifique el porqué de sus elecciones tras reproducir un procedimiento.",
+            "C": "Limitando la evaluación a comprobar si el estudiante memoriza la definición exacta del manual.",
+            "D": "Evitando cualquier tipo de práctica guiada antes de enfrentarse a un problema nuevo."
+        },
+        "correct": "B",
+        "justification": "La conclusión de Juan Antonio Moreno Murcia se concreta en pasar de la mera reproducción de una secuencia a pedir al alumnado que justifique sus decisiones (por ejemplo, por qué eligió determinadas celdas), comprobando así su comprensión."
+    },
+    {
+        "id": "DIDA-T6-20",
+        "num": 20,
+        "question": "¿Cómo se define el concepto de «transferencia» en el glosario del tema y qué fenómeno la dificulta?",
+        "options": {
+            "A": "Es la capacidad de repetir una definición sin errores; la dificulta la evaluación formativa.",
+            "B": "Es aplicar lo aprendido en una situación nueva; la dificulta el aprendizaje inerte.",
+            "C": "Es la transmisión unidireccional de datos del docente al grupo; la dificulta la Instrucción Directa.",
+            "D": "Es el repaso guiado de contenidos básicos; la dificulta la memoria de trabajo."
+        },
+        "correct": "B",
+        "justification": "La transferencia consiste en aplicar lo aprendido a una situación nueva, viéndose obstaculizada cuando se produce un aprendizaje inerte."
+    }
+]

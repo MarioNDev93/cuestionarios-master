@@ -1,0 +1,782 @@
+[
+    {
+        "id": "DIDA-T7-01",
+        "num": 1,
+        "question": "¿En qué consiste aprender de forma activa según los fundamentos de los métodos activos en educación?",
+        "options": {
+            "A": "En recibir información estructurada del docente y reproducirla con precisión en ejercicios repetitivos.",
+            "B": "En conectar lo nuevo con lo que ya se sabe, actuar y reflexionar para aplicar lo aprendido en otras situaciones.",
+            "C": "En memorizar conceptos clave de manera individual antes de realizar una prueba sumativa final.",
+            "D": "En seguir una secuencia de pasos cerrada diseñada por el docente sin necesidad de tomar decisiones."
+        },
+        "correct": "B",
+        "justification": "El documento define el aprendizaje activo como conectar lo nuevo con lo que ya se sabe, actuar y reflexionar para poder aplicar lo aprendido en otras situaciones."
+    },
+    {
+        "id": "DIDA-T7-02",
+        "num": 2,
+        "question": "¿Cuál es la diferencia entre implicación cognitiva e implicación activa?",
+        "options": {
+            "A": "La implicación cognitiva consiste en pensar activamente, mientras que la implicación activa reúne acción y reflexión.",
+            "B": "La implicación cognitiva requiere trabajo cooperativo en grupo, mientras que la implicación activa es siempre individual.",
+            "C": "La implicación cognitiva depende exclusivamente de la evaluación final, mientras que la implicación activa solo ocurre al inicio.",
+            "D": "La implicación cognitiva se centra en la manipulación física de materiales y la implicación activa en la memorización."
+        },
+        "correct": "A",
+        "justification": "Según las ideas clave del tema, la implicación cognitiva consiste en pensar activamente, mientras que la implicación activa reúne acción y reflexión, estando ambas sostenidas por la motivación y el sentido."
+    },
+    {
+        "id": "DIDA-T7-03",
+        "num": 3,
+        "question": "¿Qué papel desempeña el docente en el aprendizaje activo?",
+        "options": {
+            "A": "Transmite todos los contenidos de forma magistral y evita intervenir durante el proceso de investigación.",
+            "B": "Diseña la experiencia, guía el proceso y ajusta las ayudas mientras el estudiante asume el protagonismo.",
+            "C": "Delega completamente la planificación y la evaluación en el alumnado sin ofrecer retroalimentación.",
+            "D": "Controla el ritmo único de la clase mediante demostraciones paso a paso que el alumno debe imitar."
+        },
+        "correct": "B",
+        "justification": "En el aprendizaje activo el estudiante es protagonista (investiga, toma decisiones y explica lo aprendido), mientras que el docente diseña la experiencia, guía el proceso y ajusta las ayudas."
+    },
+    {
+        "id": "DIDA-T7-04",
+        "num": 4,
+        "question": "¿Qué requisito exige el aprendizaje significativo para que la nueva información adquiera sentido?",
+        "options": {
+            "A": "Que el alumnado realice un producto final ante una audiencia externa al centro educativo.",
+            "B": "Que existan conocimientos previos pertinentes, claros y disponibles con los que relacionar la información nueva.",
+            "C": "Que se aplique el ciclo de mejora continua PDCA al finalizar cada sesión de trabajo.",
+            "D": "Que el docente utilice exclusivamente recursos tecnológicos interactivos en el aula."
+        },
+        "correct": "B",
+        "justification": "El aprendizaje significativo exige conocimientos previos pertinentes, claros y disponibles con los que poder relacionar la información nueva."
+    },
+    {
+        "id": "DIDA-T7-05",
+        "num": 5,
+        "question": "¿Qué tres estrategias contribuyen a recordar lo aprendido y a elegir qué aplicar en cada situación?",
+        "options": {
+            "A": "Diagnosticar, pactar y supervisar.",
+            "B": "Evocar, espaciar y entrelazar.",
+            "C": "Exponer, demostrar y repetir.",
+            "D": "Idear, prototipar y difundir."
+        },
+        "correct": "B",
+        "justification": "El material señala explícitamente que evocar, espaciar y entrelazar ayudan a recordar y a elegir qué aplicar en cada situación."
+    },
+    {
+        "id": "DIDA-T7-06",
+        "num": 6,
+        "question": "¿Cómo se diferencian los proyectos, los problemas y los retos según las ideas clave del tema?",
+        "options": {
+            "A": "En proyectos se investiga una cuestión teórica, en problemas se actúa en el entorno y en retos se crea un producto.",
+            "B": "En proyectos se crea un producto o solución, en problemas se investiga para resolver una cuestión y en retos se actúa sobre una necesidad real del entorno.",
+            "C": "En proyectos se trabaja de forma individual, en problemas en parejas y en retos con todo el grupo clase.",
+            "D": "En proyectos no existe evaluación, en problemas se evalúa solo el producto y en retos se evalúa únicamente el proceso."
+        },
+        "correct": "B",
+        "justification": "El documento establece que en proyectos se crea un producto o solución, en problemas se investiga para resolver una cuestión y en retos se actúa sobre una necesidad real del entorno."
+    },
+    {
+        "id": "DIDA-T7-07",
+        "num": 7,
+        "question": "¿Qué dos condiciones fundamentales exige la cooperación en el aprendizaje?",
+        "options": {
+            "A": "Que todos realicen exactamente la misma tarea por separado y que reciban una calificación grupal única.",
+            "B": "Que el equipo necesite la contribución de todos y que cada integrante responda de su aprendizaje.",
+            "C": "Que el docente asigne todos los roles de forma fija y que el alumnado no participe en la evaluación.",
+            "D": "Que los grupos sean homogéneos en rendimiento y que compitan entre sí por una recompensa."
+        },
+        "correct": "B",
+        "justification": "La cooperación exige que el equipo necesite la contribución de todos sus miembros y que cada integrante responda individualmente de su propio aprendizaje."
+    },
+    {
+        "id": "DIDA-T7-08",
+        "num": 8,
+        "question": "¿Cuál es la doble función de la evaluación formativa en los métodos activos?",
+        "options": {
+            "A": "Calificar el resultado final del trimestre y clasificar al alumnado según su rendimiento.",
+            "B": "Informar de lo que hay que mejorar mientras aún se puede modificar el trabajo y permitir ajustar la enseñanza.",
+            "C": "Sustituir la retroalimentación del docente por una autoevaluación exclusivamente sumativa.",
+            "D": "Verificar únicamente el dominio de conocimientos previos antes de iniciar una unidad."
+        },
+        "correct": "B",
+        "justification": "La evaluación formativa informa de lo que hay que mejorar mientras aún se puede modificar el trabajo y, además, permite ajustar la enseñanza."
+    },
+    {
+        "id": "DIDA-T7-09",
+        "num": 9,
+        "question": "Según el cuadro sobre cómo se produce el aprendizaje activo, ¿qué aporta el principio de «Cognición» y qué autor lo respalda?",
+        "options": {
+            "A": "Orienta la atención mediante el interés y el sentido de la tarea; Deci y Ryan (2000).",
+            "B": "Relaciona la idea nueva con un concepto previo que le da significado; Ausubel (1963).",
+            "C": "Refuerza las conexiones mediante la práctica y la retroalimentación; Roediger y Butler (2011).",
+            "D": "Permite comprender y transferir lo aprendido a otro contexto al revisarlo; Brown, Roediger y McDaniel (2014)."
+        },
+        "correct": "B",
+        "justification": "El principio de Cognición relaciona la idea nueva con un concepto previo que le da significado, y su referencia en el tema es Ausubel (1963)."
+    },
+    {
+        "id": "DIDA-T7-10",
+        "num": 10,
+        "question": "¿Qué autores aparecen referenciados en el principio de «Emoción» del aprendizaje activo?",
+        "options": {
+            "A": "Deci y Ryan (2000).",
+            "B": "Roediger y Butler (2011).",
+            "C": "Ausubel (1963).",
+            "D": "Johnson et al. (1981)."
+        },
+        "correct": "A",
+        "justification": "En el principio de Emoción —donde el interés y el sentido de la tarea orientan la atención y ayudan a consolidar la memoria— la referencia del tema es Deci y Ryan (2000)."
+    },
+    {
+        "id": "DIDA-T7-11",
+        "num": 11,
+        "question": "¿Qué aporta el principio de «Acción» al aprendizaje activo y qué autores se citan como referencia?",
+        "options": {
+            "A": "Revisar qué se hizo y por qué para transferirlo a otro contexto; Brown, Roediger y McDaniel (2014).",
+            "B": "Practicar, recuperar lo aprendido y recibir retroalimentación para reforzar las conexiones; Roediger y Butler (2011).",
+            "C": "Relacionar la idea nueva con un concepto previo que le da significado; Ausubel (1963).",
+            "D": "Combinar seguridad emocional y desafío cognitivo para fomentar la autonomía; Allen et al. (2011)."
+        },
+        "correct": "B",
+        "justification": "El principio de Acción aporta que practicar, recuperar lo aprendido y recibir retroalimentación refuerzan las conexiones, citándose como referencia a Roediger y Butler (2011)."
+    },
+    {
+        "id": "DIDA-T7-12",
+        "num": 12,
+        "question": "¿Qué permite el principio de «Reflexión» según Brown, Roediger y McDaniel (2014)?",
+        "options": {
+            "A": "Orientar la atención inicial hacia una tarea mediante el interés emocional.",
+            "B": "Revisar qué se hizo y por qué, lo que permite comprenderlo y transferirlo a otro contexto.",
+            "C": "Recuperar esquemas de la memoria a largo plazo antes de iniciar una explicación.",
+            "D": "Diseñar prototipos iniciales a partir de las opiniones de los destinatarios."
+        },
+        "correct": "B",
+        "justification": "El principio de Reflexión, respaldado por Brown, Roediger y McDaniel (2014), consiste en revisar qué se hizo y por qué, lo que permite comprenderlo y transferirlo a otro contexto."
+    },
+    {
+        "id": "DIDA-T7-13",
+        "num": 13,
+        "question": "En el primer principio del decálogo del aprendizaje activo («Conecta con lo que sabes»), ¿qué función cumple activar los conocimientos previos?",
+        "options": {
+            "A": "Sustituir la investigación del alumnado por una exposición detallada del docente.",
+            "B": "Recuperar de la memoria a largo plazo los esquemas que permiten interpretar lo nuevo.",
+            "C": "Evaluar de forma sumativa el nivel de competencia digital antes de usar las TIC.",
+            "D": "Establecer los roles que cada miembro desempeñará en el aprendizaje cooperativo."
+        },
+        "correct": "B",
+        "justification": "Activar conocimientos previos recupera de la memoria a largo plazo los esquemas que permiten interpretar lo nuevo, y una pregunta o situación familiar despierta curiosidad y hace visibles esas conexiones."
+    },
+    {
+        "id": "DIDA-T7-14",
+        "num": 14,
+        "question": "¿Qué actuación concreta en el aula ejemplifica el principio «Conecta con lo que sabes»?",
+        "options": {
+            "A": "Aplicar el ciclo PDCA tras presentar el producto final a una audiencia real.",
+            "B": "Antes de explicar, preguntar «¿Qué sé y qué quiero saber?» y pedir una experiencia relacionada.",
+            "C": "Realizar una prueba escrita individual para comprobar la retención tras una semana.",
+            "D": "Dividir al grupo en equipos heterogéneos y asignar tareas interdependientes."
+        },
+        "correct": "B",
+        "justification": "La aplicación práctica en el aula del principio «Conecta con lo que sabes» consiste en preguntar antes de explicar «¿Qué sé y qué quiero saber?» y pedir una experiencia relacionada."
+    },
+    {
+        "id": "DIDA-T7-15",
+        "num": 15,
+        "question": "¿Qué elementos combina el «apoyo a la autonomía» en el décimo principio del decálogo («Aprende en confianza y desafío»)?",
+        "options": {
+            "A": "Seguridad emocional y desafío cognitivo.",
+            "B": "Evaluación sumativa y competición entre equipos.",
+            "C": "Instrucción directa y repetición mecánica.",
+            "D": "Planificación logística y difusión externa."
+        },
+        "correct": "A",
+        "justification": "En el principio «Aprende en confianza y desafío», el apoyo a la autonomía combina seguridad emocional y desafío cognitivo."
+    },
+    {
+        "id": "DIDA-T7-16",
+        "num": 16,
+        "question": "¿Qué factores hacen que el alumnado se sienta capaz y se implique según el principio «Aprende en confianza y desafío»?",
+        "options": {
+            "A": "La ausencia de errores durante la ejecución y la calificación numérica inmediata.",
+            "B": "Un reto exigente y alcanzable, la aceptación del error y el reconocimiento del esfuerzo.",
+            "C": "La elección libre de los compañeros de equipo y la reducción de la dificultad de las tareas.",
+            "D": "La memorización previa de todos los conceptos teóricos antes de afrontar cualquier actividad."
+        },
+        "correct": "B",
+        "justification": "El documento indica que un reto exigente y alcanzable, la aceptación del error y el reconocimiento del esfuerzo hacen que el alumno se sienta capaz y se implique."
+    },
+    {
+        "id": "DIDA-T7-17",
+        "num": 17,
+        "question": "Un docente de Tecnología plantea un problema complejo pero accesible, anima al alumnado a probar soluciones sin penalizar los fallos iniciales y valora la constancia en el proceso. ¿Qué principio del decálogo está aplicando?",
+        "options": {
+            "A": "Conecta con lo que sabes.",
+            "B": "Aprende en confianza y desafío.",
+            "C": "Diseña tareas interdependientes.",
+            "D": "Valida y difunde la propuesta."
+        },
+        "correct": "B",
+        "justification": "La situación refleja el principio «Aprende en confianza y desafío», basado en el apoyo a la autonomía mediante un reto exigente y alcanzable, la aceptación del error y el reconocimiento del esfuerzo."
+    },
+    {
+        "id": "DIDA-T7-18",
+        "num": 18,
+        "question": "¿En cuántos apartados agrupa el tema las metodologías activas y cuántos de ellos desarrolla en profundidad?",
+        "options": {
+            "A": "Agrupa las metodologías en seis apartados y desarrolla cuatro de ellos.",
+            "B": "Agrupa las metodologías en nueve apartados y desarrolla tres de ellos.",
+            "C": "Agrupa las metodologías en ocho apartados y desarrolla todos por igual.",
+            "D": "Agrupa las metodologías en siete apartados y desarrolla dos de ellos."
+        },
+        "correct": "B",
+        "justification": "En el mapa de metodologías activas se indica que el tema agrupa las metodologías en nueve apartados y desarrolla tres de ellos (7.1 Proyectos, 7.2 Problemas y retos, y 7.3 Cooperativo)."
+    },
+    {
+        "id": "DIDA-T7-19",
+        "num": 19,
+        "question": "¿Qué elemento organiza el aprendizaje en el Aprendizaje Basado en Proyectos (7.1 · ABP)?",
+        "options": {
+            "A": "Una meta compartida que exige contribuciones individuales dentro de un equipo.",
+            "B": "Una pregunta guía y un producto auténtico para una audiencia.",
+            "C": "Un problema abierto que determina únicamente lo que se necesita saber sin producto final.",
+            "D": "El estudio autónomo de vídeos teóricos en casa antes de realizar ejercicios en clase."
+        },
+        "correct": "B",
+        "justification": "Según el mapa de metodologías activas, el apartado 7.1 · Proyectos (ABP) organiza el aprendizaje en torno a una pregunta guía y un producto auténtico para una audiencia."
+    },
+    {
+        "id": "DIDA-T7-20",
+        "num": 20,
+        "question": "¿Qué debe poder hacer el alumnado en el Aprendizaje Basado en Problemas (7.2 · PBL)?",
+        "options": {
+            "A": "Actuar sobre una problemática real del entorno y comprobar el efecto de su intervención.",
+            "B": "Integrar teoría y práctica para justificar una solución ante un problema abierto.",
+            "C": "Ayudar a sus compañeros de equipo y demostrar su propio aprendizaje mediante el ciclo PDCA.",
+            "D": "Diseñar un prototipo comercializable tras realizar entrevistas de empatía con usuarios."
+        },
+        "correct": "B",
+        "justification": "En el Aprendizaje Basado en Problemas (7.2 · ABP/PBL), un problema abierto determina lo que se necesita saber y el alumnado debe poder integrar teoría y práctica para justificar una solución."
+    },
+    {
+        "id": "DIDA-T7-21",
+        "num": 21,
+        "question": "¿En qué se diferencia el Aprendizaje Basado en Retos (7.2 · ABR/CBL) del Aprendizaje Basado en Problemas (7.2 · PBL)?",
+        "options": {
+            "A": "En los retos el alumnado define un desafío concreto dentro de una problemática real para actuar y comprobar el efecto de su intervención en el entorno.",
+            "B": "En los retos no se requiere investigación previa, mientras que en los problemas la investigación es la única fase del proceso.",
+            "C": "En los retos el trabajo es estrictamente individual, mientras que en los problemas se exige cooperación interdependiente.",
+            "D": "En los retos el docente proporciona la solución cerrada al inicio, mientras que en los problemas la solución es abierta."
+        },
+        "correct": "A",
+        "justification": "Mientras que en los problemas (PBL) un problema abierto determina lo que se necesita saber para justificar una solución, en los retos (ABR/CBL) el aprendizaje se organiza mediante un desafío concreto que el alumnado define dentro de una problemática real para actuar y comprobar el efecto de su intervención en el entorno."
+    },
+    {
+        "id": "DIDA-T7-22",
+        "num": 22,
+        "question": "¿Qué organiza el aprendizaje y qué debe hacer el alumnado en el Aprendizaje Cooperativo (7.3)?",
+        "options": {
+            "A": "Organiza una pregunta guía para crear un producto auténtico; el alumno debe investigar y presentar.",
+            "B": "Organiza una meta compartida que exige contribuciones individuales; el alumno debe ayudar a sus compañeros y demostrar su propio aprendizaje.",
+            "C": "Organiza un desafío real del entorno; el alumno debe implementar un piloto y validar su impacto.",
+            "D": "Organiza el estudio previo fuera del aula; el alumno debe resolver dudas complejas en clase."
+        },
+        "correct": "B",
+        "justification": "El apartado 7.3 · Cooperativo organiza el aprendizaje a partir de una meta compartida que exige contribuciones individuales, de modo que el alumno debe ayudar a sus compañeros y demostrar su propio aprendizaje."
+    },
+    {
+        "id": "DIDA-T7-23",
+        "num": 23,
+        "question": "¿Qué ambigüedad terminológica señala el tema respecto a las siglas «ABP»?",
+        "options": {
+            "A": "Se utilizan tanto para «Aprendizaje Basado en Proyectos» como para «Aprendizaje Basado en Problemas».",
+            "B": "Se utilizan indistintamente para «Aprendizaje Basado en Principios» y «Aprendizaje Basado en Prácticas».",
+            "C": "Se emplean para designar tanto el «Aprendizaje Basado en Procesos» como el «Aprendizaje Basado en Pares».",
+            "D": "Hacen referencia tanto al «Aprendizaje Basado en Prototipos» como al «Aprendizaje Basado en Participación»."
+        },
+        "correct": "A",
+        "justification": "El texto aclara que «ABP» tiene dos significados en el tema: en el apartado 7.1 significa «aprendizaje basado en proyectos», mientras que en la diapositiva 80 también se usa para «aprendizaje basado en problemas»."
+    },
+    {
+        "id": "DIDA-T7-24",
+        "num": 24,
+        "question": "¿Cómo funciona la metodología «Design Thinking» entre los apartados enumerados en el mapa de metodologías activas?",
+        "options": {
+            "A": "El primer contacto con los contenidos se realiza de forma autónoma fuera del aula y en clase se practica.",
+            "B": "Se diseña una solución a partir de las necesidades del destinatario y sus opiniones permiten revisarla y mejorarla en sucesivas pruebas.",
+            "C": "Se divide el temario en fragmentos expertos para que cada alumno enseñe su parte al resto del equipo.",
+            "D": "Se parte de una hipótesis científica cerrada que se comprueba mediante un experimento único en laboratorio."
+        },
+        "correct": "B",
+        "justification": "En el Design Thinking se diseña una solución a partir de las necesidades del destinatario, y sus opiniones permiten revisarla y mejorarla en sucesivas pruebas."
+    },
+    {
+        "id": "DIDA-T7-25",
+        "num": 25,
+        "question": "¿Cómo se caracteriza la «Clase invertida o Flipped Learning» en el tema?",
+        "options": {
+            "A": "En clase el docente expone toda la teoría y en casa el alumnado realiza los proyectos en equipo.",
+            "B": "El primer contacto con los contenidos se hace de forma autónoma y en clase se practica y se resuelven las cuestiones complejas.",
+            "C": "El alumnado diseña los exámenes teóricos y el docente los resuelve en el aula para modelar el pensamiento.",
+            "D": "Se sustituyen todas las sesiones presenciales por entornos virtuales de aprendizaje autogestionados."
+        },
+        "correct": "B",
+        "justification": "En la Clase invertida o Flipped Learning, el primer contacto con los contenidos se realiza de forma autónoma, mientras que en clase se practica y se resuelven las cuestiones complejas."
+    },
+    {
+        "id": "DIDA-T7-26",
+        "num": 26,
+        "question": "¿Qué función cumple el «docente como guía digital» en el uso de las tecnologías educativas?",
+        "options": {
+            "A": "Sustituir la interacción entre compañeros por plataformas de corrección automática individual.",
+            "B": "Elegir los recursos que ayudan a comprender, mejorar la técnica y mantener la motivación.",
+            "C": "Limitar el uso de las TIC exclusivamente a la presentación visual de los contenidos teóricos.",
+            "D": "Garantizar que todo el alumnado utilice exactamente las mismas aplicaciones sin opciones de creación."
+        },
+        "correct": "B",
+        "justification": "Las TIC facilitan la participación, la autonomía y la retroalimentación inmediata, y el docente como guía digital elige los recursos que ayudan a comprender, mejorar la técnica y mantener la motivación."
+    },
+    {
+        "id": "DIDA-T7-27",
+        "num": 27,
+        "question": "¿Qué indican los metaanálisis de Johnson et al. (1981), Springer et al. (1999) y Kyndt et al. (2013) citados en el tema?",
+        "options": {
+            "A": "Que los métodos tradicionales superan a los activos en retención conceptual a largo plazo en ciencias sociales.",
+            "B": "Que existen ventajas frente a los métodos tradicionales en rendimiento y motivación, destacando su aplicación en STEM, ciencias sociales y salud.",
+            "C": "Que el aprendizaje activo solo mejora la motivación en educación primaria, sin efectos significativos en etapas superiores.",
+            "D": "Que el uso de tecnologías educativas reduce la eficacia del aprendizaje cooperativo en disciplinas técnicas."
+        },
+        "correct": "B",
+        "justification": "Los metaanálisis citados de Johnson et al. (1981), Springer et al. (1999) y Kyndt et al. (2013) muestran ventajas frente a métodos tradicionales en rendimiento y motivación, destacando su aplicación en STEM, ciencias sociales y salud."
+    },
+    {
+        "id": "DIDA-T7-28",
+        "num": 28,
+        "question": "Según las aplicaciones citadas en el tema (diap. 117), ¿qué técnica cooperativa se emplea en Psicología Educativa para comprender teorías?",
+        "options": {
+            "A": "STAD.",
+            "B": "Jigsaw.",
+            "C": "Team-Based Learning.",
+            "D": "Design Thinking."
+        },
+        "correct": "B",
+        "justification": "El documento señala explícitamente que en Psicología Educativa se emplea Jigsaw para comprender teorías."
+    },
+    {
+        "id": "DIDA-T7-29",
+        "num": 29,
+        "question": "¿Qué resultado concreto se destaca en el ejemplo de aplicación de STAD en Álgebra Lineal?",
+        "options": {
+            "A": "Un incremento del 50 % al 75 % en la asistencia a las sesiones prácticas.",
+            "B": "Un aumento del 65 % al 85 % en el porcentaje de aprobados.",
+            "C": "Una reducción del 40 % en el tiempo necesario para completar el temario.",
+            "D": "Una mejora del 70 % al 90 % en la satisfacción con los recursos digitales."
+        },
+        "correct": "B",
+        "justification": "En el apartado de aplicaciones que cita el tema, el ejemplo de STAD en Álgebra Lineal muestra que se pasa del 65 % al 85 % de aprobados."
+    },
+    {
+        "id": "DIDA-T7-30",
+        "num": 30,
+        "question": "¿Qué otras dos aplicaciones disciplinares se mencionan junto a Jigsaw en Psicología Educativa y STAD en Álgebra Lineal?",
+        "options": {
+            "A": "Simulaciones en Economía y debates en Historia Contemporánea.",
+            "B": "Los proyectos de Felder en Ingeniería Química y la mejora de la competencia clínica con Team-Based Learning en Enfermería.",
+            "C": "El aula invertida en Física y los estudios de caso en Derecho Mercantil.",
+            "D": "El ciclo PDCA en Administración de Empresas y los portafolios en Bellas Artes."
+        },
+        "correct": "B",
+        "justification": "Junto a Jigsaw en Psicología Educativa y STAD en Álgebra Lineal, el tema cita los proyectos de Felder en Ingeniería Química y la mejora de la competencia clínica con Team-Based Learning en Enfermería."
+    },
+    {
+        "id": "DIDA-T7-31",
+        "num": 31,
+        "question": "¿De cuántas fases constan las secuencias metodológicas comparadas en el repaso final para Proyectos, Problemas/Retos y Cooperativo?",
+        "options": {
+            "A": "De seis fases cada una.",
+            "B": "De ocho fases cada una.",
+            "C": "De diez fases cada una.",
+            "D": "De cinco fases cada una."
+        },
+        "correct": "B",
+        "justification": "El cuadro comparativo final recoge explícitamente «Las tres secuencias de ocho fases» correspondientes a Proyectos (7.1), Problemas y retos (7.2) y Cooperativo (7.3)."
+    },
+    {
+        "id": "DIDA-T7-32",
+        "num": 32,
+        "question": "¿Cuál es la primera fase tanto en la secuencia de Proyectos (7.1) como en la de Problemas y retos (7.2)?",
+        "options": {
+            "A": "Diagnosticar el grupo.",
+            "B": "Analizar el contexto.",
+            "C": "Formular el reto.",
+            "D": "Preparar logística y motivación."
+        },
+        "correct": "B",
+        "justification": "En la tabla de las tres secuencias de ocho fases, la Fase 1 tanto de 7.1 · Proyectos como de 7.2 · Problemas y retos es «Analizar el contexto»."
+    },
+    {
+        "id": "DIDA-T7-33",
+        "num": 33,
+        "question": "¿En qué consiste la primera fase de la secuencia del Aprendizaje Cooperativo (7.3)?",
+        "options": {
+            "A": "Analizar el contexto.",
+            "B": "Diagnosticar el grupo.",
+            "C": "Diseñar tareas interdependientes.",
+            "D": "Formar equipos y pactar metas."
+        },
+        "correct": "B",
+        "justification": "La Fase 1 de la secuencia de ocho fases del Aprendizaje Cooperativo (7.3) es «Diagnosticar el grupo»."
+    },
+    {
+        "id": "DIDA-T7-34",
+        "num": 34,
+        "question": "¿Qué diferencia existe en la Fase 2 entre Proyectos (7.1), Problemas y retos (7.2) y Cooperativo (7.3)?",
+        "options": {
+            "A": "En Proyectos se diseña el proyecto, en Problemas y retos se formula el reto, y en Cooperativo se forman equipos y pactan metas.",
+            "B": "En Proyectos se planifican tareas, en Problemas y retos se investiga, y en Cooperativo se desarrollan habilidades sociales.",
+            "C": "En Proyectos se prepara la logística, en Problemas y retos se crea un prototipo, y en Cooperativo se supervisa.",
+            "D": "En Proyectos se analiza el contexto, en Problemas y retos se implementa el piloto, y en Cooperativo se aplica el ciclo PDCA."
+        },
+        "correct": "A",
+        "justification": "En la Fase 2 de las secuencias: en 7.1 · Proyectos se realiza «Diseñar el proyecto», en 7.2 · Problemas y retos «Formular el reto», y en 7.3 · Cooperativo «Formar equipos y pactar metas»."
+    },
+    {
+        "id": "DIDA-T7-35",
+        "num": 35,
+        "question": "¿Qué acciones se llevan a cabo en la Fase 3 de la secuencia de Proyectos (7.1)?",
+        "options": {
+            "A": "Investigar las fuentes disponibles.",
+            "B": "Planificar tareas, roles y evaluación.",
+            "C": "Preparar logística y motivación.",
+            "D": "Presentar y difundir el producto."
+        },
+        "correct": "B",
+        "justification": "La Fase 3 de 7.1 · Proyectos consiste en «Planificar tareas, roles y evaluación»."
+    },
+    {
+        "id": "DIDA-T7-36",
+        "num": 36,
+        "question": "¿Qué fase ocupa el tercer lugar en la secuencia de Problemas y retos (7.2)?",
+        "options": {
+            "A": "Idear y crear un prototipo.",
+            "B": "Investigar.",
+            "C": "Implementar el piloto.",
+            "D": "Validar y difundir la propuesta."
+        },
+        "correct": "B",
+        "justification": "En la secuencia de 7.2 · Problemas y retos, tras analizar el contexto (fase 1) y formular el reto (fase 2), la Fase 3 es «Investigar»."
+    },
+    {
+        "id": "DIDA-T7-37",
+        "num": 37,
+        "question": "¿Qué se realiza en la Fase 3 del Aprendizaje Cooperativo (7.3)?",
+        "options": {
+            "A": "Desarrollar habilidades sociales.",
+            "B": "Diseñar tareas interdependientes.",
+            "C": "Facilitar y supervisar.",
+            "D": "Evaluar durante el proceso y al final."
+        },
+        "correct": "B",
+        "justification": "La Fase 3 de la secuencia del Aprendizaje Cooperativo (7.3) corresponde a «Diseñar tareas interdependientes»."
+    },
+    {
+        "id": "DIDA-T7-38",
+        "num": 38,
+        "question": "¿En qué consiste la Fase 4 de la secuencia de Proyectos (7.1)?",
+        "options": {
+            "A": "Idear y crear un prototipo.",
+            "B": "Preparar logística y motivación.",
+            "C": "Implementar y acompañar.",
+            "D": "Desarrollar habilidades sociales."
+        },
+        "correct": "B",
+        "justification": "En la tabla de las tres secuencias de ocho fases, la Fase 4 de 7.1 · Proyectos es «Preparar logística y motivación»."
+    },
+    {
+        "id": "DIDA-T7-39",
+        "num": 39,
+        "question": "¿Qué fase corresponde al cuarto paso en Problemas y retos (7.2)?",
+        "options": {
+            "A": "Implementar el piloto.",
+            "B": "Idear y crear un prototipo.",
+            "C": "Validar y difundir la propuesta.",
+            "D": "Planificar la nueva versión."
+        },
+        "correct": "B",
+        "justification": "En 7.2 · Problemas y retos, después de investigar (fase 3), la Fase 4 es «Idear y crear un prototipo»."
+    },
+    {
+        "id": "DIDA-T7-40",
+        "num": 40,
+        "question": "¿Cuál es la Fase 4 en la secuencia del Aprendizaje Cooperativo (7.3)?",
+        "options": {
+            "A": "Formar equipos y pactar metas.",
+            "B": "Desarrollar habilidades sociales.",
+            "C": "Revisar aprendizajes y cooperación.",
+            "D": "Mejorar con el ciclo PDCA."
+        },
+        "correct": "B",
+        "justification": "En la secuencia del Aprendizaje Cooperativo (7.3), la Fase 4 tras diseñar tareas interdependientes es «Desarrollar habilidades sociales»."
+    },
+    {
+        "id": "DIDA-T7-41",
+        "num": 41,
+        "question": "Compara la Fase 5 de las tres secuencias metodológicas: ¿qué acción corresponde a Proyectos, cuál a Problemas/Retos y cuál a Cooperativo?",
+        "options": {
+            "A": "Implementar y acompañar (Proyectos); implementar el piloto (Problemas y retos); facilitar y supervisar (Cooperativo).",
+            "B": "Presentar y difundir el producto (Proyectos); validar y difundir la propuesta (Problemas y retos); evaluar durante el proceso (Cooperativo).",
+            "C": "Preparar logística (Proyectos); idear un prototipo (Problemas y retos); desarrollar habilidades sociales (Cooperativo).",
+            "D": "Evaluar y reflexionar (Proyectos); evaluar producto e impacto (Problemas y retos); revisar aprendizajes (Cooperativo)."
+        },
+        "correct": "A",
+        "justification": "En la Fase 5 de las secuencias: 7.1 · Proyectos realiza «Implementar y acompañar», 7.2 · Problemas y retos ejecuta «Implementar el piloto», y 7.3 · Cooperativo lleva a cabo «Facilitar y supervisar»."
+    },
+    {
+        "id": "DIDA-T7-42",
+        "num": 42,
+        "question": "¿Qué ocurre en la Fase 6 de Proyectos (7.1) frente a la Fase 6 de Problemas y retos (7.2)?",
+        "options": {
+            "A": "En Proyectos se presenta y difunde el producto, mientras que en Problemas y retos se valida y difunde la propuesta.",
+            "B": "En Proyectos se evalúa y reflexiona, mientras que en Problemas y retos se planifica la nueva versión.",
+            "C": "En Proyectos se implementa y acompaña, mientras que en Problemas y retos se crea un prototipo.",
+            "D": "En Proyectos se revisa y mejora, mientras que en Problemas y retos se analiza el contexto."
+        },
+        "correct": "A",
+        "justification": "La Fase 6 de 7.1 · Proyectos es «Presentar y difundir el producto», mientras que en 7.2 · Problemas y retos es «Validar y difundir la propuesta»."
+    },
+    {
+        "id": "DIDA-T7-43",
+        "num": 43,
+        "question": "¿Cuándo se sitúa la evaluación en la secuencia de ocho fases del Aprendizaje Cooperativo (7.3)?",
+        "options": {
+            "A": "En la Fase 6: «Evaluar durante el proceso y al final».",
+            "B": "En la Fase 2: «Formar equipos y evaluar metas».",
+            "C": "Únicamente en la Fase 8 junto al ciclo PDCA.",
+            "D": "En la Fase 1: «Diagnosticar y calificar el grupo»."
+        },
+        "correct": "A",
+        "justification": "En la secuencia del Aprendizaje Cooperativo (7.3), la Fase 6 es «Evaluar durante el proceso y al final»."
+    },
+    {
+        "id": "DIDA-T7-44",
+        "num": 44,
+        "question": "¿Qué tres dimensiones se evalúan específicamente en la Fase 7 de Problemas y retos (7.2)?",
+        "options": {
+            "A": "Contexto, logística y motivación.",
+            "B": "Producto, proceso e impacto.",
+            "C": "Teoría, práctica y calificación.",
+            "D": "Equipos, roles y habilidades sociales."
+        },
+        "correct": "B",
+        "justification": "La Fase 7 de 7.2 · Problemas y retos consiste en «Evaluar producto, proceso e impacto»."
+    },
+    {
+        "id": "DIDA-T7-45",
+        "num": 45,
+        "question": "¿En qué consisten respectivamente la Fase 7 de Proyectos (7.1) y la Fase 7 de Cooperativo (7.3)?",
+        "options": {
+            "A": "Evaluar y reflexionar sobre el aprendizaje (Proyectos) y revisar aprendizajes y cooperación (Cooperativo).",
+            "B": "Presentar el producto (Proyectos) y facilitar y supervisar (Cooperativo).",
+            "C": "Revisar y mejorar (Proyectos) y mejorar con el ciclo PDCA (Cooperativo).",
+            "D": "Planificar tareas y roles (Proyectos) y diseñar tareas interdependientes (Cooperativo)."
+        },
+        "correct": "A",
+        "justification": "En la Fase 7, 7.1 · Proyectos realiza «Evaluar y reflexionar sobre el aprendizaje» y 7.3 · Cooperativo lleva a cabo «Revisar aprendizajes y cooperación»."
+    },
+    {
+        "id": "DIDA-T7-46",
+        "num": 46,
+        "question": "¿Cómo culmina la Fase 8 en cada una de las tres secuencias metodológicas?",
+        "options": {
+            "A": "Revisar y mejorar (Proyectos); planificar la nueva versión (Problemas y retos); mejorar con el ciclo PDCA (Cooperativo).",
+            "B": "Presentar el producto (Proyectos); difundir la propuesta (Problemas y retos); evaluar al final (Cooperativo).",
+            "C": "Evaluar el aprendizaje (Proyectos); evaluar el impacto (Problemas y retos); revisar la cooperación (Cooperativo).",
+            "D": "Implementar y acompañar (Proyectos); implementar el piloto (Problemas y retos); facilitar y supervisar (Cooperativo)."
+        },
+        "correct": "A",
+        "justification": "La Fase 8 cierra cada secuencia con una lógica de mejora: «Revisar y mejorar» en Proyectos (7.1), «Planificar la nueva versión» en Problemas y retos (7.2), y «Mejorar con el ciclo PDCA» en Cooperativo (7.3)."
+    },
+    {
+        "id": "DIDA-T7-47",
+        "num": 47,
+        "question": "Un docente de Economía organiza un trabajo por proyectos. Tras haber analizado el contexto, diseñado el proyecto y planificado tareas, roles y evaluación, ¿qué fase debe abordar inmediatamente después según la secuencia de ocho fases?",
+        "options": {
+            "A": "Implementar y acompañar el desarrollo del proyecto.",
+            "B": "Preparar logística y motivación.",
+            "C": "Presentar y difundir el producto ante la audiencia.",
+            "D": "Evaluar y reflexionar sobre el aprendizaje."
+        },
+        "correct": "B",
+        "justification": "En la secuencia de 7.1 · Proyectos, tras analizar el contexto (1), diseñar el proyecto (2) y planificar tareas, roles y evaluación (3), la Fase 4 es «Preparar logística y motivación»."
+    },
+    {
+        "id": "DIDA-T7-48",
+        "num": 48,
+        "question": "Un equipo de estudiantes de Formación Profesional está resolviendo un reto real del entorno. Ya han formulado el reto, investigado el problema e ideado y creado un prototipo. Según la secuencia de 7.2, ¿cuál es el siguiente paso?",
+        "options": {
+            "A": "Validar y difundir la propuesta.",
+            "B": "Implementar el piloto.",
+            "C": "Evaluar producto, proceso e impacto.",
+            "D": "Planificar la nueva versión."
+        },
+        "correct": "B",
+        "justification": "En 7.2 · Problemas y retos, después de idear y crear un prototipo (fase 4), la Fase 5 es «Implementar el piloto»."
+    },
+    {
+        "id": "DIDA-T7-49",
+        "num": 49,
+        "question": "En una clase de Ciencias Sociales con Aprendizaje Cooperativo, el docente ya ha diagnosticado al grupo, formado los equipos pactando metas y diseñado tareas interdependientes. Antes de pasar a facilitar y supervisar el trabajo, ¿qué fase debe atender?",
+        "options": {
+            "A": "Evaluar durante el proceso y al final.",
+            "B": "Desarrollar habilidades sociales.",
+            "C": "Revisar aprendizajes y cooperación.",
+            "D": "Mejorar con el ciclo PDCA."
+        },
+        "correct": "B",
+        "justification": "En la secuencia de 7.3 · Cooperativo, entre diseñar tareas interdependientes (fase 3) y facilitar y supervisar (fase 5), se encuentra la Fase 4: «Desarrollar habilidades sociales»."
+    },
+    {
+        "id": "DIDA-T7-50",
+        "num": 50,
+        "question": "Un profesor de Matemáticas en Bachillerato decide aplicar la técnica cooperativa STAD basándose en la evidencia presentada en el tema. ¿Qué efecto documentado respalda su decisión?",
+        "options": {
+            "A": "Permite eliminar la evaluación individual gracias a la calificación grupal única.",
+            "B": "En el ejemplo de Álgebra Lineal citado en el tema, el porcentaje de aprobados pasó del 65 % al 85 %.",
+            "C": "Sustituye la necesidad de activar conocimientos previos al inicio de cada bloque.",
+            "D": "Garantiza la creación de un prototipo físico validado por una audiencia externa."
+        },
+        "correct": "B",
+        "justification": "El tema cita expresamente el ejemplo de STAD en Álgebra Lineal, donde el porcentaje de aprobados pasó del 65 % al 85 %."
+    },
+    {
+        "id": "DIDA-T7-51",
+        "num": 51,
+        "question": "Una docente de Tecnología quiere que su alumnado identifique una necesidad real en su barrio, defina un desafío concreto, intervenga sobre ella y compruebe el efecto de su actuación. ¿Qué enfoque metodológico del mapa de metodologías activas está aplicando?",
+        "options": {
+            "A": "Aprendizaje Basado en Proyectos (7.1 · ABP).",
+            "B": "Aprendizaje Basado en Retos (7.2 · ABR/CBL).",
+            "C": "Clase invertida (Flipped Learning).",
+            "D": "Aprendizaje Basado en Problemas (7.2 · PBL)."
+        },
+        "correct": "B",
+        "justification": "El Aprendizaje Basado en Retos (7.2 · ABR/CBL) se caracteriza por organizar el aprendizaje mediante un desafío concreto que el alumnado define dentro de una problemática real para actuar y comprobar el efecto de su intervención en el entorno."
+    },
+    {
+        "id": "DIDA-T7-52",
+        "num": 52,
+        "question": "En una asignatura de Empresa, el profesor plantea un caso empresarial abierto sin solución única para que el alumnado identifique qué conceptos necesita aprender, investigue y justifique una propuesta combinando teoría y práctica. ¿A qué metodología responde esta actividad?",
+        "options": {
+            "A": "Aprendizaje Basado en Problemas (7.2 · PBL).",
+            "B": "Design Thinking.",
+            "C": "Aprendizaje Basado en Retos (7.2 · ABR/CBL).",
+            "D": "Técnica Jigsaw."
+        },
+        "correct": "A",
+        "justification": "En el Aprendizaje Basado en Problemas (7.2 · PBL), un problema abierto determina lo que se necesita saber y el alumno debe integrar teoría y práctica para justificar una solución."
+    },
+    {
+        "id": "DIDA-T7-53",
+        "num": 53,
+        "question": "Un docente de Geografía e Historia comienza su unidad pidiendo al alumnado que responda por escrito a «¿Qué sé y qué quiero saber?» sobre el tema y que relate una experiencia personal vinculada. ¿Qué proceso cognitivo busca activar principalmente?",
+        "options": {
+            "A": "La revisión mediante el ciclo de mejora continua PDCA.",
+            "B": "La recuperación de esquemas de la memoria a largo plazo para interpretar la información nueva.",
+            "C": "La validación de un prototipo a partir de las opiniones de destinatarios externos.",
+            "D": "La evaluación formativa de la cooperación entre los miembros del equipo."
+        },
+        "correct": "B",
+        "justification": "De acuerdo con el principio «Conecta con lo que sabes» (Ausubel, 1963), preguntar «¿Qué sé y qué quiero saber?» antes de explicar activa los conocimientos previos, recuperando de la memoria a largo plazo los esquemas que permiten interpretar lo nuevo."
+    },
+    {
+        "id": "DIDA-T7-54",
+        "num": 54,
+        "question": "Durante el desarrollo de un proyecto, una profesora detecta errores en los borradores de varios equipos y les ofrece orientaciones específicas antes de la entrega final para que puedan reconducir su trabajo. ¿Qué concepto del tema ilustra esta actuación?",
+        "options": {
+            "A": "Evaluación formativa, que informa de lo que hay que mejorar mientras aún se puede modificar el trabajo y permite ajustar la enseñanza.",
+            "B": "Clase invertida, donde el primer contacto con los contenidos se produce fuera del aula.",
+            "C": "Aprendizaje memorístico, centrado en la repetición de procedimientos estandarizados.",
+            "D": "Difusión externa del producto ante una audiencia real."
+        },
+        "correct": "A",
+        "justification": "La evaluación formativa informa de lo que hay que mejorar mientras aún se puede modificar el trabajo y, al mismo tiempo, permite al docente ajustar la enseñanza."
+    },
+    {
+        "id": "DIDA-T7-55",
+        "num": 55,
+        "question": "Un grupo de estudiantes realiza un trabajo conjunto, pero uno de ellos hace toda la tarea mientras los demás firman sin haber comprendido los contenidos ni participado. Según los principios del tema, ¿qué falla en esta situación para que exista verdadera cooperación?",
+        "options": {
+            "A": "Falta una pregunta guía formulada por una audiencia externa al centro.",
+            "B": "No se cumple que el equipo necesite la contribución de todos ni que cada integrante responda de su aprendizaje.",
+            "C": "No se ha utilizado una plataforma digital de retroalimentación automática.",
+            "D": "El alumnado no ha visualizado previamente los vídeos teóricos en casa."
+        },
+        "correct": "B",
+        "justification": "El tema establece que la cooperación exige que el equipo necesite la contribución de todos y que cada integrante responda de su aprendizaje, condiciones que no se cumplen cuando un solo alumno realiza el trabajo y los demás no aprenden."
+    },
+    {
+        "id": "DIDA-T7-56",
+        "num": 56,
+        "question": "Al terminar una práctica de laboratorio, el docente dedica diez minutos a que el alumnado analice qué pasos siguió, por qué tomó determinadas decisiones y cómo podría aplicar ese razonamiento en una situación distinta. ¿Qué principio del aprendizaje activo está potenciando?",
+        "options": {
+            "A": "Reflexión (Brown, Roediger y McDaniel, 2014), al revisar qué se hizo y por qué para comprenderlo y transferirlo a otro contexto.",
+            "B": "Emoción (Deci y Ryan, 2000), al despertar curiosidad inicial mediante una situación familiar.",
+            "C": "Cognición (Ausubel, 1963), al diagnosticar el nivel inicial del grupo antes de formar equipos.",
+            "D": "Logística y motivación, al preparar los materiales necesarios antes de iniciar la tarea."
+        },
+        "correct": "A",
+        "justification": "El principio de Reflexión (Brown, Roediger y McDaniel, 2014) consiste precisamente en revisar qué se hizo y por qué para comprenderlo y poder transferirlo a otro contexto."
+    },
+    {
+        "id": "DIDA-T7-57",
+        "num": 57,
+        "question": "Un profesor diseña actividades donde el alumnado debe recuperar contenidos vistos semanas atrás, intercalando distintos tipos de problemas para que decidan qué estrategia aplicar en cada caso. ¿Qué prácticas de consolidación está combinando?",
+        "options": {
+            "A": "Evocar, espaciar y entrelazar.",
+            "B": "Idear, prototipar y pilotar.",
+            "C": "Diagnosticar, pactar y supervisar.",
+            "D": "Exponer, copiar y memorizar."
+        },
+        "correct": "A",
+        "justification": "El documento indica que evocar, espaciar y entrelazar ayudan a recordar lo aprendido y a elegir qué aplicar en cada situación."
+    },
+    {
+        "id": "DIDA-T7-58",
+        "num": 58,
+        "question": "En un taller de diseño de productos en Tecnología, el alumnado entrevista a posibles usuarios para detectar sus necesidades, elabora una primera propuesta y la modifica varias veces tras recoger las opiniones de esos destinatarios. ¿Qué metodología descrita en el tema están empleando?",
+        "options": {
+            "A": "Design Thinking.",
+            "B": "Jigsaw.",
+            "C": "STAD.",
+            "D": "Team-Based Learning."
+        },
+        "correct": "A",
+        "justification": "En el Design Thinking se diseña una solución a partir de las necesidades del destinatario y sus opiniones permiten revisarla y mejorarla en sucesivas pruebas."
+    },
+    {
+        "id": "DIDA-T7-59",
+        "num": 59,
+        "question": "Un docente selecciona aplicaciones digitales específicas para que sus estudiantes creen infografías, colaboren en tiempo real y reciban retroalimentación inmediata sobre su progreso, cuidando que dichas herramientas faciliten la comprensión y mantengan la motivación. ¿Qué rol ejerce el profesorado según el tema?",
+        "options": {
+            "A": "Docente como guía digital.",
+            "B": "Evaluador sumativo externo.",
+            "C": "Transmisor magistral de contenidos.",
+            "D": "Auditor del ciclo PDCA."
+        },
+        "correct": "A",
+        "justification": "En el apartado de tecnologías educativas, el tema define al docente como guía digital cuando elige los recursos que ayudan a comprender, mejorar la técnica y mantener la motivación, aprovechando que las TIC facilitan la participación, la autonomía y la retroalimentación inmediata."
+    },
+    {
+        "id": "DIDA-T7-60",
+        "num": 60,
+        "question": "En una clase de Economía, el alumnado estudia de forma autónoma los conceptos básicos mediante materiales preparados por el docente antes de acudir al aula, reservando el tiempo presencial para practicar y resolver los casos más complejos con ayuda del profesor. ¿Qué metodología se está aplicando?",
+        "options": {
+            "A": "Clase invertida o Flipped Learning.",
+            "B": "Aprendizaje Basado en Retos (ABR/CBL).",
+            "C": "Aprendizaje Basado en Proyectos (ABP).",
+            "D": "Ciclo de mejora continua PDCA."
+        },
+        "correct": "A",
+        "justification": "En la Clase invertida o Flipped Learning, el primer contacto con los contenidos se realiza de forma autónoma y en clase se practica y se resuelven las cuestiones complejas."
+    }
+]
