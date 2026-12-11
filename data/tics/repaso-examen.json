@@ -1,0 +1,782 @@
+[
+    {
+        "id": "TICS-repaso-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre integración e inclusión educativa en el uso de las TIC?",
+        "options": {
+            "A": "La integración exige el uso obligatorio de lectores de pantalla, mientras que la inclusión solo requiere dispositivos táctiles.",
+            "B": "La integración se aplica exclusivamente en entornos virtuales asíncronos, mientras que la inclusión se limita al aula presencial.",
+            "C": "La integración sitúa al alumno dentro del grupo aunque pueda permanecer aislado con tareas distintas, mientras que la inclusión busca su participación y relación diseñando actividades para la diversidad desde el inicio.",
+            "D": "La integración garantiza la eliminación total de la brecha digital, mientras que la inclusión depende únicamente de adaptaciones individuales posteriores."
+        },
+        "correct": "C",
+        "justification": "Según el material, la integración mantiene al alumnado dentro del grupo pero realizando actividades paralelas o aisladas, mientras que la inclusión diseña las actividades desde el principio pensando en la diversidad para favorecer la participación y relación con los compañeros."
+    },
+    {
+        "id": "TICS-repaso-02",
+        "num": 2,
+        "question": "¿Cuándo favorecen las TIC una educación verdaderamente inclusiva según los fundamentos de la accesibilidad y el diseño universal?",
+        "options": {
+            "A": "Cuando se diseñan y utilizan para eliminar barreras, permitir la participación de todo el alumnado y ofrecer distintas vías de acceso, interacción y expresión.",
+            "B": "Cuando se dota a cada estudiante de un dispositivo idéntico con la misma configuración visual y auditiva estándar.",
+            "C": "Cuando se sustituye la intervención docente por plataformas automatizadas que evalúan sin supervisión humana.",
+            "D": "Cuando se prioriza el atractivo estético de los documentos digitales sobre su estructura interna y orden de lectura."
+        },
+        "correct": "A",
+        "justification": "Las TIC favorecen una educación inclusiva cuando se conciben para suprimir barreras, garantizar la participación general y brindar múltiples vías de acceso, interacción y expresión mediante recursos accesibles y usables."
+    },
+    {
+        "id": "TICS-repaso-03",
+        "num": 3,
+        "question": "De acuerdo con la definición de accesibilidad universal recogida en el Real Decreto Legislativo 1/2013, ¿qué tres condiciones deben cumplir los entornos, productos y herramientas para todas las personas?",
+        "options": {
+            "A": "Ser efectivos, eficientes y satisfactorios.",
+            "B": "Ser comprensibles, utilizables y practicables.",
+            "C": "Ser perceptibles, operables y robustos.",
+            "D": "Ser gratuitos, abiertos y multiplataforma."
+        },
+        "correct": "B",
+        "justification": "El Real Decreto Legislativo 1/2013 establece que la accesibilidad universal es la condición que deben cumplir los entornos, procesos, bienes, productos, servicios y dispositivos para ser comprensibles, utilizables y practicables por todas las personas."
+    },
+    {
+        "id": "TICS-repaso-04",
+        "num": 4,
+        "question": "¿Cuáles son los cuatro principios generales en los que se organizan las pautas de accesibilidad para el contenido web (WCAG)?",
+        "options": {
+            "A": "Efectivo, eficiente, satisfactorio y adaptable.",
+            "B": "Perceptible, operable, comprensible y robusto.",
+            "C": "Comprensible, utilizable, practicable y seguro.",
+            "D": "Físico, cognitivo, digital y ambiental."
+        },
+        "correct": "B",
+        "justification": "Las WCAG estructuran sus pautas y criterios de conformidad en torno a cuatro principios fundamentales: perceptible, operable, comprensible y robusto."
+    },
+    {
+        "id": "TICS-repaso-05",
+        "num": 5,
+        "question": "Dentro del principio «Perceptible» de las WCAG, ¿qué exige la pauta relativa a los medios tempodependientes?",
+        "options": {
+            "A": "Proporcionar alternativas para contenidos de audio y vídeo que cambian con el tiempo.",
+            "B": "Permitir que toda la funcionalidad de una página web pueda manejarse exclusivamente mediante teclado.",
+            "C": "Evitar diseños con destellos rápidos que puedan provocar convulsiones en el alumnado.",
+            "D": "Maximizar la compatibilidad del código con los navegadores y productos de apoyo futuros."
+        },
+        "correct": "A",
+        "justification": "La pauta 1.2 (Medios tempodependientes), integrada en el principio Perceptible, exige ofrecer alternativas accesibles (como subtítulos o audiodescripciones) para contenidos audiovisuales que se desarrollan a lo largo del tiempo."
+    },
+    {
+        "id": "TICS-repaso-06",
+        "num": 6,
+        "question": "Según la norma ISO 9241-11:2018 citada en el material, ¿mediante qué tres dimensiones se valora la usabilidad de un recurso educativo?",
+        "options": {
+            "A": "Autonomía, competencia y relación.",
+            "B": "Percepción, operabilidad y robustez.",
+            "C": "Efectividad, eficiencia y satisfacción.",
+            "D": "Comprensibilidad, practicabilidad y seguridad."
+        },
+        "correct": "C",
+        "justification": "La norma ISO 9241-11:2018 define la usabilidad en función del grado en que usuarios específicos alcanzan objetivos concretos con efectividad, eficiencia y satisfacción en un contexto de uso determinado."
+    },
+    {
+        "id": "TICS-repaso-07",
+        "num": 7,
+        "question": "Un estudiante que usa lector de pantalla logra localizar un verso en un libro electrónico compatible, pero necesita recorrer el archivo desde el principio por falta de índices navegables, invirtiendo mucho tiempo. ¿Qué dimensión de la usabilidad se ve principalmente afectada?",
+        "options": {
+            "A": "La eficiencia, porque emplea una cantidad excesiva de recursos y tiempo para completar la tarea.",
+            "B": "La efectividad, porque resulta imposible acceder al contenido del verso con su lector de pantalla.",
+            "C": "La robustez, porque el formato del archivo impide la compatibilidad con cualquier ayuda técnica.",
+            "D": "La accesibilidad física, porque existen barreras arquitectónicas en el entorno de estudio."
+        },
+        "correct": "A",
+        "justification": "En el ejemplo del material, la efectividad se cumple porque logra acceder al verso, pero la eficiencia disminuye al requerir más tiempo y esfuerzo por carecer de secciones estructuradas."
+    },
+    {
+        "id": "TICS-repaso-08",
+        "num": 8,
+        "question": "¿Qué cifra de criterios acumulados atribuyen literalmente las diapositivas del material a los niveles de conformidad A, AA y AAA de las WCAG (correspondientes a WCAG 2.1, aunque en la diapositiva se cite WCAG 2.2)?",
+        "options": {
+            "A": "25 criterios para el nivel A, 45 para el nivel AA y 70 para el nivel AAA.",
+            "B": "31 criterios para el nivel A, 55 para el nivel AA y 86 para el nivel AAA.",
+            "C": "13 criterios para el nivel A, 30 para el nivel AA y 50 para el nivel AAA.",
+            "D": "30 criterios para el nivel A, 50 para el nivel AA y 78 para el nivel AAA."
+        },
+        "correct": "D",
+        "justification": "Las diapositivas del tema indican literalmente los recuentos acumulados de 30, 50 y 78 criterios para los niveles A, AA y AAA respectivamente (si bien la revisión externa aclara que esos números pertenecen a WCAG 2.1)."
+    },
+    {
+        "id": "TICS-repaso-09",
+        "num": 9,
+        "question": "En el contexto de la explosión de la IA moderna a partir de 2010, ¿qué empresa pionera destaca el material junto a cofundadores como Demis Hassabis y Mustafa Suleyman?",
+        "options": {
+            "A": "DeepMind.",
+            "B": "OpenAI.",
+            "C": "Anthropic.",
+            "D": "Hugging Face."
+        },
+        "correct": "A",
+        "justification": "El material sitúa en 2010 el inicio de DeepMind como empresa pionera de la IA moderna, destacando a Demis Hassabis y Mustafa Suleyman (adquirida posteriormente por Google en 2014)."
+    },
+    {
+        "id": "TICS-repaso-10",
+        "num": 10,
+        "question": "¿Cuál es la jerarquía conceptual correcta entre Inteligencia Artificial (IA), Machine Learning (ML) y Deep Learning (DL)?",
+        "options": {
+            "A": "El Machine Learning engloba a la IA, y esta a su vez engloba al Deep Learning.",
+            "B": "La IA engloba al Machine Learning, y este a su vez engloba al Deep Learning.",
+            "C": "El Deep Learning es el campo general que contiene tanto a la IA como al Machine Learning.",
+            "D": "Son tres disciplinas independientes que no comparten fundamentos matemáticos ni algoritmos."
+        },
+        "correct": "B",
+        "justification": "La relación conceptual establecida en el tema es IA > Machine Learning > Deep Learning, siendo el aprendizaje profundo un subconjunto del aprendizaje automático basado en redes neuronales de múltiples capas."
+    },
+    {
+        "id": "TICS-repaso-11",
+        "num": 11,
+        "question": "¿Qué característica distingue a un agente de IA frente a un chatbot conversacional básico?",
+        "options": {
+            "A": "El agente únicamente responde a preguntas frecuentes mediante reglas predefinidas sin acceso a ningún programa.",
+            "B": "El agente planifica pasos, utiliza herramientas externas y ejecuta acciones en sistemas o aplicaciones bajo ciertos objetivos y permisos.",
+            "C": "El agente modifica automáticamente sus parámetros internos en tiempo real cada vez que recibe un mensaje.",
+            "D": "El agente elimina la necesidad de supervisión humana en decisiones educativas relevantes o de alto impacto."
+        },
+        "correct": "B",
+        "justification": "Mientras un chatbot intercambia mensajes y responde preguntas, un agente de IA puede planificar secuencias de pasos, operar herramientas (navegador, correo, calendario) y ejecutar acciones delegadas."
+    },
+    {
+        "id": "TICS-repaso-12",
+        "num": 12,
+        "question": "¿En qué consiste la multimodalidad en los sistemas actuales de Inteligencia Artificial?",
+        "options": {
+            "A": "En la capacidad de combinar, procesar y generar distintos tipos de información como texto, imagen, voz y vídeo de forma integrada.",
+            "B": "En el entrenamiento simultáneo de una red neuronal utilizando aprendizaje supervisado y no supervisado a la vez.",
+            "C": "En la ejecución obligatoria de un modelo tanto en servidores en la nube como en dispositivos locales sin conexión.",
+            "D": "En la traducción automática de un documento de texto a tres idiomas distintos mediante reglas gramaticales fijas."
+        },
+        "correct": "A",
+        "justification": "La multimodalidad permite que un modelo de IA trabaje combinando diversas modalidades de entrada y salida, tales como texto, imagen, audio y vídeo."
+    },
+    {
+        "id": "TICS-repaso-13",
+        "num": 13,
+        "question": "¿Cómo se diferencia el aprendizaje supervisado del aprendizaje no supervisado en Machine Learning?",
+        "options": {
+            "A": "El supervisado carece de fase de entrenamiento previo, mientras que el no supervisado ajusta sus pesos durante la inferencia.",
+            "B": "El supervisado funciona mediante ensayo y error con recompensas, mientras que el no supervisado requiere programación manual de cada regla.",
+            "C": "El supervisado solo se emplea en redes convolucionales de visión, mientras que el no supervisado es exclusivo de los perceptrones simples.",
+            "D": "El supervisado entrena con ejemplos que incluyen la etiqueta o respuesta correcta, mientras que el no supervisado busca patrones en datos sin etiquetar."
+        },
+        "correct": "D",
+        "justification": "En el aprendizaje supervisado el sistema aprende a partir de datos etiquetados con la respuesta esperada; en el no supervisado identifica agrupaciones o estructuras ocultas sin etiquetas previas."
+    },
+    {
+        "id": "TICS-repaso-14",
+        "num": 14,
+        "question": "¿Cuál es el mecanismo fundamental del aprendizaje por refuerzo?",
+        "options": {
+            "A": "El sistema aprende mediante la interacción con un entorno, ejecutando acciones y recibiendo señales de recompensa o penalización.",
+            "B": "El sistema memoriza una base de datos relacional exacta y recupera registros mediante consultas SQL.",
+            "C": "El sistema clasifica imágenes estáticas comparando cada píxel con una plantilla preprogramada por el docente.",
+            "D": "El sistema genera texto prediciendo el siguiente token únicamente a partir de diccionarios sinónimos."
+        },
+        "correct": "A",
+        "justification": "El aprendizaje por refuerzo se basa en que un agente interactúa con un entorno, toma decisiones y ajusta su comportamiento en función de las recompensas o penalizaciones obtenidas."
+    },
+    {
+        "id": "TICS-repaso-15",
+        "num": 15,
+        "question": "¿Qué diferencia técnica existe entre el ajuste fino (fine-tuning) y la generación aumentada por recuperación (RAG)?",
+        "options": {
+            "A": "El ajuste fino se aplica exclusivamente en la fase de inferencia del usuario, mientras que RAG se ejecuta meses antes durante el preentrenamiento.",
+            "B": "El ajuste fino solo funciona con archivos PDF de menos de diez páginas, mientras que RAG requiere entrenar una red neuronal desde cero.",
+            "C": "El ajuste fino continúa el entrenamiento del modelo modificando sus parámetros para adaptarlo a una tarea, mientras que RAG consulta documentos externos al elaborar cada respuesta sin reentrenar el modelo.",
+            "D": "El ajuste fino elimina por completo el riesgo de alucinaciones, mientras que RAG impide utilizar fuentes actualizadas."
+        },
+        "correct": "C",
+        "justification": "El fine-tuning adapta un modelo preentrenado mediante entrenamiento adicional sobre datos específicos, mientras que RAG recupera fragmentos de fuentes externas en el momento de la consulta para fundamentar la respuesta."
+    },
+    {
+        "id": "TICS-repaso-16",
+        "num": 16,
+        "question": "¿Cómo se almacena el conocimiento aprendido en una red neuronal artificial y qué ocurre durante su entrenamiento?",
+        "options": {
+            "A": "Los pesos permanecen fijos desde la creación de la red y solo se modifican las variables de entrada durante la inferencia.",
+            "B": "La información se guarda en tablas de bases de datos simbólicas donde cada concepto ocupa una única celda de memoria.",
+            "C": "La información queda distribuida en los pesos de las conexiones entre neuronas, los cuales se recalculan iterativamente para reducir el error.",
+            "D": "El conocimiento se almacena exclusivamente en la capa de entrada, mientras que las capas ocultas solo transmiten los datos sin transformarlos."
+        },
+        "correct": "C",
+        "justification": "A diferencia de los programas simbólicos tradicionales, las redes neuronales distribuyen lo aprendido en los pesos de sus conexiones, ajustándolos mediante algoritmos (como backpropagation) para minimizar el error."
+    },
+    {
+        "id": "TICS-repaso-17",
+        "num": 17,
+        "question": "¿Qué función cumplen las tres clases de capas que estructuran una red neuronal artificial?",
+        "options": {
+            "A": "La capa de entrada calcula el error final, las capas ocultas almacenan las etiquetas del usuario, y la capa de salida recibe las imágenes sin procesar.",
+            "B": "La capa de entrada recibe los datos iniciales, las capas ocultas procesan y aprenden representaciones intermedias, y la capa de salida produce el resultado o predicción.",
+            "C": "La capa de entrada filtra los sesgos éticos, las capas ocultas traducen el texto a tokens, y la capa de salida ejecuta acciones en el navegador.",
+            "D": "La capa de entrada y la de salida tienen pesos ajustables, mientras que las capas ocultas carecen de funciones de activación."
+        },
+        "correct": "B",
+        "justification": "Las redes neuronales se organizan en una capa de entrada que capta las variables iniciales, una o varias capas ocultas que transforman la información en rasgos abstractos y una capa de salida que emite el resultado."
+    },
+    {
+        "id": "TICS-repaso-18",
+        "num": 18,
+        "question": "¿Qué arquitectura de red neuronal es la referencia de los grandes modelos de lenguaje (LLM) actuales gracias a sus mecanismos de atención?",
+        "options": {
+            "A": "Red convolucional (CNN).",
+            "B": "Perceptrón monocapa.",
+            "C": "Transformer.",
+            "D": "Tabla de decisión simbólica."
+        },
+        "correct": "C",
+        "justification": "La arquitectura Transformer, presentada en 2017 («Attention Is All You Need»), utiliza mecanismos de atención para relacionar elementos de una secuencia en paralelo y constituye la base de los LLM modernos."
+    },
+    {
+        "id": "TICS-repaso-19",
+        "num": 19,
+        "question": "Si se desea desarrollar un sistema de reconocimiento facial o de lectura automática de matrículas a partir de imágenes, ¿qué tipo de red neuronal es más adecuada según el material?",
+        "options": {
+            "A": "Perceptrones simples de una sola neurona, porque resuelven problemas visuales complejos sin capas ocultas.",
+            "B": "Redes neuronales convolucionales (CNN), porque aplican filtros para detectar patrones espaciales locales en imágenes.",
+            "C": "Redes recurrentes básicas (RNN) sin filtros espaciales, porque están diseñadas únicamente para bases de datos tabulares.",
+            "D": "Sistemas expertos basados en reglas fijas, porque toleran mejor el ruido visual que las redes neuronales."
+        },
+        "correct": "B",
+        "justification": "Las redes convolucionales (CNN) están especializadas en el procesamiento de imágenes mediante filtros que extraen bordes, formas y patrones locales, empleándose en reconocimiento facial o conducción autónoma."
+    },
+    {
+        "id": "TICS-repaso-20",
+        "num": 20,
+        "question": "¿Qué distingue a las redes neuronales recurrentes (RNN / LSTM) en el tratamiento de datos?",
+        "options": {
+            "A": "Procesan secuencias en orden conservando información de elementos anteriores, lo que las hace útiles para series temporales o voz.",
+            "B": "Son neuronas individuales sin memoria que únicamente clasifican datos linealmente separables.",
+            "C": "Eliminan la necesidad de entrenamiento previo mediante el uso exclusivo de motores de búsqueda web.",
+            "D": "Procesan imágenes estáticas dividiéndolas en píxeles independientes sin considerar el orden temporal."
+        },
+        "correct": "A",
+        "justification": "Las redes RNN y LSTM procesan secuencias manteniendo memoria o estado de los pasos previos, por lo que resultan apropiadas para series temporales, reconocimiento de voz y secuencias ordenadas."
+    },
+    {
+        "id": "TICS-repaso-21",
+        "num": 21,
+        "question": "¿Qué sucede cuando un modelo de Machine Learning sufre sobreajuste (overfitting)?",
+        "options": {
+            "A": "Reduce automáticamente su ventana de contexto para evitar generar respuestas extensas o incoherentes.",
+            "B": "Es demasiado simple para captar los patrones básicos y falla incluso con los mismos ejemplos usados durante el entrenamiento.",
+            "C": "Equilibra perfectamente la complejidad del modelo con los datos y responde con precisión a cualquier situación inédita.",
+            "D": "Memoriza en exceso los ejemplos de entrenamiento, incluido su ruido, perdiendo capacidad para generalizar y fallando ante datos nuevos."
+        },
+        "correct": "D",
+        "justification": "El sobreajuste ocurre cuando el modelo se adapta demasiado a los datos concretos de entrenamiento (memorizando incluso sus peculiaridades o ruido) y fracasa al enfrentarse a ejemplos nuevos."
+    },
+    {
+        "id": "TICS-repaso-22",
+        "num": 22,
+        "question": "¿Qué se entiende por «alucinación» en un modelo de lenguaje generativo (LLM)?",
+        "options": {
+            "A": "La capacidad del modelo para generar imágenes artísticas inéditas a partir de una descripción textual.",
+            "B": "Un fallo de hardware en las GPU que impide completar la fase de preentrenamiento del modelo.",
+            "C": "Una respuesta redactada de forma fluida y aparentemente coherente que contiene información falsa, inventada o no respaldada.",
+            "D": "El proceso matemático mediante el cual el texto se divide en unidades mínimas llamadas tokens."
+        },
+        "correct": "C",
+        "justification": "Dado que los LLM predicen tokens estadísticamente plausibles sin verificar la verdad objetiva, pueden producir alucinaciones: afirmaciones verosímiles en su forma pero falsas o inventadas."
+    },
+    {
+        "id": "TICS-repaso-23",
+        "num": 23,
+        "question": "¿Cómo se define la gamificación en el ámbito educativo según el material?",
+        "options": {
+            "A": "Diseñar un simulador virtual realista donde el alumnado entrena habilidades técnicas sin ningún componente narrativo.",
+            "B": "Sustituir todas las sesiones lectivas por videojuegos comerciales sin relación con los criterios de evaluación.",
+            "C": "Asignar calificaciones numéricas a las tareas escolares habituales para fomentar la competición individual pública.",
+            "D": "Integrar elementos y técnicas de diseño de juegos en una actividad educativa para aumentar la motivación, el compromiso y el aprendizaje."
+        },
+        "correct": "D",
+        "justification": "El material define gamificar como incorporar elementos y técnicas propias del diseño de juegos a una actividad de aprendizaje con el fin de incrementar la motivación, el compromiso y el aprendizaje."
+    },
+    {
+        "id": "TICS-repaso-24",
+        "num": 24,
+        "question": "¿Cuáles son los cuatro fines que persigue el diseño de la gamificación educativa según el temario?",
+        "options": {
+            "A": "Eliminar los exámenes escritos, reducir el tiempo de estudio, automatizar la evaluación y premiar la rapidez.",
+            "B": "Mantener el interés, favorecer la progresión, reforzar el aprendizaje y fomentar la participación.",
+            "C": "Clasificar al alumnado por rendimiento, aumentar la motivación extrínseca, imponer retos individuales y evitar el error.",
+            "D": "Sustituir al docente, virtualizar los contenidos, estandarizar el ritmo de clase y fomentar la competencia."
+        },
+        "correct": "B",
+        "justification": "El material especifica cuatro fines de la gamificación educativa: mantener el interés, favorecer la progresión, reforzar el aprendizaje y fomentar la participación."
+    },
+    {
+        "id": "TICS-repaso-25",
+        "num": 25,
+        "question": "¿Qué diferencia la motivación intrínseca de la motivación extrínseca en una experiencia gamificada?",
+        "options": {
+            "A": "La intrínseca es propia de los juegos serios, mientras que la extrínseca es exclusiva de las metodologías tradicionales sin TIC.",
+            "B": "La intrínseca se genera exclusivamente mediante tablas de clasificación públicas, mientras que la extrínseca surge de la autonomía del alumno.",
+            "C": "La intrínseca desaparece cuando existe retroalimentación inmediata, mientras que la extrínseca solo actúa en actividades cooperativas.",
+            "D": "La intrínseca nace del propio interés, curiosidad o satisfacción de aprender, mientras que la extrínseca depende de obtener premios, puntos o calificaciones."
+        },
+        "correct": "D",
+        "justification": "La motivación intrínseca impulsa a realizar la actividad por el placer o interés que suscita en sí misma, mientras que la extrínseca responde a incentivos externos como puntos, insignias o notas."
+    },
+    {
+        "id": "TICS-repaso-26",
+        "num": 26,
+        "question": "Según la teoría del estado de flujo (flow) de Mihály Csíkszentmihályi y los principios de diseño gamificado, ¿qué papel cumple la retroalimentación y el ajuste del desafío?",
+        "options": {
+            "A": "Los retos deben ser siempre muy superiores a la habilidad del alumnado para garantizar la máxima concentración.",
+            "B": "La retroalimentación debe reservarse únicamente para el final del trimestre para no interrumpir la inmersión narrativa.",
+            "C": "El flujo requiere equilibrar el reto con las habilidades del estudiante y ofrecer retroalimentación inmediata durante la tarea para corregir errores a tiempo.",
+            "D": "El estado de flujo se alcanza eliminando las metas claras y dejando que cada participante decida sus propias reglas sin límites."
+        },
+        "correct": "C",
+        "justification": "Csíkszentmihályi señala entre los rasgos del flujo el equilibrio entre desafío y habilidad y la retroalimentación inmediata, que permite al alumnado conocer sus aciertos y errores sobre la marcha."
+    },
+    {
+        "id": "TICS-repaso-27",
+        "num": 27,
+        "question": "¿Qué diferencia existe entre la gamificación y un juego serio (serious game)?",
+        "options": {
+            "A": "La gamificación incorpora elementos de juego a una actividad educativa habitual, mientras que el juego serio es un juego completo diseñado con finalidad formativa para practicar habilidades.",
+            "B": "La gamificación solo puede aplicarse en educación primaria, mientras que los juegos serios se reservan exclusivamente para el ámbito empresarial.",
+            "C": "La gamificación utiliza simuladores médicos realistas, mientras que los juegos serios solo emplean puntos y medallas sobre ejercicios en papel.",
+            "D": "No existe ninguna diferencia conceptual, ya que ambos términos son sinónimos exactos recogidos por la RAE."
+        },
+        "correct": "A",
+        "justification": "Mientras la gamificación añade mecánicas y componentes lúdicos a una tarea cotidiana, un juego serio es un entorno lúdico o simulador creado específicamente para entrenar habilidades y tomar decisiones formativas."
+    },
+    {
+        "id": "TICS-repaso-28",
+        "num": 28,
+        "question": "Un docente de Educación Física denomina «estaciones de superpoderes» a seis ejercicios habituales de resistencia y fuerza, sin introducir narrativa, decisiones ni progreso ligado al aprendizaje. Según el material, ¿constituye esto gamificación?",
+        "options": {
+            "A": "Sí, porque el simple uso de una metáfora temática transforma cualquier rutina física en una experiencia gamificada.",
+            "B": "No, porque cambiar únicamente el nombre de una actividad sin incorporar mecánicas, decisiones ni avances vinculados al aprendizaje no es gamificar.",
+            "C": "Sí, siempre que al finalizar el circuito se publique un ranking individual con los tiempos obtenidos.",
+            "D": "No, porque la gamificación exige obligatoriamente el uso de dispositivos móviles o gafas de realidad virtual."
+        },
+        "correct": "B",
+        "justification": "En los casos prácticos del tema (Circuito de superhéroes), se aclara que etiquetar estaciones con nombres lúdicos sin alterar la dinámica ni vincular decisiones y progreso al aprendizaje no constituye gamificación."
+    },
+    {
+        "id": "TICS-repaso-29",
+        "num": 29,
+        "question": "En el ámbito de la traducción automática mediante procesamiento del lenguaje natural (PLN), ¿qué indica el material sobre el uso de DeepL frente a otras herramientas?",
+        "options": {
+            "A": "DeepL es una plataforma diseñada exclusivamente para grabar la pantalla del ordenador y generar videotutoriales.",
+            "B": "DeepL es la única aplicación capaz de traducir textos al inglés, ya que los chatbots generativos carecen de funciones de traducción.",
+            "C": "DeepL permite traducir documentos completos de forma ilimitada en su versión gratuita sin necesidad de conexión a Internet.",
+            "D": "DeepL ofrece una calidad comparable a Google Translate, resultando útil su versión gratuita para textos breves y remitiendo al plan de pago para textos extensos."
+        },
+        "correct": "D",
+        "justification": "El material describe DeepL como una alternativa de traducción automática con calidad comparable a Google Translate, adecuada en su modalidad gratuita para fragmentos breves y con opciones de pago para textos largos."
+    },
+    {
+        "id": "TICS-repaso-30",
+        "num": 30,
+        "question": "¿Cuál es la función principal de herramientas específicas de IA para la docencia como Tutor AI y MagicSchool?",
+        "options": {
+            "A": "Administrar las matrículas oficiales del centro educativo y sustituir al campus virtual institucional.",
+            "B": "Detectar patrones de escritura artificial en los trabajos entregados para atribuir automáticamente el plagio.",
+            "C": "Convertir archivos de audio grabados en clase en pódcast publicados directamente en plataformas comerciales.",
+            "D": "Proponer una ruta de aprendizaje personalizada a partir de un tema y generar tareas estructuradas para recorrerla."
+        },
+        "correct": "D",
+        "justification": "Según la tabla de herramientas docentes del tema, Tutor AI y MagicSchool permiten personalizar el aprendizaje generando itinerarios formativos y actividades adaptadas a partir de un tema."
+    },
+    {
+        "id": "TICS-repaso-31",
+        "num": 31,
+        "question": "¿Qué precaución fundamental debe mantener el docente al utilizar detectores de texto generado por IA como ZeroGPT, QuillBot o Smodin?",
+        "options": {
+            "A": "Utilizarlos únicamente con textos escritos a mano, ya que no funcionan con documentos digitales.",
+            "B": "Asumir que cualquier porcentaje superior al 10 % constituye una prueba legal irrefutable de plagio académico.",
+            "C": "Considerar que clasifican textos por patrones y pueden cometer falsos positivos y falsos negativos, por lo que su resultado no basta por sí solo para atribuir autoría.",
+            "D": "Combinarlos con Uncheck.ai para garantizar que el detector elimine automáticamente las alucinaciones del alumno."
+        },
+        "correct": "C",
+        "justification": "El material advierte que los detectores de IA operan por patrones estadísticos y pueden señalar erróneamente textos humanos (falso positivo) o pasar por alto textos de IA (falso negativo), requiriendo siempre criterio humano."
+    },
+    {
+        "id": "TICS-repaso-32",
+        "num": 32,
+        "question": "En Gemini Notebook (NotebookLM), ¿cómo se garantiza que las respuestas y materiales de estudio generados se ajusten al temario de la asignatura?",
+        "options": {
+            "A": "La herramienta reentrena desde cero los parámetros de un modelo lingüístico cada vez que el docente sube un archivo.",
+            "B": "El docente incorpora y selecciona previamente las fuentes documentales que sustentan las respuestas y los recursos generados.",
+            "C": "El sistema bloquea el acceso a los documentos del docente y responde exclusivamente mediante búsquedas abiertas en redes sociales.",
+            "D": "El alumnado debe programar manualmente los pesos de la red neuronal antes de consultar cualquier resumen."
+        },
+        "correct": "B",
+        "justification": "En Gemini Notebook, el profesorado carga y selecciona las fuentes específicas del cuaderno, de modo que el sistema recupera esa información para fundamentar sus respuestas y generar materiales de estudio."
+    },
+    {
+        "id": "TICS-repaso-33",
+        "num": 33,
+        "question": "¿Cómo se diferencia la realidad virtual (RV) de la realidad aumentada (RA) en un aula inmersiva?",
+        "options": {
+            "A": "La RV se limita a fotografías estáticas en dos dimensiones, mientras que la RA consiste únicamente en vídeos grabados en 360 grados.",
+            "B": "La RV solo funciona mediante teléfonos móviles sin accesorios, mientras que la RA exige siempre el uso de cascos opacos que aíslan del aula.",
+            "C": "La RV sumerge al alumnado en un entorno digital completo, mientras que la RA mantiene visible el entorno físico superponiendo elementos digitales sobre él.",
+            "D": "La RV requiere conexión a Internet de alta velocidad, mientras que la RA nunca utiliza sensores ni cámaras."
+        },
+        "correct": "C",
+        "justification": "En la RV el usuario se sumerge por completo en una simulación digital (mediante gafas o pantallas), mientras que en la RA conserva la visión del mundo real al que se superponen objetos 3D, textos o sonidos."
+    },
+    {
+        "id": "TICS-repaso-34",
+        "num": 34,
+        "question": "¿Qué caracteriza a un vídeo de 360° frente a otras tecnologías inmersivas según el material?",
+        "options": {
+            "A": "Es sinónimo exacto de realidad aumentada, ya que todo vídeo de 360° superpone objetos virtuales sobre la mesa del aula.",
+            "B": "Obliga a todos los espectadores a mirar exactamente el mismo encuadre fijo seleccionado por el docente.",
+            "C": "Permite al usuario elegir la dirección de la mirada al explorar una grabación panorámica, sin ser necesariamente un entorno interactivo ni equivalente a toda realidad aumentada.",
+            "D": "Solo puede reproducirse en plataformas de videojuegos de conducción y carece de aplicaciones documentales."
+        },
+        "correct": "C",
+        "justification": "El vídeo de 360° ofrece una grabación panorámica en la que el estudiante decide hacia dónde orientar su vista (como en exposiciones o episodios ambientales), distinguiéndose tanto de la RA como de simulaciones 3D completas."
+    },
+    {
+        "id": "TICS-repaso-35",
+        "num": 35,
+        "question": "¿Qué herramientas de aula inmersiva mencionadas en el tema se orientan específicamente al trabajo con realidad virtual en entornos educativos?",
+        "options": {
+            "A": "Merge EDU, Google 3D y Audacity.",
+            "B": "ClassVR, Unimersiv y Futuclass.",
+            "C": "Feedly, Diigo y Symbaloo.",
+            "D": "Trello, Slack y Workflowy."
+        },
+        "correct": "B",
+        "justification": "El material identifica ClassVR (solución de RV para centros escolares), Unimersiv (aplicación de RV para historia, espacio o anatomía) y Futuclass (paquete de RV docente) como recursos de realidad virtual."
+    },
+    {
+        "id": "TICS-repaso-36",
+        "num": 36,
+        "question": "¿Para qué ámbito educativo destaca el material la herramienta de realidad aumentada Merge EDU?",
+        "options": {
+            "A": "Para gestionar las entregas y calificaciones de un curso en formato MOOC masivo.",
+            "B": "Para traducir correos electrónicos institucionales entre familias y secretaría del centro.",
+            "C": "Para diseñar infografías estadísticas a partir de bases de datos del Instituto Nacional de Estadística.",
+            "D": "Para manipular objetos digitales en 3D y realizar simulaciones de ciencias y áreas STEM mediante realidad aumentada."
+        },
+        "correct": "D",
+        "justification": "Merge EDU permite sostener y manipular objetos virtuales en 3D mediante realidad aumentada para trabajar contenidos de ciencias y disciplinas STEM."
+    },
+    {
+        "id": "TICS-repaso-37",
+        "num": 37,
+        "question": "¿Qué funciones y tecnologías integran herramientas como Mondly, Ecosphere y Anatomyou según el temario?",
+        "options": {
+            "A": "Las tres son plataformas LMS de código abierto derivadas de Moodle para gestionar matrículas universitarias.",
+            "B": "Mondly crea mapas conceptuales automáticos; Ecosphere corrige exámenes tipo test; y Anatomyou edita pistas de audio en código abierto.",
+            "C": "Mondly aplica RV y RA al aprendizaje de idiomas; Ecosphere ofrece episodios inmersivos en 360° sobre protección del planeta; y Anatomyou permite recorrer el cuerpo humano mediante exploración endoscópica.",
+            "D": "Las tres son redes sociales federadas de microblogging diseñadas para sustituir al correo electrónico."
+        },
+        "correct": "C",
+        "justification": "El tema recoge Mondly (idiomas con modos VR y AR), Ecosphere en Meta Quest (episodios inmersivos 360° ambientales) y Anatomyou (recorrido anatómico endoscópico desde el móvil)."
+    },
+    {
+        "id": "TICS-repaso-38",
+        "num": 38,
+        "question": "¿Cuál es la secuencia temporal y el papel del docente en el modelo de aula invertida (flipped classroom)?",
+        "options": {
+            "A": "Durante la clase el docente imparte una lección magistral expositiva y después de clase el alumnado realiza ejercicios individuales sin apoyo.",
+            "B": "Antes de clase el alumnado adquiere los conocimientos de forma autónoma con materiales digitales, y durante la clase comparte la información y el docente guía para practicar y consolidar el aprendizaje.",
+            "C": "Antes de clase el alumnado realiza el examen final, durante la clase visualiza vídeos en silencio y después de clase diseña los materiales teóricos.",
+            "D": "El docente elimina cualquier explicación o consolidación en el aula, limitándose a calificar las tareas entregadas en la nube."
+        },
+        "correct": "B",
+        "justification": "El aula invertida traslada el primer contacto teórico antes de la sesión presencial para dedicar el tiempo en el aula a compartir, practicar y consolidar los aprendizajes con la orientación del profesorado."
+    },
+    {
+        "id": "TICS-repaso-39",
+        "num": 39,
+        "question": "¿Qué es un LMS (Learning Management System) y qué ejemplos se citan en el material?",
+        "options": {
+            "A": "Es un agregador de noticias por suscripción RSS; ejemplos son Feedly, Flipboard, Diigo y Symbaloo.",
+            "B": "Es un estándar internacional que regula el contraste mínimo de color en documentos PDF; ejemplos son WCAG, ISO 9241 y EN 301 549.",
+            "C": "Es una aplicación o campus virtual que organiza cursos, gestiona matrículas, reúne materiales, sigue el progreso y evalúa; ejemplos son Moodle, Aules, Google Classroom, LearnPress y Chamilo.",
+            "D": "Es un algoritmo de entrenamiento de redes neuronales; ejemplos son Perceptrón, Backpropagation y RLHF."
+        },
+        "correct": "C",
+        "justification": "Un LMS o sistema de gestión del aprendizaje estructura la enseñanza en cursos virtuales con funciones de gestión, comunicación y evaluación, citándose Moodle, Aules (basado en Moodle), Google Classroom, LearnPress y Chamilo."
+    },
+    {
+        "id": "TICS-repaso-40",
+        "num": 40,
+        "question": "¿Por qué resulta fundamental utilizar el correo corporativo del centro educativo frente a una cuenta personal en la comunicación docente?",
+        "options": {
+            "A": "Porque identifica institucionalmente al docente, deja constancia fechada (trazabilidad), mantiene el control y custodia de los datos en el centro y evita mezclar ámbitos personales y laborales.",
+            "B": "Porque el correo corporativo cifra automáticamente de extremo a extremo cualquier mensaje enviado a proveedores externos sin configuración adicional.",
+            "C": "Porque la legislación española prohíbe el uso de plataformas educativas virtuales y obliga a enviar todas las calificaciones por correo electrónico abierto.",
+            "D": "Porque las cuentas corporativas carecen de límites de almacenamiento y permiten enviar mensajes fuera de horario sin afectar al descanso laboral."
+        },
+        "correct": "A",
+        "justification": "La cuenta institucional garantiza la identificación oficial, conserva la trazabilidad de quién comunicó qué y cuándo, facilita la continuidad ante cambios de profesorado y protege los datos bajo la gestión del centro."
+    },
+    {
+        "id": "TICS-repaso-41",
+        "num": 41,
+        "question": "Al enviar una convocatoria general por correo electrónico a varias familias de un grupo, ¿qué medida de confidencialidad es imprescindible aplicar según el material y el RGPD?",
+        "options": {
+            "A": "Utilizar el campo de copia oculta (CCO) para evitar revelar las direcciones de correo electrónico entre destinatarios, y comunicar cualquier incidencia individual por separado.",
+            "B": "Incluir todas las direcciones en el campo «Para» para fomentar la transparencia y la creación de una comunidad virtual abierta.",
+            "C": "Adjuntar en un único archivo compartido los expedientes académicos de todo el grupo para agilizar la gestión.",
+            "D": "Realizar la convocatoria a través de un grupo de mensajería instantánea personal desde el teléfono privado del tutor."
+        },
+        "correct": "A",
+        "justification": "El envío masivo sin copia oculta expone datos personales a terceros vulnerando el principio de confidencialidad del RGPD (art. 5.1.f y art. 32), por lo que debe emplearse CCO y separar las comunicaciones individuales."
+    },
+    {
+        "id": "TICS-repaso-42",
+        "num": 42,
+        "question": "¿Qué establece el artículo 88 de la LOPDGDD (2018) en relación con las comunicaciones digitales del profesorado?",
+        "options": {
+            "A": "Fija en 16 años la edad mínima general para que el alumnado pueda acceder al aula virtual oficial de su instituto.",
+            "B": "Obliga al profesorado a responder consultas de las familias en un plazo máximo de dos horas durante los fines de semana.",
+            "C": "Autoriza la publicación abierta en redes sociales del centro de cualquier fotografía tomada durante una clase ordinaria.",
+            "D": "Reconoce el derecho a la desconexión digital en el ámbito laboral para garantizar el respeto del tiempo de descanso fuera del horario de trabajo."
+        },
+        "correct": "D",
+        "justification": "El artículo 88 de la LOPDGDD protege el derecho a la desconexión digital de los trabajadores, recomendándose programar los envíos en horario laboral y pactar tiempos razonables de respuesta."
+    },
+    {
+        "id": "TICS-repaso-43",
+        "num": 43,
+        "question": "¿Cómo contribuye la ofimática colaborativa en la nube al aprendizaje y a la evaluación formativa del alumnado?",
+        "options": {
+            "A": "Permite al docente insertar comentarios y sugerencias sobre un borrador antes de la entrega final y revisar el historial de versiones para documentar el proceso.",
+            "B": "Impide que el alumnado modifique un documento una vez creado, obligando a evaluar únicamente el producto final sin retroalimentación previa.",
+            "C": "Sustituye el análisis crítico de datos en hojas de cálculo por gráficos decorativos sin necesidad de formular hipótesis.",
+            "D": "Elimina la necesidad de respetar estándares de interoperabilidad como ODF u OOXML al exportar archivos."
+        },
+        "correct": "A",
+        "justification": "El feedback formativo mediante comentarios, sugerencias e historial de cambios en documentos compartidos permite al estudiante mejorar su trabajo a tiempo y evidencia su proceso de aprendizaje."
+    },
+    {
+        "id": "TICS-repaso-44",
+        "num": 44,
+        "question": "¿Cuándo debe reservarse el uso de la videoconferencia síncrona en la docencia y qué condición debe cumplir su alternativa asíncrona?",
+        "options": {
+            "A": "Debe imponerse sin grabación ni materiales posteriores para garantizar que el alumnado asista en directo bajo cualquier circunstancia.",
+            "B": "Debe utilizarse para leer en voz alta documentos extensos sin pausas, sustituyendo cualquier material escrito previo.",
+            "C": "Debe reservarse para actividades que ganan con la interacción inmediata, ofreciendo una alternativa asíncrona que permita alcanzar el mismo objetivo de aprendizaje.",
+            "D": "Debe realizarse siempre con todas las cámaras encendidas durante más de dos horas seguidas para evitar la fatiga digital."
+        },
+        "correct": "C",
+        "justification": "El directo se justifica cuando aporta valor por la interacción en tiempo real; además, por accesibilidad y brecha digital, debe preverse una vía asíncrona equivalente para lograr el objetivo educativo."
+    },
+    {
+        "id": "TICS-repaso-45",
+        "num": 45,
+        "question": "Según J. N. Bailenson (2021), citado en el material sobre videoconferencias, ¿cuáles son las cuatro causas principales de la fatiga por videollamada?",
+        "options": {
+            "A": "La conexión mediante cable de red, la grabación en local, el cifrado de datos y la limitación de participantes.",
+            "B": "La falta de subtítulos automáticos, el uso de auriculares inalámbricos, el brillo bajo de la pantalla y la ausencia de chat escrito.",
+            "C": "El exceso de descansos cada diez minutos, el uso de pizarras compartidas, las encuestas rápidas y el trabajo en salas pequeñas.",
+            "D": "La mirada cercana sostenida, verse constantemente en la propia imagen, la inmovilidad física y el mayor esfuerzo comunicativo no verbal."
+        },
+        "correct": "D",
+        "justification": "Bailenson (2021) identifica cuatro factores de fatiga en videoconferencias: el contacto visual cercano prolongado, el efecto espejo de ver la propia imagen, la restricción de movimiento y la sobrecarga en la comunicación no verbal."
+    },
+    {
+        "id": "TICS-repaso-46",
+        "num": 46,
+        "question": "De acuerdo con la Agencia Española de Protección de Datos (AEPD) y la disposición adicional 23.ª de la LOE, ¿qué diferencia existe entre captar imágenes en una actividad docente y publicarlas en Internet?",
+        "options": {
+            "A": "La legitimación educativa permite recabar datos necesarios para la función docente, pero no autoriza su difusión pública en internet o redes sociales para promocionar el centro.",
+            "B": "Cualquier grabación realizada dentro del horario lectivo puede subirse libremente a un blog público siempre que no se incluyan los apellidos del alumnado.",
+            "C": "El centro educativo tiene prohibido captar imágenes incluso para evaluación interna de prácticas de laboratorio o expresión oral.",
+            "D": "La publicación abierta en internet no requiere base jurídica distinta mientras se utilice una plataforma gratuita."
+        },
+        "correct": "A",
+        "justification": "La AEPD distingue claramente entre el tratamiento necesario para la función educativa (legitimado por la LOE) y la difusión pública en abierto, que constituye una finalidad distinta y exige consentimiento específico."
+    },
+    {
+        "id": "TICS-repaso-47",
+        "num": 47,
+        "question": "En los modelos de servicio de computación en la nube, ¿qué diferencia a IaaS, PaaS y SaaS?",
+        "options": {
+            "A": "IaaS gestiona únicamente copias de seguridad en papel, PaaS almacena vídeos en 360°, y SaaS administra redes sociales federadas.",
+            "B": "IaaS es gratuito para centros públicos, PaaS solo funciona en redes locales sin internet, y SaaS obliga al docente a programar el sistema operativo.",
+            "C": "IaaS proporciona infraestructura (servidores virtuales y red), PaaS ofrece un entorno para desarrollar y ejecutar aplicaciones, y SaaS entrega el software listo para usar.",
+            "D": "IaaS delega toda la gestión técnica en el proveedor, mientras que en SaaS el usuario administra el hardware físico."
+        },
+        "correct": "C",
+        "justification": "A medida que se pasa de IaaS (infraestructura alquilada) a PaaS (plataforma de desarrollo) y SaaS (aplicación lista para usar, como Google Docs o Canva), el proveedor asume mayor parte de la gestión técnica."
+    },
+    {
+        "id": "TICS-repaso-48",
+        "num": 48,
+        "question": "¿En qué consiste la regla 3-2-1 de copias de seguridad y el principio de mínimo privilegio en la gestión de archivos en la nube?",
+        "options": {
+            "A": "La regla 3-2-1 obliga a compartir cada carpeta con tres docentes, dos familias y un administrador; el mínimo privilegio impide editar documentos colaborativos.",
+            "B": "La regla 3-2-1 exige mantener tres copias en dos soportes distintos y una fuera del lugar habitual; el mínimo privilegio consiste en otorgar a cada persona solo el permiso necesario.",
+            "C": "La regla 3-2-1 limita a tres gigabytes el espacio por alumno; el mínimo privilegio exige eliminar todos los archivos al finalizar cada trimestre.",
+            "D": "La regla 3-2-1 regula el número de diapositivas por presentación; el mínimo privilegio prohíbe el acceso desde dispositivos móviles."
+        },
+        "correct": "B",
+        "justification": "La estrategia 3-2-1 protege la información frente a pérdidas (3 copias, 2 medios diferentes, 1 externa), y el principio de mínimo privilegio reduce riesgos concediendo únicamente los permisos indispensables (lectura, comentario o edición)."
+    },
+    {
+        "id": "TICS-repaso-49",
+        "num": 49,
+        "question": "En un blog educativo, ¿qué función cumple cada tipo de contenido y qué implican las licencias Creative Commons CC BY y CC BY-SA?",
+        "options": {
+            "A": "Las entradas se ordenan alfabéticamente y las páginas cronológicamente; CC BY-SA obliga a pagar regalías comerciales por cada visita al blog.",
+            "B": "Las entradas son estáticas y las páginas cambian diariamente; CC BY prohíbe cualquier reutilización educativa y CC BY-SA permite apropiarse de la obra sin citar al autor.",
+            "C": "Las entradas solo admiten comentarios privados y las páginas son invisibles para el alumnado; ambas licencias transfieren los derechos de autor al proveedor del blog.",
+            "D": "Las entradas recogen publicaciones periódicas y las páginas conservan información estable (normas o criterios); CC BY exige reconocer autoría y CC BY-SA obliga además a compartir las adaptaciones bajo la misma licencia."
+        },
+        "correct": "D",
+        "justification": "En un blog, las entradas estructuran novedades fechadas y las páginas mantienen contenidos fijos; respecto a las licencias, CC BY requiere atribución y CC BY-SA añade la condición de compartir igual las obras derivadas."
+    },
+    {
+        "id": "TICS-repaso-50",
+        "num": 50,
+        "question": "¿Cómo se organiza el trabajo en el método Kanban aplicado a tableros como Trello y en la metodología eduScrum?",
+        "options": {
+            "A": "Kanban divide el curso en trimestres cerrados sin seguimiento visual; eduScrum prohíbe la colaboración en equipo y asigna todas las tareas al docente.",
+            "B": "Kanban limita las tareas en curso desplazando tarjetas entre listas de estado dentro de un tablero; eduScrum organiza el proyecto en ciclos cortos (sprints) que concluyen con revisión y retrospectiva.",
+            "C": "Kanban es una plataforma de videoconferencia síncrona; eduScrum es un detector de plagio basado en inteligencia artificial.",
+            "D": "Ambos métodos exigen que cada estudiante trabaje de forma aislada completando todas las tareas simultáneamente sin límites."
+        },
+        "correct": "B",
+        "justification": "Kanban visualiza el flujo de trabajo en tableros con listas y tarjetas limitando el trabajo simultáneo, mientras que eduScrum (impulsado por W. Wijnands) estructura los proyectos en sprints con revisión y retrospectiva."
+    },
+    {
+        "id": "TICS-repaso-51",
+        "num": 51,
+        "question": "Antes de adoptar una aplicación digital externa en el aula, ¿qué seis criterios de evaluación propone el material revisar?",
+        "options": {
+            "A": "Capacidad para generar exámenes sin revisión docente, ausencia de contraseñas, almacenamiento ilimitado gratuito, bloqueo de teclados, impresión automática y uso obligatorio en casa.",
+            "B": "Número de descargas en tiendas móviles, estética de los avatares, compatibilidad con videojuegos, presencia en redes sociales, publicidad integrada y velocidad de carga.",
+            "C": "Antigüedad de la empresa, país de origen del fundador, número de idiomas disponibles, tamaño del logotipo, color corporativo y valor en bolsa.",
+            "D": "Privacidad y RGPD, edad mínima del alumnado, existencia de opción institucional, coste y límites del plan, accesibilidad y curva de aprendizaje."
+        },
+        "correct": "D",
+        "justification": "El tema establece seis criterios previos a la adopción de herramientas: privacidad/RGPD, edad mínima (p. ej., 13 años en Padlet o 16 en Trello), alternativa institucional, costes/límites, accesibilidad y curva de aprendizaje."
+    },
+    {
+        "id": "TICS-repaso-52",
+        "num": 52,
+        "question": "¿Qué diferencia la postura crítica del material respecto al concepto de «nativo digital» formulado por Marc Prensky?",
+        "options": {
+            "A": "La brecha digital desaparece automáticamente en cuanto el centro educativo dispone de conexión a Internet.",
+            "B": "Los nativos digitales dominan de forma innata todas las herramientas educativas y no requieren formación en seguridad ni privacidad.",
+            "C": "Solo los inmigrantes digitales pueden desarrollar habilidades de curación de contenidos y evaluación de fuentes.",
+            "D": "Haber nacido rodeado de tecnologías digitales no garantiza poseer competencia digital crítica, segura y responsable."
+        },
+        "correct": "D",
+        "justification": "El material aclara que la exposición temprana a la tecnología (nativo digital) no equivale a saber utilizarla de forma crítica, ética y responsable, existiendo además notables diferencias de acceso y experiencia."
+    },
+    {
+        "id": "TICS-repaso-53",
+        "num": 53,
+        "question": "¿Cuál es la secuencia correcta de las cuatro fases de la curación de contenidos atribuida al INTEF?",
+        "options": {
+            "A": "Grabación, edición, monetización y archivo.",
+            "B": "Búsqueda, selección, transformación y compartición.",
+            "C": "Preentrenamiento, ajuste fino, inferencia y evaluación.",
+            "D": "Matrícula, seguimiento, calificación y certificación."
+        },
+        "correct": "B",
+        "justification": "Frente a la sobrecarga informativa de Internet, la curación de contenidos sigue cuatro fases secuenciales: búsqueda de fuentes, selección relevante, transformación (aportando contexto o síntesis) y compartición."
+    },
+    {
+        "id": "TICS-repaso-54",
+        "num": 54,
+        "question": "¿Qué función distintiva cumplen herramientas de tratamiento de la información como Diigo, Feedly y Wakelet?",
+        "options": {
+            "A": "Las tres son sistemas de gestión del aprendizaje (LMS) que sustituyen a Moodle en los centros públicos.",
+            "B": "Diigo edita pistas de audio multipista, Feedly diseña infografías estadísticas y Wakelet crea cómics educativos.",
+            "C": "Diigo actúa como marcador social para guardar enlaces, Feedly como agregador de noticias por suscripción y Wakelet permite crear colecciones colaborativas.",
+            "D": "Las tres son modelos grandes de lenguaje especializados en traducción automática de documentos PDF."
+        },
+        "correct": "C",
+        "justification": "El tema diferencia entre marcadores sociales para conservar enlaces elegidos (Diigo), agregadores que reúnen publicaciones de fuentes suscritas (Feedly/Flipboard) y espacios de curación colaborativa (Wakelet/Pearltrees)."
+    },
+    {
+        "id": "TICS-repaso-55",
+        "num": 55,
+        "question": "En la creación de recursos multimedia educativos, ¿para qué se emplean herramientas como Audacity, GIMP y ThingLink según el material?",
+        "options": {
+            "A": "Audacity edita sonido en código abierto, GIMP edita imágenes en código abierto y ThingLink crea entornos multimedia interactivos con etiquetas y apoyo a la lectura.",
+            "B": "Audacity gestiona tableros Kanban, GIMP traduce correos institucionales y ThingLink detecta texto generado por IA.",
+            "C": "Las tres son herramientas de realidad virtual diseñadas exclusivamente para prácticas de anatomía humana.",
+            "D": "Las tres son servicios de almacenamiento en la nube con 100 TB gratuitos para cuentas personales."
+        },
+        "correct": "A",
+        "justification": "El material identifica Audacity (edición de audio abierta), GIMP (edición de imagen abierta) y ThingLink (creación de imágenes o vídeos interactivos inmersivos con lectura integrada)."
+    },
+    {
+        "id": "TICS-repaso-56",
+        "num": 56,
+        "question": "¿Qué papel desempeña el Marco de Competencias en IA para Docentes (AI CFT) publicado por la UNESCO?",
+        "options": {
+            "A": "Establece la obligatoriedad de sustituir la evaluación docente por sistemas automatizados de corrección en toda la enseñanza obligatoria.",
+            "B": "Define los conocimientos, habilidades y valores necesarios para que el profesorado integre la IA de forma segura, ética, eficaz y centrada en las personas, maximizando beneficios y minimizando riesgos.",
+            "C": "Regula las sanciones económicas aplicables en España por el envío de correos electrónicos sin copia oculta.",
+            "D": "Certifica el nivel de conformidad AAA de las páginas web educativas conforme a los 86 criterios de las WCAG."
+        },
+        "correct": "B",
+        "justification": "El AI CFT de la UNESCO orienta las políticas y la formación docente en 5 dimensiones y 15 competencias (en niveles Adquirir, Profundizar y Crear) para garantizar un uso ético, humano y pedagógico de la IA."
+    },
+    {
+        "id": "TICS-repaso-57",
+        "num": 57,
+        "question": "En el diseño de sistemas gamificados, ¿por qué las tablas de clasificación (rankings) públicas constantes pueden resultar contraproducentes y qué alternativas propone el tema?",
+        "options": {
+            "A": "Porque pueden generar ansiedad, exclusión y desmotivación en quienes quedan rezagados; se proponen el progreso individual, la clasificación cooperativa, las metas colectivas y el reconocimiento diversificado.",
+            "B": "Porque reducen la motivación extrínseca al impedir comparar posiciones; se propone otorgar puntos únicamente al estudiante más rápido de cada sesión.",
+            "C": "Porque vulneran siempre la ley de propiedad intelectual; se propone sustituirlas por exámenes sorpresa semanales.",
+            "D": "Porque consumen demasiada capacidad de cómputo en la nube; se propone publicar únicamente las calificaciones suspensas."
+        },
+        "correct": "A",
+        "justification": "La comparación pública continua puede desmotivar o excluir a parte del alumnado, por lo que el material recomienda alternativas inclusivas como medir el progreso propio, competir por equipos, fijar metas comunes o valorar distintas capacidades."
+    },
+    {
+        "id": "TICS-repaso-58",
+        "num": 58,
+        "question": "En la enseñanza de conceptos de Machine Learning en el aula mediante la herramienta Teachable Machine propuesta en las diapositivas, ¿qué problema surge si todos los ejemplos grabados para entrenar un clasificador pertenecen a la misma persona?",
+        "options": {
+            "A": "El sistema activa el aprendizaje por refuerzo y comienza a modificar los archivos locales del ordenador del docente.",
+            "B": "La red neuronal se transforma automáticamente en un modelo Transformer capaz de redactar ensayos filosóficos.",
+            "C": "El entrenamiento se detiene por falta de memoria en la capa de salida al no haber suficiente ruido en los datos.",
+            "D": "El modelo aprende sesgos asociados a los rasgos de esa única persona y pierde capacidad para generalizar correctamente cuando lo utilizan otros estudiantes."
+        },
+        "correct": "D",
+        "justification": "Esta actividad ilustra cómo la falta de diversidad en los datos de entrenamiento provoca sesgos y problemas de generalización, haciendo que el clasificador falle ante usuarios con características distintas."
+    },
+    {
+        "id": "TICS-repaso-59",
+        "num": 59,
+        "question": "¿Qué distinción establece el material entre un LMS (como Moodle) y un MOOC (como los ofrecidos en Coursera o edX)?",
+        "options": {
+            "A": "El LMS impide cualquier comunicación entre participantes, mientras que el MOOC prohíbe el uso de vídeos y cuestionarios.",
+            "B": "El LMS solo sirve para educación presencial sin internet, mientras que el MOOC es un software de edición de hojas de cálculo.",
+            "C": "El LMS es creado exclusivamente por Harvard y el MIT, mientras que el MOOC es una licencia de software libre equivalente a GPL.",
+            "D": "El LMS es la plataforma tecnológica que organiza y gestiona la enseñanza en cursos, mientras que el MOOC es una modalidad de curso en línea, abierto y masivo sin límite habitual de plazas."
+        },
+        "correct": "D",
+        "justification": "El LMS constituye el entorno o campus virtual de gestión del aprendizaje, en tanto que el MOOC (Massive Open Online Course) es un formato específico de curso abierto, masivo y a distancia alojado en plataformas como Coursera o edX."
+    },
+    {
+        "id": "TICS-repaso-60",
+        "num": 60,
+        "question": "Al preparar una videoconferencia educativa accesible e inclusiva, ¿qué buenas prácticas recoge el material en las fases previa y de desarrollo?",
+        "options": {
+            "A": "Anticipar materiales accesibles, activar subtítulos, cuidar el contraste visual, verbalizar lo que se muestra en pantalla y ofrecer transcripción o vía asíncrona posterior.",
+            "B": "Compartir toda la pantalla completa del escritorio con las notificaciones activadas y evitar el uso de salas pequeñas o encuestas.",
+            "C": "Iniciar la sesión con diez minutos de retraso y mantener un monólogo expositivo ininterrumpido de noventa minutos.",
+            "D": "Exigir que todo el alumnado descargue software de pago no institucional cinco minutos antes de comenzar la clase."
+        },
+        "correct": "A",
+        "justification": "Para garantizar la accesibilidad y el aprovechamiento didáctico de la videoconferencia, el tema recomienda anticipar recursos, habilitar subtítulos y transcripción, cuidar el contraste, describir verbalmente los elementos visuales y ofrecer una alternativa asíncrona."
+    }
+]

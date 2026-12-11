@@ -1,0 +1,782 @@
+[
+    {
+        "id": "TICS-T9-01",
+        "num": 1,
+        "question": "¿De qué cuatro factores principales depende la elección de un recurso de comunicación educativo?",
+        "options": {
+            "A": "De la disponibilidad de inteligencia artificial generativa, la duración de las sesiones síncronas, el tipo de rúbrica y la red social.",
+            "B": "Del coste de las licencias, la velocidad de conexión del centro, el sistema operativo usado y la edad media del claustro.",
+            "C": "De quién participa, cuándo necesita hacerlo, qué aprendizaje debe quedar documentado y quién puede acceder a los datos.",
+            "D": "De la capacidad de almacenamiento en la nube, el diseño gráfico de la interfaz, la sincronización móvil y el número de pestañas."
+        },
+        "correct": "C",
+        "justification": "La elección de un recurso de comunicación depende de cuatro criterios clave: quién participa, cuándo necesita hacerlo, qué aprendizaje debe quedar documentado y quién puede acceder a los datos."
+    },
+    {
+        "id": "TICS-T9-02",
+        "num": 2,
+        "question": "¿Qué ventaja institucional aporta el uso de la cuenta de correo electrónico del centro frente a una cuenta personal?",
+        "options": {
+            "A": "Permite enviar comunicaciones comerciales y almacenar archivos ilimitados sin sujeción a políticas de retención.",
+            "B": "Garantiza el cifrado automático de extremo a extremo con cualquier proveedor externo sin configuración adicional.",
+            "C": "Identifica al docente, conserva mensajes fechados, se integra con servicios institucionales y mantiene la custodia bajo control del centro.",
+            "D": "Elimina la necesidad de utilizar copia oculta en envíos colectivos a las familias al anonimizar automáticamente los destinatarios."
+        },
+        "correct": "C",
+        "justification": "La cuenta corporativa del centro identifica al docente, deja constancia fechada de quién comunicó qué y cuándo, se integra con calendario, nube y aula virtual, y permite al centro o la Administración gestionar el acceso y la custodia cuando cambia el profesorado."
+    },
+    {
+        "id": "TICS-T9-03",
+        "num": 3,
+        "question": "¿Cuál es la función específica del campo CCO (Copia Oculta) en un envío de correo electrónico?",
+        "options": {
+            "A": "Ocultar las direcciones de correo electrónico de quienes reciben esa copia frente al resto de destinatarios.",
+            "B": "Identificar únicamente a las personas destinatarias que tienen la obligación de responder o ejecutar una acción.",
+            "C": "Cifrar el contenido del mensaje y de los archivos adjuntos mediante un código SMS de verificación.",
+            "D": "Informar a otros destinatarios dejando visibles sus direcciones de correo electrónico para todo el grupo."
+        },
+        "correct": "A",
+        "justification": "Mientras que el campo 'Para' identifica a quien debe actuar y 'CC' informa dejando visibles las direcciones, 'CCO' oculta las direcciones de quienes reciben la copia oculta."
+    },
+    {
+        "id": "TICS-T9-04",
+        "num": 4,
+        "question": "Un tutor necesita convocar a todas las familias del grupo a una reunión general y, al mismo tiempo, citar en privado a la madre de un alumno por faltas reiteradas de asistencia. ¿Cómo debe proceder?",
+        "options": {
+            "A": "Enviar un único correo colectivo en el campo 'Para' con la convocatoria general y una posdata indicando la cita privada del alumno.",
+            "B": "Utilizar su aplicación personal de mensajería instantánea para agilizar ambas comunicaciones fuera del horario lectivo.",
+            "C": "Usar la plataforma oficial o correo con CCO para la convocatoria general, y enviar un mensaje privado distinto para concertar la cita individual.",
+            "D": "Crear un evento público en el calendario compartido del grupo detallando el motivo de las faltas para que la madre confirme asistencia."
+        },
+        "correct": "C",
+        "justification": "Las convocatorias colectivas y las incidencias individuales requieren envíos distintos: para convocar a todas las familias se emplea la plataforma oficial o el correo con copia oculta (CCO), mientras que las incidencias individuales se comunican aparte en privado."
+    },
+    {
+        "id": "TICS-T9-05",
+        "num": 5,
+        "question": "¿Qué artículos del Reglamento General de Protección de Datos (RGPD) fundamentan la obligación de proteger la confidencialidad y aplicar medidas de seguridad adecuadas al riesgo en las comunicaciones docentes?",
+        "options": {
+            "A": "La disposición adicional 23.ª.",
+            "B": "Los artículos 14 y 24.",
+            "C": "Los artículos 7 y 88.",
+            "D": "Los artículos 5.1.f y 32."
+        },
+        "correct": "D",
+        "justification": "El artículo 5.1.f del RGPD establece los principios de integridad y confidencialidad, y el artículo 32 exige aplicar medidas de seguridad adecuadas al riesgo, aplicándose al correo, la nube y la videoconferencia."
+    },
+    {
+        "id": "TICS-T9-06",
+        "num": 6,
+        "question": "¿Qué derecho laboral recoge el artículo 88 de la LOPDGDD (2018) y cómo se traduce en la gestión del correo electrónico docente?",
+        "options": {
+            "A": "El derecho a la intimidad biométrica, prohibiendo el uso de verificación en dos pasos en dispositivos particulares.",
+            "B": "El derecho a la portabilidad de datos, obligando a exportar los correos a cuentas personales al finalizar el curso.",
+            "C": "El derecho al olvido digital, permitiendo borrar correos institucionales tras 24 horas de su envío.",
+            "D": "El derecho a la desconexión digital, recomendando programar envíos en horario laboral y acordar plazos razonables de respuesta."
+        },
+        "correct": "D",
+        "justification": "El artículo 88 de la LOPDGDD reconoce el derecho a la desconexión digital en el ámbito laboral para proteger el descanso fuera del tiempo de trabajo, lo que lleva a programar envíos en horario laboral y acordar plazos razonables de respuesta."
+    },
+    {
+        "id": "TICS-T9-07",
+        "num": 7,
+        "question": "¿En qué consiste la denominada «regla de las 24 horas» dentro de las normas de netiqueta del correo electrónico?",
+        "options": {
+            "A": "En garantizar que cualquier consulta del alumnado reciba una contestación obligatoria en un plazo máximo de un día natural.",
+            "B": "En configurar el modo confidencial para que todos los mensajes caduquen automáticamente transcurrido un día.",
+            "C": "En guardar el borrador y releerlo al día siguiente (o tratarlo en reunión) antes de responder ante una situación de conflicto.",
+            "D": "En programar todos los correos institucionales con al menos un día de antelación respecto a la fecha del evento."
+        },
+        "correct": "C",
+        "justification": "Según las pautas de netiqueta del correo electrónico, ante un conflicto conviene guardar el borrador y releerlo al día siguiente (regla de las 24 horas) o abordar la cuestión en una reunión."
+    },
+    {
+        "id": "TICS-T9-08",
+        "num": 8,
+        "question": "¿Cuál es la diferencia operativa entre marcar un mensaje como «spam» y «bloquear» en Gmail?",
+        "options": {
+            "A": "Marcar spam actúa sobre el mensaje concreto, mientras que bloquear actúa sobre futuros mensajes de ese remitente.",
+            "B": "Marcar spam filtra los mensajes por etiquetas temáticas, mientras que bloquear los archiva automáticamente en Drive.",
+            "C": "Marcar spam elimina permanentemente la cuenta del remitente, mientras que bloquear solo oculta el mensaje durante 30 segundos.",
+            "D": "Marcar spam solo funciona en cuentas personales de 15 GB, mientras que bloquear es exclusivo de entornos educativos."
+        },
+        "correct": "A",
+        "justification": "En Gmail, la detección automática identifica correo no deseado; marcar como spam actúa sobre el mensaje específico, mientras que bloquear actúa sobre los futuros mensajes enviados por ese remitente."
+    },
+    {
+        "id": "TICS-T9-09",
+        "num": 9,
+        "question": "¿Qué permiten los alias con sufijo en Gmail (por ejemplo, usuario+grupo@dominio) en la organización del trabajo docente?",
+        "options": {
+            "A": "Crear buzones independientes con cuotas adicionales de 15 GB para cada asignatura o tutoría.",
+            "B": "Recibir los correos en el mismo buzón principal y poder filtrarlos automáticamente según el destinatario utilizado.",
+            "C": "Desactivar de forma permanente el límite de programación de 100 correos pendientes.",
+            "D": "Enviar mensajes cifrados de extremo a extremo a destinatarios que utilizan otros proveedores de correo."
+        },
+        "correct": "B",
+        "justification": "El sufijo de alias (usuario+grupo@dominio) dirige los mensajes al mismo buzón y permite crear filtros por destinatario para clasificar automáticamente los correos."
+    },
+    {
+        "id": "TICS-T9-10",
+        "num": 10,
+        "question": "¿Qué limitación presenta el «modo confidencial» de Gmail pese a restringir la copia, el reenvío y la impresión del mensaje?",
+        "options": {
+            "A": "Solo funciona cuando ambos usuarios utilizan cuentas gratuitas sin dominio institucional.",
+            "B": "No permite establecer una fecha de caducidad ni verificación mediante código SMS.",
+            "C": "Impide que el remitente pueda deshacer el envío durante los primeros 30 segundos.",
+            "D": "El destinatario sigue pudiendo realizar una captura de pantalla del contenido."
+        },
+        "correct": "D",
+        "justification": "Aunque el modo confidencial de Gmail puede fijar caducidad, código SMS y restricciones de copia, reenvío e impresión, sigue siendo posible realizar una captura de pantalla del mensaje."
+    },
+    {
+        "id": "TICS-T9-11",
+        "num": 11,
+        "question": "Un docente recibe un correo supuestamente de la dirección del centro que exige actualizar sus credenciales con urgencia mediante un enlace cuya URL no coincide con el texto visible. ¿Qué debe hacer si ya ha pulsado el enlace?",
+        "options": {
+            "A": "Cambiar la contraseña de inmediato y avisar al coordinador TIC del centro.",
+            "B": "Activar el modo confidencial en su cuenta y esperar 24 horas para comprobar si hay actividad.",
+            "C": "Reenviar el correo a todo el claustro usando 'Responder a todos' para advertir del peligro.",
+            "D": "Archivar el mensaje en una etiqueta de seguimiento y desactivar la verificación en dos pasos."
+        },
+        "correct": "A",
+        "justification": "Ante señales de phishing (urgencia, enlace cuyo destino difiere del texto), si se ha seguido un enlace sospechoso se debe cambiar la contraseña y avisar al coordinador TIC."
+    },
+    {
+        "id": "TICS-T9-12",
+        "num": 12,
+        "question": "¿Con qué competencia específica del Marco de Referencia de la Competencia Digital Docente (MRCDD) se vincula que el alumnado identifique señales de un correo sospechoso y sepa protegerse?",
+        "options": {
+            "A": "Competencia 4.1, Estrategias de evaluación.",
+            "B": "Competencia 3.2, Tutorización y seguimiento.",
+            "C": "Competencia 6.4, Uso responsable y bienestar digital.",
+            "D": "Competencia 1.1, Comunicación organizativa."
+        },
+        "correct": "C",
+        "justification": "El Marco de Referencia de la Competencia Digital Docente (MRCDD) incluye la competencia 6.4, «Uso responsable y bienestar digital», que el alumnado desarrolla cuando justifica por qué un mensaje es sospechoso y sabe cómo actuar."
+    },
+    {
+        "id": "TICS-T9-13",
+        "num": 13,
+        "question": "¿Qué responsabilidad mantiene el docente al utilizar asistentes de redacción con inteligencia artificial como Gmail con Gemini o Outlook con Copilot?",
+        "options": {
+            "A": "Delegar en la herramienta la validación de datos personales del alumnado en cuentas gratuitas.",
+            "B": "Evitar cualquier revisión posterior si el asistente cuenta con licencia institucional activa.",
+            "C": "Responder personalmente de cada mensaje, comprobando destinatario, exactitud, referencias y registro adecuado.",
+            "D": "Utilizar únicamente borradores generados por IA sin compararlos con redacciones propias en el aula."
+        },
+        "correct": "C",
+        "justification": "El docente responde de cada mensaje enviado y debe comprobar el destinatario, la exactitud, las referencias y el registro, tratando los datos personales del alumnado solo en entornos autorizados."
+    },
+    {
+        "id": "TICS-T9-14",
+        "num": 14,
+        "question": "¿Qué tres criterios fundamentales conviene distinguir al escoger una suite ofimática?",
+        "options": {
+            "A": "El coste por dispositivo móvil, la integración con blogs estáticos y la velocidad de exportación a vídeo.",
+            "B": "El número de plantillas incluidas, la compatibilidad con redes federadas y el límite de participantes en chat.",
+            "C": "La antigüedad del fabricante, la disponibilidad de almacenamiento ilimitado y el idioma de los menús.",
+            "D": "Dónde funciona (local o nube), qué permite su licencia (libre o propietaria) y en qué formato guarda (normalizado o propietario)."
+        },
+        "correct": "D",
+        "justification": "Para elegir una suite ofimática es necesario distinguir dónde funciona (ejecución local o en la nube), qué permite su licencia (libre o propietaria) y en qué formato guarda los archivos (como ODF u OOXML)."
+    },
+    {
+        "id": "TICS-T9-15",
+        "num": 15,
+        "question": "¿Cuál es la diferencia conceptual entre una suite ofimática de licencia libre y una gratuita de licencia propietaria?",
+        "options": {
+            "A": "No existe diferencia práctica en educación, ya que ambas prohíben redistribuir copias del software entre el alumnado.",
+            "B": "La suite propietaria gratuita utiliza siempre el estándar ISO/IEC 26300, mientras que la libre emplea formatos cerrados.",
+            "C": "La gratuidad describe únicamente el precio de acceso, mientras que la licencia libre garantiza las libertades de usar, estudiar, modificar y compartir el programa.",
+            "D": "La suite libre solo puede ejecutarse en la nube mediante navegador, mientras que la propietaria gratuita funciona únicamente en local."
+        },
+        "correct": "C",
+        "justification": "Una licencia libre (como LibreOffice) permite usar, estudiar, modificar y compartir el programa, mientras que la gratuidad de acceso en software propietario describe el precio, pero no otorga libertades de uso."
+    },
+    {
+        "id": "TICS-T9-16",
+        "num": 16,
+        "question": "¿Qué norma ISO/IEC corresponde al formato normalizado OpenDocument (ODF) y cuáles son las extensiones correctas para procesador de textos, hoja de cálculo y presentaciones?",
+        "options": {
+            "A": "ISO/IEC 26300, con extensiones .odg, .odb y .odf.",
+            "B": "ISO/IEC 29500, con extensiones .docx, .xlsx y .pptx.",
+            "C": "ISO/IEC 26300, con extensiones .odt, .ods y .odp.",
+            "D": "ISO/IEC 29500, con extensiones .odt, .ods y .accdb."
+        },
+        "correct": "C",
+        "justification": "El formato normalizado ODF corresponde al estándar ISO/IEC 26300 y utiliza las extensiones .odt para Writer (textos), .ods para Calc (hojas de cálculo) y .odp para Impress (presentaciones)."
+    },
+    {
+        "id": "TICS-T9-17",
+        "num": 17,
+        "question": "¿Por qué se considera «formativo» el feedback que un docente realiza mediante comentarios sobre un borrador de documento antes de la entrega final?",
+        "options": {
+            "A": "Porque el estudiante recibe información a tiempo para revisar y mejorar su trabajo antes de entregarlo, dejando constancia en el historial.",
+            "B": "Porque sustituye la evaluación del producto final por una encuesta anónima de diez minutos.",
+            "C": "Porque bloquea la edición del archivo para evitar que el alumnado modifique los párrafos señalados.",
+            "D": "Porque permite calificar numéricamente el documento sin necesidad de utilizar una rúbrica previa."
+        },
+        "correct": "A",
+        "justification": "El feedback es formativo cuando el estudiante recibe información a tiempo para revisar y mejorar su trabajo antes de la entrega definitiva, quedando documentado en los comentarios, sugerencias e historial."
+    },
+    {
+        "id": "TICS-T9-18",
+        "num": 18,
+        "question": "¿Qué características debe reunir un formulario de diagnóstico inicial según las orientaciones didácticas del tema?",
+        "options": {
+            "A": "Entre 8 y 10 preguntas con opciones (usando errores típicos como distractores) y alguna abierta, aplicado en unos 10 minutos y sin nota.",
+            "B": "Un test público abierto en redes sociales para comparar los resultados del grupo con otros centros.",
+            "C": "Exclusivamente preguntas de desarrollo largo para evaluar la expresión escrita durante una sesión completa.",
+            "D": "Entre 25 y 30 preguntas cerradas con calificación ponderada y recogida completa de datos personales."
+        },
+        "correct": "A",
+        "justification": "Para el diagnóstico inicial se propone diseñar 8-10 preguntas con opciones (empleando errores típicos como distractores) y alguna abierta, limitar la recogida de datos y aplicarlo en unos 10 minutos sin nota."
+    },
+    {
+        "id": "TICS-T9-19",
+        "num": 19,
+        "question": "¿Qué elementos permiten reconocer que un documento ofimático es accesible?",
+        "options": {
+            "A": "El empleo de tipografías decorativas de tamaño reducido para condensar toda la información en una página.",
+            "B": "La ausencia de encabezados en las tablas y la conversión del archivo a imagen plana antes de compartirlo.",
+            "C": "Estilos de título jerárquicos, listas automáticas, texto alternativo en imágenes, enlaces descriptivos y contraste suficiente.",
+            "D": "El uso exclusivo de colores llamativos para diferenciar apartados y la inserción de imágenes como texto escaneado."
+        },
+        "correct": "C",
+        "justification": "Un documento accesible utiliza estilos de título jerárquicos, listas automáticas, tablas sencillas con fila de encabezado, enlaces cuyo texto indique el destino, texto alternativo en imágenes y contraste suficiente."
+    },
+    {
+        "id": "TICS-T9-20",
+        "num": 20,
+        "question": "¿Cómo se relaciona un documento con títulos navegables y gráficas explicadas en texto con el Diseño Universal para el Aprendizaje (DUA)?",
+        "options": {
+            "A": "Sustituye la necesidad de utilizar herramientas de comprobación de accesibilidad en las suites ofimáticas.",
+            "B": "Limita la expresión del alumnado al imponer un único formato cerrado de lectura obligatoria.",
+            "C": "Exige que todo el alumnado utilice lectores de pantalla independientes de su perfil sensorial.",
+            "D": "Ofrece más de una vía de representación y acceso a la misma información para anticipar la diversidad del alumnado."
+        },
+        "correct": "D",
+        "justification": "El DUA propone ofrecer varias vías de implicación, representación y acción o expresión; un documento con títulos navegables y una gráfica explicada en texto ofrece más de una vía de acceso a la misma información."
+    },
+    {
+        "id": "TICS-T9-21",
+        "num": 21,
+        "question": "¿Qué diferencia establece el tema entre el acceso a la aplicación web Gemini y su integración dentro de Docs, Slides y Forms en Google Workspace for Education?",
+        "options": {
+            "A": "Ambas opciones requieren licencias individuales de Microsoft 365 A3 para poder activar la protección de datos.",
+            "B": "La integración en Docs, Slides y Forms se vincula a ediciones Plus o Teaching and Learning para usuarios de 18 años o más según activación.",
+            "C": "La integración en los documentos entrena automáticamente los modelos públicos de IA con los trabajos del alumnado menor de edad.",
+            "D": "La app web Gemini está prohibida en centros educativos, mientras que la integración en Docs es gratuita en Fundamentals desde los 13 años."
+        },
+        "correct": "B",
+        "justification": "El material distingue el acceso a la app Gemini de su integración en Docs, Slides y Forms (fechada en febrero de 2026), vinculando esta última a Plus o Teaching and Learning para usuarios de 18 años o más según activación."
+    },
+    {
+        "id": "TICS-T9-22",
+        "num": 22,
+        "question": "¿En qué condiciones se ofrece Microsoft Copilot Chat en el entorno educativo según el material?",
+        "options": {
+            "A": "Requiere siempre contratar una licencia académica adicional de pago sobre cualquier plan educativo.",
+            "B": "Utiliza los documentos institucionales del centro para entrenar los modelos base de Microsoft.",
+            "C": "Se ofrece sin coste adicional con planes A1, A3 o A5 con protección de datos empresarial, desde los 13 años si el centro lo activa.",
+            "D": "Está disponible únicamente para docentes mayores de 18 años que utilicen la versión local de Office 2021."
+        },
+        "correct": "C",
+        "justification": "Copilot Chat se ofrece con cuenta institucional y protección de datos empresarial sin coste adicional en A1, A3 o A5 desde los 13 años si el centro lo activa (sin entrenar modelos base), mientras que Microsoft 365 Copilot integrado en las apps requiere licencia adicional."
+    },
+    {
+        "id": "TICS-T9-23",
+        "num": 23,
+        "question": "¿Qué pasos secuenciales recomienda el material al intercambiar archivos ofimáticos entre docentes o con el alumnado?",
+        "options": {
+            "A": "Acordar suite y formato (o exportar a PDF para lectura), usar estilos y listas automáticas, elegir o incrustar fuentes y comprobar el archivo convertido.",
+            "B": "Subir los archivos a una nube pública personal, compartir el enlace abierto sin caducidad y eliminar las copias locales.",
+            "C": "Enviar siempre archivos editables en formato propietario, evitar estilos automáticos y comprimir las imágenes a baja resolución.",
+            "D": "Convertir todas las hojas de cálculo a presentaciones de diapositivas antes de compartirlas por correo."
+        },
+        "correct": "A",
+        "justification": "Para intercambiar archivos correctamente se recomienda: 1) acordar suite y formato si se va a editar o exportar a PDF para lectura; 2) usar estilos y listas automáticas; 3) elegir fuentes comunes o incrustarlas en el PDF; y 4) abrir el archivo convertido para comprobar tablas, imágenes y fórmulas."
+    },
+    {
+        "id": "TICS-T9-24",
+        "num": 24,
+        "question": "¿Cuál es el principal valor didáctico de la comunicación síncrona (como la videoconferencia) frente a la asíncrona?",
+        "options": {
+            "A": "Ofrecer total flexibilidad horaria y mayor tiempo de reflexión para elaborar respuestas extensas.",
+            "B": "Eliminar la necesidad de planificar guiones previos o actividades posteriores de seguimiento.",
+            "C": "Garantizar la participación equitativa de alumnado con baja conectividad sin requerir alternativas diferidas.",
+            "D": "Permitir la respuesta inmediata para debatir, resolver dudas en el momento y mantener el vínculo interpersonal."
+        },
+        "correct": "D",
+        "justification": "La comunicación síncrona aporta respuesta inmediata para debatir, resolver dudas y mantener el vínculo, mientras que la asíncrona destaca por la flexibilidad horaria y el tiempo de reflexión."
+    },
+    {
+        "id": "TICS-T9-25",
+        "num": 25,
+        "question": "¿Qué tecnología de red impulsó inicialmente el uso de la videoconferencia en los años ochenta antes de la expansión del ADSL?",
+        "options": {
+            "A": "Las redes de área local inalámbricas (Wi-Fi 6).",
+            "B": "El protocolo federado ActivityPub.",
+            "C": "La Red Digital de Servicios Integrados (RDSI).",
+            "D": "La tecnología móvil 5G."
+        },
+        "correct": "C",
+        "justification": "La videoconferencia transmite audio y vídeo en tiempo real mediante paquetes IP, pero fue la Red Digital de Servicios Integrados (RDSI) la que impulsó su uso en los años ochenta, antes de la expansión de la ADSL y las tecnologías móviles."
+    },
+    {
+        "id": "TICS-T9-26",
+        "num": 26,
+        "question": "¿Qué característica técnica distingue a Jitsi Meet frente a plataformas comerciales como Zoom o Webex?",
+        "options": {
+            "A": "Sustituyó oficialmente a Skype en mayo de 2025 dentro del ecosistema de Microsoft 365.",
+            "B": "Es software libre y admite su instalación en un servidor propio del centro educativo o de la consejería.",
+            "C": "Limita todas las reuniones grupales gratuitas a exactamente 40 minutos con grabación únicamente en nube privada.",
+            "D": "Exige que todo el alumnado cree una cuenta personal vinculada a una red social para poder acceder."
+        },
+        "correct": "B",
+        "justification": "Jitsi Meet es software libre y permite alojar el servicio en un servidor propio del centro o de la consejería, dependiendo su rendimiento de dicho servidor."
+    },
+    {
+        "id": "TICS-T9-27",
+        "num": 27,
+        "question": "Durante el desarrollo («Momento 3 · Durante») de una sesión de videoconferencia educativa, ¿cómo recomienda estructurar el tiempo y la participación el material?",
+        "options": {
+            "A": "Utilizar únicamente el chat de texto sin compartir pantalla ni realizar encuestas de comprensión.",
+            "B": "Alternar explicación, actividad y puesta en común en bloques de 10-15 minutos, distribuyendo roles de moderador, secretario y portavoz.",
+            "C": "Realizar una exposición magistral ininterrumpida de 60 minutos y dejar las preguntas para un correo posterior.",
+            "D": "Mantener todas las cámaras y micrófonos abiertos simultáneamente sin agenda previa para fomentar la espontaneidad."
+        },
+        "correct": "B",
+        "justification": "Durante la sesión se recomienda alternar explicación, actividad y puesta en común en bloques de 10-15 minutos, introducir preguntas frecuentes y distribuir roles (moderador, secretario y portavoz)."
+    },
+    {
+        "id": "TICS-T9-28",
+        "num": 28,
+        "question": "¿Qué base legal ampara impartir una clase en línea en la enseñanza reglada y qué exige si posteriormente se desea publicar una grabación fuera del aula virtual?",
+        "options": {
+            "A": "Ambas acciones están cubiertas automáticamente por la LOE (DA 23.ª) sin necesidad de informar al alumnado ni a las familias.",
+            "B": "Tanto impartir clase en línea como grabarla están prohibidos por el RGPD salvo autorización expresa de la inspección educativa.",
+            "C": "La clase en línea se apoya en la función educativa (LOE, DA 23.ª) con cuentas del centro, pero difundir imágenes en abierto cambia la finalidad y exige consentimiento informado, específico y por escrito.",
+            "D": "La publicación en abierto en redes sociales del centro solo requiere el consentimiento verbal del alumnado mayor de 12 años."
+        },
+        "correct": "C",
+        "justification": "La función educativa en la enseñanza reglada se apoya en la LOE (disposición adicional 23.ª) usando plataformas contratadas por el centro; sin embargo, compartir la imagen fuera del aula cambia la finalidad y exige consentimiento informado, específico y por escrito."
+    },
+    {
+        "id": "TICS-T9-29",
+        "num": 29,
+        "question": "Según el estudio de J. N. Bailenson (2021) citado en el tema, ¿cuáles son los cuatro factores que provocan la fatiga de la videoconferencia?",
+        "options": {
+            "A": "La desconexión digital fuera de horario, la mezcla de cuentas personales, el uso de auriculares y la apertura de múltiples pestañas.",
+            "B": "El ruido ambiental en el hogar, la ausencia de pizarra compartida, el tamaño de la fuente y el uso del teléfono móvil.",
+            "C": "La baja resolución de pantalla, el retardo del audio, la falta de subtítulos y el exceso de diapositivas.",
+            "D": "La mirada cercana y constante, la visión continua de la propia imagen, la inmovilidad y el esfuerzo adicional no verbal."
+        },
+        "correct": "D",
+        "justification": "J. N. Bailenson (2021) identifica cuatro factores causantes de la fatiga por videoconferencia: mirada cercana y constante, visión continua de la propia imagen, inmovilidad y esfuerzo adicional para interpretar o producir señales no verbales."
+    },
+    {
+        "id": "TICS-T9-30",
+        "num": 30,
+        "question": "Un docente prepara una tutoría individual por videoconferencia con la familia de un estudiante. ¿Cuál de las siguientes actuaciones se ajusta a las buenas prácticas del tema?",
+        "options": {
+            "A": "Enviar enlace oficial, duración e instrucciones móviles (con alternativa telefónica), evitar grabar y dejar un breve registro de acuerdos.",
+            "B": "Realizar la videollamada desde una cuenta gratuita personal de Zoom sin auriculares en la sala de profesores.",
+            "C": "Publicar el enlace de la sala en el tablón general del aula virtual para facilitar el acceso sin contraseña.",
+            "D": "Grabar la reunión completa por seguridad y enviarla por WhatsApp a ambos progenitores al finalizar."
+        },
+        "correct": "A",
+        "justification": "En tutorías con familias se debe enviar el enlace oficial, duración e instrucciones móviles con alternativa telefónica, preparar dos o tres asuntos, proteger la privacidad con auriculares, evitar grabar y dejar un breve registro de acuerdos."
+    },
+    {
+        "id": "TICS-T9-31",
+        "num": 31,
+        "question": "¿Qué tres decisiones distintas deben tomarse al adoptar servicios en la nube en un entorno educativo?",
+        "options": {
+            "A": "Qué extensión de archivo se prohíbe, qué horario de conexión se impone y qué sanción económica se aplica.",
+            "B": "Qué modelo de servicio se contrata, quién gestiona la infraestructura (despliegue) y qué permiso recibe cada persona.",
+            "C": "Qué red social se vincula, cuántas entradas semanales se publican y qué plantilla visual se aplica.",
+            "D": "Qué velocidad de fibra óptica se instala, cuántos ordenadores se compran y qué sistema operativo se formatea."
+        },
+        "correct": "B",
+        "justification": "En la nube se toman tres decisiones diferenciadas: qué modelo de servicio se contrata (IaaS, PaaS, SaaS), quién gestiona la infraestructura (pública, privada, híbrida o multinube) y qué nivel de permiso recibe cada usuario."
+    },
+    {
+        "id": "TICS-T9-32",
+        "num": 32,
+        "question": "En el ámbito de la computación en la nube, ¿a qué modelo de servicio corresponde que alumnado de ciclos formativos (DAM o DAW) publique una aplicación web en un entorno preparado sin tener que configurar ni administrar el servidor subyacente?",
+        "options": {
+            "A": "SaaS (Software como servicio).",
+            "B": "IaaS (Infraestructura como servicio).",
+            "C": "Nube privada local.",
+            "D": "PaaS (Plataforma como servicio)."
+        },
+        "correct": "D",
+        "justification": "El modelo PaaS (Plataforma como servicio) proporciona un entorno preparado para crear y ejecutar aplicaciones donde el usuario gestiona su proyecto sin configurar el servidor, ejemplificado con alumnado de DAM o DAW."
+    },
+    {
+        "id": "TICS-T9-33",
+        "num": 33,
+        "question": "¿Cuál es la diferencia entre un despliegue en nube híbrida y un despliegue multinube?",
+        "options": {
+            "A": "La nube híbrida se utiliza solo para correo electrónico, mientras que la multinube se reserva exclusivamente para videoconferencias.",
+            "B": "La nube híbrida es siempre gratuita para centros públicos, mientras que la multinube exige servidores físicos en el propio instituto.",
+            "C": "La nube híbrida integra infraestructura privada y pública, mientras que la multinube combina servicios de varios proveedores distintos.",
+            "D": "La nube híbrida impide realizar copias de seguridad externas, mientras que la multinube aplica la regla 3-2-1 automáticamente."
+        },
+        "correct": "C",
+        "justification": "El despliegue híbrido integra nube privada y pública (por ejemplo, gestión académica propia y copia en servicio público), mientras que el multinube utiliza servicios de varios proveedores diferentes (como Workspace, aula autonómica y plataforma editorial)."
+    },
+    {
+        "id": "TICS-T9-34",
+        "num": 34,
+        "question": "¿Por qué la sincronización de archivos en la nube no sustituye por sí sola a una copia de seguridad?",
+        "options": {
+            "A": "Porque la sincronización solo funciona con archivos de texto sin formato y descarta hojas de cálculo y presentaciones.",
+            "B": "Porque los servicios de sincronización eliminan automáticamente todos los archivos que no se abren en 30 días.",
+            "C": "Porque la sincronización replica el mismo estado en todos los dispositivos, propagando también borrados accidentales, errores o cifrados por malware.",
+            "D": "Porque la sincronización impide el cifrado de los datos tanto en tránsito como en reposo."
+        },
+        "correct": "C",
+        "justification": "Sincronizar mantiene el mismo estado en todos los dispositivos vinculados, por lo que un borrado, una modificación errónea o un cifrado por malware se propagan; una copia de seguridad conserva una versión independiente y fechada para recuperar el trabajo."
+    },
+    {
+        "id": "TICS-T9-35",
+        "num": 35,
+        "question": "¿Qué establece exactamente la «regla 3-2-1» para la realización de copias de seguridad?",
+        "options": {
+            "A": "Tres carpetas por asignatura, dos niveles de permisos de edición y una revisión anual del historial.",
+            "B": "Tres dispositivos sincronizados en tiempo real, dos cuentas personales vinculadas y un disco duro local.",
+            "C": "Tres servidores en la nube pública, dos contraseñas de administrador y un cambio de clave mensual.",
+            "D": "Tres copias en total (original y dos copias), en al menos dos tipos de soporte distintos y con una copia en otra ubicación física."
+        },
+        "correct": "D",
+        "justification": "La regla 3-2-1 consiste en mantener tres copias en total (el archivo original y dos copias), almacenadas en al menos dos tipos de soporte diferentes y con al menos una copia en otra ubicación física."
+    },
+    {
+        "id": "TICS-T9-36",
+        "num": 36,
+        "question": "Aplicando el principio de «mínimo privilegio» en la nube, ¿qué nivel de permiso debe asignar un docente a un documento compartido para que dos estudiantes realicen una coevaluación entre iguales sin alterar el texto original de su compañero?",
+        "options": {
+            "A": "Permiso de Lector con bloqueo de descarga.",
+            "B": "Permiso de Comentador.",
+            "C": "Permiso de Editor con capacidad para compartir el enlace externamente.",
+            "D": "Permiso de Administrador de la unidad compartida."
+        },
+        "correct": "B",
+        "justification": "Según el principio de mínimo privilegio, el permiso de Comentador permite añadir comentarios o sugerencias sin modificar el contenido original, siendo el indicado para revisión de portfolios o coevaluación entre iguales."
+    },
+    {
+        "id": "TICS-T9-37",
+        "num": 37,
+        "question": "En el proyecto colaborativo «Mi ciudad en 2050» desarrollado en documentos compartidos en la nube, ¿qué herramienta permite al docente verificar la participación real de cada integrante del grupo en la evaluación individual?",
+        "options": {
+            "A": "El historial de versiones y aportaciones del documento junto con la rúbrica del producto.",
+            "B": "La cantidad de espacio ocupado en GB dentro de la cuenta personal de Dropbox.",
+            "C": "El tiempo total que cada alumno mantuvo encendida la cámara web.",
+            "D": "El número de etiquetas aplicadas en el gestor de correo."
+        },
+        "correct": "A",
+        "justification": "En los documentos colaborativos en la nube, el historial permite identificar quién hizo cada cambio y cuándo, por lo que la evaluación individual tiene en cuenta tanto la rúbrica del producto como el historial de aportaciones."
+    },
+    {
+        "id": "TICS-T9-38",
+        "num": 38,
+        "question": "¿Qué diferencia los conceptos de «soberanía del dato» y «minimización» en la gestión de carpetas y custodia documental?",
+        "options": {
+            "A": "La soberanía del dato refiere al tamaño máximo de los archivos adjuntos, y la minimización a la compresión en formato ZIP.",
+            "B": "La soberanía del dato atiende a dónde están los servidores y sus garantías jurídicas, mientras que la minimización exige usar solo los datos necesarios y retirarlos cuando corresponda.",
+            "C": "La soberanía del dato obliga a alojar todos los archivos en servidores fuera de la Unión Europea, y la minimización prohíbe anonimizar evidencias.",
+            "D": "Ambos términos son sinónimos que designan el límite de 100 TB compartidos en Google Workspace for Education."
+        },
+        "correct": "B",
+        "justification": "La soberanía del dato implica atender a la ubicación de los servidores y las garantías de tratamiento, mientras que la minimización consiste en recoger y usar únicamente los datos necesarios para la finalidad prevista y retirarlos cuando corresponda."
+    },
+    {
+        "id": "TICS-T9-39",
+        "num": 39,
+        "question": "¿Cuál es la diferencia estructural entre un blog y un sitio web institucional de centro?",
+        "options": {
+            "A": "El blog solo admite mensajes de menos de 280 caracteres, mientras que el sitio web requiere protocolo federado ActivityPub.",
+            "B": "El blog se organiza mediante entradas fechadas ordenadas cronológicamente (la más reciente primero) con comentarios, mientras que el sitio web usa páginas estables conectadas por menús.",
+            "C": "El blog prohíbe la participación de varios autores y carece de etiquetas, mientras que el sitio web se actualiza mediante flujo continuo en tiempo real.",
+            "D": "No existe diferencia estructural, ya que ambos eliminan automáticamente las publicaciones anteriores cada trimestre."
+        },
+        "correct": "B",
+        "justification": "Un blog se estructura en entradas periódicas donde la más reciente aparece primero y admite comentarios, mientras que un sitio web de centro consta de páginas estables conectadas por menús de actualización ocasional."
+    },
+    {
+        "id": "TICS-T9-40",
+        "num": 40,
+        "question": "¿Qué rasgo distingue a una red de microblogging federada como Mastodon frente a plataformas centralizadas como X o Threads?",
+        "options": {
+            "A": "Es software libre compuesto por distintas instancias (servidores con su propia comunidad) que se comunican entre sí mediante el protocolo ActivityPub.",
+            "B": "Utiliza el protocolo cerrado AT Protocol y limita su acceso exclusivamente a usuarios mayores de 18 años.",
+            "C": "Está vinculada obligatoriamente a una cuenta comercial de Instagram o Meta para poder publicar.",
+            "D": "Impide que un usuario de un servidor educativo pueda seguir o mencionar a personas alojadas en otra instancia."
+        },
+        "correct": "A",
+        "justification": "Mastodon es software libre federado basado en ActivityPub; cada instancia es un servidor con su propia comunidad, pero sus usuarios pueden seguir y mencionar a personas de otras instancias."
+    },
+    {
+        "id": "TICS-T9-41",
+        "num": 41,
+        "question": "Al configurar un blog de aula en Blogger, ¿qué diferencia funcional existe entre publicar una «Entrada» y crear una «Página»?",
+        "options": {
+            "A": "La entrada no admite recursos multimedia accesibles, mientras que la página permite insertar tablas dinámicas de Excel.",
+            "B": "La entrada solo es visible para el docente administrador, mientras que la página se publica automáticamente en redes sociales externas.",
+            "C": "La entrada se utiliza únicamente para el aviso legal del centro, mientras que la página recoge el diario semanal de cada alumno.",
+            "D": "La entrada es contenido fechado, etiquetado y ordenado por novedad en portada con comentarios; la página es contenido estable sin orden cronológico ni etiquetas (ej. normas o criterios)."
+        },
+        "correct": "D",
+        "justification": "En Blogger, las entradas son contenidos fechados, etiquetados y ordenados cronológicamente en portada (como una crónica de laboratorio), mientras que las páginas albergan contenidos estables sin orden cronológico ni etiquetas (como normas o criterios de evaluación)."
+    },
+    {
+        "id": "TICS-T9-42",
+        "num": 42,
+        "question": "Según el artículo 7 de la LOPDGDD citado en el bloque sobre blogs educativos, ¿a partir de qué edad puede un menor prestar por sí mismo su consentimiento para el tratamiento de datos personales?",
+        "options": {
+            "A": "A partir de los 12 años.",
+            "B": "A partir de los 13 años.",
+            "C": "A partir de los 16 años en cualquier servicio digital.",
+            "D": "A partir de los 14 años (por debajo corresponde a titulares de patria potestad o tutela)."
+        },
+        "correct": "D",
+        "justification": "Conforme al artículo 7 de la LOPDGDD, cuando el tratamiento de datos se basa en el consentimiento, por debajo de los 14 años corresponde otorgarlo a los titulares de la patria potestad o tutela."
+    },
+    {
+        "id": "TICS-T9-43",
+        "num": 43,
+        "question": "¿Qué obligación adicional impone la licencia Creative Commons CC BY-SA 4.0 respecto a la licencia CC BY 4.0 cuando el alumnado o el profesorado reutilizan y adaptan una obra?",
+        "options": {
+            "A": "Obliga a pagar una tasa de atribución al autor original si el blog es accesible desde fuera del centro.",
+            "B": "Impide citar la autoría original cuando el recurso se utiliza con fines exclusivamente educativos.",
+            "C": "Exige compartir las adaptaciones resultantes bajo la misma licencia o una compatible.",
+            "D": "Prohíbe completamente realizar obras derivadas o modificaciones sobre el material original."
+        },
+        "correct": "C",
+        "justification": "Ambas licencias permiten compartir y adaptar reconociendo la autoría, pero CC BY-SA (CompartirIgual) añade la condición de distribuir cualquier adaptación bajo la misma licencia o una compatible."
+    },
+    {
+        "id": "TICS-T9-44",
+        "num": 44,
+        "question": "En la rúbrica de evaluación de entradas de blog presentada en el material, ¿qué tres niveles de desempeño y puntuaciones se definen?",
+        "options": {
+            "A": "Excelente (4), Aceptable (2) e Insuficiente (1).",
+            "B": "Sobresaliente (5), Notable (4), Aprobado (3) y Suspenso (1).",
+            "C": "Óptimo (3), Mejorable (2) e Inadecuado (0).",
+            "D": "Experto (10), Avanzado (7), Aprendiz (5) y Novel (0)."
+        },
+        "correct": "A",
+        "justification": "La rúbrica del tema distingue exactamente tres niveles con sus respectivas puntuaciones: Excelente (4), Aceptable (2) e Insuficiente (1)."
+    },
+    {
+        "id": "TICS-T9-45",
+        "num": 45,
+        "question": "¿Qué estrategia didáctica propone el tema para enseñar al alumnado de ESO a redactar comentarios constructivos en un blog de aula?",
+        "options": {
+            "A": "Enseñar a valorar, preguntar y proponer mejoras identificando dos aciertos y una sugerencia concreta.",
+            "B": "Evaluar únicamente la longitud en palabras de cada comentario publicado.",
+            "C": "Permitir que cualquier usuario externo de internet comente sin moderación previa para fomentar el debate abierto.",
+            "D": "Limitar los comentarios a una puntuación numérica anónima sin texto."
+        },
+        "correct": "A",
+        "justification": "Para fomentar una interacción constructiva en el blog de aula se propone moderar los comentarios y enseñar al alumnado a valorar identificando dos aciertos y proponiendo una sugerencia concreta de mejora."
+    },
+    {
+        "id": "TICS-T9-46",
+        "num": 46,
+        "question": "¿Cómo se aplica la confidencialidad profesional en una bitácora de prácticas de Formación Profesional (FP)?",
+        "options": {
+            "A": "Publicando las entradas en abierto con los nombres reales de los clientes atendidos para acreditar la experiencia laboral.",
+            "B": "Describiendo semanalmente tareas, aprendizajes y dificultades sin identificar a pacientes, clientes ni compañeros, y etiquetando por resultado de aprendizaje.",
+            "C": "Evitando cualquier supervisión o comentario del tutor docente sobre las entradas redactadas por el estudiante.",
+            "D": "Subiendo fotografías de los historiales clínicos o expedientes de la empresa con los datos personales subrayados."
+        },
+        "correct": "B",
+        "justification": "En la bitácora de prácticas en FP, cada entrada semanal explica tareas, aprendizajes y dificultades sin identificar pacientes ni compañeros, evaluándose tanto la reflexión como la confidencialidad profesional."
+    },
+    {
+        "id": "TICS-T9-47",
+        "num": 47,
+        "question": "Según la tabla de herramientas de apoyo del tema, ¿qué límites establece el plan gratuito de Padlet y qué precaución se recomienda al usarlo con alumnado menor de edad?",
+        "options": {
+            "A": "Permite hasta 10 murales y 100 MB por archivo; exige registro obligatorio con correo personal desde los 10 años.",
+            "B": "Permite 3 murales y 20 MB por archivo; con menores se recomienda acceso sin registro, alias, moderación previa y atender al umbral de 13 años.",
+            "C": "Permite murales ilimitados con 90 días de historial; está diseñado exclusivamente para reuniones de claustro docente.",
+            "D": "Permite 5 miembros por sesión y 20 MB por usuario; requiere instalar un servidor propio en la consejería."
+        },
+        "correct": "B",
+        "justification": "El plan gratuito de Padlet admite 3 murales y archivos de hasta 20 MB; para su uso con menores el material propone acceso sin registro, uso de alias, moderación previa y señala el umbral de 13 años sin consentimiento y supervisión."
+    },
+    {
+        "id": "TICS-T9-48",
+        "num": 48,
+        "question": "En un calendario compartido de 2.º de Bachillerato para coordinar exámenes y tutorías, ¿qué práctica protege la privacidad y mejora la organización académica?",
+        "options": {
+            "A": "Que el equipo docente consulte fechas antes de fijar pruebas (máximo dos semanales), que el grupo lea en modo lectura y que las tutorías figuren solo como «Tutoría» y hora.",
+            "B": "Crear un calendario independiente en una cuenta personal por cada asignatura sin compartirlo con la jefatura de estudios.",
+            "C": "Incluir en el título del evento público el nombre completo del alumno y el motivo disciplinario de la tutoría.",
+            "D": "Conceder permiso de edición a todo el alumnado para que modifique las fechas de las pruebas según su conveniencia."
+        },
+        "correct": "A",
+        "justification": "En el calendario compartido el equipo docente introduce fechas antes de acordar nuevas pruebas (en el ejemplo, máximo dos semanales), el alumnado consulta en modo lectura y las tutorías muestran solo «Tutoría» y la hora, omitiendo motivos y datos personales."
+    },
+    {
+        "id": "TICS-T9-49",
+        "num": 49,
+        "question": "¿Qué representa cada elemento visual (tablero, lista y tarjeta) al aplicar el método Kanban en herramientas como Trello?",
+        "options": {
+            "A": "El tablero representa el aula virtual; la lista representa el listado alfabético de alumnos; y la tarjeta representa una sanción de convivencia.",
+            "B": "El tablero representa el repositorio de copias 3-2-1; la lista representa el formato de archivo; y la tarjeta representa el permiso de lectura.",
+            "C": "El tablero representa un sprint cerrado de 4 semanas; la lista representa al equipo docente; y la tarjeta representa la calificación final.",
+            "D": "El tablero representa el proyecto; la lista representa el estado del trabajo (ej. Por hacer, En proceso, Hecho); y la tarjeta representa una tarea concreta."
+        },
+        "correct": "D",
+        "justification": "En Kanban aplicado en Trello, el tablero representa el proyecto global, cada lista indica el estado del flujo de trabajo (Por hacer, En proceso, Hecho) y cada tarjeta representa una tarea específica."
+    },
+    {
+        "id": "TICS-T9-50",
+        "num": 50,
+        "question": "¿Para qué sirve limitar el número de tareas abiertas simultáneamente en la columna «En proceso» dentro de la metodología Kanban?",
+        "options": {
+            "A": "Para sustituir la revisión docente por un sistema automático de calificación al mover la tarjeta.",
+            "B": "Para cumplir con el límite máximo de 10 tarjetas totales que impone el plan gratuito de Trello.",
+            "C": "Para impedir que los miembros del equipo puedan comentar o adjuntar enlaces en las tarjetas pendientes.",
+            "D": "Para evitar empezar muchas tareas a la vez sin llegar a terminarlas y visualizar cuellos de botella en el flujo de trabajo."
+        },
+        "correct": "D",
+        "justification": "Kanban organiza el trabajo como un flujo continuo donde limitar las tareas abiertas en proceso evita empezar muchas actividades sin terminarlas."
+    },
+    {
+        "id": "TICS-T9-51",
+        "num": 51,
+        "question": "¿Qué cinco elementos recomienda incluir el material en una tarjeta Kanban bien definida?",
+        "options": {
+            "A": "Título SEO, licencia Creative Commons, texto alternativo, subtítulos y moderación previa.",
+            "B": "Verbo y resultado, responsable (1 o 2 personas), fecha y checklist, etiquetas, y adjuntos y comentarios.",
+            "C": "Asunto con fecha, saludo formal, cuerpo argumentativo, cierre con plazo y firma institucional.",
+            "D": "Modelo de despliegue, contrato de encargo, soberanía del dato, copia 3-2-1 y permiso de lector."
+        },
+        "correct": "B",
+        "justification": "Una tarjeta completa integra cinco elementos: 1) verbo y resultado; 2) responsable (una o dos personas); 3) fecha y checklist; 4) etiquetas; y 5) adjuntos y comentarios."
+    },
+    {
+        "id": "TICS-T9-52",
+        "num": 52,
+        "question": "¿Quién creó la metodología eduScrum y cómo estructura el desarrollo de un proyecto educativo?",
+        "options": {
+            "A": "Fue creada por el docente neerlandés Willy Wijnands y divide el proyecto en ciclos llamados sprints (de 2 a 4 semanas) que culminan en una revisión y una retrospectiva.",
+            "B": "Fue creada por J. N. Bailenson y organiza el trabajo mediante sesiones síncronas de 15 minutos sin tareas asíncronas.",
+            "C": "Fue creada por el INTEF y organiza el aula mediante tableros de flujo continuo sin plazos fijos ni roles definidos.",
+            "D": "Fue creada por Automattic y estructura los proyectos exclusivamente a través de entradas cronológicas en WordPress."
+        },
+        "correct": "A",
+        "justification": "eduScrum es la adaptación educativa de Scrum creada por el docente neerlandés Willy Wijnands, que divide el trabajo en sprints de 2 a 4 semanas con un estudiante como eduScrum Master, reuniones breves de pie, revisión del resultado y retrospectiva."
+    },
+    {
+        "id": "TICS-T9-53",
+        "num": 53,
+        "question": "¿Cuál es la diferencia entre la «revisión» y la «retrospectiva» al cerrar un sprint en eduScrum?",
+        "options": {
+            "A": "La revisión la realiza exclusivamente el alumnado de forma anónima, mientras que la retrospectiva es un examen escrito individual.",
+            "B": "La revisión evalúa el resultado o producto obtenido, mientras que la retrospectiva analiza la forma de trabajar del equipo para mejorarla.",
+            "C": "La revisión se celebra al inicio del proyecto para repartir roles, mientras que la retrospectiva solo tiene lugar si el proyecto fracasa.",
+            "D": "No existe diferencia, ya que ambos términos designan la entrega final del archivo en formato PDF."
+        },
+        "correct": "B",
+        "justification": "Al cerrar cada sprint en eduScrum se realizan dos ceremonias distintas: se revisa el resultado obtenido y se celebra una retrospectiva centrada en mejorar la forma de trabajar del equipo."
+    },
+    {
+        "id": "TICS-T9-54",
+        "num": 54,
+        "question": "Un docente de 1.º de ESO quiere introducir por primera vez la gestión visual de tareas en un proyecto corto de una semana sin crear cuentas digitales nuevas para menores. ¿Qué opción es más coherente con el material?",
+        "options": {
+            "A": "Implantar eduScrum completo con sprints de cuatro semanas y cuentas individuales en Slack.",
+            "B": "Organizar el proyecto mediante hilos de correo electrónico en el campo CC con todo el grupo.",
+            "C": "Exigir que cada alumno registre una cuenta personal en Trello indicando una edad ficticia superior a 16 años.",
+            "D": "Utilizar un tablero Kanban sencillo (incluso en papel o formato físico) con columnas Por hacer, En proceso y Hecho."
+        },
+        "correct": "D",
+        "justification": "El material señala que Kanban puede utilizarse incluso en papel, en proyectos cortos y en primeros cursos de ESO, evitando además problemas de edad mínima (como los 16 años de Trello)."
+    },
+    {
+        "id": "TICS-T9-55",
+        "num": 55,
+        "question": "¿Cuáles son los seis criterios previos que debe valorar el profesorado antes de adoptar una nueva aplicación digital en el aula?",
+        "options": {
+            "A": "Puntuación en tiendas de apps, velocidad de descarga, diseño minimalista, integración con WhatsApp, uso de emojis y modo oscuro.",
+            "B": "Privacidad y RGPD, edad mínima, opción institucional, coste y límites, accesibilidad y curva de aprendizaje.",
+            "C": "Popularidad en redes sociales, número de filtros visuales, capacidad de vídeo 4K, gamificación, anuncios y almacenamiento ilimitado.",
+            "D": "Compatibilidad con Windows XP, ausencia de registro, idioma inglés, código cerrado, exportación a Flash y chat público."
+        },
+        "correct": "B",
+        "justification": "Antes de adoptar una aplicación deben evaluarse seis criterios: privacidad y RGPD, edad mínima (ej. 16 años Trello, 13 Padlet), opción institucional disponible, coste y límites del plan, accesibilidad (teclado, lector, DUA) y curva de aprendizaje."
+    },
+    {
+        "id": "TICS-T9-56",
+        "num": 56,
+        "question": "¿Qué edades mínimas de uso cita el tema como referencia para Trello y para Padlet sin supervisión ni consentimiento?",
+        "options": {
+            "A": "18 años para Trello y 14 años para Padlet.",
+            "B": "16 años para Trello y 13 años sin supervisión para Padlet.",
+            "C": "13 años para Trello y 16 años para Padlet.",
+            "D": "14 años para Trello y 16 años para Padlet."
+        },
+        "correct": "B",
+        "justification": "Al analizar el criterio de edad mínima antes de adoptar una aplicación, el material cita expresamente 16 años para Trello y 13 años sin supervisión para Padlet."
+    },
+    {
+        "id": "TICS-T9-57",
+        "num": 57,
+        "question": "¿Qué riesgos asociados a la proliferación desordenada de herramientas digitales señala el cierre del tema?",
+        "options": {
+            "A": "El aumento de la soberanía del dato al alojar toda la información en servidores propios de la consejería.",
+            "B": "La pérdida del derecho a la desconexión digital por utilizar exclusivamente el aula virtual institucional.",
+            "C": "El exceso de copias de seguridad locales y la reducción de la huella digital del alumnado.",
+            "D": "La saturación de aplicaciones, notificaciones fuera de horario, mezcla de cuentas, dependencia de planes gratuitos y brecha digital."
+        },
+        "correct": "D",
+        "justification": "El tema advierte frente a cinco riesgos derivados de no acordar pocas herramientas comunes: saturación de aplicaciones, notificaciones fuera de horario, mezcla de cuentas, dependencia de planes gratuitos y brecha digital."
+    },
+    {
+        "id": "TICS-T9-58",
+        "num": 58,
+        "question": "¿Qué capacidad de almacenamiento personal ofrece Google Drive y qué cuota compartida asigna Google Workspace for Education Fundamentals por organización según el material?",
+        "options": {
+            "A": "2 GB personales y 10 TB compartidos por centro educativo.",
+            "B": "15 GB personales (compartidos con Gmail y Fotos) y 100 TB compartidos por organización.",
+            "C": "5 GB personales y 100 GB compartidos por organización.",
+            "D": "50 GB personales y almacenamiento ilimitado sin restricciones en todos los planes."
+        },
+        "correct": "B",
+        "justification": "Según la tabla de servicios de almacenamiento, Google Drive ofrece 15 GB en cuentas personales (compartidos con Gmail y Fotos) y 100 TB compartidos por organización en el entorno educativo."
+    },
+    {
+        "id": "TICS-T9-59",
+        "num": 59,
+        "question": "Un departamento didáctico desea crear un repositorio compartido de materiales, programaciones y rúbricas que perdure aunque cambie el profesorado cada curso. ¿Qué solución recomienda el tema?",
+        "options": {
+            "A": "Crear un banco de departamento en una unidad compartida institucional que conserve materiales, autorías y licencias.",
+            "B": "Enviar todos los documentos por correo electrónico al inicio de curso a las cuentas personales del claustro.",
+            "C": "Alojar los archivos en la carpeta 'Mi unidad' personal del jefe de departamento y compartir enlaces abiertos.",
+            "D": "Subir los archivos a cuentas gratuitas de Dropbox Basic de 2 GB vinculadas a cada docente."
+        },
+        "correct": "A",
+        "justification": "Un banco de departamento alojado en una unidad compartida institucional garantiza la custodia y conserva los materiales, autorías y licencias aunque cambien sus docentes."
+    },
+    {
+        "id": "TICS-T9-60",
+        "num": 60,
+        "question": "En el ejemplo de blog de laboratorio de 3.º de ESO descrito en el tema, ¿cómo se integran la accesibilidad y el aprendizaje entre iguales?",
+        "options": {
+            "A": "Incorporando texto alternativo en las gráficas y subtítulos en los vídeos, y utilizando los comentarios para contrastar resultados entre equipos.",
+            "B": "Restringiendo el blog a modo lectura sin comentarios y publicando los rostros de todo el alumnado sin consentimiento.",
+            "C": "Publicando vídeos sin subtítulos ni texto alternativo para que cada equipo deduzca los datos visuales por sí mismo.",
+            "D": "Sustituyendo las gráficas y datos experimentales por enlaces a redes de microblogging externas."
+        },
+        "correct": "A",
+        "justification": "En el blog de laboratorio de 3.º de ESO, los equipos documentan el proceso cuidando la privacidad (fotos del montaje sin rostros) y la accesibilidad (texto alternativo en gráficas y subtítulos en vídeos), empleando los comentarios para contrastar resultados entre equipos."
+    }
+]
