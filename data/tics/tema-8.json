@@ -1,0 +1,197 @@
+[
+    {
+        "id": "TICS-T8-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre la realidad virtual (RV) y la realidad aumentada (RA) dentro de un aula inmersiva?",
+        "options": {
+            "A": "La RV superpone elementos digitales al entorno físico, mientras que la RA crea un entorno digital completo.",
+            "B": "La RV crea un entorno digital completo, mientras que la RA superpone elementos digitales al entorno físico.",
+            "C": "La RV permite al usuario elegir la dirección de la mirada en una grabación real, mientras que la RA requiere siempre gafas envolventes.",
+            "D": "La RV funciona únicamente en dispositivos Android 7 o posteriores, mientras que la RA se limita a plataformas web."
+        },
+        "correct": "B",
+        "justification": "La realidad virtual (RV) sumerge al usuario en un entorno digital completo, mientras que la realidad aumentada (RA) integra o superpone elementos digitales sobre el entorno físico real."
+    },
+    {
+        "id": "TICS-T8-02",
+        "num": 2,
+        "question": "¿Qué característica define específicamente al vídeo de 360° como recurso dentro de las experiencias inmersivas?",
+        "options": {
+            "A": "El usuario puede elegir la dirección de la mirada mientras explora la grabación.",
+            "B": "El alumnado diseña objetos tridimensionales superpuestos al aula física.",
+            "C": "La grabación se actualiza automáticamente mediante servidores remotos en tiempo real.",
+            "D": "El sistema requiere la integración de ARCore para visualizar cualquier escena."
+        },
+        "correct": "A",
+        "justification": "En el vídeo de 360°, la característica distintiva es que el espectador tiene la capacidad de elegir hacia dónde dirigir la mirada al explorar la grabación."
+    },
+    {
+        "id": "TICS-T8-03",
+        "num": 3,
+        "question": "¿Qué antecedente audiovisual de 1959 se cita en el material como primera experiencia vinculada al aula inmersiva y qué intervalo de edad mostró un aumento del interés?",
+        "options": {
+            "A": "Fantasía, con un aumento del interés en alumnado de 6 a 12 años.",
+            "B": "Donald en el Mundo de las Matemáticas, con un aumento del interés entre los 8 y los 15 años.",
+            "C": "El mundo del mañana, con un aumento del interés entre los 10 y los 16 años.",
+            "D": "Viaje al centro de la ciencia, con un aumento del interés en estudiantes de 12 a 18 años."
+        },
+        "correct": "B",
+        "justification": "El material identifica la película 'Donald en el Mundo de las Matemáticas' (1959) como primera experiencia antecedente e indica que produjo un aumento del interés en el intervalo de edad de 8 a 15 años."
+    },
+    {
+        "id": "TICS-T8-04",
+        "num": 4,
+        "question": "Según los requisitos técnicos recogidos en el material para aplicaciones inmersivas y de idiomas, ¿qué condición se especifica para visualizar resultados 3D de Google y utilizar Mondly?",
+        "options": {
+            "A": "Disponer de Android 7 o posterior para ver resultados 3D y ARCore para realidad aumentada, ofreciendo Mondly 41 idiomas.",
+            "B": "Contar con un sistema operativo de escritorio para Google 3D y conexión síncrona obligatoria para Mondly, que abarca 25 idiomas.",
+            "C": "Tener instalado WordPress con el complemento LearnPress para activar los 41 idiomas de Google 3D y Mondly.",
+            "D": "Utilizar exclusivamente gafas de realidad virtual para Google 3D y servidores locales para los 41 idiomas de Mondly."
+        },
+        "correct": "A",
+        "justification": "El glosario del tema especifica que se requiere Android 7 o posterior para visualizar los resultados 3D de Google y ARCore para la realidad aumentada, además de señalar que Mondly incluye 41 idiomas."
+    },
+    {
+        "id": "TICS-T8-05",
+        "num": 5,
+        "question": "¿Cómo se reorganiza el tiempo de aprendizaje en la metodología del aula invertida (flipped classroom)?",
+        "options": {
+            "A": "El primer contacto con los contenidos se realiza en el aula mediante clase magistral y la práctica individual se traslada al hogar.",
+            "B": "El primer contacto con el contenido ocurre antes de clase y el encuentro con el grupo se dedica a compartir, practicar y consolidar.",
+            "C": "Tanto la exposición teórica como la evaluación final se desarrollan de forma masiva y abierta sin sesiones grupales.",
+            "D": "El alumnado trabaja únicamente de forma asíncrona en servidores remotos sin necesidad de reuniones presenciales."
+        },
+        "correct": "B",
+        "justification": "El modelo de flipped classroom invierte la secuencia tradicional: el alumnado prepara y tiene el primer contacto con los contenidos antes de la sesión, reservando el tiempo de clase con el grupo para compartir, practicar y consolidar lo aprendido."
+    },
+    {
+        "id": "TICS-T8-06",
+        "num": 6,
+        "question": "Un docente de Secundaria sube a la plataforma un vídeo de YouTube con preguntas insertadas en momentos concretos e importa un cuestionario de Formularios de Google para que sus estudiantes lo trabajen antes de la sesión presencial. ¿Qué finalidad pedagógica cumple esta acción según el material?",
+        "options": {
+            "A": "Sustituir el campus virtual por un curso masivo y abierto dirigido a cualquier usuario de Internet.",
+            "B": "Enriquecer las tareas mediante una práctica guiada previa que prepare al alumnado antes del encuentro en el aula.",
+            "C": "Garantizar la comunicación síncrona en tiempo real entre las familias invitadas y el equipo directivo.",
+            "D": "Superponer elementos tridimensionales mediante ARCore sobre los apuntes impresos del alumnado."
+        },
+        "correct": "B",
+        "justification": "El material destaca que insertar preguntas en momentos clave de un vídeo de YouTube e importar contenido de Formularios de Google permite enriquecer las tareas para ofrecer una práctica guiada, coherente con la preparación previa del aprendizaje."
+    },
+    {
+        "id": "TICS-T8-07",
+        "num": 7,
+        "question": "En relación con Google Classroom, lanzado en agosto de 2014, ¿qué distribución de roles describe el material?",
+        "options": {
+            "A": "El docente organiza y evalúa, el alumno entrega tareas y la familia invitada recibe información.",
+            "B": "El docente administra servidores locales, el alumno gestiona las matrículas y la familia evalúa los progresos.",
+            "C": "El docente diseña cursos masivos abiertos, el alumno modera los foros y la familia edita los materiales.",
+            "D": "El docente supervisa el código abierto, el alumno crea complementos en WordPress y la familia aprueba el currículo."
+        },
+        "correct": "A",
+        "justification": "Según el material, en Google Classroom (lanzado en agosto de 2014) cada perfil tiene una función definida: el profesorado organiza y evalúa, el alumnado entrega sus trabajos y las familias invitadas reciben información."
+    },
+    {
+        "id": "TICS-T8-08",
+        "num": 8,
+        "question": "¿Qué ocurre técnicamente cuando un usuario guarda un archivo en la nube?",
+        "options": {
+            "A": "El archivo queda almacenado únicamente en la memoria interna del dispositivo desde el que se creó.",
+            "B": "Servidores remotos se encargan de almacenarlo, administrarlo y respaldarlo a través de una red.",
+            "C": "El documento se transforma automáticamente en un curso abierto accesible para miles de usuarios sin registro.",
+            "D": "Se requiere obligatoriamente una actualización posterior de un archivo local para que pueda visualizarse."
+        },
+        "correct": "B",
+        "justification": "La nube permite usar servicios informáticos mediante una red (habitualmente Internet), de modo que servidores remotos almacenan, administran y respaldan los archivos guardados."
+    },
+    {
+        "id": "TICS-T8-09",
+        "num": 9,
+        "question": "¿En qué consiste la enseñanza en la nube según el material?",
+        "options": {
+            "A": "En el uso exclusivo de gafas de realidad virtual conectadas a servidores locales del centro educativo.",
+            "B": "En la aplicación de servicios en la nube a la creación, distribución y entrega de contenido educativo, incluyendo aplicaciones y espacios de comunicación.",
+            "C": "En la sustitución de los sistemas de gestión del aprendizaje por redes sociales abiertas sin control de acceso.",
+            "D": "En el almacenamiento físico de copias de seguridad en los ordenadores personales del profesorado."
+        },
+        "correct": "B",
+        "justification": "La enseñanza en la nube aplica los servicios informáticos en red a la creación, distribución y entrega de contenidos educativos, integrando materiales de aprendizaje, aplicaciones y espacios de comunicación accesibles desde distintos lugares con conexión a Internet."
+    },
+    {
+        "id": "TICS-T8-10",
+        "num": 10,
+        "question": "¿Cómo se diferencia la comunicación síncrona del aprendizaje colaborativo según las definiciones recogidas en el glosario?",
+        "options": {
+            "A": "La comunicación síncrona consiste en actualizar archivos locales sin conexión, mientras que el aprendizaje colaborativo exige trabajar de forma individual.",
+            "B": "La comunicación síncrona implica interacción en tiempo real, mientras que en el aprendizaje colaborativo las aportaciones del grupo se discuten e integran para lograr un objetivo común.",
+            "C": "La comunicación síncrona se limita al envío de correos electrónicos diferidos, mientras que el aprendizaje colaborativo ocurre únicamente en cursos masivos abiertos.",
+            "D": "La comunicación síncrona requiere plataformas de código abierto, mientras que el aprendizaje colaborativo solo es posible en Google Drive."
+        },
+        "correct": "B",
+        "justification": "El material define la comunicación síncrona como aquella interacción que se produce en tiempo real (distinguiéndola de operaciones posteriores sobre archivos locales), mientras que el aprendizaje colaborativo se basa en discutir e integrar las aportaciones del grupo hacia un objetivo común."
+    },
+    {
+        "id": "TICS-T8-11",
+        "num": 11,
+        "question": "¿Qué funciones principales desempeña un Learning Management System (LMS) o campus virtual?",
+        "options": {
+            "A": "Organizar la enseñanza en cursos, reunir materiales y actividades, gestionar la matrícula, seguir el progreso, evaluar y facilitar la comunicación.",
+            "B": "Superponer objetos tridimensionales en tiempo real sobre libros de texto mediante sensores de movimiento del dispositivo móvil.",
+            "C": "Proporcionar almacenamiento genérico en servidores remotos sin herramientas específicas de matrícula ni evaluación docente.",
+            "D": "Ofrecer únicamente vídeos de 360° abiertos al público sin necesidad de inscripción ni seguimiento del alumnado."
+        },
+        "correct": "A",
+        "justification": "Un LMS o sistema de gestión del aprendizaje es una aplicación diseñada para estructurar la enseñanza en cursos, permitiendo alojar materiales y actividades, gestionar matrículas, hacer seguimiento del progreso, evaluar y comunicarse por foros, chat o correo."
+    },
+    {
+        "id": "TICS-T8-12",
+        "num": 12,
+        "question": "Un centro educativo desea incorporar funcionalidades de teleformación directamente dentro de su sitio web ya construido en WordPress. ¿Qué herramienta de las citadas en el material responde a esta necesidad?",
+        "options": {
+            "A": "LearnPress",
+            "B": "Coursera",
+            "C": "Mondly",
+            "D": "ARCore"
+        },
+        "correct": "A",
+        "justification": "El material señala explícitamente que LearnPress es la herramienta que permite incorporar la teleformación a un sitio web desarrollado en WordPress."
+    },
+    {
+        "id": "TICS-T8-13",
+        "num": 13,
+        "question": "¿Qué relación técnica o característica identifica el material respecto a las plataformas Aules y Chamilo?",
+        "options": {
+            "A": "Aules está desarrollado sobre WordPress y Chamilo es un servicio comercial de almacenamiento de vídeo en 360°.",
+            "B": "Aules se basa en Moodle y Chamilo es un campus virtual de código abierto.",
+            "C": "Tanto Aules como Chamilo son plataformas exclusivas para la creación de cursos MOOC masivos sin matrícula.",
+            "D": "Aules es una herramienta de realidad aumentada de Google y Chamilo es un complemento de Microsoft Education."
+        },
+        "correct": "B",
+        "justification": "Según el glosario del tema, la plataforma Aules tiene como base Moodle, mientras que Chamilo es identificado como un campus virtual de código abierto."
+    },
+    {
+        "id": "TICS-T8-14",
+        "num": 14,
+        "question": "¿Cuál es la distinción conceptual correcta entre un LMS y un MOOC?",
+        "options": {
+            "A": "El LMS es un curso abierto sin límite de participantes y el MOOC es una aplicación cerrada para gestionar matrículas escolares.",
+            "B": "El LMS es la plataforma que gestiona cursos, mientras que el MOOC es un tipo de curso en línea, abierto y masivo.",
+            "C": "El LMS funciona exclusivamente en servidores locales y el MOOC requiere siempre sesiones presenciales de consolidación.",
+            "D": "No existe diferencia funcional, ya que ambos términos designan herramientas de edición de vídeo inmersivo."
+        },
+        "correct": "B",
+        "justification": "El material aclara que el LMS es la aplicación o plataforma destinada a la gestión de la enseñanza en cursos, mientras que el MOOC constituye una modalidad específica de curso caracterizada por ser en línea, abierta y masiva."
+    },
+    {
+        "id": "TICS-T8-15",
+        "num": 15,
+        "question": "¿Qué instituciones universitarias se mencionan en el material como fundadoras o vinculadas a las plataformas de MOOC edX y Coursera?",
+        "options": {
+            "A": "Harvard y el MIT como fundadores de edX, y Stanford junto a otras 140 instituciones en el ejemplo de Coursera.",
+            "B": "Stanford y el MIT como fundadores de edX, y Harvard junto a Microsoft Education en el ejemplo de Coursera.",
+            "C": "La Universitat de Barcelona como fundadora de edX, y Google junto a Stanford en el ejemplo de Coursera.",
+            "D": "Oxford y Cambridge como fundadores de edX, y el MIT junto a 140 instituciones en el ejemplo de Coursera."
+        },
+        "correct": "A",
+        "justification": "El material cita a Harvard y el MIT como instituciones fundadoras de edX (con más de 2.700 cursos mencionados) y pone como ejemplo de Coursera a la Universidad de Stanford junto con otras 140 instituciones."
+    }
+]

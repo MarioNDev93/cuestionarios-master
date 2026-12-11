@@ -1,0 +1,197 @@
+[
+    {
+        "id": "TICS-T5-01",
+        "num": 1,
+        "question": "¿Qué elementos fundamentales orientan inicialmente la elección del formato y la herramienta al diseñar un recurso educativo audiovisual o visual?",
+        "options": {
+            "A": "La disponibilidad de licencias de código abierto y el tiempo de edición disponible.",
+            "B": "El objetivo de aprendizaje y las necesidades del grupo al que se dirige.",
+            "C": "La complejidad técnica del software y la posibilidad de monetizar el contenido.",
+            "D": "La estética visual predominante y la duración máxima de la sesión de clase."
+        },
+        "correct": "B",
+        "justification": "Un recurso educativo se diseña a partir de lo que debe aprender el alumnado, por lo que el objetivo y las necesidades del grupo son los factores que orientan la elección tanto del formato como de la herramienta."
+    },
+    {
+        "id": "TICS-T5-02",
+        "num": 2,
+        "question": "Dentro de los 14 pasos para crear contenido visual, ¿en qué consiste exactamente la fase denominada «Simplificar y resumir»?",
+        "options": {
+            "A": "Eliminar los casos prácticos y ejemplos para reducir la extensión del documento.",
+            "B": "Conservar únicamente lo esencial con el fin de evitar la sobrecarga de información.",
+            "C": "Sustituir las explicaciones escritas por enlaces externos y cuestionarios interactivos.",
+            "D": "Ensayar el recurso con un grupo reducido para recortar las partes menos atractivas."
+        },
+        "correct": "B",
+        "justification": "El séptimo paso del proceso de creación de contenido visual («Simplificar y resumir») consiste en conservar lo esencial para evitar la sobrecarga de información en el alumnado."
+    },
+    {
+        "id": "TICS-T5-03",
+        "num": 3,
+        "question": "¿Cuál es la diferencia principal entre la «prueba piloto» y la «evaluación de resultados» en el proceso de creación de contenido visual?",
+        "options": {
+            "A": "La prueba piloto es obligatoria antes de diseñar el recurso, mientras que la evaluación es opcional.",
+            "B": "La prueba piloto la realiza el profesorado en solitario y la evaluación la ejecutan los expertos externos.",
+            "C": "La prueba piloto es un ensayo opcional previo al uso en clase, mientras que la evaluación comprueba si se lograron los objetivos.",
+            "D": "La prueba piloto verifica únicamente la ortografía y la evaluación analiza el acceso técnico a la plataforma."
+        },
+        "correct": "C",
+        "justification": "La prueba piloto (paso 11) es un ensayo opcional con un grupo reducido antes de usar el recurso en clase para ajustarlo, mientras que la evaluación de resultados (paso 13) comprueba si se lograron los objetivos de aprendizaje."
+    },
+    {
+        "id": "TICS-T5-04",
+        "num": 4,
+        "question": "Un docente desea que su alumnado recorra los conceptos de una presentación en línea de manera dinámica y sin seguir un orden fijo predeterminado. ¿Qué herramienta responde específicamente a este rasgo distintivo?",
+        "options": {
+            "A": "Prezi",
+            "B": "Animoto",
+            "C": "Loom",
+            "D": "Audacity"
+        },
+        "correct": "A",
+        "justification": "Prezi se caracteriza por ofrecer una narración visual no lineal mediante presentaciones en línea dinámicas que permiten recorrer las ideas sin un orden fijo."
+    },
+    {
+        "id": "TICS-T5-05",
+        "num": 5,
+        "question": "¿Qué característica define a la edición no destructiva en programas de composición de imágenes como Adobe Photoshop?",
+        "options": {
+            "A": "El uso exclusivo de plantillas prediseñadas que impiden modificar la resolución original.",
+            "B": "La conversión automática de todas las fotografías a formatos vectoriales de código abierto.",
+            "C": "La combinación de capas y máscaras que permite ocultar elementos y recuperarlos sin perder los píxeles.",
+            "D": "La exportación directa de la imagen en plataformas web sin necesidad de guardar archivos locales."
+        },
+        "correct": "C",
+        "justification": "En Adobe Photoshop, la edición no destructiva combina capas (que separan elementos) y máscaras (que permiten ocultar el fondo y recuperarlo después), conservando intactos los píxeles de la imagen."
+    },
+    {
+        "id": "TICS-T5-06",
+        "num": 6,
+        "question": "¿Qué tienen en común las herramientas GIMP y Audacity según la clasificación recogida en el material de estudio?",
+        "options": {
+            "A": "Ambas funcionan mediante un modelo freemium con funciones prémium gratuitas para docentes.",
+            "B": "Ambas son herramientas gratuitas y de código abierto destinadas respectivamente a imagen y sonido.",
+            "C": "Ambas están diseñadas exclusivamente para crear historias animadas y cómics en línea.",
+            "D": "Ambas requieren suscripción a Adobe Creative Cloud para exportar archivos multimedia."
+        },
+        "correct": "B",
+        "justification": "Tanto GIMP (editor de imágenes para Windows, macOS y Linux) como Audacity (editor de audio en distintos formatos) son herramientas gratuitas y de código abierto."
+    },
+    {
+        "id": "TICS-T5-07",
+        "num": 7,
+        "question": "¿Cómo funciona el modelo de negocio de Canva y qué particularidad ofrece al ámbito educativo?",
+        "options": {
+            "A": "Es un software totalmente de pago, pero permite descargar infografías gratuitamente sin registro.",
+            "B": "Es un programa de código abierto que exige conocimientos avanzados de diseño gráfico.",
+            "C": "Funciona bajo un modelo freemium y ofrece funciones prémium gratis a docentes que cumplan los requisitos.",
+            "D": "Es una plataforma gratuita exclusiva para centros universitarios que integran el sistema Spotify for Creators."
+        },
+        "correct": "C",
+        "justification": "Canva utiliza un modelo freemium que combina una base gratuita con opciones avanzadas y papelería de pago, ofreciendo además funciones prémium gratuitas para docentes que cumplan los requisitos."
+    },
+    {
+        "id": "TICS-T5-08",
+        "num": 8,
+        "question": "¿Qué permite realizar la herramienta ThingLink para favorecer la inmersión y la accesibilidad en entornos multimedia?",
+        "options": {
+            "A": "Grabar simultáneamente la pantalla del ordenador y la cámara web para generar videotutoriales.",
+            "B": "Colocar etiquetas interactivas sobre una imagen o vídeo e integrar una herramienta de lectura.",
+            "C": "Editar pistas de audio multipista en formato WAV y publicarlas como episodios de pódcast.",
+            "D": "Diseñar cómics en viñetas para trabajar la comprensión lectora y la expresión escrita."
+        },
+        "correct": "B",
+        "justification": "ThingLink crea entornos multimedia interactivos con inmersión y accesibilidad al permitir colocar etiquetas sobre imágenes o vídeos (para leer texto, escuchar audio, ver imágenes o abrir enlaces) e incluir una herramienta de lectura integrada."
+    },
+    {
+        "id": "TICS-T5-09",
+        "num": 9,
+        "question": "¿Qué diferencia funcional existe entre Genially y Animoto al presentar información educativa?",
+        "options": {
+            "A": "Genially se centra en la interactividad con presentaciones o infografías, mientras que Animoto realiza montajes audiovisuales en vídeo.",
+            "B": "Genially edita fotografías mediante máscaras de capa, mientras que Animoto graba la pantalla del docente.",
+            "C": "Genially crea relatos ramificados de texto, mientras que Animoto distribuye pódcast con estadísticas de audiencia.",
+            "D": "Genially funciona exclusivamente sin conexión a Internet, mientras que Animoto requiere programación en código abierto."
+        },
+        "correct": "A",
+        "justification": "Genially destaca por la interactividad del alumnado con presentaciones, infografías o documentos en línea, mientras que Animoto se orienta al montaje audiovisual creando vídeos a partir de fotos, videoclips y música."
+    },
+    {
+        "id": "TICS-T5-10",
+        "num": 10,
+        "question": "Un profesor quiere grabar la pantalla de su ordenador mientras explica un procedimiento informático para compartir la demostración con sus estudiantes. ¿Qué herramienta resulta más adecuada para esta tarea?",
+        "options": {
+            "A": "Pixton",
+            "B": "Loom",
+            "C": "Inklewriter",
+            "D": "GIMP"
+        },
+        "correct": "B",
+        "justification": "Loom permite grabar y compartir la pantalla y el vídeo, siendo útil para crear tutoriales, presentaciones y demostraciones o para comunicarse en línea."
+    },
+    {
+        "id": "TICS-T5-11",
+        "num": 11,
+        "question": "En el proceso de publicación de un pódcast en Spotify for Creators, ¿qué requisito técnico específico se establece respecto al formato y la subida de episodios en vídeo?",
+        "options": {
+            "A": "Se admiten archivos en formato WAV y M4A, y pueden publicarse indistintamente desde el móvil o la web.",
+            "B": "Se admiten archivos en formato MP4 y MOV, y el vídeo únicamente puede subirse desde la versión web.",
+            "C": "Solo se admite el formato MP3 y es obligatorio contar con una suscripción de pago para programar la publicación.",
+            "D": "Los episodios en vídeo requieren una portada rectangular y se editan directamente dentro de Audacity."
+        },
+        "correct": "B",
+        "justification": "En Spotify for Creators, para episodios de vídeo se admiten los formatos MP4 y MOV (frente a MP3, M4A y WAV para audio), y se especifica que el vídeo solo se sube desde la web."
+    },
+    {
+        "id": "TICS-T5-12",
+        "num": 12,
+        "question": "¿Qué elementos deben configurarse obligatoriamente al crear un nuevo programa en Spotify for Creators antes de subir los episodios?",
+        "options": {
+            "A": "Título del primer episodio, archivo de audio WAV, etiquetas interactivas y enlace de monetización.",
+            "B": "Nombre, descripción, categoría y una portada cuadrada.",
+            "C": "Cuenta bancaria, licencia Creative Commons, guion literario y portada panorámica.",
+            "D": "Lista de reproducción musical, duración máxima de los capítulos y perfil docente verificado."
+        },
+        "correct": "B",
+        "justification": "En el segundo paso para publicar un pódcast («Configurar el programa»), se debe elegir «Crear un nuevo programa» y añadir nombre, descripción, categoría y una portada cuadrada."
+    },
+    {
+        "id": "TICS-T5-13",
+        "num": 13,
+        "question": "¿Cuál es la relación entre las denominaciones «Spotify for Podcasters» y «Spotify for Creators»?",
+        "options": {
+            "A": "La primera es para audio gratuito y la segunda es la versión de pago para vídeo educativo.",
+            "B": "Designan la misma plataforma, cuyo cambio de nombre anunció Spotify el 13 de noviembre de 2024.",
+            "C": "Spotify for Podcasters es el editor de sonido y Spotify for Creators es la herramienta de diseño de portadas.",
+            "D": "Son dos aplicaciones independientes: una para el alumnado y otra exclusiva para instituciones académicas."
+        },
+        "correct": "B",
+        "justification": "Spotify for Podcasters y Spotify for Creators designan exactamente la misma plataforma; Spotify anunció oficialmente este cambio de nombre el 13 de noviembre de 2024."
+    },
+    {
+        "id": "TICS-T5-14",
+        "num": 14,
+        "question": "Si una docente pretende que su alumnado diseñe una historia interactiva en la que el lector pueda decidir cómo continúa la trama, al estilo de «Elige tu propia aventura», ¿qué herramienta debe seleccionar?",
+        "options": {
+            "A": "Powtoon",
+            "B": "Inklewriter",
+            "C": "Pixton Cómics",
+            "D": "Canva"
+        },
+        "correct": "B",
+        "justification": "Inklewriter es una herramienta gratuita para escribir y publicar historias interactivas que combina escritura creativa, habilidades informáticas y contenidos audiovisuales, permitiendo que el lector decida cómo continuar el relato."
+    },
+    {
+        "id": "TICS-T5-15",
+        "num": 15,
+        "question": "De acuerdo con las orientaciones sobre el storytelling digital, ¿cuál es el orden correcto de decisión al planificar una historia educativa?",
+        "options": {
+            "A": "Primero se selecciona la herramienta gratuita disponible y después se adapta el objetivo curricular a sus plantillas.",
+            "B": "Primero se decide qué contar y para qué, y después se eligen los medios digitales adecuados.",
+            "C": "Primero se graba la locución de voz en Audacity y posteriormente se redacta el argumento narrativo.",
+            "D": "Primero se realiza la difusión en redes sociales y después se evalúa si el formato elegido era pertinente."
+        },
+        "correct": "B",
+        "justification": "El storytelling digital combina texto, voz, imágenes o música para contar una historia, estableciendo que primero se decide qué contar y para qué, y después se eligen los medios adecuados."
+    }
+]
