@@ -1,262 +1,197 @@
 [
   {
-    "id": "SFE-T8-01",
+    "id": "TICS-T11-01",
     "num": 1,
-    "question": "Según la distinción establecida por Rojas (1999), ¿qué diferencia a la «competencia social» de las «habilidades sociales»?",
+    "question": "¿Cuál es la diferencia fundamental entre seguimiento, evaluación y calificación en el ámbito educativo?",
     "options": {
-      "A": "La competencia social comprende exclusivamente los componentes emocionales innatos, mientras que las habilidades sociales abarcan solo destrezas motoras observables.",
-      "B": "La competencia social es un constructo global, teórico y multidimensional para valorar el desempeño, mientras que las habilidades sociales son conductas concretas que la sustentan.",
-      "C": "La competencia social se adquiere en el grupo de iguales durante la adolescencia, mientras que las habilidades sociales se desarrollan únicamente en la formación inicial docente.",
-      "D": "La competencia social mide el dominio disciplinar del profesorado y las habilidades sociales evalúan la participación administrativa de las familias."
+      "A": "El seguimiento y la calificación tienen efectos administrativos directos, mientras que la evaluación se limita a registrar la asistencia en el cuaderno digital.",
+      "B": "El seguimiento expresa formalmente el juicio en una escala numérica, la evaluación recoge borradores y la calificación adapta la enseñanza durante el proceso.",
+      "C": "El seguimiento se aplica exclusivamente al cierre de una etapa, la evaluación observa conductas sin emitir juicios y la calificación diagnostica ideas previas.",
+      "D": "El seguimiento recoge evidencias del progreso, la evaluación las contrasta con criterios para tomar decisiones y la calificación formaliza el juicio en una escala con efectos académicos."
     },
-    "correct": "B",
-    "justification": "Según Rojas (1999), la competencia social es un constructo global, teórico y multidimensional que permite valorar el desempeño, mientras que las habilidades sociales son conductas concretas que, en conjunto, sustentan esa competencia."
+    "correct": "D",
+    "justification": "El seguimiento observa de forma continua y recoge evidencias del progreso; la evaluación interpreta esas evidencias contrastándolas con criterios para decidir si reforzar, avanzar o ajustar; y la calificación formaliza el juicio en una escala cuando lo exige la normativa."
   },
   {
-    "id": "SFE-T8-02",
+    "id": "TICS-T11-02",
     "num": 2,
-    "question": "¿Cuál de las siguientes aportaciones sobre el concepto de habilidades sociales corresponde específicamente a Monjas (1999)?",
+    "question": "¿Qué orden secuencial sigue el ciclo de la evaluación propuesto en el material?",
     "options": {
-      "A": "Son rasgos temperamentales estables que determinan el equilibrio psicológico del docente con independencia de su contexto cultural.",
-      "B": "Son un proceso continuo y permanente que desarrolla competencias emocionales con el objetivo exclusivo de prevenir conflictos legales en el centro.",
-      "C": "Son destrezas específicas para realizar de forma competente una tarea interpersonal que forman repertorios complejos adquiridos mediante el aprendizaje y, por tanto, pueden enseñarse y mejorarse.",
-      "D": "Son técnicas de comunicación unilateral destinadas a persuadir a las familias para que acepten las normas disciplinarias del aula."
+      "A": "Recoger, planificar, comunicar y analizar.",
+      "B": "Planificar, recoger, analizar, y decidir y comunicar.",
+      "C": "Analizar, planificar, recoger y calificar.",
+      "D": "Planificar, analizar, decidir y recoger."
     },
-    "correct": "C",
-    "justification": "Monjas (1999) define las habilidades sociales como destrezas específicas para realizar de forma competente una tarea interpersonal, formando repertorios de conductas complejas adquiridas mediante el aprendizaje que pueden enseñarse y mejorarse."
+    "correct": "B",
+    "justification": "El ciclo de la evaluación consta de cuatro fases ordenadas: 1. Planificar (criterios, evidencias e instrumentos), 2. Recoger (registrar con TIC), 3. Analizar (identificar logros, errores y necesidades) y 4. Decidir y comunicar (dar feedback, ajustar tareas e informar)."
   },
   {
-    "id": "SFE-T8-03",
+    "id": "TICS-T11-03",
     "num": 3,
-    "question": "En el ámbito de la importancia de las habilidades socioeducativas para el proceso docente, ¿qué papel atribuyen Roche y Marsh (2000) al autoconcepto del profesorado?",
+    "question": "Según Black y Wiliam (1998), ¿cuándo adquiere carácter formativo la información obtenida en la evaluación?",
     "options": {
-      "A": "Sostienen que un autoconcepto positivo sustituye la necesidad de formación inicial en competencias sociales y personales.",
-      "B": "Lo consideran una variable irrelevante una vez que el docente domina los contenidos científicos de su especialidad.",
-      "C": "Lo restringen exclusivamente a la valoración académica que el alumnado realiza sobre las pruebas de evaluación.",
-      "D": "Señalan su posible efecto mediador en la enseñanza, vinculándolo con el rendimiento docente, su equilibrio psicológico y su manera de relacionarse."
+      "A": "Cuando se traduce en una calificación numérica de 0 a 10 al finalizar el trimestre.",
+      "B": "Cuando sirve para modificar y adaptar la enseñanza según las necesidades detectadas en el alumnado.",
+      "C": "Cuando permite comparar los resultados del grupo con los estándares externos de otras etapas.",
+      "D": "Cuando el alumnado entrega un producto final que se valora mediante una escala holística."
     },
-    "correct": "D",
-    "justification": "El material vincula la percepción y valoración que el profesorado tiene de sí mismo con su rendimiento, equilibrio psicológico y forma de relacionarse, destacando que Roche y Marsh (2000) señalan el posible efecto mediador del autoconcepto en la enseñanza."
+    "correct": "B",
+    "justification": "De acuerdo con Black y Wiliam (1998), la evaluación es formativa cuando la información recogida durante el proceso se emplea para cambiar y adaptar la enseñanza a las necesidades del alumnado."
   },
   {
-    "id": "SFE-T8-04",
+    "id": "TICS-T11-04",
     "num": 4,
-    "question": "De acuerdo con Curran (1985, citado por Luca de Tena, Rodríguez y Sureda, 2001), ¿cuál de las siguientes ideas sintetiza la relación entre habilidades interpersonales y funcionamiento psicológico?",
+    "question": "¿Qué distingue principalmente a la evaluación «como aprendizaje» frente a las demás finalidades evaluativas?",
     "options": {
-      "A": "La falta de armonía interpersonal en el aula estimula el pensamiento alternativo y fortalece automáticamente el clima escolar.",
-      "B": "El funcionamiento psicológico determina de forma unilateral la competencia social sin que el aprendizaje de estrategias modifique el desempeño.",
-      "C": "Las relaciones son clave para el desarrollo psicológico, la falta de armonía interpersonal puede alterarlo y aprender estrategias mejora la competencia y favorece dicho funcionamiento.",
-      "D": "Las estrategias de relación interpersonal resultan eficaces únicamente cuando se aplican de forma homogénea sin atender al marco cultural."
+      "A": "Se realiza únicamente al comienzo del curso mediante nubes de palabras para explorar ideas previas.",
+      "B": "Busca certificar el grado de logro al cerrar una etapa educativa mediante un proyecto final.",
+      "C": "Depende exclusivamente del juicio externo del docente para decidir la promoción de curso.",
+      "D": "Se desarrolla de manera continua para que el propio alumnado regule su aprendizaje mediante instrumentos como diarios o autoevaluaciones."
     },
-    "correct": "C",
-    "justification": "Curran (1985) destaca cuatro ideas: las relaciones son clave para el desarrollo y funcionamiento psicológico, la falta de armonía interpersonal puede alterarlo, aprender estrategias mejora la competencia en situaciones concretas y una mayor competencia interpersonal favorece el funcionamiento psicológico."
+    "correct": "D",
+    "justification": "La evaluación como aprendizaje tiene lugar en todo momento y persigue que el estudiante autorregule su propio progreso utilizando herramientas como el diario de aprendizaje, la autoevaluación o la coevaluación."
   },
   {
-    "id": "SFE-T8-05",
+    "id": "TICS-T11-05",
     "num": 5,
-    "question": "En la clasificación de las habilidades sociales en tres tipos de destrezas (pensar, sentir y actuar), ¿qué elementos comprende el tipo «cognitivas (pensar)»?",
+    "question": "¿A qué referente curricular se vinculan los criterios de evaluación en Formación Profesional (FP), a diferencia de ESO y Bachillerato?",
     "options": {
-      "A": "Expresar y manifestar emociones como la ira, el enfado, la alegría, la tristeza, el asco o la vergüenza ante un interlocutor.",
-      "B": "Iniciar y mantener conversaciones, formular preguntas, negociar conflictos y rechazar provocaciones sin recurrir a la agresión.",
-      "C": "Distinguir conductas socialmente deseables, detectar estados propios y ajenos, resolver problemas mediante pensamiento alternativo y relacional y autorregularse con autorrefuerzo y autocastigo.",
-      "D": "Regular la postura corporal, la intensidad vocal, el ritmo del habla, los gestos y el contacto visual durante una entrevista."
+      "A": "A los resultados de aprendizaje (RA) de cada módulo.",
+      "B": "A las competencias específicas de cada materia.",
+      "C": "A los descriptores operativos del perfil de salida.",
+      "D": "A los objetivos generales de etapa establecidos por el centro."
     },
-    "correct": "C",
-    "justification": "Las habilidades cognitivas (pensar) comprenden distinguir conductas socialmente deseables, detectar necesidades, gustos y estados de ánimo propios y ajenos, resolver problemas mediante pensamiento alternativo y relacional y autorregularse mediante autorrefuerzo y autocastigo."
+    "correct": "A",
+    "justification": "Mientras que en ESO y Bachillerato los criterios de evaluación se vinculan a las competencias específicas, en Formación Profesional se vinculan a los resultados de aprendizaje (RA) de cada módulo."
   },
   {
-    "id": "SFE-T8-06",
+    "id": "TICS-T11-06",
     "num": 6,
-    "question": "Según la Regla de Mehrabian presentada en el material para la comunicación de emociones y sentimientos, ¿qué porcentaje corresponde respectivamente al lenguaje oral, al paraverbal y al corporal?",
+    "question": "Un docente de Filosofía pide a su alumnado redactar una entrada privada semanal reflexionando sobre qué ha aprendido, qué le ha costado y qué hará después, respondiendo él con un comentario quincenal. ¿Qué instrumento está empleando?",
     "options": {
-      "A": "15 % oral, 35 % paraverbal y 50 % corporal.",
-      "B": "38 % oral, 55 % paraverbal y 7 % corporal.",
-      "C": "55 % oral, 7 % paraverbal y 38 % corporal.",
-      "D": "7 % oral, 38 % paraverbal y 55 % corporal."
+      "A": "Una lista de verificación de conductas observables.",
+      "B": "Un cuaderno digital de registro sistemático.",
+      "C": "Un diario de aprendizaje.",
+      "D": "Un cuestionario autocorregible de salida."
     },
-    "correct": "D",
-    "justification": "La diapositiva del material asigna al comunicar emociones y sentimientos un 7 % al lenguaje oral, un 38 % al paraverbal (entonación, pausas y ritmo) y un 55 % al corporal (gestos, posturas y mirada), precisándose en la ampliación que en la obra de Mehrabian (1971) ese 55 % corresponde a la expresión facial."
+    "correct": "C",
+    "justification": "El diario de aprendizaje plantea preguntas metacognitivas («¿Qué he aprendido?», «¿Qué me ha costado?», «¿Qué haré después?») y, tal como ejemplifica el documento en Filosofía, puede articularse con una entrada privada semanal y un comentario docente quincenal."
   },
   {
-    "id": "SFE-T8-07",
+    "id": "TICS-T11-07",
     "num": 7,
-    "question": "Dentro de «Las 7 C» de la comunicación eficaz recogidas en el temario, ¿qué diferencia a la «Calma» del «Control»?",
+    "question": "¿Cuál es la diferencia entre una lista de verificación y una escala de observación?",
     "options": {
-      "A": "La calma consiste en mantener la serenidad para favorecerla también en el interlocutor, mientras que el control implica regularse y cuidar el lenguaje corporal, el ritmo y el tono.",
-      "B": "La calma consiste en exponer los argumentos de forma breve y concreta, mientras que el control supone respaldar lo dicho con hechos verificables.",
-      "C": "La calma equivale a saber escuchar sin interrumpir, mientras que el control consiste en expresar los mensajes de forma directa y comprensible.",
-      "D": "La calma se aplica únicamente en reuniones grupales, mientras que el control se reserva para las entrevistas individuales con familias."
+      "A": "La lista describe niveles complejos de calidad por criterio, mientras que la escala solo registra asistencia.",
+      "B": "La lista se utiliza exclusivamente para coevaluar en grupo y la escala únicamente para la calificación final.",
+      "C": "La lista requiere puntuaciones ponderadas al 100 % y la escala carece de descriptores observables.",
+      "D": "La lista comprueba la presencia o ausencia de un rasgo, mientras que la escala distingue grados de desempeño."
     },
-    "correct": "A",
-    "justification": "En el cuadro de Las 7 C, «Calma» se aplica manteniendo la serenidad para favorecerla también en el interlocutor, mientras que «Control» se refiere a autorregularse y cuidar el lenguaje corporal, el ritmo y el tono."
+    "correct": "D",
+    "justification": "Tanto las listas como las escalas permiten observar conductas y procesos, pero se diferencian en que la lista comprueba presencia o ausencia y la escala distingue grados."
   },
   {
-    "id": "SFE-T8-08",
+    "id": "TICS-T11-08",
     "num": 8,
-    "question": "En la clasificación de seis grupos de habilidades sociales del material, ¿a qué grupo pertenecen «pedir ayuda, dar y seguir instrucciones, disculparse y convencer o persuadir»?",
+    "question": "Según el modelo de Hattie y Timperley (2007) recogido en el material, ¿qué tres elementos debe articular una retroalimentación eficaz?",
     "options": {
-      "A": "Grupo II. Avanzadas",
-      "B": "Grupo I. Primeras o elementales",
-      "C": "Grupo IV. Alternativas a la agresión",
-      "D": "Grupo V. De planificación"
+      "A": "Meta, progreso y próximo paso (feed up, feed back y feed forward).",
+      "B": "Autoevaluación, coevaluación y heteroevaluación.",
+      "C": "Contexto, normativa y restricciones de privacidad.",
+      "D": "Planificación, recogida y calificación (plan, collect y grade)."
     },
     "correct": "A",
-    "justification": "El Grupo II (Habilidades avanzadas) incluye pedir ayuda, dar y seguir instrucciones, disculparse y convencer o persuadir."
+    "justification": "Hattie y Timperley (2007) estructuran el feedback en tres componentes: feed up (aclarar la meta), feed back (situar el progreso actual) y feed forward (indicar el próximo paso), requiriendo además que el alumnado tenga ocasión de aplicarlo."
   },
   {
-    "id": "SFE-T8-09",
+    "id": "TICS-T11-09",
     "num": 9,
-    "question": "Al analizar los estilos de relación deficitarios por niveles, ¿qué manifestaciones caracterizan al estilo «pasivo» en el nivel emocional y en el nivel instrumental?",
+    "question": "¿Qué diferencia existe entre una rúbrica analítica, una holística y una de punto único?",
     "options": {
-      "A": "En el nivel emocional presenta ira, rabia o rencor, y en el instrumental gritos, ironía, burlas y daños materiales.",
-      "B": "En el nivel emocional presenta culpa, vergüenza, temor o ansiedad, y en el instrumental hablar poco o despacio, sumisión, timidez y aislamiento.",
-      "C": "En el nivel emocional presenta serenidad y empatía, y en el instrumental tono conversacional firme y expresión en primera persona.",
-      "D": "En el nivel emocional presenta ausencia de ansiedad condicionada, y en el instrumental facilidad para iniciar y mantener conversaciones."
+      "A": "La analítica desglosa la valoración por criterios y niveles, la holística valora el trabajo en su conjunto y la de punto único describe el nivel esperado para comentar logros y mejoras.",
+      "B": "La analítica evalúa el conjunto globalmente, la holística desglosa por criterios y la de punto único asigna notas automáticas sin comentarios.",
+      "C": "La analítica solo sirve para autoevaluación, la holística requiere inteligencia artificial y la de punto único carece de criterios de evaluación.",
+      "D": "La analítica elimina los niveles de logro, la holística utiliza listas de presencia/ausencia y la de punto único obliga a ponderar cada fila."
     },
-    "correct": "B",
-    "justification": "En el cuadro de agresión y pasividad por niveles, la pasividad se manifiesta en el nivel emocional mediante culpa, vergüenza, temor, ansiedad o hipersensibilidad, y en el instrumental mediante hablar poco, bajo o despacio, escasa autoafirmación, quejas, sumisión, timidez, aislamiento y dificultad para conversar."
+    "correct": "A",
+    "justification": "Según el glosario del material, la rúbrica analítica evalúa por criterio, la holística valora el conjunto globalmente y la de un solo punto se centra en describir el nivel esperado para comentar sobre él."
   },
   {
-    "id": "SFE-T8-10",
+    "id": "TICS-T11-10",
     "num": 10,
-    "question": "Un estudiante difunde en redes sociales un rumor falso sobre un compañero de clase sin enfrentarse a él cara a cara. Según la tipología de la agresión del material, ¿cómo se clasifica esta conducta?",
+    "question": "¿En qué consiste el procedimiento de validación y pilotaje de una rúbrica descrito en el material?",
     "options": {
-      "A": "Estilo pasivo instrumental, porque evita la confrontación presencial y la expresión honesta de opiniones.",
-      "B": "Agresión física y directa, porque produce un perjuicio observable en la convivencia del grupo de iguales.",
-      "C": "Agresión verbal e indirecta, porque la persona afectada sufre las consecuencias de una acción (como una calumnia) que no recibe directamente.",
-      "D": "Agresión verbal y directa, porque se transmite mediante mensajes escritos dirigidos a la comunidad escolar."
+      "A": "En someter la rúbrica a un generador de IA para que calcule automáticamente los pesos sin intervención docente.",
+      "B": "En que dos docentes corrijan 3 o 4 trabajos reales de distinto nivel, comparen resultados para calibrar descriptores y verifiquen con el grupo si se comprenden.",
+      "C": "En aplicar la rúbrica únicamente al finalizar el curso académico para comprobar si coincide con las notas de examen.",
+      "D": "En ocultar los descriptores al alumnado hasta el momento de la entrega para evitar que copien el modelo."
     },
-    "correct": "C",
-    "justification": "Según el material, la agresión es verbal cuando emplea palabras (insultos, calumnias) y es indirecta cuando la persona afectada sufre las consecuencias de una acción que no recibe directamente cara a cara, citando explícitamente la calumnia o la vulneración de la intimidad."
+    "correct": "B",
+    "justification": "La validación y pilotaje consiste en que dos docentes corrijan 3 o 4 trabajos reales de distinto nivel y comparen resultados (calibración), además de consultar al alumnado qué descriptores no entiende y comprobar que la nota refleje el juicio global."
   },
   {
-    "id": "SFE-T8-11",
+    "id": "TICS-T11-11",
     "num": 11,
-    "question": "En el desarrollo de la respuesta asertiva, ¿qué diferencia al «pensamiento consecuencial» del «pensamiento de perspectiva»?",
+    "question": "¿Cuáles son las cinco piezas recomendadas para redactar un prompt eficaz al generar una rúbrica con inteligencia artificial?",
     "options": {
-      "A": "El pensamiento consecuencial consiste en anticipar qué ocurriría con cada opción, mientras que el pensamiento de perspectiva consiste en ponerse en el lugar de la otra persona.",
-      "B": "El pensamiento consecuencial consiste en buscar múltiples opciones de conducta, mientras que el pensamiento de perspectiva consiste en aplicar el autorrefuerzo.",
-      "C": "El pensamiento consecuencial se adquiere exclusivamente por observación simbólica, mientras que el de perspectiva depende solo de la instrucción formal.",
-      "D": "El pensamiento consecuencial evalúa la madurez moral del interlocutor, mientras que el de perspectiva mide la intensidad vocal de la respuesta."
-    },
-    "correct": "A",
-    "justification": "El documento define el pensamiento alternativo como buscar opciones, el pensamiento consecuencial como anticipar qué ocurriría con cada opción y el pensamiento de perspectiva como ponerse en el lugar de la otra persona."
-  },
-  {
-    "id": "SFE-T8-12",
-    "num": 12,
-    "question": "Un docente en prácticas observa que su tutor de instituto maneja con serenidad y firmeza una queja de una familia, recibe elogios del equipo directivo por su mediación y decide imitar esa forma de actuar en su propia tutoría. ¿Qué vía de aprendizaje de las habilidades sociales ilustra este caso?",
-    "options": {
-      "A": "Aprendizaje verbal o instruccional mediante incitaciones explícitas en el aula.",
-      "B": "Aprendizaje por experiencia directa mediante extinción de una conducta previamente reforzada.",
-      "C": "Aprendizaje por observación, al ver a un modelo significativo y las consecuencias positivas que obtiene.",
-      "D": "Aprendizaje por retroalimentación interpersonal recibida simultáneamente de su propio interlocutor."
+      "A": "Autor, fecha, licencia Creative Commons, escala numérica y bibliografía.",
+      "B": "Diagnóstico, seguimiento, calificación, ponderación y publicación.",
+      "C": "Contexto, tarea, normativa, formato y restricciones.",
+      "D": "Dominio institucional, permiso OAuth, hoja de cálculo, formulario y correo."
     },
     "correct": "C",
-    "justification": "El aprendizaje por observación se produce al ver modelos significativos (como docentes, familia o amistades) o simbólicos y comprobar las consecuencias de su conducta (por ejemplo, ver que reciben reconocimiento o felicitación), lo que lleva a imitarla."
+    "justification": "Para obtener un buen borrador de rúbrica mediante IA se deben incluir cinco piezas en el prompt: contexto (etapa, materia, país, edad), tarea, normativa (CE o RA), formato (tipo de tabla, criterios, niveles y pesos al 100 %) y restricciones (lenguaje claro, logros observables y sin datos personales)."
   },
   {
-    "id": "SFE-T8-13",
+    "id": "TICS-T11-12",
+    "num": 12,
+    "question": "Un departamento quiere usar el complemento CoRubrics en Hojas de cálculo de Google para evaluar un proyecto. ¿Qué requisito técnico y organizativo exige su configuración inicial?",
+    "options": {
+      "A": "Que el alumnado utilice cuentas personales de Gmail externas para garantizar el anonimato frente al centro.",
+      "B": "Que se instalen licencias de pago único en dispositivos iPad o Mac para almacenar los datos localmente.",
+      "C": "Que profesorado y alumnado empleen cuentas educativas del mismo dominio de Google Workspace y se verifique la autorización OAuth.",
+      "D": "Que la columna de pesos se sitúe siempre en la primera columna de la hoja «Alumnado» antes de crear el formulario."
+    },
+    "correct": "C",
+    "justification": "CoRubrics requiere que tanto el alumnado como el profesorado usen cuentas educativas del mismo dominio de Google Workspace, comprobando si el administrador debe autorizar los permisos mediante OAuth (y en la hoja «Rúbrica», la columna de pesos va siempre al final)."
+  },
+  {
+    "id": "TICS-T11-13",
     "num": 13,
-    "question": "¿Por qué puede fallar la respuesta asertiva de una persona incluso cuando ya ha aprendido previamente dicha habilidad?",
+    "question": "Tras procesar las respuestas en CoRubrics, ¿cómo organiza y comunica esta herramienta los resultados obtenidos?",
     "options": {
-      "A": "Únicamente por la falta de oportunidades o modelos previos durante la socialización primaria en la familia.",
-      "B": "Por el castigo o el temor al castigo que inhiben la conducta aprendida, o por cogniciones inadecuadas como creencias irracionales o valoraciones desadaptadas.",
-      "C": "Porque el aprendizaje mediante instrucción verbal en la escuela anula el refuerzo obtenido en el grupo de iguales.",
-      "D": "Porque las habilidades instrumentales de actuación impiden activar simultáneamente la regulación emocional."
+      "A": "Muestra por separado las medias de coevaluación, autoevaluación y evaluación docente, y envía por correo a cada alumno o grupo únicamente sus propios resultados.",
+      "B": "Funde todas las respuestas en una única nota media anónima y publica una tabla general compartida con toda la clase.",
+      "C": "Elimina las valoraciones del profesorado cuando difieren más de un punto respecto a la media de los compañeros.",
+      "D": "Exporta las calificaciones directamente a Moodle sin permitir añadir comentarios individualizados."
     },
-    "correct": "B",
-    "justification": "Entre las causas por las que falla la asertividad, el material distingue la falta de aprendizaje y el aprendizaje inadecuado frente al castigo (o temor al castigo), que puede inhibir una respuesta asertiva ya aprendida, y las cogniciones inadecuadas (creencias irracionales o valoraciones desadaptadas)."
+    "correct": "A",
+    "justification": "Al procesar las respuestas, CoRubrics crea una hoja con fecha y hora que separa las medias de coevaluación, autoevaluación y evaluación del profesor, y al enviar resultados comunica a cada estudiante o grupo solo su propia información."
   },
   {
-    "id": "SFE-T8-14",
+    "id": "TICS-T11-14",
     "num": 14,
-    "question": "Durante una entrevista tutorial, un familiar insiste repetidamente en que el profesor modifique la calificación de un examen sin aportar criterios objetivos, intentando hacerle sentir culpable por el suspenso. El docente responde: «Entiendo que le preocupe mucho el resultado de su hijo este trimestre, pero la calificación responde a los criterios evaluados y no voy a modificarla». ¿Qué técnica asertiva está empleando?",
+    "question": "En relación con la protección de datos personales en la evaluación con TIC, ¿qué establecen el RGPD (art. 5.1.c) y la LOPDGDD (art. 5)?",
     "options": {
-      "A": "Interrogación negativa",
-      "B": "Banco de niebla",
-      "C": "Aplazar la respuesta",
-      "D": "Aserción negativa"
+      "A": "El RGPD obliga a publicar las rúbricas calificadas en abierto y la LOPDGDD exime de confidencialidad en entornos educativos.",
+      "B": "El RGPD autoriza subir fotografías identificables de menores a portfolios públicos y la LOPDGDD permite usar cualquier web gratuita sin revisar sus condiciones.",
+      "C": "El RGPD limita la recogida de datos a los estrictamente necesarios para el fin previsto y la LOPDGDD impone el deber de confidencialidad a quienes los traten.",
+      "D": "El RGPD prohíbe el uso de cuadernos digitales en centros públicos y la LOPDGDD exige consentimiento escrito para cada ticket de salida."
     },
-    "correct": "B",
-    "justification": "La técnica del «banco de niebla» consiste en reconocer lo admisible o comprensible de lo que dice el interlocutor ante una presión o crítica manipuladora y retomar el propio argumento o límite (disco rayado) sin ceder."
+    "correct": "C",
+    "justification": "El art. 5.1.c del RGPD establece el principio de minimización (limitar los datos a los necesarios para el fin previsto) y el art. 5 de la LOPDGDD impone el deber de confidencialidad a quienes intervienen en su tratamiento."
   },
   {
-    "id": "SFE-T8-15",
+    "id": "TICS-T11-15",
     "num": 15,
-    "question": "Dentro de las técnicas para mejorar las habilidades sociales y afrontar críticas, ¿en qué consiste la «interrogación negativa»?",
+    "question": "Una profesora de Formación Profesional a distancia necesita que cada estudiante evalúe dos vídeos de sus compañeros comentando según criterios establecidos dentro del aula virtual del centro. Según la comparativa de herramientas del tema, ¿qué recurso integrado responde directamente a esta necesidad?",
     "options": {
-      "A": "En demorar la contestación a una petición a la que no se accederá para evitar herir al otro.",
-      "B": "En aceptar una crítica justa sin dar excusas ni justificarse en exceso.",
-      "C": "En comunicar expresamente que se desea dar por terminado el tema de conversación.",
-      "D": "En pedir al interlocutor que concrete la crítica para entender mejor sus ideas o sentimientos."
+      "A": "Rubistar, porque permite organizar evaluaciones entre iguales en tiempo real.",
+      "B": "Google Classroom, porque incorpora de forma nativa la coevaluación automatizada entre compañeros.",
+      "C": "Quick Rubric, porque sincroniza automáticamente las coevaluaciones con el libro de calificaciones.",
+      "D": "La actividad Taller de Moodle, porque permite la evaluación entre iguales mediante rúbricas o guías."
     },
     "correct": "D",
-    "justification": "La interrogación negativa consiste en pedir que se concrete la crítica formulada con el fin de comprender mejor las ideas o los sentimientos de quien la emite, diferenciándose de la aserción negativa (aceptar una crítica justa sin excusas)."
-  },
-  {
-    "id": "SFE-T8-16",
-    "num": 16,
-    "question": "En el marco de la relación entre familia y escuela, ¿qué plantean Hernández-Aristu y Hernández-Van-Waes (2016) respecto al asesoramiento o «coaching» educativo?",
-    "options": {
-      "A": "Que exige separar estrictamente la función afectiva del hogar de la función instructiva del centro educativo para evitar solapamientos.",
-      "B": "Que debe centrarse en sustituir el proyecto educativo familiar por directrices técnicas unilaterales fijadas por el departamento de orientación.",
-      "C": "Que limita la intervención tutorial a la entrega trimestral de calificaciones sin abordar las expectativas ni la comunicación intrafamiliar.",
-      "D": "Que se apoya en el diálogo, la confianza y la cooperación, proponiendo un proyecto familiar consensuado con valores, misión y visión concretado en tiempo de calidad, exigencia y cariño."
-    },
-    "correct": "D",
-    "justification": "Hernández-Aristu y Hernández-Van-Waes (2016) sostienen que el asesoramiento o coaching educativo se basa en el diálogo, la confianza y la cooperación, promoviendo un proyecto familiar consensuado (valores, actitudes, expectativas, misión y visión) concretado en tiempo compartido de calidad, comunicación, exigencia y cariño, planes conjuntos y apertura al apoyo del centro."
-  },
-  {
-    "id": "SFE-T8-17",
-    "num": 17,
-    "question": "Dentro de las cinco tareas del liderazgo positivo atribuido en el material a Kouzes y Posner (2003), ¿qué implica la tarea denominada «Marcar el camino»?",
-    "options": {
-      "A": "Dar ejemplo y actuar con transparencia y coherencia con los propios valores.",
-      "B": "Innovar, experimentar, asumir riesgos y aceptar ideas nuevas en un clima estable.",
-      "C": "Alentar, reforzar y reconocer aportaciones y avances respetando ritmos y necesidades.",
-      "D": "Ayudar a visualizar los objetivos futuros aprovechando los puntos fuertes de cada persona."
-    },
-    "correct": "A",
-    "justification": "En el modelo de cinco tareas del liderazgo positivo recogido en el tema, «Marcar el camino» consiste en dar ejemplo y actuar con transparencia y coherencia con los propios valores."
-  },
-  {
-    "id": "SFE-T8-18",
-    "num": 18,
-    "question": "¿Qué diferencia la finalidad de la «tutoría como asesoramiento individual» frente a la «escuela de familias»?",
-    "options": {
-      "A": "La tutoría personaliza el seguimiento mediante un intercambio bidireccional entre docente, estudiante y familia, mientras que la escuela de familias es un espacio grupal de información, formación y reflexión preventiva sobre la función parental.",
-      "B": "La tutoría aborda exclusivamente el rendimiento académico de cada asignatura, mientras que la escuela de familias sustituye al Consejo Escolar en la aprobación de normas.",
-      "C": "La tutoría se dirige únicamente a familias en situación de riesgo social, mientras que la escuela de familias es obligatoria al inicio de cada trimestre para todo el alumnado.",
-      "D": "La tutoría consiste en exposiciones magistrales del departamento de orientación, mientras que la escuela de familias evalúa individualmente la conducta de cada estudiante."
-    },
-    "correct": "A",
-    "justification": "La tutoría individual personaliza el seguimiento y permite un intercambio bidireccional entre docente, estudiante y familia, mientras que la escuela de familias constituye un espacio grupal de información, formación y reflexión sobre la función parental que Fresnillo Poza et al. (2000) definen como recurso preventivo."
-  },
-  {
-    "id": "SFE-T8-19",
-    "num": 19,
-    "question": "Al diseñar un plan de acción socioeducativo con un adolescente y su familia, ¿qué cuestión específica resuelve el elemento «Motivación» dentro de los cinco elementos propuestos en el temario?",
-    "options": {
-      "A": "¿Con qué recursos concretos se trabajará?, seleccionando herramientas como una guía de estudio o tabla de autorregulación.",
-      "B": "¿Por qué le merece la pena implicarse al adolescente?, buscando motivación intrínseca, participación voluntaria y compromiso.",
-      "C": "¿En qué plazos y sesiones se desarrollará la intervención?, asumiendo que ciertos cambios requieren varios meses.",
-      "D": "¿Cómo avanza y qué ha conseguido?, evaluando el proceso mediante observación y conversaciones informales."
-    },
-    "correct": "B",
-    "justification": "Dentro de los cinco elementos de un plan de acción (objetivo, medios, motivación, temporalización y control o seguimiento), la «Motivación» responde a «¿Por qué le merece la pena implicarse al adolescente?», buscando motivación intrínseca, participación voluntaria y compromiso."
-  },
-  {
-    "id": "SFE-T8-20",
-    "num": 20,
-    "question": "Según Palomero-Fernández (2009), ¿qué cualidad docente consiste en percibir los propios pensamientos, emociones y conductas para desarrollar la competencia socioemocional?",
-    "options": {
-      "A": "El pensamiento consecuencial",
-      "B": "La inteligencia distribuida",
-      "C": "La equifinalidad motivacional",
-      "D": "La disposición fenomenológica"
-    },
-    "correct": "D",
-    "justification": "Palomero-Fernández (2009) propone cultivar cuatro cualidades para desarrollar la competencia socioemocional docente: la disposición fenomenológica (definida como percibir los propios pensamientos, emociones y conductas), la autonomía y responsabilidad, la independencia de criterio para construir la identidad profesional y la disposición cooperadora."
+    "justification": "Según la tabla comparativa de plataformas y el ejemplo práctico de FP a distancia del documento, Moodle permite evaluar entre iguales mediante la actividad Taller (a diferencia de Classroom, Rubistar o Quick Rubric, donde la coevaluación no está integrada de ese modo)."
   }
 ]

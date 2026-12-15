@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCE-T5-01",
+        "num": 1,
+        "question": "¿Cuál es la principal diferencia entre la pedagogía indiferenciada y la pedagogía diferenciada?",
+        "options": {
+            "A": "En la pedagogía indiferenciada todos hacen lo mismo al mismo tiempo y hay una sola vía para procesar información, mientras que la diferenciada personaliza el aprendizaje y ofrece distintas vías mediante el DUA.",
+            "B": "La pedagogía indiferenciada se basa exclusivamente en el trabajo cooperativo, mientras que la diferenciada prioriza el estudio individual.",
+            "C": "La pedagogía indiferenciada evalúa de forma continua durante todo el proceso, mientras que la diferenciada realiza una única prueba al final de la lección.",
+            "D": "En la pedagogía indiferenciada el docente parte de las fortalezas individuales del grupo, mientras que la diferenciada utiliza el libro de texto únicamente como material de apoyo."
+        },
+        "correct": "A",
+        "justification": "La pedagogía indiferenciada exige que todos hagan lo mismo, del mismo modo y al mismo tiempo bajo una única definición de éxito, mientras que la diferenciada personaliza el aprendizaje y utiliza el DUA para ofrecer diversas vías de aprendizaje."
+    },
+    {
+        "id": "PCE-T5-02",
+        "num": 2,
+        "question": "Según la definición recogida en el material de estudio, ¿qué rasgo caracteriza a la pedagogía indiferenciada respecto al ritmo y la evaluación?",
+        "options": {
+            "A": "El alumnado marca su propio ritmo de trabajo y se evalúa su progreso de manera diagnóstica al inicio.",
+            "B": "Los intereses del grupo determinan el ritmo y la evaluación se centra en las relaciones sociales.",
+            "C": "El libro marca el ritmo de enseñanza y se evalúa al final de la lección para comprobar lo aprendido.",
+            "D": "Las altas expectativas docentes marcan el ritmo y se evalúa mediante múltiples vías de expresión."
+        },
+        "correct": "C",
+        "justification": "En el esquema comparativo del tema se establece explícitamente que, en la pedagogía indiferenciada, el libro marca el ritmo y se evalúa al final de la lección para comprobar lo aprendido."
+    },
+    {
+        "id": "PCE-T5-03",
+        "num": 3,
+        "question": "¿Qué elementos define el concepto de diversidad en el contexto educativo analizado?",
+        "options": {
+            "A": "Únicamente las diferencias relativas a las capacidades físicas e intelectuales del alumnado que requieren apoyo específico.",
+            "B": "Las estrategias metodológicas que el docente diseña para homogeneizar los resultados de aprendizaje del aula.",
+            "C": "La clasificación administrativa del alumnado según su rendimiento académico y su lugar de procedencia geográfica.",
+            "D": "Los rasgos personales y grupales que compartimos y nos diferencian, implicando aceptación y respeto por diferencias como raza, sexo, nivel socioeconómico, edad o creencias."
+        },
+        "correct": "D",
+        "justification": "El material define la diversidad como los rasgos personales y grupales que compartimos y los que nos diferencian, lo que implica aceptar y respetar diferencias de raza, etnia, sexo, orientación sexual, nivel socioeconómico, edad, capacidades físicas, religión, creencias políticas e ideologías."
+    },
+    {
+        "id": "PCE-T5-04",
+        "num": 4,
+        "question": "De acuerdo con Reina (2024), ¿cómo se define una actitud en el ámbito docente?",
+        "options": {
+            "A": "Como un conjunto de habilidades técnicas que permiten al profesorado gestionar el currículo de manera eficiente.",
+            "B": "Como una respuesta exclusivamente emocional e instintiva frente a los conflictos de convivencia en el aula.",
+            "C": "Como una idea con carga emocional que predispone a actuar de cierta manera ante situaciones sociales.",
+            "D": "Como una conducta observable que se adquiere únicamente mediante la experiencia profesional acumulada."
+        },
+        "correct": "C",
+        "justification": "Según Reina (2024), una actitud es una idea con carga emocional que predispone a actuar de determinada manera ante situaciones sociales."
+    },
+    {
+        "id": "PCE-T5-05",
+        "num": 5,
+        "question": "¿Cuáles son los tres componentes que integran una actitud según Reina (2024)?",
+        "options": {
+            "A": "Percepción, expresión y estrategia.",
+            "B": "Cognición, emoción y componente comportamental.",
+            "C": "Conocimiento, motivación y evaluación.",
+            "D": "Interés, esfuerzo y autorregulación."
+        },
+        "correct": "B",
+        "justification": "Reina (2024) señala que los tres componentes de una actitud son la cognición (lo que pienso), la emoción (lo que siento ante esa idea) y el comportamental (cómo me predispongo a actuar)."
+    },
+    {
+        "id": "PCE-T5-06",
+        "num": 6,
+        "question": "Un docente piensa que la inclusión educativa es beneficiosa (componente A), siente entusiasmo al trabajar con grupos heterogéneos (componente B) y adapta sus materiales para facilitar la participación de todos (componente C). ¿A qué componentes corresponden A, B y C según Reina (2024)?",
+        "options": {
+            "A": "A: emoción; B: cognición; C: comportamental.",
+            "B": "A: cognición; B: comportamental; C: emoción.",
+            "C": "A: comportamental; B: cognición; C: emoción.",
+            "D": "A: cognición; B: emoción; C: comportamental."
+        },
+        "correct": "D",
+        "justification": "Según Reina (2024), la cognición corresponde a lo que se piensa, la emoción a lo que se siente ante esa idea y el componente comportamental a cómo se predispone a actuar."
+    },
+    {
+        "id": "PCE-T5-07",
+        "num": 7,
+        "question": "¿Qué característica fundamental define el funcionamiento de los cuatro niveles de respuesta educativa?",
+        "options": {
+            "A": "Son excluyentes y alternativos, por lo que aplicar un nivel superior implica abandonar las medidas del nivel anterior.",
+            "B": "Son progresivos y sumatorios, añadiendo apoyos más concretos sin perder las medidas generales previas cuando estas resultan insuficientes.",
+            "C": "Se aplican en orden inverso, comenzando por las medidas más específicas para después generalizarlas a todo el grupo.",
+            "D": "Tienen carácter estático y se asignan de forma definitiva al inicio de la etapa escolar sin posibilidad de modificación."
+        },
+        "correct": "B",
+        "justification": "El material especifica que los cuatro niveles de respuesta educativa son progresivos y sumatorios: primero se diseñan medidas generales y, si son insuficientes, se añaden apoyos más concretos sin perder los anteriores."
+    },
+    {
+        "id": "PCE-T5-08",
+        "num": 8,
+        "question": "Dentro de las pautas del Diseño Universal para el Aprendizaje (DUA), ¿qué opciones de diseño orienta la Pauta 1 (Percepción)?",
+        "options": {
+            "A": "Personalizar la presentación, ofrecer varias vías de percepción y representar de forma auténtica distintas identidades y perspectivas.",
+            "B": "Aclarar léxico, símbolos y estructuras, facilitando la lectura de textos y la notación matemática.",
+            "C": "Variar y valorar las formas de responder, orientarse y moverse, asegurando el acceso a tecnologías de asistencia.",
+            "D": "Fijar metas con sentido, planificar y anticipar retos, y supervisar el progreso del aprendizaje."
+        },
+        "correct": "A",
+        "justification": "La Pauta 1 (Percepción) orienta decisiones para personalizar la presentación, ofrecer varias vías de percepción y representar de forma auténtica distintas identidades y perspectivas."
+    },
+    {
+        "id": "PCE-T5-09",
+        "num": 9,
+        "question": "Si un docente decide aclarar el léxico y la notación matemática, respetar idiomas y dialectos y revisar sesgos del lenguaje, ¿qué pauta del DUA está aplicando?",
+        "options": {
+            "A": "Pauta 1 · Percepción.",
+            "B": "Pauta 3 · Conocimientos.",
+            "C": "Pauta 2 · Idioma y símbolos.",
+            "D": "Pauta 5 · Expresión y comunicación."
+        },
+        "correct": "C",
+        "justification": "La Pauta 2 (Idioma y símbolos) incluye aclarar léxico, símbolos y estructuras, facilitar la lectura de textos y notación matemática, respetar idiomas y dialectos, revisar sesgos del lenguaje e ilustrar de varias formas."
+    },
+    {
+        "id": "PCE-T5-10",
+        "num": 10,
+        "question": "¿Cuál es el propósito principal de la Pauta 3 del DUA (Conocimientos)?",
+        "options": {
+            "A": "Ofrecer elección y autonomía al alumnado, incorporando alegría y juego y reduciendo distracciones.",
+            "B": "Conectar lo previo y lo nuevo, destacar patrones y relaciones, admitir varias formas de conocer y transferir lo aprendido.",
+            "C": "Combinar medios para comunicar y herramientas para construir, graduando el apoyo al practicar y actuar.",
+            "D": "Reconocer expectativas, creencias y motivaciones, cultivando la empatía y prácticas reconfortantes."
+        },
+        "correct": "B",
+        "justification": "La Pauta 3 (Conocimientos) orienta a conectar los conocimientos previos con los nuevos, destacar patrones, rasgos, ideas y relaciones, admitir varias formas de conocer y crear significado, y transferir y generalizar lo aprendido."
+    },
+    {
+        "id": "PCE-T5-11",
+        "num": 11,
+        "question": "¿Qué diferencia las decisiones de diseño de la Pauta 4 (Interacción) frente a las de la Pauta 5 (Expresión y comunicación) en el DUA?",
+        "options": {
+            "A": "La Pauta 4 aborda la regulación emocional y la empatía, mientras que la Pauta 5 regula la fijación de metas y la planificación de recursos.",
+            "B": "La Pauta 4 se centra en variar las formas de responder, orientarse y acceder a tecnologías de asistencia, mientras que la Pauta 5 se enfoca en combinar medios para comunicar, herramientas para crear y graduar el apoyo al practicar.",
+            "C": "La Pauta 4 se ocupa de aclarar la notación matemática y los dialectos, mientras que la Pauta 5 personaliza la presentación visual de los contenidos.",
+            "D": "La Pauta 4 promueve la interdependencia y el aprendizaje colectivo, mientras que la Pauta 5 busca reducir amenazas y distracciones en el entorno."
+        },
+        "correct": "B",
+        "justification": "Según la tabla de pautas del DUA, la Pauta 4 (Interacción) orienta a variar las formas de responder, orientarse y moverse y asegurar el acceso a materiales y tecnologías de asistencia; la Pauta 5 (Expresión y comunicación) combina medios para comunicar y herramientas para construir y crear, además de graduar el apoyo."
+    },
+    {
+        "id": "PCE-T5-12",
+        "num": 12,
+        "question": "¿Qué acciones corresponden a la Pauta 6 del DUA (Estrategias)?",
+        "options": {
+            "A": "Fijar metas con sentido, planificar y anticipar retos, organizar información y recursos, supervisar el progreso y cuestionar prácticas excluyentes.",
+            "B": "Ofrecer elección y autonomía, dando valor, relevancia y autenticidad a las tareas realizadas.",
+            "C": "Aclarar las metas, ajustar el reto y el apoyo, y dar comentarios que orienten la acción.",
+            "D": "Ilustrar de varias formas los conceptos y facilitar la lectura de textos complejos."
+        },
+        "correct": "A",
+        "justification": "La Pauta 6 (Estrategias) recoge exactamente las opciones de fijar metas con sentido, planificar y anticipar retos, organizar información y recursos, supervisar el progreso y cuestionar prácticas excluyentes."
+    },
+    {
+        "id": "PCE-T5-13",
+        "num": 13,
+        "question": "Un profesor quiere fomentar la motivación inicial de su alumnado ofreciendo opciones de elección, dando relevancia auténtica a las actividades, incorporando el juego y reduciendo amenazas o distracciones. ¿Qué pauta del DUA está implementando?",
+        "options": {
+            "A": "Pauta 6 · Estrategias.",
+            "B": "Pauta 9 · Capacidad emocional.",
+            "C": "Pauta 8 · Esfuerzo y constancia.",
+            "D": "Pauta 7 · Intereses e identidades."
+        },
+        "correct": "D",
+        "justification": "La Pauta 7 (Intereses e identidades) incluye ofrecer elección y autonomía, dar valor, relevancia y autenticidad a lo que se hace, incorporar alegría y juego, y reducir sesgos, amenazas y distracciones."
+    },
+    {
+        "id": "PCE-T5-14",
+        "num": 14,
+        "question": "¿Qué elementos se incluyen dentro de la Pauta 8 del DUA (Esfuerzo y constancia)?",
+        "options": {
+            "A": "Reconocer expectativas propias, tomar conciencia de uno mismo y reflexionar individualmente y en grupo.",
+            "B": "Aclarar las metas, ajustar reto y apoyo, promover colaboración e interdependencia, crear comunidad y dar comentarios que orienten la acción.",
+            "C": "Representar de forma auténtica distintas identidades y personalizar la presentación de los materiales.",
+            "D": "Revisar sesgos sobre las formas de expresarse y combinar herramientas para componer y crear."
+        },
+        "correct": "B",
+        "justification": "La Pauta 8 (Esfuerzo y constancia) orienta a aclarar las metas, ajustar reto y apoyo, promover colaboración, interdependencia y aprendizaje colectivo, crear comunidad y pertenencia, y dar comentarios que orienten la acción."
+    },
+    {
+        "id": "PCE-T5-15",
+        "num": 15,
+        "question": "Cuando en el diseño de una unidad didáctica se busca que el alumnado reconozca sus expectativas y motivaciones, tome conciencia de sí mismo y de los demás, y cultive la empatía y prácticas reconfortantes, ¿qué pauta del DUA se está trabajando?",
+        "options": {
+            "A": "Pauta 7 · Intereses e identidades.",
+            "B": "Pauta 8 · Esfuerzo y constancia.",
+            "C": "Pauta 3 · Conocimientos.",
+            "D": "Pauta 9 · Capacidad emocional."
+        },
+        "correct": "D",
+        "justification": "La Pauta 9 (Capacidad emocional) abarca reconocer expectativas, creencias y motivaciones, tomar conciencia de uno mismo y de los demás, reflexionar individualmente y en grupo, y cultivar la empatía y prácticas reconfortantes."
+    },
+    {
+        "id": "PCE-T5-16",
+        "num": 16,
+        "question": "En un instituto se detecta que las medidas generales diseñadas para todo el grupo clase no bastan para atender las necesidades de un estudiante concreto. Según la lógica de los cuatro niveles de respuesta educativa, ¿cómo debe proceder el equipo docente?",
+        "options": {
+            "A": "Sustituir las medidas generales por medidas individualizadas, dejando de aplicar las primeras con ese estudiante.",
+            "B": "Aplicar directamente el cuarto nivel de respuesta educativa durante un trimestre para comprobar su eficacia.",
+            "C": "Añadir apoyos más concretos de un nivel superior manteniendo vigentes las medidas generales ya establecidas.",
+            "D": "Mantener únicamente las medidas generales pero reduciendo el nivel de exigencia y expectativas sobre el alumno."
+        },
+        "correct": "C",
+        "justification": "Dado que los niveles de respuesta educativa son progresivos y sumatorios, cuando las medidas generales son insuficientes se añaden apoyos más concretos sin perder los anteriores."
+    },
+    {
+        "id": "PCE-T5-17",
+        "num": 17,
+        "question": "¿Cuál de las siguientes prácticas refleja el enfoque de la pedagogía diferenciada frente a la indiferenciada?",
+        "options": {
+            "A": "Partir de las fortalezas del alumnado, mantener altas expectativas y fomentar la autonomía y el respeto mutuo para crear aulas seguras.",
+            "B": "Establecer una única forma de expresar lo aprendido para garantizar que todos sean evaluados bajo el mismo criterio homogéneo.",
+            "C": "Utilizar exclusivamente el ritmo marcado por el libro de texto para asegurar que se cubren todos los contenidos al mismo tiempo.",
+            "D": "Concentrar toda la evaluación al finalizar cada lección para verificar únicamente la retención de información."
+        },
+        "correct": "A",
+        "justification": "La pedagogía diferenciada personaliza el aprendizaje, favorece la autonomía, la competencia y las relaciones sociales, mantiene altas expectativas partiendo de las fortalezas y promueve el cuidado y el respeto mutuo."
+    },
+    {
+        "id": "PCE-T5-18",
+        "num": 18,
+        "question": "¿Qué relación establece el material entre la pedagogía y el conocimiento que el docente debe tener de su grupo?",
+        "options": {
+            "A": "La pedagogía se limita al dominio teórico de la materia, sin requerir el análisis de las características individuales del grupo.",
+            "B": "El conocimiento de los intereses del alumnado solo es necesario en la pedagogía indiferenciada para seleccionar un único libro de texto.",
+            "C": "Para conectar cómo enseña con cómo aprende su grupo, el docente necesita competencias profesionales y conocer los intereses, fortalezas y necesidades de cada estudiante.",
+            "D": "Conocer las necesidades individuales sirve principalmente para reducir las expectativas académicas hacia el alumnado con dificultades."
+        },
+        "correct": "C",
+        "justification": "El tema indica que la pedagogía estudia la educación y la enseñanza, y que para conectar cómo enseña con cómo aprende su grupo, el docente necesita competencias profesionales y conocer los intereses, fortalezas y necesidades de cada estudiante para proponer retos a todos."
+    },
+    {
+        "id": "PCE-T5-19",
+        "num": 19,
+        "question": "Entre las siguientes opciones de diseño del DUA, ¿cuál pertenece específicamente a la Pauta 5 (Expresión y comunicación) y no a la Pauta 6 (Estrategias)?",
+        "options": {
+            "A": "Fijar metas con sentido para orientar el aprendizaje autónomo.",
+            "B": "Organizar información y recursos, y supervisar el progreso del alumnado.",
+            "C": "Planificar y anticipar retos, y cuestionar prácticas excluyentes.",
+            "D": "Graduar el apoyo al practicar y actuar, y revisar sesgos sobre las formas de expresarse."
+        },
+        "correct": "D",
+        "justification": "Graduar el apoyo al practicar y actuar y revisar sesgos sobre las formas de expresarse son opciones de diseño de la Pauta 5 (Expresión y comunicación), mientras que las otras opciones corresponden a la Pauta 6 (Estrategias)."
+    },
+    {
+        "id": "PCE-T5-20",
+        "num": 20,
+        "question": "¿Qué función cumple el Diseño Universal para el Aprendizaje (DUA) dentro de la pedagogía diferenciada?",
+        "options": {
+            "A": "Ofrecer distintas vías de aprendizaje para atender la diversidad del aula.",
+            "B": "Establecer un ritmo único de aprendizaje dirigido por el manual escolar.",
+            "C": "Limitar las formas de expresión del alumnado a una única vía estandarizada.",
+            "D": "Sustituir la evaluación continua por una única prueba sumativa final."
+        },
+        "correct": "A",
+        "justification": "En la comparación entre pedagogía indiferenciada y diferenciada, se señala explícitamente que mientras la primera ofrece una sola vía para recibir, procesar y expresar información, en la pedagogía diferenciada el DUA ofrece distintas vías de aprendizaje."
+    }
+]

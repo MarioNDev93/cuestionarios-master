@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCE-T7-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre inteligencia emocional, competencia emocional y educación emocional?",
+        "options": {
+            "A": "Hacen referencia, respectivamente, al proceso pedagógico en el aula, a los rasgos de personalidad del individuo y a la ausencia de problemas psicológicos.",
+            "B": "Designan, respectivamente, la capacidad de procesar información emocional, su aplicación práctica en situaciones concretas y el proceso pedagógico que la desarrolla.",
+            "C": "Representan, respectivamente, un rasgo innato inmodificable, el coeficiente intelectual aplicado al ámbito social y la evaluación psicopedagógica de conflictos.",
+            "D": "Se refieren, respectivamente, a la gestión exclusiva de emociones agradables, al liderazgo transformacional docente y a las normas de convivencia del centro."
+        },
+        "correct": "B",
+        "justification": "La inteligencia emocional es la capacidad para procesar información emocional; la competencia emocional es la capacidad práctica de aplicar habilidades emocionales a situaciones concretas; y la educación emocional es el proceso pedagógico continuo y permanente que desarrolla dichas competencias."
+    },
+    {
+        "id": "PCE-T7-02",
+        "num": 2,
+        "question": "Según los datos recogidos sobre la relación de la inteligencia emocional (IE) con el coeficiente intelectual (CI) y la personalidad (Big Five), ¿qué porcentaje de la varianza en IE explica cada uno de estos factores?",
+        "options": {
+            "A": "El CI explica entre el 30 % y el 50 %, mientras que la personalidad explica entre el 10 % y el 20 %.",
+            "B": "El CI explica entre el 58 % y el 69 %, mientras que la personalidad explica entre el 20 % y el 21 %.",
+            "C": "Tanto el CI como la personalidad explican exactamente el 25 % de la varianza cada uno.",
+            "D": "El CI explica entre el 10 % y el 20 %, mientras que la personalidad explica entre el 30 % y el 50 %."
+        },
+        "correct": "D",
+        "justification": "La inteligencia cognitiva (CI) explica entre el 10 % y el 20 % de la varianza en inteligencia emocional, mientras que los rasgos de personalidad (Big Five) explican entre el 30 % y el 50 %."
+    },
+    {
+        "id": "PCE-T7-03",
+        "num": 3,
+        "question": "Dentro del modelo de los cinco grandes rasgos de personalidad (Big Five), ¿qué rasgo presenta una relación inversa con la inteligencia emocional?",
+        "options": {
+            "A": "La extraversión.",
+            "B": "La apertura.",
+            "C": "La responsabilidad.",
+            "D": "El neuroticismo."
+        },
+        "correct": "D",
+        "justification": "En la relación entre los rasgos del Big Five y la inteligencia emocional, el neuroticismo presenta una relación inversa, mientras que la extraversión, la apertura, la amabilidad y la responsabilidad se vinculan positivamente con distintas dimensiones emocionales e interpersonales."
+    },
+    {
+        "id": "PCE-T7-04",
+        "num": 4,
+        "question": "¿Cuáles son los tres pilares en torno a los cuales Seligman y Csikszentmihalyi (2000) definen la psicología positiva?",
+        "options": {
+            "A": "Las experiencias subjetivas positivas, los rasgos individuales positivos y las instituciones positivas que facilitan su desarrollo.",
+            "B": "La ausencia de psicopatologías, el rendimiento académico óptimo y la autorregulación conductual.",
+            "C": "La conciencia emocional, la regulación emocional y la motivación intrínseca en el contexto escolar.",
+            "D": "El bienestar afectivo, la satisfacción cognitiva con la vida y el apoyo familiar constante."
+        },
+        "correct": "A",
+        "justification": "Seligman y Csikszentmihalyi (2000) definen la psicología positiva en torno a tres pilares: experiencias subjetivas positivas (como las emociones agradables), rasgos individuales positivos (virtudes y fortalezas) e instituciones positivas que facilitan su desarrollo."
+    },
+    {
+        "id": "PCE-T7-05",
+        "num": 5,
+        "question": "Respecto a la naturaleza y utilidad de las emociones en el aula, ¿qué afirmación es coherente con los fundamentos de la educación emocional?",
+        "options": {
+            "A": "Las emociones desagradables carecen de utilidad adaptativa y deben suprimirse para garantizar el bienestar.",
+            "B": "Todas las emociones cumplen funciones adaptativa, social y motivacional, y las agradables y desagradables pueden coexistir.",
+            "C": "Las emociones agradables y desagradables no pueden experimentarse simultáneamente en una misma situación.",
+            "D": "Únicamente las emociones agradables contribuyen al ajuste personal y a la adaptación social del alumnado."
+        },
+        "correct": "B",
+        "justification": "Las emociones agradables y desagradables pueden coexistir, y todas las emociones cumplen funciones adaptativa, social y motivacional, contribuyendo también las desagradables al ajuste personal y a la adaptación social."
+    },
+    {
+        "id": "PCE-T7-06",
+        "num": 6,
+        "question": "En el estudio basado en un panel cualitativo de 52 docentes españoles sobre el aprendizaje socioemocional (SEL), ¿qué tres condiciones señala el profesorado como necesarias para llevarlo al aula?",
+        "options": {
+            "A": "Evaluaciones estandarizadas, reducción de ratios y materiales digitales.",
+            "B": "Apoyo institucional, formación y recursos.",
+            "C": "Mayor carga lectiva, tutorías individualizadas y protocolos disciplinarios.",
+            "D": "Pruebas de ejecución emocional, supervisión clínica y autonomía curricular."
+        },
+        "correct": "B",
+        "justification": "Aunque el profesorado español del panel valora las competencias socioemocionales y muestra disposición a trabajarlas, señala que para llevarlas al aula necesita apoyo institucional, formación y recursos."
+    },
+    {
+        "id": "PCE-T7-07",
+        "num": 7,
+        "question": "¿Cuáles son las cuatro dimensiones que componen el modelo de Covitalidad vinculado al desarrollo socioemocional en el ámbito escolar?",
+        "options": {
+            "A": "Percepción emocional, facilitación del pensamiento, comprensión emocional y regulación emocional.",
+            "B": "Bienestar emocional, convivencia escolar, autorregulación conductual y rendimiento académico.",
+            "C": "Influencia idealizada, motivación inspiradora, estimulación intelectual y consideración individual.",
+            "D": "Competencia emocional, creencia en uno mismo, creencia en los demás y vida comprometida."
+        },
+        "correct": "D",
+        "justification": "El modelo de Covitalidad reúne fortalezas que funcionan en conjunto estructuradas en cuatro dimensiones: competencia emocional, creencia en uno mismo, creencia en los demás y vida comprometida."
+    },
+    {
+        "id": "PCE-T7-08",
+        "num": 8,
+        "question": "Un equipo docente decide implementar un programa de educación emocional tras revisar estudios empíricos sobre fortalezas y bienestar. ¿Qué secuencia refleja el tránsito adecuado de la evidencia al aula?",
+        "options": {
+            "A": "Desarrollar competencias → investigar y evaluar → diseñar prácticas educativas.",
+            "B": "Evaluar el coeficiente intelectual → clasificar al alumnado → aplicar técnicas de modificación de conducta.",
+            "C": "Diseñar prácticas educativas → desarrollar competencias → investigar y evaluar.",
+            "D": "Investigar y evaluar → diseñar prácticas educativas → desarrollar competencias."
+        },
+        "correct": "D",
+        "justification": "El paso de la evidencia al aula sigue la secuencia: investigar y evaluar (desde la psicología positiva) → diseñar prácticas educativas (mediante la educación emocional) → desarrollar competencias para la vida."
+    },
+    {
+        "id": "PCE-T7-09",
+        "num": 9,
+        "question": "Dentro de los objetivos de la educación emocional, ¿a qué ámbito pertenece el objetivo de «aplazar recompensas inmediatas en favor de metas a largo plazo»?",
+        "options": {
+            "A": "Conciencia emocional (objetivo general).",
+            "B": "Recursos para la vida (objetivo específico).",
+            "C": "Afrontamiento emocional (objetivo específico).",
+            "D": "Motivación y crecimiento (objetivo general)."
+        },
+        "correct": "B",
+        "justification": "Dentro de los seis objetivos específicos de la educación emocional, el ámbito de «Recursos para la vida» incluye desarrollar el sentido del humor y aplazar recompensas inmediatas en favor de metas a largo plazo."
+    },
+    {
+        "id": "PCE-T7-10",
+        "num": 10,
+        "question": "Al comparar los metaanálisis de MacCann et al. (2020) y Quílez-Robres et al. (2023) sobre inteligencia emocional y rendimiento académico, ¿qué diferencia se observa en sus conclusiones?",
+        "options": {
+            "A": "MacCann et al. analizan exclusivamente países orientales, mientras que Quílez-Robres et al. demuestran que el sexo y la edad son las principales variables mediadoras.",
+            "B": "MacCann et al. concluyen que la IE predice el rendimiento mejor que la inteligencia cognitiva, mientras que Quílez-Robres et al. no encuentran relación significativa.",
+            "C": "MacCann et al. hallan una asociación de magnitud limitada (0,12 a 0,24) con poca capacidad predictiva añadida, mientras que Quílez-Robres et al. destacan un tamaño del efecto alto, más fuerte en países orientales.",
+            "D": "Ambos estudios coinciden en que la IE explica más del 60 % de la varianza del rendimiento académico por encima de la responsabilidad."
+        },
+        "correct": "C",
+        "justification": "MacCann et al. (2020) encuentran una asociación positiva limitada (entre 0,12 y 0,24) que añade poca capacidad predictiva tras controlar inteligencia y personalidad; en cambio, Quílez-Robres et al. (2023) reportan un tamaño del efecto alto (r = 0,390 moderado-alto en el artículo), más intenso en países orientales y sin papel mediador de sexo y edad."
+    },
+    {
+        "id": "PCE-T7-11",
+        "num": 11,
+        "question": "Según los resultados de MacCann et al. (2020), ¿qué variables presentan mayor peso relativo en la predicción del rendimiento académico frente a la inteligencia emocional?",
+        "options": {
+            "A": "La inteligencia cognitiva (58-69 %) y el rasgo de responsabilidad (20-21 %).",
+            "B": "La extraversión (58-69 %) y el bienestar subjetivo (20-21 %).",
+            "C": "El clima escolar (58-69 %) y la apertura a la experiencia (20-21 %).",
+            "D": "La IE-mixta (58-69 %) y la IE-autoinforme (20-21 %)."
+        },
+        "correct": "A",
+        "justification": "En los modelos de MacCann et al. (2020), la inteligencia cognitiva (58-69 %) y la responsabilidad (20-21 %) tienen un peso predictivo mucho mayor sobre el rendimiento académico que la inteligencia emocional (4 %, 10 % y 15 % según el enfoque)."
+    },
+    {
+        "id": "PCE-T7-12",
+        "num": 12,
+        "question": "De acuerdo con Llamas-Díaz et al. (2022), ¿qué dos componentes del bienestar subjetivo en adolescentes deben medirse de forma conjunta y qué tipo de instrumentos de IE muestran asociaciones más fuertes con él?",
+        "options": {
+            "A": "El componente somático y el relacional; las pruebas de ejecución muestran las asociaciones más fuertes.",
+            "B": "El componente conductual y el académico; los cuestionarios heteroinformados por docentes muestran las asociaciones más fuertes.",
+            "C": "El componente afectivo y el cognitivo; las medidas de autoinforme de habilidad y mixtas muestran asociaciones más fuertes que las pruebas de ejecución.",
+            "D": "El componente familiar y el escolar; las entrevistas clínicas estructuradas muestran las asociaciones más fuertes."
+        },
+        "correct": "C",
+        "justification": "Llamas-Díaz et al. (2022) señalan que deben medirse juntos el componente afectivo (emociones agradables y desagradables) y el cognitivo (satisfacción con la vida) del bienestar subjetivo, hallando asociaciones más fuertes con las medidas de autoinforme de habilidad y mixtas que con las de ejecución."
+    },
+    {
+        "id": "PCE-T7-13",
+        "num": 13,
+        "question": "En un instituto de Educación Secundaria se detecta un incremento de conductas agresivas entre adolescentes, especialmente en varones. Según la revisión de Vega et al. (2022), ¿qué componente de la IE presenta el vínculo más fuerte con una menor agresividad y qué enfoque se recomienda?",
+        "options": {
+            "A": "La regulación emocional; se recomienda un enfoque preventivo con perspectiva de género e implicación de familia e iguales.",
+            "B": "La comprensión emocional; se recomienda un enfoque segregado por niveles de rendimiento académico.",
+            "C": "La percepción emocional; se recomienda un enfoque punitivo centrado en sanciones disciplinarias inmediatas.",
+            "D": "La facilitación emocional del pensamiento; se recomienda intervenir únicamente mediante pruebas de ejecución individual."
+        },
+        "correct": "A",
+        "justification": "Vega et al. (2022) indican que, entre percepción, comprensión y regulación, la regulación emocional tiene el vínculo más fuerte con una menor agresividad (especialmente en varones), recomendando intervenciones preventivas con perspectiva de género y apoyo del entorno (familia, iguales y cultura)."
+    },
+    {
+        "id": "PCE-T7-14",
+        "num": 14,
+        "question": "¿Cuáles son los tres componentes que definen el síndrome de burnout docente analizado por Puertas-Molero et al. (2019) en relación con la inteligencia emocional?",
+        "options": {
+            "A": "Ansiedad laboral, absentismo escolar y conflicto de rol.",
+            "B": "Estrés agudo, falta de apoyo institucional y sobrecarga burocrática.",
+            "C": "Agotamiento emocional, despersonalización y baja realización personal.",
+            "D": "Desmotivación intrínseca, aislamiento social y rigidez pedagógica."
+        },
+        "correct": "C",
+        "justification": "Puertas-Molero et al. (2019) abordan el burnout docente a partir de sus tres componentes: agotamiento emocional, despersonalización y baja realización personal, destacando el papel protector de la IE."
+    },
+    {
+        "id": "PCE-T7-15",
+        "num": 15,
+        "question": "Dentro del liderazgo transformacional vinculado a la inteligencia emocional en centros educativos (Gómez-Leal et al., 2022), ¿en qué consiste la dimensión de «estimulación intelectual»?",
+        "options": {
+            "A": "Promover nuevas formas de pensar y abordar los problemas educativos.",
+            "B": "Atender de manera personalizada las necesidades individuales de cada docente.",
+            "C": "Movilizar emocionalmente al equipo educativo hacia metas compartidas.",
+            "D": "Actuar como modelo y referente ético y profesional para el claustro."
+        },
+        "correct": "A",
+        "justification": "En el liderazgo transformacional, la estimulación intelectual consiste en promover nuevas formas de pensar, mientras que la influencia idealizada supone actuar como referente, la motivación inspiradora movilizar hacia metas compartidas y la consideración individual atender las necesidades de cada persona."
+    },
+    {
+        "id": "PCE-T7-16",
+        "num": 16,
+        "question": "Al interpretar la evidencia científica sobre los efectos de la educación emocional en rendimiento, bienestar y convivencia, ¿qué precaución metodológica fundamental se subraya?",
+        "options": {
+            "A": "Los tamaños del efecto son siempre grandes en Secundaria a partir de la cuarta sesión de intervención.",
+            "B": "Cualquier intervención emocional produce idénticos efectos causales con independencia de la formación docente o el clima del centro.",
+            "C": "Una correlación observada entre IE y resultados positivos no implica necesariamente causalidad, y los efectos varían según el instrumento y el contexto.",
+            "D": "La inteligencia emocional es un rasgo estático cuyo margen de mejora mediante entrenamiento es inferior al del coeficiente intelectual."
+        },
+        "correct": "C",
+        "justification": "Al interpretar el conjunto de la evidencia, se enfatiza que correlación no equivale a causalidad, que la magnitud de la asociación cambia según el instrumento y el contexto, y que los efectos varían entre intervenciones."
+    },
+    {
+        "id": "PCE-T7-17",
+        "num": 17,
+        "question": "Respecto a la duración de los programas de intervención en educación emocional en Primaria y Secundaria, ¿qué concluye la evidencia revisada?",
+        "options": {
+            "A": "Se ha demostrado que el mínimo indispensable para lograr mejoras significativas es de exactamente 10 sesiones en ambas etapas.",
+            "B": "En Primaria los programas citados oscilan entre 7 y 60 sesiones y en Secundaria entre 4 y 10 sesiones, desconociéndose el mínimo de sesiones necesario para obtener mejoras significativas.",
+            "C": "En Secundaria los programas requieren al menos 60 sesiones para alcanzar un tamaño del efecto pequeño.",
+            "D": "Los programas de menos de 20 sesiones en Primaria producen efectos negativos sobre el ajuste psicosocial."
+        },
+        "correct": "B",
+        "justification": "Los programas citados abarcan entre 7 y 60 sesiones en Primaria y entre 4 y 10 sesiones en Secundaria, pero se desconoce cuál es el número mínimo de sesiones necesario para obtener mejoras significativas en IE y competencias socioemocionales."
+    },
+    {
+        "id": "PCE-T7-18",
+        "num": 18,
+        "question": "En la síntesis de efectos de la educación emocional en el alumnado (García Morales, 2022), ¿qué resultados se recogen específicamente dentro del ámbito de «Bienestar y salud»?",
+        "options": {
+            "A": "Reducción de expulsiones de clase, menor tasa de conductas antisociales y mejora de la adaptación familiar.",
+            "B": "Incremento directo del coeficiente intelectual y dominio de estrategias metacognitivas de estudio.",
+            "C": "Disminución de pensamientos autodestructivos, ansiedad, estrés, síntomas depresivos, consumo de sustancias y problemas alimentarios como anorexia y bulimia.",
+            "D": "Aumento de la participación democrática en el centro y resolución pacífica de conflictos entre iguales."
+        },
+        "correct": "C",
+        "justification": "En el ámbito de bienestar y salud, se recogen menos pensamientos autodestructivos, mejor autoestima, menos tristeza, depresión, ansiedad y estrés, menor consumo de alcohol, tabaco y drogas ilegales, y menos problemas alimentarios como anorexia y bulimia."
+    },
+    {
+        "id": "PCE-T7-19",
+        "num": 19,
+        "question": "Un docente observa que en su aula se producen frecuentes episodios de acoso entre iguales y mantiene un trato hostil hacia determinados estudiantes. Según la evidencia sobre el papel del profesorado, ¿qué relación existe entre ambas situaciones?",
+        "options": {
+            "A": "Las habilidades sociales del docente solo influyen en el rendimiento académico, sin afectar al clima del aula.",
+            "B": "La conducta del docente no guarda relación con la convivencia entre iguales, ya que esta depende exclusivamente del entorno familiar.",
+            "C": "Una actitud severa del docente reduce automáticamente los incidentes violentos entre el alumnado.",
+            "D": "El maltrato del docente hacia el estudiante favorece el acoso entre iguales, y una baja IE docente se vincula a más incidentes violentos en el aula."
+        },
+        "correct": "D",
+        "justification": "La evidencia recopilada señala que una baja inteligencia emocional docente se vincula a más incidentes violentos en el aula y que el maltrato del docente hacia el estudiante favorece el acoso entre iguales."
+    },
+    {
+        "id": "PCE-T7-20",
+        "num": 20,
+        "question": "Entre las doce pautas atribuibles a Carlos González (2023) para favorecer un desarrollo positivo y feliz en niños y adolescentes, ¿cuál de las siguientes recomendaciones se incluye explícitamente?",
+        "options": {
+            "A": "Usar el castigo con moderación, fomentar su autonomía y ser un modelo de conducta que pueda admirar.",
+            "B": "Aplicar castigos frecuentes y estrictos para consolidar la autodisciplina.",
+            "C": "Evitar cualquier forma de alabanza para no generar dependencia externa.",
+            "D": "Priorizar el rendimiento académico sobre el tiempo compartido y las actividades agradables."
+        },
+        "correct": "A",
+        "justification": "Las doce pautas de Carlos González (2023) incluyen alabar y animar, pasar mucho tiempo con el niño, mostrar afecto, usar el castigo con moderación, hablar con amabilidad, fomentar su autonomía, mantener una actitud positiva, mantener la calma, cuidar la comunicación, prestar atención y dedicación, compartir actividades agradables y ser un modelo de conducta que pueda admirar."
+    }
+]

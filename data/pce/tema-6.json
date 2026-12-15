@@ -1,0 +1,262 @@
+[
+    {
+        "id": "PCE-T6-01",
+        "num": 1,
+        "question": "¿Cómo se define la comunicación educativa en el ámbito del aula?",
+        "options": {
+            "A": "Como una interacción intencionada, pedagógica y bidireccional entre docentes y estudiantes.",
+            "B": "Como una transmisión unidireccional de contenidos teóricos desde el emisor hacia el grupo.",
+            "C": "Como un intercambio espontáneo de mensajes centrado exclusivamente en el contenido verbal.",
+            "D": "Como un proceso técnico orientado a evaluar el rendimiento académico al final de la sesión."
+        },
+        "correct": "A",
+        "justification": "La comunicación educativa se define explícitamente como una interacción intencionada, pedagógica y bidireccional entre docentes y estudiantes."
+    },
+    {
+        "id": "PCE-T6-02",
+        "num": 2,
+        "question": "En el proceso docente para comprobar que el mensaje se entiende, ¿qué actuación corresponde al paso de 'Transmitir con claridad'?",
+        "options": {
+            "A": "Precisar previamente qué conceptos debe comprender el grupo al terminar la sesión.",
+            "B": "Atender a las dudas desde la perspectiva del alumnado y dar una respuesta orientadora.",
+            "C": "Combinar palabras, voz y gestos de forma coherente mediante una transmisión multidimensional.",
+            "D": "Comprobar qué ha entendido el receptor y reformular los contenidos que sean necesarios."
+        },
+        "correct": "C",
+        "justification": "El tercer paso, 'Transmitir con claridad', consiste en combinar palabras, voz y gestos de forma coherente, lo que se denomina transmisión multidimensional."
+    },
+    {
+        "id": "PCE-T6-03",
+        "num": 3,
+        "question": "Según el criterio de eficacia comunicativa en el aula, ¿qué elemento resulta decisivo y qué papel desempeña el estado emocional?",
+        "options": {
+            "A": "Lo decisivo es la precisión léxica del emisor, mientras que el estado emocional solo afecta al clima del grupo.",
+            "B": "Lo decisivo es la cantidad de información transmitida, pues el estado emocional es independiente del razonamiento.",
+            "C": "Lo decisivo es el cumplimiento de la planificación docente, sin que el estado emocional altere el contenido.",
+            "D": "Lo decisivo es qué entiende el receptor, y el estado emocional condiciona el razonamiento, la relación y el mensaje."
+        },
+        "correct": "D",
+        "justification": "El criterio de eficacia establece que lo decisivo es qué entiende el receptor, y señala que el estado emocional condiciona el razonamiento, la relación con los demás e incluso el contenido del mensaje."
+    },
+    {
+        "id": "PCE-T6-04",
+        "num": 4,
+        "question": "En el esquema de Hennings (1975), ¿qué estímulos permiten interpretar cómo se dicen las palabras mediante el volumen, la velocidad, la entonación y las inflexiones?",
+        "options": {
+            "A": "Los estímulos verbales.",
+            "B": "Los estímulos físicos.",
+            "C": "Los estímulos vocales.",
+            "D": "Los estímulos situacionales."
+        },
+        "correct": "C",
+        "justification": "Dentro de los cuatro estímulos de Hennings (1975), el estímulo vocal se refiere a cómo se dicen las palabras, reconociéndose a través del volumen, la velocidad, la entonación y las inflexiones de la voz."
+    },
+    {
+        "id": "PCE-T6-05",
+        "num": 5,
+        "question": "Durante una explicación en clase, un docente observa que el aspecto de un ponente invitado y los recursos audiovisuales que emplea influyen en cómo el alumnado percibe su estatus y el entorno. Según Hennings (1975), ¿a qué tipo de estímulo corresponde esta interpretación?",
+        "options": {
+            "A": "Estímulo ambiental o situacional.",
+            "B": "Estímulo físico o kinésico.",
+            "C": "Estímulo vocal o paralingüístico.",
+            "D": "Estímulo verbal o conceptual."
+        },
+        "correct": "A",
+        "justification": "En el esquema de Hennings (1975), el estímulo ambiental o situacional abarca el contexto, los medios, los recursos y el aspecto del emisor, el cual puede indicar su estatus mientras la situación informa del entorno."
+    },
+    {
+        "id": "PCE-T6-06",
+        "num": 6,
+        "question": "¿Cuál es la correspondencia correcta entre los conceptos de paralingüística, proxémica y kinésica?",
+        "options": {
+            "A": "Movimiento, voz y distancia, respectivamente.",
+            "B": "Voz, distancia y movimiento, respectivamente.",
+            "C": "Distancia, movimiento y voz, respectivamente.",
+            "D": "Voz, movimiento y distancia, respectivamente."
+        },
+        "correct": "B",
+        "justification": "El material recoge que paralingüística, proxémica y kinésica hacen referencia a la voz, la distancia y el movimiento, respectivamente."
+    },
+    {
+        "id": "PCE-T6-07",
+        "num": 7,
+        "question": "Desde la psicología evolutiva y la psicología social, ¿qué relación existe entre interacción, socialización y desarrollo cognitivo?",
+        "options": {
+            "A": "La socialización precede al desarrollo cognitivo y sustituye la necesidad de interacción con el medio.",
+            "B": "El desarrollo intelectual se produce de manera autónoma antes de que el niño inicie su socialización.",
+            "C": "La interacción con otras personas solo condiciona el ámbito afectivo, sin influir en el control de los procesos mentales.",
+            "D": "La socialización avanza en paralelo al desarrollo cognitivo y mediante la relación social el niño aprende a controlar sus procesos mentales."
+        },
+        "correct": "D",
+        "justification": "Desde la psicología evolutiva y social, la interacción con otras personas y el medio explica el desarrollo intelectual y cognitivo; la socialización avanza en paralelo al desarrollo cognitivo y permite al niño aprender a controlar sus procesos mentales."
+    },
+    {
+        "id": "PCE-T6-08",
+        "num": 8,
+        "question": "Un equipo docente decide reorganizar el aula abandonando el modelo compartimentado tradicional para ajustarla a metodologías activas. De acuerdo con el material, ¿qué efecto cabe esperar de esta decisión?",
+        "options": {
+            "A": "Reducir la necesidad de escucha activa al sustituir la interacción verbal por el trabajo autónomo.",
+            "B": "Favorecer el aprendizaje activo y constructivo y mejorar potencialmente los resultados del alumnado.",
+            "C": "Garantizar la aplicación inmediata de las seis zonas del Aula del Futuro sin adaptación docente.",
+            "D": "Eliminar las diferencias entre faltas leves y graves al mejorar automáticamente la disciplina."
+        },
+        "correct": "B",
+        "justification": "El material indica que la desconexión entre aula y metodología dificulta que el alumnado se identifique con su entorno, mientras que adaptar el espacio favorece el aprendizaje activo y constructivo y puede mejorar los resultados."
+    },
+    {
+        "id": "PCE-T6-09",
+        "num": 9,
+        "question": "¿Qué autores vinculan la interacción positiva en el aula con la motivación, el desarrollo social y la reflexión conjunta?",
+        "options": {
+            "A": "Hamre y Pianta (y colaboradores).",
+            "B": "Caballero-García, Peña-Acuña y Retana-Alvarado (2022).",
+            "C": "Reyes et al. (2010).",
+            "D": "Marzo de la Cal (2024)."
+        },
+        "correct": "A",
+        "justification": "Los trabajos de Hamre et al. (2007, 2013), Hamre y Pianta (2010) y Pianta et al. (2012) vinculan la interacción positiva con la motivación, el desarrollo social y la reflexión conjunta."
+    },
+    {
+        "id": "PCE-T6-10",
+        "num": 10,
+        "question": "¿Qué elementos exige la convivencia tanto en el centro educativo como en la sociedad?",
+        "options": {
+            "A": "Control estricto del aula, homogeneidad metodológica, sanción inmediata y jerarquía docente.",
+            "B": "Diálogo, trato igualitario, respeto a las emociones y participación democrática.",
+            "C": "Autonomía individual, evaluación sumativa, compartimentación espacial y disciplina externa.",
+            "D": "Transmisión unidireccional de normas, supervisión familiar y segregación por niveles."
+        },
+        "correct": "B",
+        "justification": "El material señala expresamente que, en el centro y en la sociedad, convivir exige diálogo, trato igualitario, respeto a las emociones y participación democrática."
+    },
+    {
+        "id": "PCE-T6-11",
+        "num": 11,
+        "question": "¿Qué diferencia existe entre la función del Plan de convivencia y la de la acción tutorial en un centro educativo?",
+        "options": {
+            "A": "El Plan de convivencia orienta el aprendizaje individual con las familias y la acción tutorial regula las faltas graves.",
+            "B": "El Plan de convivencia se integra en las normas de organización y la acción tutorial sustituye al proyecto educativo.",
+            "C": "El Plan de convivencia tiene carácter exclusivamente sancionador y la acción tutorial se limita a la gestión administrativa.",
+            "D": "El Plan de convivencia reúne actividades para el clima escolar y resolución pacífica de conflictos, mientras la acción tutorial orienta el aprendizaje y acompaña al alumnado con las familias."
+        },
+        "correct": "D",
+        "justification": "El Plan de convivencia reúne actividades para mejorar el clima escolar, derechos, deberes, medidas correctoras y resolución pacífica de conflictos, mientras que la acción tutorial orienta el aprendizaje y acompaña al alumnado en colaboración con las familias."
+    },
+    {
+        "id": "PCE-T6-12",
+        "num": 12,
+        "question": "En la estructura del Decreto 193/2025, de 12 de diciembre, del Consell, ¿qué título regula específicamente la gestión de la convivencia, las faltas leves y las faltas graves?",
+        "options": {
+            "A": "Título II. Gestión de la convivencia.",
+            "B": "Título I. Bases para la convivencia.",
+            "C": "Título III. Derechos y deberes.",
+            "D": "Título preliminar."
+        },
+        "correct": "A",
+        "justification": "Según la tabla de estructura del Decreto 193/2025, el Título II (Gestión de la convivencia) aborda la gestión de la convivencia, las faltas leves y las faltas graves."
+    },
+    {
+        "id": "PCE-T6-13",
+        "num": 13,
+        "question": "¿Cómo se denomina el plan autonómico de convivencia educativa aludido en el marco del Decreto 193/2025 de la Comunitat Valenciana?",
+        "options": {
+            "A": "Conviure.",
+            "B": "REICO.",
+            "C": "Aula del Futuro.",
+            "D": "Pigmalión."
+        },
+        "correct": "A",
+        "justification": "En el apartado dedicado al modelo de la Comunitat Valenciana (Decreto 193/2025), el material indica que el tema alude a Conviure, el Pla autonòmic de convivència educativa."
+    },
+    {
+        "id": "PCE-T6-14",
+        "num": 14,
+        "question": "Según los cinco principios generales del modelo de convivencia valenciano, ¿cuál es el enfoque establecido respecto al uso de los teléfonos móviles en el ámbito educativo?",
+        "options": {
+            "A": "Delegar exclusivamente en las familias la supervisión de los dispositivos fuera del horario lectivo.",
+            "B": "Enseñar a usarlos y a interactuar de forma adecuada en la educación formal.",
+            "C": "Sustituir los recursos didácticos tradicionales por aplicaciones móviles en todas las etapas.",
+            "D": "Limitar su regulación únicamente a las situaciones en las que se produzcan delitos de odio."
+        },
+        "correct": "B",
+        "justification": "Dentro de los cinco principios generales del modelo valenciano, el principio relativo a los móviles establece enseñar a usarlos y a interactuar de forma adecuada en la educación formal."
+    },
+    {
+        "id": "PCE-T6-15",
+        "num": 15,
+        "question": "En un centro educativo de la Comunitat Valenciana se abre un procedimiento por una situación de acoso entre iguales. De acuerdo con los principios generales y garantías del Decreto 193/2025, ¿qué actuación es obligatoria para el centro?",
+        "options": {
+            "A": "Difundir los datos del expediente al claustro para reforzar la autoridad docente.",
+            "B": "Priorizar la sanción disciplinaria sobre la reparación para evitar la reincidencia.",
+            "C": "Garantizar la confidencialidad, proteger y reparar a la víctima y hacer prevalecer el interés superior del menor.",
+            "D": "Limitar la participación de la víctima en el procedimiento para evitar su exposición emocional."
+        },
+        "correct": "C",
+        "justification": "Los principios generales y garantías exigen protección, información, reparación y participación activa de las víctimas con trato respetuoso e individualizado, además de confidencialidad y secreto sobre datos e informaciones, prevaleciendo siempre el interés superior del menor."
+    },
+    {
+        "id": "PCE-T6-16",
+        "num": 16,
+        "question": "¿Cómo se diferencia la respuesta ante las faltas según su gravedad en la gestión de la convivencia?",
+        "options": {
+            "A": "Las faltas leves conllevan medidas disciplinarias y las graves se abordan mediante tutoría individual.",
+            "B": "A las faltas leves les corresponden medidas correctoras y a las graves, medidas disciplinarias.",
+            "C": "Las faltas leves se resuelven sin registro y las graves se derivan directamente a servicios externos.",
+            "D": "Tanto las faltas leves como las graves requieren obligatoriamente la suspensión temporal de asistencia."
+        },
+        "correct": "B",
+        "justification": "La gravedad de la falta determina la respuesta: a las faltas leves les corresponden medidas correctoras y a las graves, medidas disciplinarias."
+    },
+    {
+        "id": "PCE-T6-17",
+        "num": 17,
+        "question": "Un estudiante es sancionado con la suspensión temporal de su participación en actividades lectivas tras una falta. De acuerdo con el principio de continuidad recogido en el material, ¿qué obligación recae sobre el profesorado?",
+        "options": {
+            "A": "Sustituir las tareas curriculares por actividades exclusivamente de reflexión sobre la convivencia.",
+            "B": "Suspender también su evaluación continua hasta que se reincorpore al grupo ordinario.",
+            "C": "Asignar tareas académicas al estudiante y realizar un seguimiento periódico de las mismas.",
+            "D": "Eximir al alumno de entregas académicas durante la sanción para centrarse en la reparación."
+        },
+        "correct": "C",
+        "justification": "El principio de continuidad establece que, si se suspende temporalmente la participación en actividades lectivas o extraescolares, el profesorado debe asignar tareas académicas y seguirlas periódicamente."
+    },
+    {
+        "id": "PCE-T6-18",
+        "num": 18,
+        "question": "¿Qué finalidad persigue la gestión de la convivencia según el principio educativo y restaurador?",
+        "options": {
+            "A": "Garantizar la obediencia inmediata mediante el endurecimiento progresivo de las sanciones.",
+            "B": "Priorizar el rendimiento académico individual por encima de la cohesión social del grupo.",
+            "C": "Trasladar la responsabilidad de los conflictos del aula a las familias y al personal no docente.",
+            "D": "Respetar los derechos humanos y libertades individuales de toda la comunidad y procurar mejorar las relaciones."
+        },
+        "correct": "D",
+        "justification": "El principio de finalidad educativa y restauradora establece el respeto a los derechos humanos y libertades individuales de toda la comunidad y la procura de la mejora de las relaciones."
+    },
+    {
+        "id": "PCE-T6-19",
+        "num": 19,
+        "question": "Durante una tutoría, un alumno expresa su frustración por no comprender las tareas de una asignatura. Si el docente aplica la escucha activa tal como se describe en el tema, ¿qué debe hacer?",
+        "options": {
+            "A": "Interrumpir al alumno para aclararle rápidamente los criterios de evaluación de la materia.",
+            "B": "Repetir exactamente la misma explicación verbal con un tono de voz más elevado.",
+            "C": "Comprender con empatía el punto de vista del alumno para responder a sus dudas y transmitirle acompañamiento.",
+            "D": "Anotar la incidencia en el registro de convivencia antes de valorar la situación académica."
+        },
+        "correct": "C",
+        "justification": "La escucha activa exige empatía: entender el punto de vista de quien habla permite responder a sus dudas y transmitirle que se le acompaña."
+    },
+    {
+        "id": "PCE-T6-20",
+        "num": 20,
+        "question": "¿Qué propuesta pedagógica vinculada a European Schoolnet (2012) e INTEF se menciona en el glosario del tema respecto a la organización de los espacios educativos?",
+        "options": {
+            "A": "Las aulas compartimentadas propias de la Ley 14/1970 (LGE).",
+            "B": "La clase invertida aplicada exclusivamente a entornos virtuales.",
+            "C": "El modelo de zonificación por niveles de rendimiento académico.",
+            "D": "El Aula del Futuro, estructurada en seis zonas según la actividad."
+        },
+        "correct": "D",
+        "justification": "El glosario asocia a European Schoolnet (2012) e INTEF con el Aula del Futuro, caracterizada por dividirse en seis zonas según la actividad."
+    }
+]

@@ -1,0 +1,197 @@
+[
+    {
+        "id": "TICS-T10-01",
+        "num": 1,
+        "question": "¿Cuál es la idea esencial que define la divulgación científica en redes sociales desde una perspectiva didáctica?",
+        "options": {
+            "A": "Hacer comprensible un conocimiento riguroso para un público voluntario que elige si presta atención, empleando fuentes verificables, formatos accesibles y respeto por la privacidad.",
+            "B": "Transmitir contenidos académicos complejos utilizando lenguaje técnico especializado para garantizar que únicamente los expertos puedan debatir en los comentarios.",
+            "C": "Publicar noticias científicas de última hora priorizando la viralidad y el impacto emocional sobre la comprobación de las fuentes originales.",
+            "D": "Sustituir las clases magistrales del aula por hilos automatizados que recopilen datos personales del alumnado para personalizar su evaluación."
+        },
+        "correct": "A",
+        "justification": "Divulgar en redes consiste en hacer comprensible un conocimiento riguroso para un público que elige si presta atención (público voluntario), utilizando fuentes verificables, formatos accesibles y respeto por la privacidad."
+    },
+    {
+        "id": "TICS-T10-02",
+        "num": 2,
+        "question": "Según la estructura recomendada para una publicación divulgativa ('una publicación, una idea'), ¿qué secuencia de acciones se debe seguir?",
+        "options": {
+            "A": "Presentar la bibliografía completa, definir los conceptos técnicos, plantear una hipótesis y cerrar con una evaluación.",
+            "B": "Captar la atención (gancho), explicar la idea, mostrar un ejemplo y proponer una acción.",
+            "C": "Mostrar un ejemplo práctico, solicitar datos personales a la audiencia, explicar la teoría y programar un aviso.",
+            "D": "Citar a un autor relevante, analizar las métricas de alcance, simplificar la conclusión y eliminar el grado de certeza."
+        },
+        "correct": "B",
+        "justification": "La regla 'una publicación, una idea' establece que el mensaje debe seguir cuatro pasos: captar la atención (gancho), explicar la idea, mostrar un ejemplo y proponer una acción."
+    },
+    {
+        "id": "TICS-T10-03",
+        "num": 3,
+        "question": "Cuando se simplifica un contenido científico para divulgarlo en redes sociales, ¿qué dos elementos deben conservarse obligatoriamente para mantener el rigor?",
+        "options": {
+            "A": "La terminología en latín y el nombre de la revista indexada.",
+            "B": "La extensión original del estudio y las fórmulas matemáticas completas.",
+            "C": "El tono promocional y la opinión personal del creador de contenido.",
+            "D": "La conclusión y el grado de certeza."
+        },
+        "correct": "D",
+        "justification": "Al simplificar un contenido para hacerlo comprensible al público general, se debe conservar siempre la conclusión y el grado de certeza de la investigación."
+    },
+    {
+        "id": "TICS-T10-04",
+        "num": 4,
+        "question": "En relación con las herramientas de automatización para la difusión de contenidos docentes, ¿qué función cumple un bot creado con @BotFather?",
+        "options": {
+            "A": "Verificar automáticamente la exactitud científica de cualquier enlace externo antes de ser publicado.",
+            "B": "Reenviar de forma exclusiva las novedades procedentes de fuentes RSS de blogs institucionales.",
+            "C": "Traducir y subtitular microvídeos educativos manteniendo el sentido original sin revisión docente.",
+            "D": "Automatizar avisos, publicaciones o respuestas a órdenes."
+        },
+        "correct": "D",
+        "justification": "Un bot creado con @BotFather permite automatizar avisos, publicaciones o respuestas a órdenes, mientras que RSS es el sistema que permite reenviar novedades de un blog."
+    },
+    {
+        "id": "TICS-T10-05",
+        "num": 5,
+        "question": "En el ciclo de organización del trabajo docente desde el calendario editorial hasta la mejora, ¿en qué fase se vinculan los temas con la programación didáctica y el calendario escolar?",
+        "options": {
+            "A": "Programar y publicar.",
+            "B": "Crear.",
+            "C": "Planificar.",
+            "D": "Mejorar."
+        },
+        "correct": "C",
+        "justification": "En la fase 1 (Planificar) se definen el objetivo, el público, la red y la frecuencia, además de vincular los temas con la programación didáctica y el calendario escolar."
+    },
+    {
+        "id": "TICS-T10-06",
+        "num": 6,
+        "question": "¿Cuál es la periodicidad recomendada de ejemplo para observar métricas comparables y relacionarlas con el objetivo dentro de la fase de 'Medir'?",
+        "options": {
+            "A": "Diariamente tras cada publicación.",
+            "B": "Cada quince días.",
+            "C": "Únicamente al finalizar el curso académico.",
+            "D": "Cada cuarenta y ocho horas."
+        },
+        "correct": "B",
+        "justification": "En la fase 4 (Medir) se indica que deben observarse pocas métricas comparables con una periodicidad fija, poniendo como ejemplo hacerlo cada quince días y relacionarlas con el objetivo."
+    },
+    {
+        "id": "TICS-T10-07",
+        "num": 7,
+        "question": "Un docente decide utilizar una herramienta de Inteligencia Artificial para generar borradores y variantes de texto destinados a distintas redes sociales. Según las pautas de revisión antes de la difusión, ¿cuál es su responsabilidad directa?",
+        "options": {
+            "A": "Delegar en la IA la verificación de las fuentes bibliográficas para agilizar la fase de programación.",
+            "B": "Publicar el borrador sin modificaciones para mantener la neutralidad algorítmica del mensaje.",
+            "C": "Introducir los datos personales del alumnado en el prompt para adaptar el vocabulario a sus perfiles.",
+            "D": "Recuperar la voz propia y contrastar cada dato y referencia, ya que una cita plausible puede ser inventada."
+        },
+        "correct": "D",
+        "justification": "Cuando la IA aporta ideas, borradores y variantes de texto, la responsabilidad docente consiste en recuperar la voz propia y contrastar cada dato y referencia, advirtiendo que una cita plausible puede ser inventada."
+    },
+    {
+        "id": "TICS-T10-08",
+        "num": 8,
+        "question": "¿Qué aspecto específico debe revisar el profesorado cuando utiliza inteligencia artificial para preparar apoyos visuales explicativos?",
+        "options": {
+            "A": "Que las imágenes incluyan siempre marcas de agua comerciales de bancos de pago.",
+            "B": "Que no existan estereotipos sobre profesiones, científicos y culturas, comprobando la diversidad representada.",
+            "C": "Que las ilustraciones imiten el estilo reconocible de artistas contemporáneos famosos.",
+            "D": "Que los gráficos contengan la mayor cantidad posible de texto técnico superpuesto."
+        },
+        "correct": "B",
+        "justification": "Ante la creación de apoyos visuales con IA, la responsabilidad docente es revisar estereotipos sobre profesiones, científicos y culturas, así como comprobar la diversidad representada."
+    },
+    {
+        "id": "TICS-T10-09",
+        "num": 9,
+        "question": "En el ejemplo práctico de producción de microvídeos de Imagen y Sonido, ¿quiénes revisan el resultado antes de su publicación en la cuenta institucional y qué se elabora a las cuatro semanas?",
+        "options": {
+            "A": "Lo revisa únicamente el alumnado creador y a las cuatro semanas se borra el contenido de la red.",
+            "B": "Lo revisa un bot automatizado y a las cuatro semanas se recalcula la nota numérica del examen.",
+            "C": "Lo revisan el docente y el responsable de comunicación, y a las cuatro semanas se estudian las métricas y se redacta una memoria de mejora.",
+            "D": "Lo revisa la dirección del centro educativo y a las cuatro semanas se aplica el método CRAAP a los comentarios."
+        },
+        "correct": "C",
+        "justification": "En el ejemplo de Imagen y Sonido, el docente y el responsable de comunicación revisan el montaje antes de publicarlo en la cuenta institucional; después, a las cuatro semanas, se estudian las métricas y se redacta una memoria de mejora."
+    },
+    {
+        "id": "TICS-T10-10",
+        "num": 10,
+        "question": "¿Qué diferencia conceptual existe entre un Entorno Personal de Aprendizaje (PLE) y una Red Personal de Aprendizaje (PLN)?",
+        "options": {
+            "A": "El PLE comprende las fuentes, herramientas y hábitos con los que se aprende, mientras que la PLN comprende las personas e instituciones con las que se aprende.",
+            "B": "El PLE está formado exclusivamente por perfiles de redes sociales institucionales, mientras que la PLN agrupa los repositorios documentales y lectores RSS.",
+            "C": "El PLE se utiliza únicamente en la etapa de educación primaria, mientras que la PLN es exclusiva de la formación profesional y universitaria.",
+            "D": "El PLE mide el impacto estadístico de las publicaciones docentes, mientras que la PLN evalúa la fiabilidad de las fuentes científicas."
+        },
+        "correct": "A",
+        "justification": "El PLE (Entorno personal de aprendizaje) engloba las fuentes, herramientas y hábitos con los que se aprende (como consultar repositorios o leer blogs mediante RSS), mientras que la PLN (Red personal de aprendizaje) está constituida por las personas e instituciones con las que se aprende."
+    },
+    {
+        "id": "TICS-T10-11",
+        "num": 11,
+        "question": "Dentro de las categorías del desorden informativo, ¿cómo se distingue la 'información errónea' de la 'malinformación'?",
+        "options": {
+            "A": "La información errónea es siempre una falsedad viral creada por bots, mientras que la malinformación es un error tipográfico involuntario.",
+            "B": "La información errónea busca engañar deliberadamente para obtener beneficio económico, mientras que la malinformación carece de cualquier base real.",
+            "C": "La información errónea se transmite de buena fe sin intención de perjudicar, mientras que la malinformación utiliza información verdadera con el objetivo de dañar.",
+            "D": "La información errónea afecta únicamente a publicaciones científicas revisadas, mientras que la malinformación solo ocurre en conversaciones privadas."
+        },
+        "correct": "C",
+        "justification": "En el desorden informativo, la información errónea se transmite de buena fe, la desinformación busca engañar o dañar, un bulo es una falsedad viral y la malinformación utiliza la verdad para dañar."
+    },
+    {
+        "id": "TICS-T10-12",
+        "num": 12,
+        "question": "¿En qué consisten los cuatro pasos del método SIFT propuesto por Mike Caulfield para verificar información?",
+        "options": {
+            "A": "Seleccionar, imprimir, filtrar y transcribir el documento académico.",
+            "B": "Parar, investigar la fuente, buscar mejor cobertura y rastrear hasta el original, utilizando la lectura lateral.",
+            "C": "Sustituir, ignorar, fragmentar y traducir las fuentes secundarias.",
+            "D": "Simplificar, ilustrar, formatear y transmitir la noticia en redes sociales."
+        },
+        "correct": "B",
+        "justification": "El método SIFT de Mike Caulfield consta de cuatro acciones: parar, investigar la fuente, buscar mejor cobertura y rastrear hasta el original, apoyándose en la lectura lateral."
+    },
+    {
+        "id": "TICS-T10-13",
+        "num": 13,
+        "question": "¿Qué cinco criterios evalúa el modelo CRAAP formulado por Sarah Blakeslee en 2004 para analizar una fuente con detenimiento?",
+        "options": {
+            "A": "Actualidad, pertinencia, autoría, exactitud y propósito.",
+            "B": "Claridad, rigor, alcance, accesibilidad y privacidad.",
+            "C": "Credibilidad, relevancia, antigüedad, audiencia y publicidad.",
+            "D": "Coherencia, redacción, automatización, análisis y planificación."
+        },
+        "correct": "A",
+        "justification": "El método CRAAP de Sarah Blakeslee (2004) evalúa una fuente mediante cinco criterios: actualidad, pertinencia, autoría, exactitud y propósito."
+    },
+    {
+        "id": "TICS-T10-14",
+        "num": 14,
+        "question": "Si un docente desea evaluar la fiabilidad de un perfil en redes sociales en lugar de una fuente documental concreta, ¿qué elementos específicos debe valorar?",
+        "options": {
+            "A": "Rigor, autoría, fuentes, actualización, tono y publicidad.",
+            "B": "Número de seguidores, frecuencia diaria de publicación, diseño del logotipo y uso de hashtags.",
+            "C": "Antigüedad de la cuenta, velocidad de respuesta de sus bots y porcentaje de vídeos subtitulados.",
+            "D": "Exclusivamente los criterios de pertinencia y propósito del modelo CRAAP."
+        },
+        "correct": "A",
+        "justification": "Al distinguir perfiles frente a fuentes, para evaluar un perfil se debe valorar su rigor, autoría, fuentes, actualización, tono y publicidad, mientras que para una fuente se aplica el modelo CRAAP."
+    },
+    {
+        "id": "TICS-T10-15",
+        "num": 15,
+        "question": "Al editar vídeos educativos con ayuda de inteligencia artificial para redes sociales, ¿qué comprobación debe realizar el docente antes de dar por válido el material?",
+        "options": {
+            "A": "Eliminar los créditos finales para evitar que el espectador abandone la reproducción.",
+            "B": "Sustituir la voz del alumnado por un deepfake de una persona real para mejorar la dicción.",
+            "C": "Asegurarse de que los subtítulos estén corregidos y de que el fragmento recortado conserva el sentido original.",
+            "D": "Incorporar cualquier música comercial popular aunque carezca de autorización de uso."
+        },
+        "correct": "C",
+        "justification": "Aunque la IA permite generar subtítulos y recortar secuencias con rapidez, la responsabilidad docente obliga a corregir los subtítulos y comprobar que el fragmento conserva el sentido original, empleando además música autorizada y créditos."
+    }
+]
