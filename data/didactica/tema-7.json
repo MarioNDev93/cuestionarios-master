@@ -5,11 +5,11 @@
         "question": "¿En qué consiste aprender de forma activa según los fundamentos de los métodos activos en educación?",
         "options": {
             "A": "En recibir información estructurada del docente y reproducirla con precisión en ejercicios repetitivos.",
-            "B": "En conectar lo nuevo con lo que ya se sabe, actuar y reflexionar para aplicar lo aprendido en otras situaciones.",
-            "C": "En memorizar conceptos clave de manera individual antes de realizar una prueba sumativa final.",
+            "B": "En memorizar conceptos clave de manera individual antes de realizar una prueba sumativa final.",
+            "C": "En conectar lo nuevo con lo que ya se sabe, actuar y reflexionar para aplicar lo aprendido en otras situaciones.",
             "D": "En seguir una secuencia de pasos cerrada diseñada por el docente sin necesidad de tomar decisiones."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El documento define el aprendizaje activo como conectar lo nuevo con lo que ya se sabe, actuar y reflexionar para poder aplicar lo aprendido en otras situaciones."
     },
     {
@@ -17,12 +17,12 @@
         "num": 2,
         "question": "¿Cuál es la diferencia entre implicación cognitiva e implicación activa?",
         "options": {
-            "A": "La implicación cognitiva consiste en pensar activamente, mientras que la implicación activa reúne acción y reflexión.",
+            "A": "La implicación cognitiva se centra en la manipulación física de materiales y la implicación activa en la memorización.",
             "B": "La implicación cognitiva requiere trabajo cooperativo en grupo, mientras que la implicación activa es siempre individual.",
             "C": "La implicación cognitiva depende exclusivamente de la evaluación final, mientras que la implicación activa solo ocurre al inicio.",
-            "D": "La implicación cognitiva se centra en la manipulación física de materiales y la implicación activa en la memorización."
+            "D": "La implicación cognitiva consiste en pensar activamente, mientras que la implicación activa reúne acción y reflexión."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Según las ideas clave del tema, la implicación cognitiva consiste en pensar activamente, mientras que la implicación activa reúne acción y reflexión, estando ambas sostenidas por la motivación y el sentido."
     },
     {
@@ -31,11 +31,11 @@
         "question": "¿Qué papel desempeña el docente en el aprendizaje activo?",
         "options": {
             "A": "Transmite todos los contenidos de forma magistral y evita intervenir durante el proceso de investigación.",
-            "B": "Diseña la experiencia, guía el proceso y ajusta las ayudas mientras el estudiante asume el protagonismo.",
+            "B": "Controla el ritmo único de la clase mediante demostraciones paso a paso que el alumno debe imitar.",
             "C": "Delega completamente la planificación y la evaluación en el alumnado sin ofrecer retroalimentación.",
-            "D": "Controla el ritmo único de la clase mediante demostraciones paso a paso que el alumno debe imitar."
+            "D": "Diseña la experiencia, guía el proceso y ajusta las ayudas mientras el estudiante asume el protagonismo."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En el aprendizaje activo el estudiante es protagonista (investiga, toma decisiones y explica lo aprendido), mientras que el docente diseña la experiencia, guía el proceso y ajusta las ayudas."
     },
     {
@@ -43,12 +43,12 @@
         "num": 4,
         "question": "¿Qué requisito exige el aprendizaje significativo para que la nueva información adquiera sentido?",
         "options": {
-            "A": "Que el alumnado realice un producto final ante una audiencia externa al centro educativo.",
-            "B": "Que existan conocimientos previos pertinentes, claros y disponibles con los que relacionar la información nueva.",
+            "A": "Que existan conocimientos previos pertinentes, claros y disponibles con los que relacionar la información nueva.",
+            "B": "Que el alumnado realice un producto final ante una audiencia externa al centro educativo.",
             "C": "Que se aplique el ciclo de mejora continua PDCA al finalizar cada sesión de trabajo.",
             "D": "Que el docente utilice exclusivamente recursos tecnológicos interactivos en el aula."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El aprendizaje significativo exige conocimientos previos pertinentes, claros y disponibles con los que poder relacionar la información nueva."
     },
     {
@@ -70,11 +70,11 @@
         "question": "¿Cómo se diferencian los proyectos, los problemas y los retos según las ideas clave del tema?",
         "options": {
             "A": "En proyectos se investiga una cuestión teórica, en problemas se actúa en el entorno y en retos se crea un producto.",
-            "B": "En proyectos se crea un producto o solución, en problemas se investiga para resolver una cuestión y en retos se actúa sobre una necesidad real del entorno.",
-            "C": "En proyectos se trabaja de forma individual, en problemas en parejas y en retos con todo el grupo clase.",
+            "B": "En proyectos se trabaja de forma individual, en problemas en parejas y en retos con todo el grupo clase.",
+            "C": "En proyectos se crea un producto o solución, en problemas se investiga para resolver una cuestión y en retos se actúa sobre una necesidad real del entorno.",
             "D": "En proyectos no existe evaluación, en problemas se evalúa solo el producto y en retos se evalúa únicamente el proceso."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El documento establece que en proyectos se crea un producto o solución, en problemas se investiga para resolver una cuestión y en retos se actúa sobre una necesidad real del entorno."
     },
     {
@@ -83,11 +83,11 @@
         "question": "¿Qué dos condiciones fundamentales exige la cooperación en el aprendizaje?",
         "options": {
             "A": "Que todos realicen exactamente la misma tarea por separado y que reciban una calificación grupal única.",
-            "B": "Que el equipo necesite la contribución de todos y que cada integrante responda de su aprendizaje.",
-            "C": "Que el docente asigne todos los roles de forma fija y que el alumnado no participe en la evaluación.",
+            "B": "Que el docente asigne todos los roles de forma fija y que el alumnado no participe en la evaluación.",
+            "C": "Que el equipo necesite la contribución de todos y que cada integrante responda de su aprendizaje.",
             "D": "Que los grupos sean homogéneos en rendimiento y que compitan entre sí por una recompensa."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "La cooperación exige que el equipo necesite la contribución de todos sus miembros y que cada integrante responda individualmente de su propio aprendizaje."
     },
     {
@@ -96,11 +96,11 @@
         "question": "¿Cuál es la doble función de la evaluación formativa en los métodos activos?",
         "options": {
             "A": "Calificar el resultado final del trimestre y clasificar al alumnado según su rendimiento.",
-            "B": "Informar de lo que hay que mejorar mientras aún se puede modificar el trabajo y permitir ajustar la enseñanza.",
+            "B": "Verificar únicamente el dominio de conocimientos previos antes de iniciar una unidad.",
             "C": "Sustituir la retroalimentación del docente por una autoevaluación exclusivamente sumativa.",
-            "D": "Verificar únicamente el dominio de conocimientos previos antes de iniciar una unidad."
+            "D": "Informar de lo que hay que mejorar mientras aún se puede modificar el trabajo y permitir ajustar la enseñanza."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La evaluación formativa informa de lo que hay que mejorar mientras aún se puede modificar el trabajo y, además, permite ajustar la enseñanza."
     },
     {
@@ -121,12 +121,12 @@
         "num": 10,
         "question": "¿Qué autores aparecen referenciados en el principio de «Emoción» del aprendizaje activo?",
         "options": {
-            "A": "Deci y Ryan (2000).",
-            "B": "Roediger y Butler (2011).",
+            "A": "Roediger y Butler (2011).",
+            "B": "Deci y Ryan (2000).",
             "C": "Ausubel (1963).",
             "D": "Johnson et al. (1981)."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "En el principio de Emoción —donde el interés y el sentido de la tarea orientan la atención y ayudan a consolidar la memoria— la referencia del tema es Deci y Ryan (2000)."
     },
     {
@@ -134,12 +134,12 @@
         "num": 11,
         "question": "¿Qué aporta el principio de «Acción» al aprendizaje activo y qué autores se citan como referencia?",
         "options": {
-            "A": "Revisar qué se hizo y por qué para transferirlo a otro contexto; Brown, Roediger y McDaniel (2014).",
-            "B": "Practicar, recuperar lo aprendido y recibir retroalimentación para reforzar las conexiones; Roediger y Butler (2011).",
+            "A": "Practicar, recuperar lo aprendido y recibir retroalimentación para reforzar las conexiones; Roediger y Butler (2011).",
+            "B": "Revisar qué se hizo y por qué para transferirlo a otro contexto; Brown, Roediger y McDaniel (2014).",
             "C": "Relacionar la idea nueva con un concepto previo que le da significado; Ausubel (1963).",
             "D": "Combinar seguridad emocional y desafío cognitivo para fomentar la autonomía; Allen et al. (2011)."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El principio de Acción aporta que practicar, recuperar lo aprendido y recibir retroalimentación refuerzan las conexiones, citándose como referencia a Roediger y Butler (2011)."
     },
     {
@@ -148,11 +148,11 @@
         "question": "¿Qué permite el principio de «Reflexión» según Brown, Roediger y McDaniel (2014)?",
         "options": {
             "A": "Orientar la atención inicial hacia una tarea mediante el interés emocional.",
-            "B": "Revisar qué se hizo y por qué, lo que permite comprenderlo y transferirlo a otro contexto.",
-            "C": "Recuperar esquemas de la memoria a largo plazo antes de iniciar una explicación.",
+            "B": "Recuperar esquemas de la memoria a largo plazo antes de iniciar una explicación.",
+            "C": "Revisar qué se hizo y por qué, lo que permite comprenderlo y transferirlo a otro contexto.",
             "D": "Diseñar prototipos iniciales a partir de las opiniones de los destinatarios."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El principio de Reflexión, respaldado por Brown, Roediger y McDaniel (2014), consiste en revisar qué se hizo y por qué, lo que permite comprenderlo y transferirlo a otro contexto."
     },
     {
@@ -161,11 +161,11 @@
         "question": "En el primer principio del decálogo del aprendizaje activo («Conecta con lo que sabes»), ¿qué función cumple activar los conocimientos previos?",
         "options": {
             "A": "Sustituir la investigación del alumnado por una exposición detallada del docente.",
-            "B": "Recuperar de la memoria a largo plazo los esquemas que permiten interpretar lo nuevo.",
+            "B": "Establecer los roles que cada miembro desempeñará en el aprendizaje cooperativo.",
             "C": "Evaluar de forma sumativa el nivel de competencia digital antes de usar las TIC.",
-            "D": "Establecer los roles que cada miembro desempeñará en el aprendizaje cooperativo."
+            "D": "Recuperar de la memoria a largo plazo los esquemas que permiten interpretar lo nuevo."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Activar conocimientos previos recupera de la memoria a largo plazo los esquemas que permiten interpretar lo nuevo, y una pregunta o situación familiar despierta curiosidad y hace visibles esas conexiones."
     },
     {
@@ -174,11 +174,11 @@
         "question": "¿Qué actuación concreta en el aula ejemplifica el principio «Conecta con lo que sabes»?",
         "options": {
             "A": "Aplicar el ciclo PDCA tras presentar el producto final a una audiencia real.",
-            "B": "Antes de explicar, preguntar «¿Qué sé y qué quiero saber?» y pedir una experiencia relacionada.",
+            "B": "Dividir al grupo en equipos heterogéneos y asignar tareas interdependientes.",
             "C": "Realizar una prueba escrita individual para comprobar la retención tras una semana.",
-            "D": "Dividir al grupo en equipos heterogéneos y asignar tareas interdependientes."
+            "D": "Antes de explicar, preguntar «¿Qué sé y qué quiero saber?» y pedir una experiencia relacionada."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La aplicación práctica en el aula del principio «Conecta con lo que sabes» consiste en preguntar antes de explicar «¿Qué sé y qué quiero saber?» y pedir una experiencia relacionada."
     },
     {
@@ -186,12 +186,12 @@
         "num": 15,
         "question": "¿Qué elementos combina el «apoyo a la autonomía» en el décimo principio del decálogo («Aprende en confianza y desafío»)?",
         "options": {
-            "A": "Seguridad emocional y desafío cognitivo.",
-            "B": "Evaluación sumativa y competición entre equipos.",
+            "A": "Evaluación sumativa y competición entre equipos.",
+            "B": "Seguridad emocional y desafío cognitivo.",
             "C": "Instrucción directa y repetición mecánica.",
             "D": "Planificación logística y difusión externa."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "En el principio «Aprende en confianza y desafío», el apoyo a la autonomía combina seguridad emocional y desafío cognitivo."
     },
     {
@@ -200,11 +200,11 @@
         "question": "¿Qué factores hacen que el alumnado se sienta capaz y se implique según el principio «Aprende en confianza y desafío»?",
         "options": {
             "A": "La ausencia de errores durante la ejecución y la calificación numérica inmediata.",
-            "B": "Un reto exigente y alcanzable, la aceptación del error y el reconocimiento del esfuerzo.",
+            "B": "La memorización previa de todos los conceptos teóricos antes de afrontar cualquier actividad.",
             "C": "La elección libre de los compañeros de equipo y la reducción de la dificultad de las tareas.",
-            "D": "La memorización previa de todos los conceptos teóricos antes de afrontar cualquier actividad."
+            "D": "Un reto exigente y alcanzable, la aceptación del error y el reconocimiento del esfuerzo."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El documento indica que un reto exigente y alcanzable, la aceptación del error y el reconocimiento del esfuerzo hacen que el alumno se sienta capaz y se implique."
     },
     {
@@ -212,12 +212,12 @@
         "num": 17,
         "question": "Un docente de Tecnología plantea un problema complejo pero accesible, anima al alumnado a probar soluciones sin penalizar los fallos iniciales y valora la constancia en el proceso. ¿Qué principio del decálogo está aplicando?",
         "options": {
-            "A": "Conecta con lo que sabes.",
-            "B": "Aprende en confianza y desafío.",
+            "A": "Aprende en confianza y desafío.",
+            "B": "Conecta con lo que sabes.",
             "C": "Diseña tareas interdependientes.",
             "D": "Valida y difunde la propuesta."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La situación refleja el principio «Aprende en confianza y desafío», basado en el apoyo a la autonomía mediante un reto exigente y alcanzable, la aceptación del error y el reconocimiento del esfuerzo."
     },
     {
@@ -226,11 +226,11 @@
         "question": "¿En cuántos apartados agrupa el tema las metodologías activas y cuántos de ellos desarrolla en profundidad?",
         "options": {
             "A": "Agrupa las metodologías en seis apartados y desarrolla cuatro de ellos.",
-            "B": "Agrupa las metodologías en nueve apartados y desarrolla tres de ellos.",
+            "B": "Agrupa las metodologías en siete apartados y desarrolla dos de ellos.",
             "C": "Agrupa las metodologías en ocho apartados y desarrolla todos por igual.",
-            "D": "Agrupa las metodologías en siete apartados y desarrolla dos de ellos."
+            "D": "Agrupa las metodologías en nueve apartados y desarrolla tres de ellos."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En el mapa de metodologías activas se indica que el tema agrupa las metodologías en nueve apartados y desarrolla tres de ellos (7.1 Proyectos, 7.2 Problemas y retos, y 7.3 Cooperativo)."
     },
     {
@@ -252,11 +252,11 @@
         "question": "¿Qué debe poder hacer el alumnado en el Aprendizaje Basado en Problemas (7.2 · PBL)?",
         "options": {
             "A": "Actuar sobre una problemática real del entorno y comprobar el efecto de su intervención.",
-            "B": "Integrar teoría y práctica para justificar una solución ante un problema abierto.",
-            "C": "Ayudar a sus compañeros de equipo y demostrar su propio aprendizaje mediante el ciclo PDCA.",
+            "B": "Ayudar a sus compañeros de equipo y demostrar su propio aprendizaje mediante el ciclo PDCA.",
+            "C": "Integrar teoría y práctica para justificar una solución ante un problema abierto.",
             "D": "Diseñar un prototipo comercializable tras realizar entrevistas de empatía con usuarios."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "En el Aprendizaje Basado en Problemas (7.2 · ABP/PBL), un problema abierto determina lo que se necesita saber y el alumnado debe poder integrar teoría y práctica para justificar una solución."
     },
     {
@@ -264,12 +264,12 @@
         "num": 21,
         "question": "¿En qué se diferencia el Aprendizaje Basado en Retos (7.2 · ABR/CBL) del Aprendizaje Basado en Problemas (7.2 · PBL)?",
         "options": {
-            "A": "En los retos el alumnado define un desafío concreto dentro de una problemática real para actuar y comprobar el efecto de su intervención en el entorno.",
-            "B": "En los retos no se requiere investigación previa, mientras que en los problemas la investigación es la única fase del proceso.",
+            "A": "En los retos no se requiere investigación previa, mientras que en los problemas la investigación es la única fase del proceso.",
+            "B": "En los retos el alumnado define un desafío concreto dentro de una problemática real para actuar y comprobar el efecto de su intervención en el entorno.",
             "C": "En los retos el trabajo es estrictamente individual, mientras que en los problemas se exige cooperación interdependiente.",
             "D": "En los retos el docente proporciona la solución cerrada al inicio, mientras que en los problemas la solución es abierta."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Mientras que en los problemas (PBL) un problema abierto determina lo que se necesita saber para justificar una solución, en los retos (ABR/CBL) el aprendizaje se organiza mediante un desafío concreto que el alumnado define dentro de una problemática real para actuar y comprobar el efecto de su intervención en el entorno."
     },
     {
@@ -278,11 +278,11 @@
         "question": "¿Qué organiza el aprendizaje y qué debe hacer el alumnado en el Aprendizaje Cooperativo (7.3)?",
         "options": {
             "A": "Organiza una pregunta guía para crear un producto auténtico; el alumno debe investigar y presentar.",
-            "B": "Organiza una meta compartida que exige contribuciones individuales; el alumno debe ayudar a sus compañeros y demostrar su propio aprendizaje.",
-            "C": "Organiza un desafío real del entorno; el alumno debe implementar un piloto y validar su impacto.",
+            "B": "Organiza un desafío real del entorno; el alumno debe implementar un piloto y validar su impacto.",
+            "C": "Organiza una meta compartida que exige contribuciones individuales; el alumno debe ayudar a sus compañeros y demostrar su propio aprendizaje.",
             "D": "Organiza el estudio previo fuera del aula; el alumno debe resolver dudas complejas en clase."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El apartado 7.3 · Cooperativo organiza el aprendizaje a partir de una meta compartida que exige contribuciones individuales, de modo que el alumno debe ayudar a sus compañeros y demostrar su propio aprendizaje."
     },
     {
@@ -290,12 +290,12 @@
         "num": 23,
         "question": "¿Qué ambigüedad terminológica señala el tema respecto a las siglas «ABP»?",
         "options": {
-            "A": "Se utilizan tanto para «Aprendizaje Basado en Proyectos» como para «Aprendizaje Basado en Problemas».",
-            "B": "Se utilizan indistintamente para «Aprendizaje Basado en Principios» y «Aprendizaje Basado en Prácticas».",
+            "A": "Se utilizan indistintamente para «Aprendizaje Basado en Principios» y «Aprendizaje Basado en Prácticas».",
+            "B": "Se utilizan tanto para «Aprendizaje Basado en Proyectos» como para «Aprendizaje Basado en Problemas».",
             "C": "Se emplean para designar tanto el «Aprendizaje Basado en Procesos» como el «Aprendizaje Basado en Pares».",
             "D": "Hacen referencia tanto al «Aprendizaje Basado en Prototipos» como al «Aprendizaje Basado en Participación»."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El texto aclara que «ABP» tiene dos significados en el tema: en el apartado 7.1 significa «aprendizaje basado en proyectos», mientras que en la diapositiva 80 también se usa para «aprendizaje basado en problemas»."
     },
     {
@@ -304,11 +304,11 @@
         "question": "¿Cómo funciona la metodología «Design Thinking» entre los apartados enumerados en el mapa de metodologías activas?",
         "options": {
             "A": "El primer contacto con los contenidos se realiza de forma autónoma fuera del aula y en clase se practica.",
-            "B": "Se diseña una solución a partir de las necesidades del destinatario y sus opiniones permiten revisarla y mejorarla en sucesivas pruebas.",
-            "C": "Se divide el temario en fragmentos expertos para que cada alumno enseñe su parte al resto del equipo.",
+            "B": "Se divide el temario en fragmentos expertos para que cada alumno enseñe su parte al resto del equipo.",
+            "C": "Se diseña una solución a partir de las necesidades del destinatario y sus opiniones permiten revisarla y mejorarla en sucesivas pruebas.",
             "D": "Se parte de una hipótesis científica cerrada que se comprueba mediante un experimento único en laboratorio."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "En el Design Thinking se diseña una solución a partir de las necesidades del destinatario, y sus opiniones permiten revisarla y mejorarla en sucesivas pruebas."
     },
     {
@@ -329,12 +329,12 @@
         "num": 26,
         "question": "¿Qué función cumple el «docente como guía digital» en el uso de las tecnologías educativas?",
         "options": {
-            "A": "Sustituir la interacción entre compañeros por plataformas de corrección automática individual.",
-            "B": "Elegir los recursos que ayudan a comprender, mejorar la técnica y mantener la motivación.",
+            "A": "Elegir los recursos que ayudan a comprender, mejorar la técnica y mantener la motivación.",
+            "B": "Sustituir la interacción entre compañeros por plataformas de corrección automática individual.",
             "C": "Limitar el uso de las TIC exclusivamente a la presentación visual de los contenidos teóricos.",
             "D": "Garantizar que todo el alumnado utilice exactamente las mismas aplicaciones sin opciones de creación."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Las TIC facilitan la participación, la autonomía y la retroalimentación inmediata, y el docente como guía digital elige los recursos que ayudan a comprender, mejorar la técnica y mantener la motivación."
     },
     {
@@ -342,12 +342,12 @@
         "num": 27,
         "question": "¿Qué indican los metaanálisis de Johnson et al. (1981), Springer et al. (1999) y Kyndt et al. (2013) citados en el tema?",
         "options": {
-            "A": "Que los métodos tradicionales superan a los activos en retención conceptual a largo plazo en ciencias sociales.",
-            "B": "Que existen ventajas frente a los métodos tradicionales en rendimiento y motivación, destacando su aplicación en STEM, ciencias sociales y salud.",
+            "A": "Que existen ventajas frente a los métodos tradicionales en rendimiento y motivación, destacando su aplicación en STEM, ciencias sociales y salud.",
+            "B": "Que los métodos tradicionales superan a los activos en retención conceptual a largo plazo en ciencias sociales.",
             "C": "Que el aprendizaje activo solo mejora la motivación en educación primaria, sin efectos significativos en etapas superiores.",
             "D": "Que el uso de tecnologías educativas reduce la eficacia del aprendizaje cooperativo en disciplinas técnicas."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Los metaanálisis citados de Johnson et al. (1981), Springer et al. (1999) y Kyndt et al. (2013) muestran ventajas frente a métodos tradicionales en rendimiento y motivación, destacando su aplicación en STEM, ciencias sociales y salud."
     },
     {
@@ -368,12 +368,12 @@
         "num": 29,
         "question": "¿Qué resultado concreto se destaca en el ejemplo de aplicación de STAD en Álgebra Lineal?",
         "options": {
-            "A": "Un incremento del 50 % al 75 % en la asistencia a las sesiones prácticas.",
-            "B": "Un aumento del 65 % al 85 % en el porcentaje de aprobados.",
+            "A": "Un aumento del 65 % al 85 % en el porcentaje de aprobados.",
+            "B": "Un incremento del 50 % al 75 % en la asistencia a las sesiones prácticas.",
             "C": "Una reducción del 40 % en el tiempo necesario para completar el temario.",
             "D": "Una mejora del 70 % al 90 % en la satisfacción con los recursos digitales."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "En el apartado de aplicaciones que cita el tema, el ejemplo de STAD en Álgebra Lineal muestra que se pasa del 65 % al 85 % de aprobados."
     },
     {
@@ -382,11 +382,11 @@
         "question": "¿Qué otras dos aplicaciones disciplinares se mencionan junto a Jigsaw en Psicología Educativa y STAD en Álgebra Lineal?",
         "options": {
             "A": "Simulaciones en Economía y debates en Historia Contemporánea.",
-            "B": "Los proyectos de Felder en Ingeniería Química y la mejora de la competencia clínica con Team-Based Learning en Enfermería.",
-            "C": "El aula invertida en Física y los estudios de caso en Derecho Mercantil.",
+            "B": "El aula invertida en Física y los estudios de caso en Derecho Mercantil.",
+            "C": "Los proyectos de Felder en Ingeniería Química y la mejora de la competencia clínica con Team-Based Learning en Enfermería.",
             "D": "El ciclo PDCA en Administración de Empresas y los portafolios en Bellas Artes."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "Junto a Jigsaw en Psicología Educativa y STAD en Álgebra Lineal, el tema cita los proyectos de Felder en Ingeniería Química y la mejora de la competencia clínica con Team-Based Learning en Enfermería."
     },
     {
@@ -395,11 +395,11 @@
         "question": "¿De cuántas fases constan las secuencias metodológicas comparadas en el repaso final para Proyectos, Problemas/Retos y Cooperativo?",
         "options": {
             "A": "De seis fases cada una.",
-            "B": "De ocho fases cada una.",
-            "C": "De diez fases cada una.",
+            "B": "De diez fases cada una.",
+            "C": "De ocho fases cada una.",
             "D": "De cinco fases cada una."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El cuadro comparativo final recoge explícitamente «Las tres secuencias de ocho fases» correspondientes a Proyectos (7.1), Problemas y retos (7.2) y Cooperativo (7.3)."
     },
     {
@@ -408,11 +408,11 @@
         "question": "¿Cuál es la primera fase tanto en la secuencia de Proyectos (7.1) como en la de Problemas y retos (7.2)?",
         "options": {
             "A": "Diagnosticar el grupo.",
-            "B": "Analizar el contexto.",
+            "B": "Preparar logística y motivación.",
             "C": "Formular el reto.",
-            "D": "Preparar logística y motivación."
+            "D": "Analizar el contexto."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En la tabla de las tres secuencias de ocho fases, la Fase 1 tanto de 7.1 · Proyectos como de 7.2 · Problemas y retos es «Analizar el contexto»."
     },
     {
@@ -433,12 +433,12 @@
         "num": 34,
         "question": "¿Qué diferencia existe en la Fase 2 entre Proyectos (7.1), Problemas y retos (7.2) y Cooperativo (7.3)?",
         "options": {
-            "A": "En Proyectos se diseña el proyecto, en Problemas y retos se formula el reto, y en Cooperativo se forman equipos y pactan metas.",
+            "A": "En Proyectos se prepara la logística, en Problemas y retos se crea un prototipo, y en Cooperativo se supervisa.",
             "B": "En Proyectos se planifican tareas, en Problemas y retos se investiga, y en Cooperativo se desarrollan habilidades sociales.",
-            "C": "En Proyectos se prepara la logística, en Problemas y retos se crea un prototipo, y en Cooperativo se supervisa.",
+            "C": "En Proyectos se diseña el proyecto, en Problemas y retos se formula el reto, y en Cooperativo se forman equipos y pactan metas.",
             "D": "En Proyectos se analiza el contexto, en Problemas y retos se implementa el piloto, y en Cooperativo se aplica el ciclo PDCA."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "En la Fase 2 de las secuencias: en 7.1 · Proyectos se realiza «Diseñar el proyecto», en 7.2 · Problemas y retos «Formular el reto», y en 7.3 · Cooperativo «Formar equipos y pactar metas»."
     },
     {
@@ -447,11 +447,11 @@
         "question": "¿Qué acciones se llevan a cabo en la Fase 3 de la secuencia de Proyectos (7.1)?",
         "options": {
             "A": "Investigar las fuentes disponibles.",
-            "B": "Planificar tareas, roles y evaluación.",
+            "B": "Presentar y difundir el producto.",
             "C": "Preparar logística y motivación.",
-            "D": "Presentar y difundir el producto."
+            "D": "Planificar tareas, roles y evaluación."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La Fase 3 de 7.1 · Proyectos consiste en «Planificar tareas, roles y evaluación»."
     },
     {
@@ -459,12 +459,12 @@
         "num": 36,
         "question": "¿Qué fase ocupa el tercer lugar en la secuencia de Problemas y retos (7.2)?",
         "options": {
-            "A": "Idear y crear un prototipo.",
-            "B": "Investigar.",
+            "A": "Investigar.",
+            "B": "Idear y crear un prototipo.",
             "C": "Implementar el piloto.",
             "D": "Validar y difundir la propuesta."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "En la secuencia de 7.2 · Problemas y retos, tras analizar el contexto (fase 1) y formular el reto (fase 2), la Fase 3 es «Investigar»."
     },
     {
@@ -473,11 +473,11 @@
         "question": "¿Qué se realiza en la Fase 3 del Aprendizaje Cooperativo (7.3)?",
         "options": {
             "A": "Desarrollar habilidades sociales.",
-            "B": "Diseñar tareas interdependientes.",
-            "C": "Facilitar y supervisar.",
+            "B": "Facilitar y supervisar.",
+            "C": "Diseñar tareas interdependientes.",
             "D": "Evaluar durante el proceso y al final."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "La Fase 3 de la secuencia del Aprendizaje Cooperativo (7.3) corresponde a «Diseñar tareas interdependientes»."
     },
     {
@@ -486,11 +486,11 @@
         "question": "¿En qué consiste la Fase 4 de la secuencia de Proyectos (7.1)?",
         "options": {
             "A": "Idear y crear un prototipo.",
-            "B": "Preparar logística y motivación.",
+            "B": "Desarrollar habilidades sociales.",
             "C": "Implementar y acompañar.",
-            "D": "Desarrollar habilidades sociales."
+            "D": "Preparar logística y motivación."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En la tabla de las tres secuencias de ocho fases, la Fase 4 de 7.1 · Proyectos es «Preparar logística y motivación»."
     },
     {
@@ -498,12 +498,12 @@
         "num": 39,
         "question": "¿Qué fase corresponde al cuarto paso en Problemas y retos (7.2)?",
         "options": {
-            "A": "Implementar el piloto.",
-            "B": "Idear y crear un prototipo.",
+            "A": "Idear y crear un prototipo.",
+            "B": "Implementar el piloto.",
             "C": "Validar y difundir la propuesta.",
             "D": "Planificar la nueva versión."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "En 7.2 · Problemas y retos, después de investigar (fase 3), la Fase 4 es «Idear y crear un prototipo»."
     },
     {
@@ -511,12 +511,12 @@
         "num": 40,
         "question": "¿Cuál es la Fase 4 en la secuencia del Aprendizaje Cooperativo (7.3)?",
         "options": {
-            "A": "Formar equipos y pactar metas.",
-            "B": "Desarrollar habilidades sociales.",
+            "A": "Desarrollar habilidades sociales.",
+            "B": "Formar equipos y pactar metas.",
             "C": "Revisar aprendizajes y cooperación.",
             "D": "Mejorar con el ciclo PDCA."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "En la secuencia del Aprendizaje Cooperativo (7.3), la Fase 4 tras diseñar tareas interdependientes es «Desarrollar habilidades sociales»."
     },
     {
@@ -524,12 +524,12 @@
         "num": 41,
         "question": "Compara la Fase 5 de las tres secuencias metodológicas: ¿qué acción corresponde a Proyectos, cuál a Problemas/Retos y cuál a Cooperativo?",
         "options": {
-            "A": "Implementar y acompañar (Proyectos); implementar el piloto (Problemas y retos); facilitar y supervisar (Cooperativo).",
-            "B": "Presentar y difundir el producto (Proyectos); validar y difundir la propuesta (Problemas y retos); evaluar durante el proceso (Cooperativo).",
+            "A": "Presentar y difundir el producto (Proyectos); validar y difundir la propuesta (Problemas y retos); evaluar durante el proceso (Cooperativo).",
+            "B": "Implementar y acompañar (Proyectos); implementar el piloto (Problemas y retos); facilitar y supervisar (Cooperativo).",
             "C": "Preparar logística (Proyectos); idear un prototipo (Problemas y retos); desarrollar habilidades sociales (Cooperativo).",
             "D": "Evaluar y reflexionar (Proyectos); evaluar producto e impacto (Problemas y retos); revisar aprendizajes (Cooperativo)."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "En la Fase 5 de las secuencias: 7.1 · Proyectos realiza «Implementar y acompañar», 7.2 · Problemas y retos ejecuta «Implementar el piloto», y 7.3 · Cooperativo lleva a cabo «Facilitar y supervisar»."
     },
     {
@@ -537,12 +537,12 @@
         "num": 42,
         "question": "¿Qué ocurre en la Fase 6 de Proyectos (7.1) frente a la Fase 6 de Problemas y retos (7.2)?",
         "options": {
-            "A": "En Proyectos se presenta y difunde el producto, mientras que en Problemas y retos se valida y difunde la propuesta.",
+            "A": "En Proyectos se implementa y acompaña, mientras que en Problemas y retos se crea un prototipo.",
             "B": "En Proyectos se evalúa y reflexiona, mientras que en Problemas y retos se planifica la nueva versión.",
-            "C": "En Proyectos se implementa y acompaña, mientras que en Problemas y retos se crea un prototipo.",
+            "C": "En Proyectos se presenta y difunde el producto, mientras que en Problemas y retos se valida y difunde la propuesta.",
             "D": "En Proyectos se revisa y mejora, mientras que en Problemas y retos se analiza el contexto."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La Fase 6 de 7.1 · Proyectos es «Presentar y difundir el producto», mientras que en 7.2 · Problemas y retos es «Validar y difundir la propuesta»."
     },
     {
@@ -550,12 +550,12 @@
         "num": 43,
         "question": "¿Cuándo se sitúa la evaluación en la secuencia de ocho fases del Aprendizaje Cooperativo (7.3)?",
         "options": {
-            "A": "En la Fase 6: «Evaluar durante el proceso y al final».",
+            "A": "Únicamente en la Fase 8 junto al ciclo PDCA.",
             "B": "En la Fase 2: «Formar equipos y evaluar metas».",
-            "C": "Únicamente en la Fase 8 junto al ciclo PDCA.",
+            "C": "En la Fase 6: «Evaluar durante el proceso y al final».",
             "D": "En la Fase 1: «Diagnosticar y calificar el grupo»."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "En la secuencia del Aprendizaje Cooperativo (7.3), la Fase 6 es «Evaluar durante el proceso y al final»."
     },
     {
@@ -563,12 +563,12 @@
         "num": 44,
         "question": "¿Qué tres dimensiones se evalúan específicamente en la Fase 7 de Problemas y retos (7.2)?",
         "options": {
-            "A": "Contexto, logística y motivación.",
-            "B": "Producto, proceso e impacto.",
+            "A": "Producto, proceso e impacto.",
+            "B": "Contexto, logística y motivación.",
             "C": "Teoría, práctica y calificación.",
             "D": "Equipos, roles y habilidades sociales."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La Fase 7 de 7.2 · Problemas y retos consiste en «Evaluar producto, proceso e impacto»."
     },
     {
@@ -576,12 +576,12 @@
         "num": 45,
         "question": "¿En qué consisten respectivamente la Fase 7 de Proyectos (7.1) y la Fase 7 de Cooperativo (7.3)?",
         "options": {
-            "A": "Evaluar y reflexionar sobre el aprendizaje (Proyectos) y revisar aprendizajes y cooperación (Cooperativo).",
+            "A": "Planificar tareas y roles (Proyectos) y diseñar tareas interdependientes (Cooperativo).",
             "B": "Presentar el producto (Proyectos) y facilitar y supervisar (Cooperativo).",
             "C": "Revisar y mejorar (Proyectos) y mejorar con el ciclo PDCA (Cooperativo).",
-            "D": "Planificar tareas y roles (Proyectos) y diseñar tareas interdependientes (Cooperativo)."
+            "D": "Evaluar y reflexionar sobre el aprendizaje (Proyectos) y revisar aprendizajes y cooperación (Cooperativo)."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "En la Fase 7, 7.1 · Proyectos realiza «Evaluar y reflexionar sobre el aprendizaje» y 7.3 · Cooperativo lleva a cabo «Revisar aprendizajes y cooperación»."
     },
     {
@@ -603,11 +603,11 @@
         "question": "Un docente de Economía organiza un trabajo por proyectos. Tras haber analizado el contexto, diseñado el proyecto y planificado tareas, roles y evaluación, ¿qué fase debe abordar inmediatamente después según la secuencia de ocho fases?",
         "options": {
             "A": "Implementar y acompañar el desarrollo del proyecto.",
-            "B": "Preparar logística y motivación.",
+            "B": "Evaluar y reflexionar sobre el aprendizaje.",
             "C": "Presentar y difundir el producto ante la audiencia.",
-            "D": "Evaluar y reflexionar sobre el aprendizaje."
+            "D": "Preparar logística y motivación."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En la secuencia de 7.1 · Proyectos, tras analizar el contexto (1), diseñar el proyecto (2) y planificar tareas, roles y evaluación (3), la Fase 4 es «Preparar logística y motivación»."
     },
     {
@@ -629,11 +629,11 @@
         "question": "En una clase de Ciencias Sociales con Aprendizaje Cooperativo, el docente ya ha diagnosticado al grupo, formado los equipos pactando metas y diseñado tareas interdependientes. Antes de pasar a facilitar y supervisar el trabajo, ¿qué fase debe atender?",
         "options": {
             "A": "Evaluar durante el proceso y al final.",
-            "B": "Desarrollar habilidades sociales.",
+            "B": "Mejorar con el ciclo PDCA.",
             "C": "Revisar aprendizajes y cooperación.",
-            "D": "Mejorar con el ciclo PDCA."
+            "D": "Desarrollar habilidades sociales."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En la secuencia de 7.3 · Cooperativo, entre diseñar tareas interdependientes (fase 3) y facilitar y supervisar (fase 5), se encuentra la Fase 4: «Desarrollar habilidades sociales»."
     },
     {
@@ -641,12 +641,12 @@
         "num": 50,
         "question": "Un profesor de Matemáticas en Bachillerato decide aplicar la técnica cooperativa STAD basándose en la evidencia presentada en el tema. ¿Qué efecto documentado respalda su decisión?",
         "options": {
-            "A": "Permite eliminar la evaluación individual gracias a la calificación grupal única.",
-            "B": "En el ejemplo de Álgebra Lineal citado en el tema, el porcentaje de aprobados pasó del 65 % al 85 %.",
+            "A": "En el ejemplo de Álgebra Lineal citado en el tema, el porcentaje de aprobados pasó del 65 % al 85 %.",
+            "B": "Permite eliminar la evaluación individual gracias a la calificación grupal única.",
             "C": "Sustituye la necesidad de activar conocimientos previos al inicio de cada bloque.",
             "D": "Garantiza la creación de un prototipo físico validado por una audiencia externa."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El tema cita expresamente el ejemplo de STAD en Álgebra Lineal, donde el porcentaje de aprobados pasó del 65 % al 85 %."
     },
     {
@@ -667,12 +667,12 @@
         "num": 52,
         "question": "En una asignatura de Empresa, el profesor plantea un caso empresarial abierto sin solución única para que el alumnado identifique qué conceptos necesita aprender, investigue y justifique una propuesta combinando teoría y práctica. ¿A qué metodología responde esta actividad?",
         "options": {
-            "A": "Aprendizaje Basado en Problemas (7.2 · PBL).",
-            "B": "Design Thinking.",
+            "A": "Design Thinking.",
+            "B": "Aprendizaje Basado en Problemas (7.2 · PBL).",
             "C": "Aprendizaje Basado en Retos (7.2 · ABR/CBL).",
             "D": "Técnica Jigsaw."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "En el Aprendizaje Basado en Problemas (7.2 · PBL), un problema abierto determina lo que se necesita saber y el alumno debe integrar teoría y práctica para justificar una solución."
     },
     {
@@ -681,11 +681,11 @@
         "question": "Un docente de Geografía e Historia comienza su unidad pidiendo al alumnado que responda por escrito a «¿Qué sé y qué quiero saber?» sobre el tema y que relate una experiencia personal vinculada. ¿Qué proceso cognitivo busca activar principalmente?",
         "options": {
             "A": "La revisión mediante el ciclo de mejora continua PDCA.",
-            "B": "La recuperación de esquemas de la memoria a largo plazo para interpretar la información nueva.",
+            "B": "La evaluación formativa de la cooperación entre los miembros del equipo.",
             "C": "La validación de un prototipo a partir de las opiniones de destinatarios externos.",
-            "D": "La evaluación formativa de la cooperación entre los miembros del equipo."
+            "D": "La recuperación de esquemas de la memoria a largo plazo para interpretar la información nueva."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "De acuerdo con el principio «Conecta con lo que sabes» (Ausubel, 1963), preguntar «¿Qué sé y qué quiero saber?» antes de explicar activa los conocimientos previos, recuperando de la memoria a largo plazo los esquemas que permiten interpretar lo nuevo."
     },
     {
@@ -707,11 +707,11 @@
         "question": "Un grupo de estudiantes realiza un trabajo conjunto, pero uno de ellos hace toda la tarea mientras los demás firman sin haber comprendido los contenidos ni participado. Según los principios del tema, ¿qué falla en esta situación para que exista verdadera cooperación?",
         "options": {
             "A": "Falta una pregunta guía formulada por una audiencia externa al centro.",
-            "B": "No se cumple que el equipo necesite la contribución de todos ni que cada integrante responda de su aprendizaje.",
-            "C": "No se ha utilizado una plataforma digital de retroalimentación automática.",
+            "B": "No se ha utilizado una plataforma digital de retroalimentación automática.",
+            "C": "No se cumple que el equipo necesite la contribución de todos ni que cada integrante responda de su aprendizaje.",
             "D": "El alumnado no ha visualizado previamente los vídeos teóricos en casa."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El tema establece que la cooperación exige que el equipo necesite la contribución de todos y que cada integrante responda de su aprendizaje, condiciones que no se cumplen cuando un solo alumno realiza el trabajo y los demás no aprenden."
     },
     {
@@ -732,12 +732,12 @@
         "num": 57,
         "question": "Un profesor diseña actividades donde el alumnado debe recuperar contenidos vistos semanas atrás, intercalando distintos tipos de problemas para que decidan qué estrategia aplicar en cada caso. ¿Qué prácticas de consolidación está combinando?",
         "options": {
-            "A": "Evocar, espaciar y entrelazar.",
+            "A": "Diagnosticar, pactar y supervisar.",
             "B": "Idear, prototipar y pilotar.",
-            "C": "Diagnosticar, pactar y supervisar.",
+            "C": "Evocar, espaciar y entrelazar.",
             "D": "Exponer, copiar y memorizar."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El documento indica que evocar, espaciar y entrelazar ayudan a recordar lo aprendido y a elegir qué aplicar en cada situación."
     },
     {
@@ -758,12 +758,12 @@
         "num": 59,
         "question": "Un docente selecciona aplicaciones digitales específicas para que sus estudiantes creen infografías, colaboren en tiempo real y reciban retroalimentación inmediata sobre su progreso, cuidando que dichas herramientas faciliten la comprensión y mantengan la motivación. ¿Qué rol ejerce el profesorado según el tema?",
         "options": {
-            "A": "Docente como guía digital.",
+            "A": "Auditor del ciclo PDCA.",
             "B": "Evaluador sumativo externo.",
             "C": "Transmisor magistral de contenidos.",
-            "D": "Auditor del ciclo PDCA."
+            "D": "Docente como guía digital."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "En el apartado de tecnologías educativas, el tema define al docente como guía digital cuando elige los recursos que ayudan a comprender, mejorar la técnica y mantener la motivación, aprovechando que las TIC facilitan la participación, la autonomía y la retroalimentación inmediata."
     },
     {
@@ -771,12 +771,12 @@
         "num": 60,
         "question": "En una clase de Economía, el alumnado estudia de forma autónoma los conceptos básicos mediante materiales preparados por el docente antes de acudir al aula, reservando el tiempo presencial para practicar y resolver los casos más complejos con ayuda del profesor. ¿Qué metodología se está aplicando?",
         "options": {
-            "A": "Clase invertida o Flipped Learning.",
-            "B": "Aprendizaje Basado en Retos (ABR/CBL).",
+            "A": "Aprendizaje Basado en Retos (ABR/CBL).",
+            "B": "Clase invertida o Flipped Learning.",
             "C": "Aprendizaje Basado en Proyectos (ABP).",
             "D": "Ciclo de mejora continua PDCA."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "En la Clase invertida o Flipped Learning, el primer contacto con los contenidos se realiza de forma autónoma y en clase se practica y se resuelven las cuestiones complejas."
     }
 ]

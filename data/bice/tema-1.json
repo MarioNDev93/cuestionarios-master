@@ -17,12 +17,12 @@
         "num": 2,
         "question": "Según el origen etimológico y conceptual de la filosofía recogido en el material, ¿qué rasgo de esta disciplina constituye una de las raíces de la investigación científica?",
         "options": {
-            "A": "La exigencia de justificar las afirmaciones mediante razones que otras personas puedan examinar.",
+            "A": "La acumulación de creencias tradicionales sin necesidad de someterlas a discusión racional.",
             "B": "La aplicación exclusiva de experimentos controlados para resolver problemas sobre la naturaleza.",
-            "C": "La acumulación de creencias tradicionales sin necesidad de someterlas a discusión racional.",
+            "C": "La exigencia de justificar las afirmaciones mediante razones que otras personas puedan examinar.",
             "D": "La separación total entre el análisis de la conducta humana y la búsqueda de conocimiento."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La filosofía (de philos, amor, y sophia, sabiduría/conocimiento) transforma preguntas sobre la naturaleza, el conocimiento y la conducta en problemas discutibles mediante razones; esta exigencia de justificar afirmaciones es una raíz de la ciencia."
     },
     {
@@ -30,12 +30,12 @@
         "num": 3,
         "question": "¿Qué característica define al razonamiento inductivo en la investigación científica?",
         "options": {
-            "A": "Parte de casos concretos para generar conclusiones generales, manteniendo siempre un margen de incertidumbre.",
+            "A": "Garantiza que una conclusión general sea definitiva siempre que se observe un número elevado de casos.",
             "B": "Parte de premisas generales para obtener conclusiones particulares que son necesariamente verdaderas.",
             "C": "Consiste en someter una teoría a pruebas críticas diseñadas específicamente para intentar refutarla.",
-            "D": "Garantiza que una conclusión general sea definitiva siempre que se observe un número elevado de casos."
+            "D": "Parte de casos concretos para generar conclusiones generales, manteniendo siempre un margen de incertidumbre."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La inducción parte de la observación de casos concretos, detecta patrones y generaliza hacia conclusiones generales, lo que conlleva siempre incertidumbre respecto a casos no observados."
     },
     {
@@ -56,12 +56,12 @@
         "num": 5,
         "question": "¿Qué filósofo sistematizó la demostración, la inducción y la deducción según el glosario del material?",
         "options": {
-            "A": "Aristóteles.",
-            "B": "Platón.",
+            "A": "Platón.",
+            "B": "Aristóteles.",
             "C": "Francis Bacon.",
             "D": "René Descartes."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El glosario identifica a Aristóteles como el autor que sistematizó la demostración, la inducción y la deducción, mientras que Platón vinculó conocimiento y justificación racional."
     },
     {
@@ -69,12 +69,12 @@
         "num": 6,
         "question": "¿Qué aportación específica se atribuye a Francis Bacon en el desarrollo de las bases del conocimiento científico?",
         "options": {
-            "A": "La defensa de la observación ordenada y la advertencia sobre los sesgos del juicio.",
+            "A": "El establecimiento de la falsabilidad como criterio de demarcación científica.",
             "B": "La formulación de la duda metódica y el análisis puramente racional.",
             "C": "La relación sistemática entre modelos matemáticos, observaciones y experimentos.",
-            "D": "El establecimiento de la falsabilidad como criterio de demarcación científica."
+            "D": "La defensa de la observación ordenada y la advertencia sobre los sesgos del juicio."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Bacon promovió la observación ordenada y advirtió sobre los sesgos del juicio, diferenciándose de la duda metódica de Descartes y los modelos matemáticos de Galileo."
     },
     {
@@ -95,12 +95,12 @@
         "num": 8,
         "question": "¿Cuál es la secuencia correcta de fases que articula el ciclo del método hipotético-deductivo?",
         "options": {
-            "A": "Problema, hipótesis, consecuencias observables, contraste con evidencia y revisión.",
-            "B": "Observación de casos, detección de patrones, generalización universal y verificación definitiva.",
+            "A": "Observación de casos, detección de patrones, generalización universal y verificación definitiva.",
+            "B": "Problema, hipótesis, consecuencias observables, contraste con evidencia y revisión.",
             "C": "Premisas universales, duda metódica, demostración lógica y cierre sin revisión.",
             "D": "Definición de lenguaje lógico, eliminación de supuestos auxiliares, verificación estricta y corroboración."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El método hipotético-deductivo conecta teorías y datos siguiendo el ciclo: problema → hipótesis → consecuencias observables (predicciones) → contraste con evidencia → apoyo/cuestionamiento/no decisión → revisión."
     },
     {
@@ -121,12 +121,12 @@
         "num": 10,
         "question": "En el contexto de la investigación educativa, ¿por qué un resultado inesperado no permite concluir automáticamente que la hipótesis principal sea falsa?",
         "options": {
-            "A": "Porque también pueden haber fallado las medidas utilizadas, el diseño del estudio o los supuestos auxiliares.",
+            "A": "Porque la inducción exige que todo resultado inesperado sea descartado como un error del alumnado.",
             "B": "Porque en educación las teorías científicas son inmunes a cualquier tipo de contraste empírico.",
-            "C": "Porque la inducción exige que todo resultado inesperado sea descartado como un error del alumnado.",
+            "C": "Porque también pueden haber fallado las medidas utilizadas, el diseño del estudio o los supuestos auxiliares.",
             "D": "Porque una hipótesis educativa solo puede refutarse mediante razonamiento deductivo puro."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "En investigación educativa, ante un resultado inesperado no se puede concluir automáticamente la falsedad de la hipótesis, ya que el fallo puede deberse a las medidas, al diseño o a los supuestos auxiliares."
     },
     {
@@ -134,12 +134,12 @@
         "num": 11,
         "question": "¿En qué contexto histórico e institucional se desarrolló principalmente el positivismo lógico?",
         "options": {
-            "A": "En torno al Círculo de Viena durante las décadas de 1920 y 1930.",
+            "A": "En las universidades británicas de finales del siglo XX en oposición a la filosofía.",
             "B": "En la Academia de Platón durante la Antigüedad clásica.",
             "C": "En el ámbito de la física matemática del siglo XVII en torno a Galileo.",
-            "D": "En las universidades británicas de finales del siglo XX en oposición a la filosofía."
+            "D": "En torno al Círculo de Viena durante las décadas de 1920 y 1930."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El positivismo lógico se desarrolló en torno al Círculo de Viena durante las décadas de 1920 y 1930, centrándose en la estructura lógica del lenguaje científico y su conexión con la experiencia."
     },
     {
@@ -160,12 +160,12 @@
         "num": 13,
         "question": "¿Cuál es uno de los principales problemas que enfrenta el positivismo lógico según las relaciones conceptuales del material?",
         "options": {
-            "A": "Las dificultades derivadas de exigir una verificación empírica estricta para las leyes universales.",
-            "B": "La renuncia a analizar la estructura lógica del lenguaje utilizado en la ciencia.",
+            "A": "La renuncia a analizar la estructura lógica del lenguaje utilizado en la ciencia.",
+            "B": "Las dificultades derivadas de exigir una verificación empírica estricta para las leyes universales.",
             "C": "La aceptación acrítica de afirmaciones que carecen de conexión con la experiencia.",
             "D": "La sustitución de la verificación empírica por la duda metódica cartesiana."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El positivismo lógico busca significado y conexión con la experiencia mediante verificación empírica, pero presenta problemas de verificación estricta, especialmente con las leyes universales."
     },
     {
@@ -173,12 +173,12 @@
         "num": 14,
         "question": "¿Cómo entiende el empirismo lógico el respaldo empírico que reciben las teorías científicas?",
         "options": {
-            "A": "Como una confirmación gradual y un apoyo indirecto obtenido a través de consecuencias observables.",
+            "A": "Como la imposibilidad total de aportar evidencia favorable a una hipótesis educativa.",
             "B": "Como una verificación directa, inmediata y definitiva de cada enunciado universal de la teoría.",
             "C": "Como un proceso exclusivamente deductivo que prescinde de modelos y de la experiencia.",
-            "D": "Como la imposibilidad total de aportar evidencia favorable a una hipótesis educativa."
+            "D": "Como una confirmación gradual y un apoyo indirecto obtenido a través de consecuencias observables."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El empirismo lógico concibe el respaldo científico como una confirmación gradual mediante apoyo indirecto a través de teorías, modelos y consecuencias observables."
     },
     {
@@ -199,12 +199,12 @@
         "num": 16,
         "question": "En el marco del falsacionismo, ¿qué significa afirmar que una teoría ha sido corroborada?",
         "options": {
-            "A": "Que ha superado pruebas exigentes, lo que le otorga un apoyo provisional pero nunca una demostración definitiva.",
+            "A": "Que ya no necesita someterse a nuevas revisiones ni contrastes empíricos en el futuro.",
             "B": "Que ha quedado verificada de forma absoluta tras comprobar todos los casos posibles en la realidad.",
-            "C": "Que ya no necesita someterse a nuevas revisiones ni contrastes empíricos en el futuro.",
+            "C": "Que ha superado pruebas exigentes, lo que le otorga un apoyo provisional pero nunca una demostración definitiva.",
             "D": "Que sus supuestos auxiliares son infalibles y no pueden afectar a los resultados de un estudio."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "En el falsacionismo, la corroboración implica que superar pruebas exigentes proporciona apoyo provisional a la teoría, nunca una demostración definitiva."
     },
     {
@@ -212,12 +212,12 @@
         "num": 17,
         "question": "Un docente observa que en tres clases consecutivas el uso de mapas conceptuales mejora el recuerdo de contenidos y concluye que esta técnica siempre mejora el aprendizaje en cualquier asignatura. ¿Qué tipo de razonamiento ha empleado y cuál es su principal limitación?",
         "options": {
-            "A": "Razonamiento inductivo; generaliza a partir de casos concretos, por lo que su conclusión mantiene incertidumbre.",
-            "B": "Razonamiento deductivo; parte de casos particulares para obtener una conclusión necesariamente verdadera.",
+            "A": "Razonamiento deductivo; parte de casos particulares para obtener una conclusión necesariamente verdadera.",
+            "B": "Razonamiento inductivo; generaliza a partir de casos concretos, por lo que su conclusión mantiene incertidumbre.",
             "C": "Falsacionismo; ha sometido su hipótesis a una prueba crítica que demuestra definitivamente su eficacia.",
             "D": "Positivismo lógico; ha verificado estrictamente una ley universal mediante tres observaciones empíricas."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El docente parte de casos concretos (tres clases) para formular una conclusión general, lo que corresponde a la inducción y conlleva siempre incertidumbre."
     },
     {
@@ -238,12 +238,12 @@
         "num": 19,
         "question": "Una investigadora plantea que la gamificación aumentará la participación en clase, deduce que el número de intervenciones orales subirá durante un mes y registra las intervenciones para contrastarlo. Si los datos coinciden con su predicción, ¿cómo debe interpretar el resultado según el método hipotético-deductivo?",
         "options": {
-            "A": "Como un apoyo provisional a su hipótesis, sin considerarla demostrada de manera definitiva.",
+            "A": "Como una conclusión inductiva que elimina la necesidad de revisar posteriormente la teoría.",
             "B": "Como la demostración absoluta de que la gamificación funciona en todos los contextos educativos.",
             "C": "Como la prueba de que los supuestos auxiliares y los instrumentos de medida son infalibles.",
-            "D": "Como una conclusión inductiva que elimina la necesidad de revisar posteriormente la teoría."
+            "D": "Como un apoyo provisional a su hipótesis, sin considerarla demostrada de manera definitiva."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Según el método hipotético-deductivo y la pregunta clave de cierre del material («¿Qué diferencia existe entre apoyar una hipótesis y demostrarla?»), el contraste favorable aporta apoyo provisional, no demostración definitiva."
     },
     {

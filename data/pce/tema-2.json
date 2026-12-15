@@ -18,11 +18,11 @@
         "question": "¿Qué característica define al liderazgo positivo en un centro educativo según el material de estudio?",
         "options": {
             "A": "Ejercer exclusivamente la potestad disciplinaria y el control administrativo sobre el personal adscrito",
-            "B": "Movilizar a la comunidad educativa y coordinar sus esfuerzos para lograr objetivos comunes",
-            "C": "Delegar la totalidad de las decisiones pedagógicas y organizativas en los órganos unipersonales",
+            "B": "Delegar la totalidad de las decisiones pedagógicas y organizativas en los órganos unipersonales",
+            "C": "Movilizar a la comunidad educativa y coordinar sus esfuerzos para lograr objetivos comunes",
             "D": "Sustituir las directrices de la Administración educativa por criterios internos de autogestión"
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "Se habla de liderazgo positivo cuando se moviliza a la comunidad educativa para alcanzar objetivos comunes, lo cual no consiste únicamente en dirigir, sino en coordinar los esfuerzos del resto de la comunidad."
     },
     {
@@ -44,11 +44,11 @@
         "question": "¿Cuál es la relación correcta entre los documentos de planificación del centro y su función principal?",
         "options": {
             "A": "El PAM fija las reglas organizativas y de funcionamiento, mientras que las NOF concretan las intervenciones de mejora del curso",
-            "B": "El PEC vertebra las decisiones y prioridades del centro, el PAM concreta las intervenciones de mejora y la memoria evalúa el funcionamiento y los resultados",
+            "B": "La memoria final establece las directrices previas del curso y el PAM realiza la autoevaluación posterior de la práctica docente",
             "C": "El Proyecto de gestión define el currículo y los criterios pedagógicos, mientras que el PEC ordena únicamente el régimen económico",
-            "D": "La memoria final establece las directrices previas del curso y el PAM realiza la autoevaluación posterior de la práctica docente"
+            "D": "El PEC vertebra las decisiones y prioridades del centro, el PAM concreta las intervenciones de mejora y la memoria evalúa el funcionamiento y los resultados"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El Proyecto educativo de centro (PEC) vertebra las decisiones y prioridades pedagógicas compartidas, el Plan de actuación para la mejora (PAM) concreta las intervenciones de mejora del curso, y la memoria realiza la autoevaluación del funcionamiento y los resultados."
     },
     {
@@ -57,11 +57,11 @@
         "question": "Atendiendo a la clasificación de los órganos del centro según su constitución y función, ¿qué órganos tienen carácter colegiado de gobierno?",
         "options": {
             "A": "La Comisión de coordinación pedagógica y los equipos educativos",
-            "B": "El equipo directivo y los departamentos didácticos",
-            "C": "El Consejo Escolar y el Claustro de profesorado",
+            "B": "El Consejo Escolar y el Claustro de profesorado",
+            "C": "El equipo directivo y los departamentos didácticos",
             "D": "La dirección, la jefatura de estudios y la secretaría"
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "Los órganos colegiados de gobierno son el Consejo Escolar y el Claustro de profesorado, cuya función general es tomar parte en el gobierno y articular la participación de la comunidad educativa o del profesorado, respectivamente."
     },
     {
@@ -70,11 +70,11 @@
         "question": "¿Cuál de las siguientes responsabilidades corresponde específicamente a la dirección del centro educativo?",
         "options": {
             "A": "Ordenar el régimen económico de acuerdo con el presupuesto aprobado y redactar las actas de los órganos colegiados",
-            "B": "Organizar los apoyos personales para la inclusión siguiendo las directrices de la Comisión de coordinación pedagógica",
-            "C": "Ejercer la dirección pedagógica y de gestión, representar a la Administración educativa y dirigir al personal adscrito",
+            "B": "Ejercer la dirección pedagógica y de gestión, representar a la Administración educativa y dirigir al personal adscrito",
+            "C": "Organizar los apoyos personales para la inclusión siguiendo las directrices de la Comisión de coordinación pedagógica",
             "D": "Aprobar y evaluar directamente la concreción curricular y los aspectos pedagógicos de los proyectos del centro"
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "La dirección ejerce tanto la dirección de la gestión como la dirección pedagógica, representa a la Administración educativa y dirige al personal adscrito al centro, pudiendo emitir informes a la Inspección de Educación ante posibles incumplimientos."
     },
     {
@@ -82,12 +82,12 @@
         "num": 7,
         "question": "Un docente solicita conocer quién coordina las programaciones didácticas, la acción tutorial y los órganos de coordinación docente del instituto. Según la distribución de funciones del equipo directivo, ¿a qué cargo debe dirigirse?",
         "options": {
-            "A": "A la secretaría",
+            "A": "A la jefatura de estudios",
             "B": "A la vicedirección",
-            "C": "A la jefatura de estudios",
+            "C": "A la secretaría",
             "D": "A la presidencia del Consejo Escolar"
         },
-        "correct": "C",
+        "correct": "A",
         "justification": "La jefatura de estudios tiene entre sus responsabilidades principales coordinar los planes y proyectos del centro, las actividades académicas, las programaciones didácticas, el PAM, los órganos de coordinación docente y la acción tutorial."
     },
     {
@@ -95,12 +95,12 @@
         "num": 8,
         "question": "¿Qué función desempeña la persona titular de la secretaría del centro en relación con los órganos colegiados de gobierno?",
         "options": {
-            "A": "Actúa como secretaría de los órganos colegiados, redacta las actas y da fe de los acuerdos con el visto bueno de la dirección",
+            "A": "Fija los criterios pedagógicos para la asignación de tutorías y la evaluación de la concreción curricular",
             "B": "Preside las sesiones extraordinarias del Claustro de profesorado en ausencia de la jefatura de estudios",
             "C": "Ejerce el voto de calidad en el Consejo Escolar cuando se debaten asuntos de gestión económica",
-            "D": "Fija los criterios pedagógicos para la asignación de tutorías y la evaluación de la concreción curricular"
+            "D": "Actúa como secretaría de los órganos colegiados, redacta las actas y da fe de los acuerdos con el visto bueno de la dirección"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Además de ordenar el régimen económico y rendir cuentas, la secretaría actúa como secretaría de los órganos colegiados, redactando las actas y dando fe de los acuerdos adoptados con el visto bueno de la dirección."
     },
     {
@@ -108,12 +108,12 @@
         "num": 9,
         "question": "En el ámbito de la atención a la diversidad e inclusión educativa regulada en el Decreto 104/2018, ¿qué responsabilidad recae sobre el equipo directivo?",
         "options": {
-            "A": "Elaborar en solitario las adaptaciones curriculares significativas de todo el alumnado con necesidades educativas especiales",
-            "B": "Garantizar los niveles de respuesta educativa para la inclusión considerando las características del centro y las barreras de los distintos contextos",
+            "A": "Garantizar los niveles de respuesta educativa para la inclusión considerando las características del centro y las barreras de los distintos contextos",
+            "B": "Elaborar en solitario las adaptaciones curriculares significativas de todo el alumnado con necesidades educativas especiales",
             "C": "Sustituir al departamento de orientación en la identificación técnica de dificultades específicas de aprendizaje",
             "D": "Aprobar sin intervención del Claustro las modificaciones pedagógicas del Plan de actuación para la mejora"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El equipo directivo debe garantizar los niveles de respuesta educativa para la inclusión establecidos en el Decreto 104/2018, atendiendo a las características del centro y a las barreras existentes en los contextos escolar, familiar y sociocultural."
     },
     {
@@ -122,11 +122,11 @@
         "question": "Respecto al Claustro de profesorado, ¿cuál de las siguientes competencias le corresponde ejercer?",
         "options": {
             "A": "Aprobar el presupuesto anual del centro y rendir cuentas ante las autoridades educativas",
-            "B": "Fijar criterios pedagógicos para la asignación y coordinación de las tutorías y aprobar los aspectos pedagógicos de los proyectos",
+            "B": "Constituir la comisión de gestión económica y la comisión de servicios complementarios de comedor y transporte",
             "C": "Designar directamente a las personas titulares de las jefaturas de los departamentos didácticos",
-            "D": "Constituir la comisión de gestión económica y la comisión de servicios complementarios de comedor y transporte"
+            "D": "Fijar criterios pedagógicos para la asignación y coordinación de las tutorías y aprobar los aspectos pedagógicos de los proyectos"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El Claustro de profesorado tiene entre sus competencias principales fijar criterios pedagógicos para la asignación y coordinación de las tutorías, así como aprobar y evaluar la concreción curricular y los aspectos pedagógicos de los proyectos y del PAM."
     },
     {
@@ -135,11 +135,11 @@
         "question": "¿Cuál es la relación procedimental del Claustro de profesorado con la memoria final de curso?",
         "options": {
             "A": "Debe redactarla íntegramente a través de su comisión permanente antes de remitirla a la Inspección",
-            "B": "Debe informar sobre ella antes de que sea presentada al Consejo Escolar",
-            "C": "La aprueba con carácter definitivo sin necesidad de trasladarla a ningún otro órgano colegiado",
+            "B": "La aprueba con carácter definitivo sin necesidad de trasladarla a ningún otro órgano colegiado",
+            "C": "Debe informar sobre ella antes de que sea presentada al Consejo Escolar",
             "D": "Únicamente recibe copia informativa una vez que el Consejo Escolar ha cerrado el ejercicio económico"
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "Entre las competencias del Claustro de profesorado se encuentra la de informar sobre la memoria final de curso antes de que esta sea presentada al Consejo Escolar."
     },
     {
@@ -160,12 +160,12 @@
         "num": 13,
         "question": "De acuerdo con la distribución de representantes en el Consejo Escolar detallada en los apuntes, ¿cuántos representantes corresponden respectivamente al profesorado, a las familias y al alumnado?",
         "options": {
-            "A": "Siete del profesorado, cinco de madres, padres o representantes legales y cuatro del alumnado",
+            "A": "Ocho del profesorado, seis de madres, padres o representantes legales y cuatro del alumnado",
             "B": "Cinco del profesorado, cinco de madres, padres o representantes legales y tres del alumnado",
             "C": "Seis del profesorado, cuatro de madres, padres o representantes legales y dos del alumnado",
-            "D": "Ocho del profesorado, seis de madres, padres o representantes legales y cuatro del alumnado"
+            "D": "Siete del profesorado, cinco de madres, padres o representantes legales y cuatro del alumnado"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El material especifica que el Consejo Escolar cuenta con siete representantes del profesorado elegidos por el Claustro, cinco representantes de madres, padres o representantes legales del alumnado y cuatro representantes del alumnado."
     },
     {
@@ -174,11 +174,11 @@
         "question": "¿Cuáles son las tres comisiones de trabajo que, como mínimo, deben constituirse en el seno del Consejo Escolar?",
         "options": {
             "A": "Comisión de coordinación pedagógica; comisión de acción tutorial; y comisión de evaluación y promoción",
-            "B": "Comisión de gestión económica; comisión de inclusión, igualdad y convivencia; y comisión pedagógica, de actividades extraescolares y complementarias y de servicios complementarios",
-            "C": "Comisión de régimen disciplinario; comisión de selección de dirección; y comisión de relaciones con el entorno sociocultural",
+            "B": "Comisión de régimen disciplinario; comisión de selección de dirección; y comisión de relaciones con el entorno sociocultural",
+            "C": "Comisión de gestión económica; comisión de inclusión, igualdad y convivencia; y comisión pedagógica, de actividades extraescolares y complementarias y de servicios complementarios",
             "D": "Comisión de proyectos lingüísticos; comisión de reutilización de libros; y comisión de formación del profesorado"
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "Según el material, el Consejo Escolar debe constituir al menos tres comisiones: la de gestión económica; la de inclusión, igualdad y convivencia; y la pedagógica, de actividades extraescolares y complementarias y de servicios complementarios de comedor y transporte."
     },
     {
@@ -186,12 +186,12 @@
         "num": 15,
         "question": "¿Qué diferencia estructural existe en la organización de departamentos cuando un centro de Educación Secundaria imparte también enseñanzas de Formación Profesional?",
         "options": {
-            "A": "Los departamentos didácticos desaparecen y son sustituidos íntegramente por los equipos educativos de ciclo",
-            "B": "Se añaden los departamentos de familia profesional además de los departamentos didácticos",
+            "A": "Se añaden los departamentos de familia profesional además de los departamentos didácticos",
+            "B": "Los departamentos didácticos desaparecen y son sustituidos íntegramente por los equipos educativos de ciclo",
             "C": "La Comisión de coordinación pedagógica deja de existir y sus funciones pasan al departamento de orientación",
             "D": "Se suprime la jefatura de estudios y cada departamento asume la representación administrativa del centro"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "En los centros de ESO y Bachillerato existen departamentos didácticos; cuando además se imparten enseñanzas de Formación Profesional o de régimen especial, se añaden los departamentos de familia profesional."
     },
     {
@@ -199,12 +199,12 @@
         "num": 16,
         "question": "En Educación Secundaria, ¿quiénes integran como mínimo la Comisión de coordinación pedagógica (CCP)?",
         "options": {
-            "A": "La dirección (que la preside), las jefaturas de estudios y las direcciones de departamento",
+            "A": "Exclusivamente el profesorado de orientación educativa y los coordinadores de igualdad y convivencia",
             "B": "Todo el profesorado del centro, los tutores de cada grupo y un representante de las familias",
             "C": "La dirección, la secretaría, el representante municipal y los jefes de estudios adjuntos",
-            "D": "Exclusivamente el profesorado de orientación educativa y los coordinadores de igualdad y convivencia"
+            "D": "La dirección (que la preside), las jefaturas de estudios y las direcciones de departamento"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La Comisión de coordinación pedagógica coordina de forma permanente los asuntos pedagógicos y está integrada en Secundaria, como mínimo, por la dirección (que la preside), las jefaturas de estudios y las direcciones de departamento."
     },
     {
@@ -239,11 +239,11 @@
         "question": "En un instituto que imparte ESO, Bachillerato y Ciclos Formativos de Formación Profesional, ¿qué perfil profesional adicional debe integrar como mínimo el departamento de orientación académica y profesional?",
         "options": {
             "A": "Una persona representante de la asociación de madres y padres más representativa del municipio",
-            "B": "Una persona docente que desarrolle tareas de información y orientación vinculadas a la ocupación",
-            "C": "La persona titular de la secretaría del centro para gestionar la bolsa de empleo",
+            "B": "La persona titular de la secretaría del centro para gestionar la bolsa de empleo",
+            "C": "Una persona docente que desarrolle tareas de información y orientación vinculadas a la ocupación",
             "D": "Un inspector o inspectora de educación adscrito a la zona escolar"
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El departamento de orientación académica y profesional lo integran como mínimo profesorado de orientación educativa y profesorado docente especializado de apoyo; cuando el centro imparte ciclos formativos, se incorpora además una persona docente que desarrolle tareas de información y orientación vinculadas a la ocupación."
     },
     {
@@ -252,11 +252,11 @@
         "question": "¿Qué documentos y ámbitos se encuadran dentro de la dimensión pedagógica de la autonomía de los centros según el esquema del tema?",
         "options": {
             "A": "El Proyecto de gestión y el régimen económico-administrativo del centro",
-            "B": "Las Normas de organización y funcionamiento (NOF) y la estructura interna",
-            "C": "El PEC, el PIIE, la PGA, el PAM y la memoria",
+            "B": "El PEC, el PIIE, la PGA, el PAM y la memoria",
+            "C": "Las Normas de organización y funcionamiento (NOF) y la estructura interna",
             "D": "Exclusivamente las actas de los órganos colegiados y los informes a la Inspección"
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "La tabla de las tres dimensiones de la autonomía asocia la dimensión pedagógica con el PEC, el PIIE, la PGA, el PAM y la memoria, documentos que definen prioridades educativas, concretan la intervención y revisan los resultados."
     }
 ]

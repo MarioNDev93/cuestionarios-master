@@ -17,12 +17,12 @@
         "num": 2,
         "question": "¿Cómo se clasifican en el documento autores como Roszak (1986), Bloom (1989), Postman (1994) y Stoll (1996) respecto a su postura ante la tecnología?",
         "options": {
-            "A": "Dentro de la postura optimista, al defender que la tecnología resuelve por sí sola los problemas educativos.",
-            "B": "Dentro de la postura pesimista, al sostener que la tecnología puede introducir más problemas que soluciones.",
+            "A": "Dentro de la postura pesimista, al sostener que la tecnología puede introducir más problemas que soluciones.",
+            "B": "Dentro de la postura optimista, al defender que la tecnología resuelve por sí sola los problemas educativos.",
             "C": "Como fundadores del modelo TPACK de integración curricular contextualizada.",
             "D": "Como impulsores de la segunda transición digital vinculada al aprendizaje permanente."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El material agrupa a Roszak (1986), Bloom (1989), Postman (1994) y Stoll (1996) en la postura pesimista ante la tecnología, caracterizada por defender que esta puede introducir más problemas que soluciones."
     },
     {
@@ -44,11 +44,11 @@
         "question": "Un docente de Educación Secundaria propone un debate en un foro virtual de la plataforma del centro para que el alumnado intervenga desde casa a lo largo de la semana antes de la siguiente sesión presencial. ¿Qué tipo de comunicación educativa está empleando?",
         "options": {
             "A": "Comunicación síncrona, porque todos los participantes comparten un mismo entorno virtual oficial.",
-            "B": "Comunicación asíncrona, porque la interacción ocurre en momentos distintos y existe demora entre mensajes.",
-            "C": "Comunicación unidireccional de transmisión, propia de las tecnologías expositivas tradicionales.",
+            "B": "Comunicación unidireccional de transmisión, propia de las tecnologías expositivas tradicionales.",
+            "C": "Comunicación asíncrona, porque la interacción ocurre en momentos distintos y existe demora entre mensajes.",
             "D": "Comunicación instrumental directa, definida por la simultaneidad de emisión y recepción."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "La comunicación asíncrona se define como aquella interacción que tiene lugar en momentos distintos existiendo demora entre los mensajes, siendo el foro y el correo electrónico ejemplos explícitos del material."
     },
     {
@@ -57,11 +57,11 @@
         "question": "Dentro de las nueve características de la sociedad de la información descritas por Cabero (2007), ¿a qué hace referencia la «inteligencia distribuida»?",
         "options": {
             "A": "A la desigualdad entre territorios y hogares en las oportunidades de acceso a Internet.",
-            "B": "A que el conocimiento se crea y comparte colectivamente con el apoyo de instrumentos tecnológicos.",
+            "B": "A la necesidad de aprender fuera de las instituciones formales durante toda la vida.",
             "C": "A la rapidez con la que las herramientas digitales quedan obsoletas y son sustituidas.",
-            "D": "A la necesidad de aprender fuera de las instituciones formales durante toda la vida."
+            "D": "A que el conocimiento se crea y comparte colectivamente con el apoyo de instrumentos tecnológicos."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En la clasificación de Cabero (2007), la inteligencia distribuida implica que el conocimiento se crea y se comparte colectivamente con el apoyo de instrumentos tecnológicos."
     },
     {
@@ -82,12 +82,12 @@
         "num": 7,
         "question": "¿Cuál es la secuencia correcta de decisión docente para integrar las TIC con sentido pedagógico según el material?",
         "options": {
-            "A": "Seleccionar la herramienta digital disponible, diseñar una actividad motivadora y definir posteriormente los criterios de evaluación.",
-            "B": "Definir qué se pretende aprender, elegir cómo se aprenderá y evaluará, y decidir si las TIC aportan valor y cómo utilizarlas.",
+            "A": "Definir qué se pretende aprender, elegir cómo se aprenderá y evaluará, y decidir si las TIC aportan valor y cómo utilizarlas.",
+            "B": "Seleccionar la herramienta digital disponible, diseñar una actividad motivadora y definir posteriormente los criterios de evaluación.",
             "C": "Evaluar el nivel instrumental del alumnado, asignar dispositivos según sus habilidades y adaptar los objetivos al software.",
             "D": "Sustituir los materiales impresos por recursos multimedia, fomentar el trabajo autónomo y comprobar la conectividad del aula."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El objetivo didáctico precede a la herramienta: la secuencia de decisión docente consiste en (1) definir qué se pretende aprender, (2) elegir cómo se aprenderá y evaluará, y (3) decidir si las TIC aportan valor y cómo utilizarlas."
     },
     {
@@ -95,12 +95,12 @@
         "num": 8,
         "question": "Respecto a la distinción entre «nativos digitales» e «inmigrantes digitales» acuñada por Marc Prensky (2001), ¿qué precisión crítica realiza el material?",
         "options": {
-            "A": "Los nacidos a partir de 1990 poseen de manera innata la capacidad de contrastar información y proteger su privacidad.",
-            "B": "Son etiquetas generacionales que no garantizan competencias digitales como contrastar información o producir contenidos de calidad.",
+            "A": "Son etiquetas generacionales que no garantizan competencias digitales como contrastar información o producir contenidos de calidad.",
+            "B": "Los nacidos a partir de 1990 poseen de manera innata la capacidad de contrastar información y proteger su privacidad.",
             "C": "Los inmigrantes digitales presentan mayor competencia cognitiva y emocional en redes sociales que los nativos digitales.",
             "D": "La brecha entre ambas generaciones desaparece automáticamente mediante el acceso temprano a teléfonos inteligentes."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El material sitúa el corte generacional de Prensky (2001) en 1990 y advierte que estas etiquetas describen una clasificación generacional propuesta, pero no garantizan competencias: usar redes con frecuencia no implica saber contrastar información, proteger la privacidad o crear contenidos de calidad."
     },
     {
@@ -109,11 +109,11 @@
         "question": "En el modelo de cinco dimensiones de la competencia informacional y digital de Área y Pessoa (2012), ¿qué dimensión se define por saber seleccionar, analizar, comparar, interpretar y aplicar información para convertirla en conocimiento?",
         "options": {
             "A": "Dimensión instrumental",
-            "B": "Dimensión cognitiva",
-            "C": "Dimensión comunicativa",
+            "B": "Dimensión comunicativa",
+            "C": "Dimensión cognitiva",
             "D": "Dimensión axiológica"
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "Área y Pessoa (2012) definen la dimensión cognitiva como la capacidad de seleccionar, analizar, comparar, interpretar y aplicar información para convertirla en conocimiento, diferenciándola de la instrumental (manejar medios y buscar) y la axiológica (actuar ética y democráticamente)."
     },
     {
@@ -121,12 +121,12 @@
         "num": 10,
         "question": "Un estudiante participa en un foro de clase manteniendo una actitud empática, gestionando adecuadamente su frustración ante una crítica y evitando conductas impulsivas u ofensivas. ¿Qué dimensión de la competencia digital de Área y Pessoa (2012) está poniendo en práctica?",
         "options": {
-            "A": "Dimensión emocional",
+            "A": "Dimensión tecnológica",
             "B": "Dimensión instrumental",
             "C": "Dimensión cognitiva",
-            "D": "Dimensión tecnológica"
+            "D": "Dimensión emocional"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La dimensión emocional de Área y Pessoa (2012) supone regular emociones y conductas en espacios digitales, mantener el equilibrio y la empatía y evitar conductas problemáticas."
     },
     {
@@ -135,11 +135,11 @@
         "question": "En las transformaciones educativas necesarias para la sociedad de la información, ¿cómo cambia el rol del profesorado y del alumnado en el aula?",
         "options": {
             "A": "El profesorado transmite contenidos estructurados y el alumnado memoriza la información seleccionada por el centro.",
-            "B": "El profesorado diseña, orienta, acompaña y evalúa experiencias, mientras el alumnado busca, selecciona, procesa y transforma información en conocimiento.",
+            "B": "El profesorado elabora materiales estáticos unidireccionales y el alumnado reproduce los procedimientos en entornos virtuales.",
             "C": "El profesorado limita su intervención al soporte técnico instrumental y el alumnado autoevalúa sus aprendizajes sin mediación.",
-            "D": "El profesorado elabora materiales estáticos unidireccionales y el alumnado reproduce los procedimientos en entornos virtuales."
+            "D": "El profesorado diseña, orienta, acompaña y evalúa experiencias, mientras el alumnado busca, selecciona, procesa y transforma información en conocimiento."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Según el material, el alumnado pasa de recibir contenidos a buscar, seleccionar, procesar, evaluar y transformar información en conocimiento, y el profesorado pasa de transmitir a diseñar, orientar, acompañar y evaluar experiencias como asesor, orientador y mediador."
     },
     {
@@ -148,11 +148,11 @@
         "question": "¿Cómo se estructura el marco europeo DigComp 2.0 (2016) recogido en el temario?",
         "options": {
             "A": "En 4 dimensiones transversales y 16 indicadores de desempeño docente.",
-            "B": "En 5 áreas y 21 competencias digitales.",
-            "C": "En 7 conocimientos articulados en torno al contexto educativo.",
+            "B": "En 7 conocimientos articulados en torno al contexto educativo.",
+            "C": "En 5 áreas y 21 competencias digitales.",
             "D": "En 9 ámbitos de participación ética y seguridad en la red."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El marco DigComp, iniciado en 2012 y actualizado como DigComp 2.0 en 2016, se organiza en 5 áreas (Información, Comunicación, Creación de contenidos, Seguridad y Resolución de problemas) y 21 competencias."
     },
     {
@@ -161,11 +161,11 @@
         "question": "Dentro del modelo TPACK de Mishra y Koehler (2006–2009), ¿qué componente representa el saber cómo una herramienta tecnológica modifica las posibilidades de enseñar y aprender?",
         "options": {
             "A": "TCK (Technological Content Knowledge)",
-            "B": "TPK (Technological Pedagogical Knowledge)",
-            "C": "PCK (Pedagogical Content Knowledge)",
+            "B": "PCK (Pedagogical Content Knowledge)",
+            "C": "TPK (Technological Pedagogical Knowledge)",
             "D": "CK (Content Knowledge)"
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "En el modelo TPACK, el TPK (Technological Pedagogical Knowledge) consiste en entender cómo una herramienta tecnológica modifica las posibilidades de enseñar y aprender, mientras que el TCK se refiere a cómo tecnología y contenido se potencian o limitan mutuamente."
     },
     {
@@ -200,11 +200,11 @@
         "question": "En las nueve áreas de la ciudadanía digital recogidas por Serrano, Román, González y Prendes (2016) a partir de Ribble, Bailey y Ross (2004), ¿qué área aborda el uso apropiado de la información en relación con la autoría, el plagio y los deberes?",
         "options": {
             "A": "Etiqueta",
-            "B": "Responsabilidad",
+            "B": "Comercio",
             "C": "Acceso",
-            "D": "Comercio"
+            "D": "Responsabilidad"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En la clasificación de las nueve áreas de ciudadanía digital recogida en el material, el área de «Responsabilidad» se refiere al uso apropiado de la información, incluyendo cuestiones de autoría, plagio y deberes."
     },
     {
@@ -212,12 +212,12 @@
         "num": 17,
         "question": "Dentro de los riesgos de Internet descritos en el material según Serrano y cols. (2016), ¿cómo se define el «grooming»?",
         "options": {
-            "A": "Como el hostigamiento, humillación o exclusión repetida entre iguales a través de medios electrónicos.",
-            "B": "Como la acción de un adulto que engaña y manipula a un menor por medios digitales con finalidad sexual, pudiendo recurrir a la coacción.",
+            "A": "Como la acción de un adulto que engaña y manipula a un menor por medios digitales con finalidad sexual, pudiendo recurrir a la coacción.",
+            "B": "Como el hostigamiento, humillación o exclusión repetida entre iguales a través de medios electrónicos.",
             "C": "Como el envío o intercambio digital voluntario de imágenes íntimas entre adolescentes sin intervención adulta.",
             "D": "Como el uso nocturno de dispositivos tecnológicos que desplaza las horas de descanso y el rendimiento escolar."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El material define el grooming como la conducta en la que un adulto engaña y manipula a un menor por medios digitales con finalidad sexual, pudiendo recurrir a la coacción, diferenciándolo del ciberacoso (hostigamiento entre iguales)."
     },
     {
@@ -226,11 +226,11 @@
         "question": "¿Cuál es la respuesta educativa que debe asumir el profesorado ante situaciones de ciberacoso y violencia online u offline según el temario?",
         "options": {
             "A": "Inhibirse cuando los hechos ocurran fuera del horario lectivo o en redes sociales privadas.",
-            "B": "Prevenir, reconocer y actuar ante estas situaciones siguiendo el protocolo vigente correspondiente.",
+            "B": "Delegar íntegramente la detección y el seguimiento en las plataformas digitales donde ocurre el acoso.",
             "C": "Limitarse a retirar los dispositivos móviles del aula sin intervenir en la convivencia del grupo.",
-            "D": "Delegar íntegramente la detección y el seguimiento en las plataformas digitales donde ocurre el acoso."
+            "D": "Prevenir, reconocer y actuar ante estas situaciones siguiendo el protocolo vigente correspondiente."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El material establece que la respuesta educativa del profesorado ante la violencia online y offline consiste en prevenir, reconocer y actuar, comprobando además cuál es el procedimiento o protocolo vigente aplicable."
     },
     {
@@ -239,11 +239,11 @@
         "question": "Según la definición de la OCDE citada en el documento, ¿qué abarca la «brecha digital»?",
         "options": {
             "A": "Únicamente la falta de ordenadores en las aulas de centros públicos frente a los privados.",
-            "B": "La desigualdad entre personas, hogares y territorios en las oportunidades de acceso a las TIC y de uso de Internet en diferentes actividades.",
-            "C": "La diferencia de edad entre el profesorado veterano y el alumnado nacido después del año 2000.",
+            "B": "La diferencia de edad entre el profesorado veterano y el alumnado nacido después del año 2000.",
+            "C": "La desigualdad entre personas, hogares y territorios en las oportunidades de acceso a las TIC y de uso de Internet en diferentes actividades.",
             "D": "El retraso temporal entre la aparición de una innovación tecnológica y su inclusión en los libros de texto."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "La OCDE describe la brecha digital como la desigualdad entre personas, hogares y territorios en las oportunidades de acceso a las TIC y de uso de Internet en diferentes actividades."
     },
     {

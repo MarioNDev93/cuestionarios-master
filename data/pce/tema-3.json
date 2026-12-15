@@ -17,12 +17,12 @@
         "num": 2,
         "question": "¿Qué limitación principal se señala respecto a un diagnóstico centrado únicamente en tests psicométricos rígidos?",
         "options": {
-            "A": "Puede etiquetar al alumnado y dejar en segundo plano las barreras del contexto.",
+            "A": "Elimina la participación de los equipos externos especializados en los centros.",
             "B": "Impide conocer las aptitudes individuales necesarias para elegir una ocupación.",
             "C": "Obliga a intervenir siempre de forma grupal sin atender demandas individuales.",
-            "D": "Elimina la participación de los equipos externos especializados en los centros."
+            "D": "Puede etiquetar al alumnado y dejar en segundo plano las barreras del contexto."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El modelo actual supera el enfoque psicométrico rígido porque un diagnóstico basado exclusivamente en pruebas estandarizadas corre el riesgo de etiquetar al estudiante y desatender las barreras presentes en el entorno educativo."
     },
     {
@@ -30,12 +30,12 @@
         "num": 3,
         "question": "¿En qué consiste el enfoque de 'rasgos y factores' dentro de la evolución de la orientación?",
         "options": {
-            "A": "En la creación de una relación de ayuda no directiva basada en la empatía y la autenticidad.",
+            "A": "En el autoanálisis del sujeto, el análisis de las ocupaciones y su emparejamiento razonado.",
             "B": "En el desarrollo de tres fases secuenciales: exploración, personalización y acción.",
-            "C": "En el autoanálisis del sujeto, el análisis de las ocupaciones y su emparejamiento razonado.",
+            "C": "En la creación de una relación de ayuda no directiva basada en la empatía y la autenticidad.",
             "D": "En la planificación de programas preventivos integrados en las unidades didácticas."
         },
-        "correct": "C",
+        "correct": "A",
         "justification": "El enfoque de rasgos y factores se fundamenta en analizar las características personales del sujeto, estudiar las opciones u ocupaciones disponibles y realizar un emparejamiento razonado entre ambos elementos."
     },
     {
@@ -58,10 +58,10 @@
         "options": {
             "A": "Diagnóstico, intervención clínica y seguimiento individual.",
             "B": "Autoanálisis, información profesional y emparejamiento vocacional.",
-            "C": "Detección de barreras, diseño de programas y evaluación institucional.",
-            "D": "Exploración, comprensión o personalización y acción."
+            "C": "Exploración, comprensión o personalización y acción.",
+            "D": "Detección de barreras, diseño de programas y evaluación institucional."
         },
-        "correct": "D",
+        "correct": "C",
         "justification": "El modelo de ayuda (Helping Model) formulado por Carkhuff estructura el proceso de orientación en tres etapas progresivas: exploración, comprensión o personalización y acción."
     },
     {
@@ -69,12 +69,12 @@
         "num": 6,
         "question": "¿Qué concepto alude a la confianza en la capacidad de la persona para crecer, comprenderse y tomar decisiones?",
         "options": {
-            "A": "Tendencia actualizante.",
+            "A": "Acción tutorial transversal.",
             "B": "Emparejamiento razonado.",
-            "C": "Acción tutorial transversal.",
+            "C": "Tendencia actualizante.",
             "D": "Compensación de desigualdades."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La tendencia actualizante se define como la confianza en la capacidad intrínseca de cada persona para desarrollarse, comprenderse a sí misma y tomar sus propias decisiones de manera autónoma."
     },
     {
@@ -83,11 +83,11 @@
         "question": "¿En qué hito normativo español sitúa el material el inicio de la etapa psicopedagógica e inclusiva de la orientación?",
         "options": {
             "A": "El Estatuto de Enseñanza Industrial de 1927.",
-            "B": "La Ley General de Educación (LGE) de 1970.",
-            "C": "La Ley Orgánica General del Sistema Educativo (LOGSE) de 1990.",
+            "B": "La Ley Orgánica General del Sistema Educativo (LOGSE) de 1990.",
+            "C": "La Ley General de Educación (LGE) de 1970.",
             "D": "La creación del Instituto de Orientación y Selección Profesional de Madrid en 1924."
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "Mientras que la LGE de 1970 integró la orientación y la tutoría en el sistema educativo, el material sitúa en la LOGSE de 1990 el comienzo de la etapa psicopedagógica e inclusiva."
     },
     {
@@ -122,11 +122,11 @@
         "question": "¿Cuál es la principal limitación atribuida al modelo de intervención de 'servicios'?",
         "options": {
             "A": "Carece de profesionales con conocimiento técnico especializado en evaluación psicopedagógica.",
-            "B": "Puede resultar reactivo, centrarse en casos individuales derivados y tener menor impacto preventivo.",
+            "B": "Exige que todos los especialistas formen parte exclusivamente de la plantilla interna del centro.",
             "C": "Impide cualquier tipo de intervención individual cuando surge una dificultad concreta en un alumno.",
-            "D": "Exige que todos los especialistas formen parte exclusivamente de la plantilla interna del centro."
+            "D": "Puede resultar reactivo, centrarse en casos individuales derivados y tener menor impacto preventivo."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Aunque el modelo de servicios aporta conocimiento técnico especializado, su principal limitación es que suele actuar de forma reactiva ante demandas derivadas, centrándose en casos individuales con menor alcance preventivo."
     },
     {
@@ -173,12 +173,12 @@
         "num": 14,
         "question": "En la estructura valenciana de orientación (Decreto 72/2021), ¿qué estructura actúa en los centros de Educación Infantil y Primaria?",
         "options": {
-            "A": "Departamentos de Orientación Educativa y Profesional (DOEP).",
+            "A": "Equipos de Orientación Educativa (EOE).",
             "B": "Unidades Especializadas de Orientación (UEO).",
             "C": "Agrupaciones de Orientación de Zona (AOZ).",
-            "D": "Equipos de Orientación Educativa (EOE)."
+            "D": "Departamentos de Orientación Educativa y Profesional (DOEP)."
         },
-        "correct": "D",
+        "correct": "A",
         "justification": "Según el esquema organizativo de la Comunitat Valenciana basado en el Decreto 72/2021, los Equipos de Orientación Educativa (EOE) son las estructuras que prestan apoyo y asesoramiento en centros de Educación Infantil y Primaria."
     },
     {
@@ -186,12 +186,12 @@
         "num": 15,
         "question": "¿Cuál es la función principal de las Agrupaciones de Orientación de Zona (AOZ) en el sistema educativo valenciano?",
         "options": {
-            "A": "Realizar reuniones sistemáticas y periódicas entre orientadores de centros adscritos a un mismo IES público para acordar criterios comunes.",
+            "A": "Gestionar el presupuesto económico y las contrataciones de personal de los centros privados concertados.",
             "B": "Sustituir a los tutores en la elaboración de las programaciones didácticas de los ciclos formativos.",
             "C": "Prestar intervención directa altamente especializada en trastornos graves cuando los EOE y DOEP no pueden hacerlo.",
-            "D": "Gestionar el presupuesto económico y las contrataciones de personal de los centros privados concertados."
+            "D": "Realizar reuniones sistemáticas y periódicas entre orientadores de centros adscritos a un mismo IES público para acordar criterios comunes."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Las AOZ reúnen periódicamente al profesorado de orientación que atiende centros públicos adscritos a un mismo IES para coordinarse y acordar criterios comunes adaptados a las características de cada centro y su contexto socio-comunitario."
     },
     {
@@ -199,12 +199,12 @@
         "num": 16,
         "question": "Un equipo docente de Secundaria detecta un caso de alta complejidad que supera los recursos ordinarios de proximidad de su DOEP y solicita apoyo técnico altamente especializado. ¿A qué estructura del modelo valenciano corresponde intervenir?",
         "options": {
-            "A": "A la Agrupación de Orientación de Zona (AOZ).",
-            "B": "A la Unidad Especializada de Orientación (UEO).",
+            "A": "A la Unidad Especializada de Orientación (UEO).",
+            "B": "A la Agrupación de Orientación de Zona (AOZ).",
             "C": "Al Equipo de Orientación Educativa (EOE).",
             "D": "Al Museo Pedagógico Nacional."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Las Unidades Especializadas de Orientación (UEO) son equipos interprofesionales encargados de ofrecer asesoramiento, recursos e intervención directa especializada en situaciones complejas, complementando los apoyos de proximidad de EOE y DOEP."
     },
     {
@@ -214,10 +214,10 @@
         "options": {
             "A": "La orientación educativa y profesional corresponde exclusivamente al especialista en orientación, limitándose el docente a impartir su materia.",
             "B": "La orientación solo debe activarse al finalizar 4.º de ESO y Bachillerato para ayudar al alumnado a elegir estudios superiores.",
-            "C": "Todos los docentes orientan, colaboran con las familias, detectan barreras y desarrollan actuaciones de orientación de forma transversal.",
-            "D": "La detección de barreras para el aprendizaje debe realizarse únicamente mediante pruebas psicométricas aplicadas sin participación familiar."
+            "C": "La detección de barreras para el aprendizaje debe realizarse únicamente mediante pruebas psicométricas aplicadas sin participación familiar.",
+            "D": "Todos los docentes orientan, colaboran con las familias, detectan barreras y desarrollan actuaciones de orientación de forma transversal."
         },
-        "correct": "C",
+        "correct": "D",
         "justification": "La orientación forma parte de la función docente y se desarrolla cooperativamente: el profesorado y la tutoría detectan barreras a la inclusión, colaboran con las familias y el entorno e integran actividades orientadoras en el currículo."
     },
     {
@@ -225,12 +225,12 @@
         "num": 18,
         "question": "¿Cómo se define al alumnado con Necesidades Educativas Especiales (NEE) según la referencia al artículo 73.1 de la LOE-LOMLOE recogida en el tema?",
         "options": {
-            "A": "Alumnado que presenta altas capacidades intelectuales o incorporación tardía al sistema educativo.",
-            "B": "Alumnado que afronta barreras de acceso, presencia, participación o aprendizaje por discapacidad o trastornos graves de conducta, comunicación y lenguaje.",
+            "A": "Alumnado que afronta barreras de acceso, presencia, participación o aprendizaje por discapacidad o trastornos graves de conducta, comunicación y lenguaje.",
+            "B": "Alumnado que presenta altas capacidades intelectuales o incorporación tardía al sistema educativo.",
             "C": "Alumnado que únicamente requiere refuerzo ordinario por desconocimiento leve de una segunda lengua extranjera.",
             "D": "Cualquier estudiante en situación de vulnerabilidad socioeducativa derivada exclusivamente de factores económicos."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "De acuerdo con el art. 73.1 LOE-LOMLOE citado en el material, el alumnado con NEE es aquel que afronta barreras de acceso, presencia, participación o aprendizaje (durante parte o toda su escolarización) derivadas de discapacidad o trastornos graves de conducta, de la comunicación y del lenguaje."
     },
     {
@@ -239,11 +239,11 @@
         "question": "¿Cuál es la relación conceptual correcta entre NEAE, NEE y Necesidades de Compensación de Desigualdades (NCD) según el material?",
         "options": {
             "A": "Las NEE constituyen la categoría general que engloba tanto a las NEAE como a las NCD.",
-            "B": "Las NEAE representan la categoría amplia (art. 71.2) dentro de la cual se incluyen las NEE, las dificultades de aprendizaje, las altas capacidades o la vulnerabilidad socioeducativa.",
+            "B": "Son tres términos sinónimos que designan exactamente el mismo perfil de alumnado.",
             "C": "Las NCD se refieren exclusivamente a discapacidades sensoriales y motoras graves.",
-            "D": "Son tres términos sinónimos que designan exactamente el mismo perfil de alumnado."
+            "D": "Las NEAE representan la categoría amplia (art. 71.2) dentro de la cual se incluyen las NEE, las dificultades de aprendizaje, las altas capacidades o la vulnerabilidad socioeducativa."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Las Necesidades Específicas de Apoyo Educativo (NEAE, art. 71.2) constituyen el marco amplio para el alumnado que requiere atención diferente a la ordinaria, englobando entre otros supuestos a las NEE, las altas capacidades, los trastornos de atención o aprendizaje y la vulnerabilidad socioeducativa (vinculada a las NCD)."
     },
     {

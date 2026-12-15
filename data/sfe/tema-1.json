@@ -4,12 +4,12 @@
         "num": 1,
         "question": "Desde el punto de vista pedagógico, ¿cómo se define la Sociología de la Educación en cuanto a su naturaleza científica y metodológica?",
         "options": {
-            "A": "Como una ciencia normativa, especulativa y dependiente de la Filosofía que utiliza exclusivamente métodos cualitativos.",
-            "B": "Como una ciencia descriptiva, positiva y auxiliar de la Pedagogía con campo de investigación propio y método positivo-plural.",
+            "A": "Como una ciencia descriptiva, positiva y auxiliar de la Pedagogía con campo de investigación propio y método positivo-plural.",
+            "B": "Como una ciencia normativa, especulativa y dependiente de la Filosofía que utiliza exclusivamente métodos cualitativos.",
             "C": "Como una rama de la Psicología Evolutiva centrada únicamente en las relaciones interpersonales dentro del aula.",
             "D": "Como una disciplina histórica y prescriptiva encargada de redactar las leyes educativas de cada Estado."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Desde el punto de vista pedagógico, la Sociología de la Educación se define como una ciencia descriptiva, positiva y auxiliar de la Pedagogía, con campo de investigación propio y método positivo-plural que emplea diversos enfoques y métodos empíricos."
     },
     {
@@ -18,11 +18,11 @@
         "question": "¿Cuál es el objeto de estudio y la función principal de la Sociología de la Educación?",
         "options": {
             "A": "Su objeto es el currículo oficial y su función es diseñar pruebas estandarizadas de rendimiento escolar.",
-            "B": "Su objeto es la conducta individual del estudiante y su función es diagnosticar trastornos del aprendizaje.",
-            "C": "Su objeto es la educación y su función es social, buscando describir y explicar cómo influye el entorno social en ella.",
+            "B": "Su objeto es la educación y su función es social, buscando describir y explicar cómo influye el entorno social en ella.",
+            "C": "Su objeto es la conducta individual del estudiante y su función es diagnosticar trastornos del aprendizaje.",
             "D": "Su objeto es la administración pública y su función es gestionar los recursos financieros de los centros educativos."
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "La Sociología de la Educación tiene como objeto de estudio la educación y cumple una función social, orientándose a describir y explicar la influencia del entorno social en la educación y por qué surgen determinados fenómenos escolares."
     },
     {
@@ -43,12 +43,12 @@
         "num": 4,
         "question": "¿Qué autor introduce el análisis de las desigualdades de género y relaciona la industrialización con el debilitamiento del orden patriarcal y la reforma preescolar mediante el Kindergarten?",
         "options": {
-            "A": "Thorstein Veblen",
+            "A": "Robert K. Merton",
             "B": "Talcott Parsons",
             "C": "Max Weber",
-            "D": "Robert K. Merton"
+            "D": "Thorstein Veblen"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Thorstein Veblen distingue entre clase ociosa y clase trabajadora, introduce el análisis de las desigualdades de género y vincula la industrialización con el debilitamiento del orden patriarcal y el impulso de mujeres acomodadas a la reforma preescolar mediante el Kindergarten."
     },
     {
@@ -58,10 +58,10 @@
         "options": {
             "A": "Entre funciones primarias (familiares) y funciones secundarias (laborales y profesionales).",
             "B": "Entre funciones cognitivas (contenidos teóricos) y funciones afectivas (gestión emocional).",
-            "C": "Entre funciones reproductoras (conservadoras) y funciones transformadoras (emancipadoras).",
-            "D": "Entre funciones manifiestas (declaradas y reconocidas) y funciones latentes (no previstas o no reconocidas)."
+            "C": "Entre funciones manifiestas (declaradas y reconocidas) y funciones latentes (no previstas o no reconocidas).",
+            "D": "Entre funciones reproductoras (conservadoras) y funciones transformadoras (emancipadoras)."
         },
-        "correct": "D",
+        "correct": "C",
         "justification": "Robert K. Merton distingue entre las funciones manifiestas, que son aquellas declaradas y reconocidas explícitamente, y las funciones latentes, que corresponden a efectos no previstos o no reconocidos de las instituciones escolares."
     },
     {
@@ -69,12 +69,12 @@
         "num": 6,
         "question": "¿Cuál es la principal diferencia entre el enfoque funcionalista y la nueva Sociología de la Educación respecto a la escuela?",
         "options": {
-            "A": "El funcionalismo destaca la contribución escolar al orden, la cohesión y la meritocracia, mientras que la nueva Sociología cuestiona su neutralidad y subraya la reproducción social.",
+            "A": "El funcionalismo rechaza el método empírico en educación, mientras que la nueva Sociología aplica exclusivamente análisis estadísticos macroeconómicos.",
             "B": "El funcionalismo analiza las interacciones cotidianas en el aula, mientras que la nueva Sociología estudia únicamente las leyes educativas estatales.",
             "C": "El funcionalismo sostiene que la escuela perpetúa las desigualdades de clase, mientras que la nueva Sociología defiende que la educación garantiza siempre la igualdad de oportunidades.",
-            "D": "El funcionalismo rechaza el método empírico en educación, mientras que la nueva Sociología aplica exclusivamente análisis estadísticos macroeconómicos."
+            "D": "El funcionalismo destaca la contribución escolar al orden, la cohesión y la meritocracia, mientras que la nueva Sociología cuestiona su neutralidad y subraya la reproducción social."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Mientras que el funcionalismo (como en Parsons) subraya el papel de la escuela en el orden, la integración, la meritocracia y la cohesión social, la nueva Sociología de la Educación cuestiona la neutralidad escolar y destaca su papel en la reproducción de desigualdades."
     },
     {
@@ -83,11 +83,11 @@
         "question": "¿Por qué se afirma que la escuela no transmite únicamente conocimientos neutrales?",
         "options": {
             "A": "Porque los docentes carecen de formación científica suficiente para impartir los contenidos de forma objetiva.",
-            "B": "Porque el currículo, la metodología, las normas y la organización de los contenidos también transmiten hábitos, costumbres, valores e ideologías.",
-            "C": "Porque las familias impiden por ley que los centros escolares aborden contenidos científicos o técnicos.",
+            "B": "Porque las familias impiden por ley que los centros escolares aborden contenidos científicos o técnicos.",
+            "C": "Porque el currículo, la metodología, las normas y la organización de los contenidos también transmiten hábitos, costumbres, valores e ideologías.",
             "D": "Porque la educación formal ha sido sustituida completamente por el aprendizaje informal en entornos digitales."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "La escuela no es neutral porque, además de conocimientos, su currículo, metodología, normas y organización transmiten hábitos, costumbres, valores e ideologías, pudiendo presentar los valores dominantes como naturales y reproducir desigualdades."
     },
     {
@@ -96,11 +96,11 @@
         "question": "Desde la perspectiva del materialismo histórico de Karl Marx, ¿qué factor condiciona los fenómenos sociales e influye en la educación que recibe cada persona?",
         "options": {
             "A": "La interiorización simbólica del otro generalizado durante la infancia temprana.",
-            "B": "La distribución meritocrática de las credenciales académicas en el sistema estatal.",
-            "C": "El modo de producción y la organización del trabajo, que estructuran la cultura y la posición social.",
+            "B": "El modo de producción y la organización del trabajo, que estructuran la cultura y la posición social.",
+            "C": "La distribución meritocrática de las credenciales académicas en el sistema estatal.",
             "D": "La legitimidad carismática de los grupos de estatus dentro de las instituciones escolares."
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "Desde el materialismo histórico de Marx, el modo de producción condiciona los fenómenos sociales y el trabajo organiza la cultura y la posición social en el conflicto entre burguesía y proletariado, influyendo así en la educación recibida."
     },
     {
@@ -108,12 +108,12 @@
         "num": 9,
         "question": "En el marco de la teoría de Berger y Luckmann sobre la socialización primaria, ¿qué significa el concepto de «otro generalizado»?",
         "options": {
-            "A": "La adquisición de habilidades técnicas específicas necesarias para desempeñar un puesto en el mercado laboral.",
-            "B": "La construcción del yo mediante la interiorización de las actitudes y expectativas de los demás en la sociedad.",
+            "A": "La construcción del yo mediante la interiorización de las actitudes y expectativas de los demás en la sociedad.",
+            "B": "La adquisición de habilidades técnicas específicas necesarias para desempeñar un puesto en el mercado laboral.",
             "C": "La sustitución radical de los valores familiares previos tras ingresar en una institución total.",
             "D": "La influencia exclusiva de los medios de comunicación de masas en la adolescencia tardía."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Según Berger y Luckmann, durante la socialización primaria el individuo construye su propio yo al interiorizar las actitudes y expectativas de los demás, proceso sintetizado en el concepto de «otro generalizado»."
     },
     {
@@ -121,12 +121,12 @@
         "num": 10,
         "question": "¿Qué diferencia conceptual existe entre la socialización primaria y la resocialización?",
         "options": {
-            "A": "La socialización primaria ocurre en el entorno laboral y la resocialización se produce exclusivamente en la familia.",
-            "B": "La socialización primaria establece la base de la identidad, mientras que la resocialización implica sustituir o transformar la socialización anterior mediante nuevos valores y pautas.",
+            "A": "La socialización primaria establece la base de la identidad, mientras que la resocialización implica sustituir o transformar la socialización anterior mediante nuevos valores y pautas.",
+            "B": "La socialización primaria ocurre en el entorno laboral y la resocialización se produce exclusivamente en la familia.",
             "C": "La socialización primaria solo transmite conocimientos técnicos y la resocialización desarrolla las competencias clave de la LOMLOE.",
             "D": "La socialización primaria es un proceso consciente y voluntario, mientras que la resocialización se limita a la educación infantil."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La socialización primaria constituye la base de la identidad de la persona, mientras que la resocialización consiste en la sustitución o transformación de una socialización anterior a través de nuevos valores, prioridades y pautas."
     },
     {
@@ -134,12 +134,12 @@
         "num": 11,
         "question": "¿Cuál de las siguientes opciones recoge exclusivamente agentes de socialización identificados en el estudio de la socialización continua a lo largo de la vida?",
         "options": {
-            "A": "Familia, iguales, escuela, trabajo, medios de masas y TIC.",
+            "A": "Aprender a conocer, aprender a hacer, aprender a ser y aprender a vivir juntos.",
             "B": "Currículo formal, capital humano, soft skills y meritocracia.",
             "C": "Burguesía, proletariado, clase ociosa y grupos de estatus.",
-            "D": "Aprender a conocer, aprender a hacer, aprender a ser y aprender a vivir juntos."
+            "D": "Familia, iguales, escuela, trabajo, medios de masas y TIC."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La socialización es un proceso continuo a lo largo de toda la vida en el que actúan de forma combinada la familia, el grupo de iguales, la escuela, el trabajo, los medios de comunicación de masas y las TIC."
     },
     {
@@ -148,11 +148,11 @@
         "question": "Un joven inicia su primer empleo tras finalizar sus estudios y debe aprender las normas internas de la empresa, las rutinas del departamento y las expectativas propias de su puesto profesional. ¿A qué etapa o tipo de socialización corresponde principalmente esta situación?",
         "options": {
             "A": "Socialización primaria, porque configura por primera vez el «otro generalizado».",
-            "B": "Socialización secundaria, porque implica la adquisición de roles nuevos en contextos institucionales específicos.",
-            "C": "Resocialización radical, porque anula por completo la identidad construida en la infancia.",
+            "B": "Resocialización radical, porque anula por completo la identidad construida en la infancia.",
+            "C": "Socialización secundaria, porque implica la adquisición de roles nuevos en contextos institucionales específicos.",
             "D": "Educación informal no estructurada, porque carece de cualquier norma o expectativa social."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "La socialización secundaria consiste en la adquisición de roles nuevos y pautas específicas en instituciones y contextos posteriores a la infancia, como el ámbito laboral."
     },
     {
@@ -161,11 +161,11 @@
         "question": "¿Cómo se articula el enfoque de la educación competencial en relación con los elementos que integra y su alcance en el centro educativo?",
         "options": {
             "A": "Integra exclusivamente conocimientos teóricos y se desarrolla únicamente dentro de las materias instrumentales.",
-            "B": "Integra conocimientos, destrezas, aptitudes y actitudes, y no puede limitarse a una asignatura ni al aprendizaje escolar formal.",
+            "B": "Establece una jerarquía estricta donde las competencias técnicas prevalecen sobre las sociales y cívicas.",
             "C": "Se centra únicamente en las competencias digitales y sustituye la participación de la familia en la formación de valores.",
-            "D": "Establece una jerarquía estricta donde las competencias técnicas prevalecen sobre las sociales y cívicas."
+            "D": "Integra conocimientos, destrezas, aptitudes y actitudes, y no puede limitarse a una asignatura ni al aprendizaje escolar formal."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La educación competencial integra conocimientos, destrezas, aptitudes y actitudes, y trasciende los límites de una asignatura concreta o del aprendizaje escolar formal para abarcar distintos contextos vitales."
     },
     {
@@ -200,11 +200,11 @@
         "question": "Según la UNESCO (2012), ¿qué engloba el concepto de habilidades blandas (soft skills) que debe atender la educación actual?",
         "options": {
             "A": "El dominio exclusivo de fórmulas matemáticas, lenguas extranjeras y programación informática.",
-            "B": "Competencias no cognitivas o transferibles como la resolución de problemas, la comunicación, la creatividad, el liderazgo y el emprendimiento.",
+            "B": "Los conocimientos técnicos especializados adquiridos únicamente mediante formación profesional reglada.",
             "C": "La capacidad de memorizar el currículo oficial para superar pruebas externas estandarizadas.",
-            "D": "Los conocimientos técnicos especializados adquiridos únicamente mediante formación profesional reglada."
+            "D": "Competencias no cognitivas o transferibles como la resolución de problemas, la comunicación, la creatividad, el liderazgo y el emprendimiento."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Las habilidades blandas (soft skills) hacen referencia a competencias no cognitivas o transferibles, entre las que se incluyen la resolución de problemas, la comunicación, la creatividad, el liderazgo y el emprendimiento."
     },
     {
@@ -225,12 +225,12 @@
         "num": 18,
         "question": "Un centro de Secundaria organiza un proyecto interdisciplinar en el que el alumnado debe investigar un problema ambiental de su barrio, debatir soluciones en equipo y presentar propuestas ante el ayuntamiento, implicando también a las familias en el seguimiento. ¿Qué principio del enfoque competencial se refleja principalmente en esta práctica?",
         "options": {
-            "A": "La reducción de la enseñanza a la transmisión unidireccional de contenidos teóricos dentro del aula.",
-            "B": "La integración de conocimientos, destrezas y actitudes mediante experiencias transversales que trascienden una única asignatura y buscan una educación integral.",
+            "A": "La integración de conocimientos, destrezas y actitudes mediante experiencias transversales que trascienden una única asignatura y buscan una educación integral.",
+            "B": "La reducción de la enseñanza a la transmisión unidireccional de contenidos teóricos dentro del aula.",
             "C": "La separación estricta entre la función instructiva de la escuela y la función socializadora de la familia.",
             "D": "La prioridad de las funciones latentes de selección social sobre el desarrollo de competencias cívicas."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El proyecto ejemplifica que la educación competencial integra conocimientos, destrezas y actitudes de forma transversal, no se limita a una sola asignatura ni al aula tradicional e involucra a la familia para lograr una educación integral."
     },
     {
@@ -251,12 +251,12 @@
         "num": 20,
         "question": "Un docente observa que en su aula se reproducen dinámicas de exclusión entre grupos de estudiantes procedentes de distintos entornos socioeconómicos y decide analizar cómo las normas implícitas del centro y las expectativas sobre el rendimiento influyen en esa situación. ¿Qué aportación de la Sociología de la Educación está aplicando?",
         "options": {
-            "A": "El uso del análisis sociológico para diagnosticar fenómenos escolares como la discriminación y cuestionar la supuesta neutralidad de las prácticas educativas.",
+            "A": "La reducción del conflicto escolar a factores exclusivamente biológicos e individuales del alumnado adolescente.",
             "B": "La aplicación del concepto de capital humano para calcular la rentabilidad económica individual de cada expediente académico.",
-            "C": "La reducción del conflicto escolar a factores exclusivamente biológicos e individuales del alumnado adolescente.",
+            "C": "El uso del análisis sociológico para diagnosticar fenómenos escolares como la discriminación y cuestionar la supuesta neutralidad de las prácticas educativas.",
             "D": "La sustitución de la función socializadora de la escuela por un modelo de enseñanza exclusivamente virtual."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La Sociología de la Educación permite diagnosticar problemas escolares como la discriminación, la apatía o la violencia, analizando cómo las normas y prácticas educativas no son neutrales y pueden contribuir a reproducir desigualdades."
     }
 ]

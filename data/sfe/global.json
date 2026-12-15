@@ -4,12 +4,12 @@
         "num": 1,
         "question": "¿Qué autor es considerado una figura fundacional de la Sociología de la Educación por situar la educación como un hecho social que debe estudiarse científicamente?",
         "options": {
-            "A": "Karl Marx",
-            "B": "Émile Durkheim",
+            "A": "Émile Durkheim",
+            "B": "Karl Marx",
             "C": "Max Weber",
             "D": "Talcott Parsons"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Émile Durkheim es señalado en el material como una figura fundacional de la Sociología de la Educación, defendiendo que la educación es un hecho social que debe estudiarse científicamente."
     },
     {
@@ -17,12 +17,12 @@
         "num": 2,
         "question": "Según el enfoque estructural-funcionalista en Sociología de la Educación, ¿qué función principal cumple la institución escolar?",
         "options": {
-            "A": "Cuestionar la neutralidad del currículo y evidenciar el conflicto de clases",
+            "A": "Socializar al alumnado en reglas y disposiciones que contribuyen al orden y la cohesión social",
             "B": "Reproducir las relaciones de producción y la ideología dominante",
-            "C": "Socializar al alumnado en reglas y disposiciones que contribuyen al orden y la cohesión social",
+            "C": "Cuestionar la neutralidad del currículo y evidenciar el conflicto de clases",
             "D": "Dividir al alumnado mediante una doble red de escolarización según su origen"
         },
-        "correct": "C",
+        "correct": "A",
         "justification": "El estructural-funcionalismo interpreta la escuela como un órgano que socializa al alumnado en creencias, conocimientos y reglas que favorecen la integración, la cohesión y la igualdad de oportunidades."
     },
     {
@@ -44,11 +44,11 @@
         "question": "En el análisis sociológico de Thorstein Veblen, ¿qué fenómeno relaciona este autor con el debilitamiento del orden patriarcal y la reforma de la educación preescolar?",
         "options": {
             "A": "La expansión de la sociedad post-materialista",
-            "B": "El proceso de industrialización y el movimiento de la Nueva Mujer",
+            "B": "La consolidación de los grupos de estatus burocráticos",
             "C": "La implantación de la segunda transición demográfica",
-            "D": "La consolidación de los grupos de estatus burocráticos"
+            "D": "El proceso de industrialización y el movimiento de la Nueva Mujer"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Veblen relaciona la industrialización con el debilitamiento del orden patriarcal y destaca el papel de mujeres acomodadas en la emancipación, el trabajo asalariado y la reforma preescolar mediante el Kindergarten y el movimiento de la Nueva Mujer."
     },
     {
@@ -70,11 +70,11 @@
         "question": "¿Cuál de las siguientes opciones recoge exactamente los cuatro pilares de la educación formulados por Delors (1996)?",
         "options": {
             "A": "Aprender a pensar, aprender a sentir, aprender a actuar y aprender a convivir",
-            "B": "Aprender a conocer, aprender a hacer, aprender a ser y aprender a vivir juntos",
+            "B": "Aprender a estudiar, aprender a trabajar, aprender a participar y aprender a respetar",
             "C": "Aprender a saber, aprender a emprender, aprender a crear y aprender a colaborar",
-            "D": "Aprender a estudiar, aprender a trabajar, aprender a participar y aprender a respetar"
+            "D": "Aprender a conocer, aprender a hacer, aprender a ser y aprender a vivir juntos"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Los cuatro pilares de la educación propuestos por Delors (1996) son aprender a conocer, aprender a hacer, aprender a ser y aprender a vivir juntos."
     },
     {
@@ -96,11 +96,11 @@
         "question": "A diferencia del estructural-funcionalismo, ¿qué sostiene la nueva Sociología de la Educación respecto a la escuela?",
         "options": {
             "A": "Que garantiza de manera automática la meritocracia y la movilidad social",
-            "B": "Que funciona como un subsistema neutro dedicado exclusivamente a la formación técnica",
-            "C": "Que cuestiona su aparente neutralidad al poder reproducir las clases sociales y la ideología dominante",
+            "B": "Que cuestiona su aparente neutralidad al poder reproducir las clases sociales y la ideología dominante",
+            "C": "Que funciona como un subsistema neutro dedicado exclusivamente a la formación técnica",
             "D": "Que el entorno familiar no ejerce influencia relevante en el capital cultural del alumnado"
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "La nueva Sociología de la Educación cuestiona la neutralidad de la escuela y sostiene que puede reproducir las relaciones de producción, las clases sociales y la ideología dominante."
     },
     {
@@ -108,12 +108,12 @@
         "num": 9,
         "question": "En el estudio de las teorías de la reproducción, ¿qué autores escribieron 'La reproducción' destacando el papel del capital cultural y del origen familiar en la desigualdad escolar?",
         "options": {
-            "A": "Louis Althusser y Talcott Parsons",
-            "B": "Pierre Bourdieu y Jean-Claude Passeron",
+            "A": "Pierre Bourdieu y Jean-Claude Passeron",
+            "B": "Louis Althusser y Talcott Parsons",
             "C": "Christian Baudelot y Roger Establet",
             "D": "Samuel Bowles y Herbert Gintis"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Pierre Bourdieu y Jean-Claude Passeron (1970/2018) son los autores de 'La reproducción', obra en la que destacan el papel del capital cultural y del origen familiar en la desigualdad escolar."
     },
     {
@@ -121,12 +121,12 @@
         "num": 10,
         "question": "¿Qué concepto de Peter Berger y Thomas Luckmann aparece vinculado en el material con la socialización primaria?",
         "options": {
-            "A": "El otro generalizado",
-            "B": "La doble red de escolarización",
+            "A": "La doble red de escolarización",
+            "B": "El otro generalizado",
             "C": "El capital humano",
             "D": "La bondad de ajuste"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "En el material sobre socialización, Berger y Luckmann se asocian con la socialización primaria y el concepto de «otro generalizado»."
     },
     {
@@ -134,12 +134,12 @@
         "num": 11,
         "question": "¿Cuáles son las cuatro funciones principales de la familia identificadas en el estudio de la familia como agente socializador?",
         "options": {
-            "A": "Afectiva o de apoyo, económica, socializadora y asistencial",
-            "B": "Educativa, sanitaria, jurídica y recreativa",
+            "A": "Educativa, sanitaria, jurídica y recreativa",
+            "B": "Afectiva o de apoyo, económica, socializadora y asistencial",
             "C": "Productiva, demográfica, normativa y tecnológica",
             "D": "Instrumental, cognitiva, comunicativa y axiológica"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Las cuatro principales funciones familiares recogidas en el tema son la afectiva o de apoyo, la económica, la socializadora y la asistencial."
     },
     {
@@ -148,11 +148,11 @@
         "question": "En el proceso de socialización familiar, ¿qué diferencia la dimensión de 'contenido' de la dimensión de 'disciplina familiar'?",
         "options": {
             "A": "El contenido es el cómo se socializa mediante normas, y la disciplina es el qué valores se transmiten",
-            "B": "El contenido refiere a qué se socializa (valores, normas, costumbres) y la disciplina a cómo se socializa (estrategias y mecanismos usados por los padres)",
+            "B": "El contenido depende de la escuela y la disciplina familiar depende de las redes informales",
             "C": "El contenido actúa únicamente en la infancia y la disciplina familiar opera exclusivamente en la adolescencia",
-            "D": "El contenido depende de la escuela y la disciplina familiar depende de las redes informales"
+            "D": "El contenido refiere a qué se socializa (valores, normas, costumbres) y la disciplina a cómo se socializa (estrategias y mecanismos usados por los padres)"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La dimensión de contenido responde a qué se socializa (valores, creencias, normas y costumbres), mientras que el aspecto formal o disciplina familiar responde a cómo se socializa (estrategias, normas, supervisión y diálogo)."
     },
     {
@@ -174,11 +174,11 @@
         "question": "Unos progenitores mantienen normas claras y supervisión consistente en el hogar, al tiempo que fomentan el diálogo abierto y muestran un alto nivel de afecto hacia sus hijos. ¿Qué estilo parental ejercen?",
         "options": {
             "A": "Permisivo",
-            "B": "Autoritario",
-            "C": "Democrático",
+            "B": "Democrático",
+            "C": "Autoritario",
             "D": "Negligente"
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "El estilo educativo democrático se caracteriza precisamente por combinar niveles altos tanto en la dimensión de afecto/comunicación como en la de control/disciplina."
     },
     {
@@ -187,11 +187,11 @@
         "question": "¿Qué se entiende por 'pareja LAT' (Living Apart Together) según la clasificación de modelos familiares?",
         "options": {
             "A": "Una pareja con proyecto de vida común formalizado mediante matrimonio civil",
-            "B": "Una relación de pareja estable sin convivencia habitual bajo el mismo techo",
+            "B": "Una unión de hecho con hijos que comparte vivienda con la familia extensa",
             "C": "Una familia reconstituida tras una ruptura previa de ambos miembros",
-            "D": "Una unión de hecho con hijos que comparte vivienda con la familia extensa"
+            "D": "Una relación de pareja estable sin convivencia habitual bajo el mismo techo"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Una pareja LAT (referenciada con Ayuso, 2012) se define como una relación estable sin convivencia habitual bajo el mismo techo."
     },
     {
@@ -200,11 +200,11 @@
         "question": "¿A qué grupo poblacional hace referencia el concepto de 'generación sándwich'?",
         "options": {
             "A": "A jóvenes adultos que retrasan su emancipación por inestabilidad laboral",
-            "B": "A adultos que atienden simultáneamente a sus hijos y a sus progenitores mayores",
-            "C": "A menores que conviven de forma alterna en dos hogares tras un divorcio",
+            "B": "A menores que conviven de forma alterna en dos hogares tras un divorcio",
+            "C": "A adultos que atienden simultáneamente a sus hijos y a sus progenitores mayores",
             "D": "A abuelos que asumen en exclusiva la crianza de sus nietos"
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "La generación sándwich designa a los adultos que asumen el cuidado y atención al mismo tiempo de sus hijos y de sus progenitores mayores."
     },
     {
@@ -226,11 +226,11 @@
         "question": "Según la evidencia recogida en el material (como Musitu y Cava, 2001), ¿qué factor resulta más determinante para el ajuste psicosocial y educativo de los hijos?",
         "options": {
             "A": "La estructura familiar tradicional biparental por encima de cualquier otra variable",
-            "B": "El clima familiar, el apoyo y la implicación educativa parental",
+            "B": "La ausencia total de normas explícitas para evitar conflictos adolescentes",
             "C": "El nivel de renta per cápita del hogar con independencia de la comunicación",
-            "D": "La ausencia total de normas explícitas para evitar conflictos adolescentes"
+            "D": "El clima familiar, el apoyo y la implicación educativa parental"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El material subraya que la estructura familiar por sí sola no determina el ajuste de los hijos, sino que importan especialmente el clima familiar, el apoyo y la implicación educativa."
     },
     {
@@ -238,12 +238,12 @@
         "num": 19,
         "question": "Cuando se afirma que la socialización familiar es 'bidireccional', ¿qué implica este principio?",
         "options": {
-            "A": "Que la familia transmite valores tanto de forma consciente como inconsciente",
-            "B": "Que la influencia entre progenitores e hijos es mutua y no solo de padres a hijos",
+            "A": "Que la influencia entre progenitores e hijos es mutua y no solo de padres a hijos",
+            "B": "Que la familia transmite valores tanto de forma consciente como inconsciente",
             "C": "Que la familia y la escuela ejercen exactamente las mismas funciones educativas",
             "D": "Que la socialización ocurre en dos etapas cerradas: infancia y adultez"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La socialización bidireccional significa que la influencia en el seno familiar es mutua entre progenitores e hijos, transformándose ambos en la interacción."
     },
     {
@@ -264,12 +264,12 @@
         "num": 21,
         "question": "¿Qué ley española de 2005 modificó el Código Civil en materia de derecho a contraer matrimonio?",
         "options": {
-            "A": "Ley 13/2005, de 1 de julio",
+            "A": "Ley Orgánica 3/2020, de 29 de diciembre",
             "B": "Ley 15/2005, de 8 de julio",
             "C": "Ley Orgánica 2/2006, de 3 de mayo",
-            "D": "Ley Orgánica 3/2020, de 29 de diciembre"
+            "D": "Ley 13/2005, de 1 de julio"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La Ley 13/2005, de 1 de julio, modificó el Código Civil en materia de derecho a contraer matrimonio, mientras que la Ley 15/2005 reguló la separación y el divorcio."
     },
     {
@@ -277,12 +277,12 @@
         "num": 22,
         "question": "¿A qué se refiere el concepto de 'bondad de ajuste' en la relación entre el alumnado, su familia y el centro educativo?",
         "options": {
-            "A": "A la coincidencia exacta entre las calificaciones escolares y las expectativas económicas familiares",
-            "B": "Al encaje adecuado entre las variables personales del alumnado y las características de sus entornos ambiental, familiar y escolar",
+            "A": "Al encaje adecuado entre las variables personales del alumnado y las características de sus entornos ambiental, familiar y escolar",
+            "B": "A la coincidencia exacta entre las calificaciones escolares y las expectativas económicas familiares",
             "C": "A la adaptación exclusiva del estudiante a las normas disciplinarias del centro sin modificar el contexto",
             "D": "A la homogeneidad sociocultural entre todas las familias matriculadas en un mismo centro"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El ajuste del alumnado surge de la interacción entre sus variables personales y ambientales; la bondad de ajuste aparece precisamente cuando ambas encajan adecuadamente."
     },
     {
@@ -303,12 +303,12 @@
         "num": 24,
         "question": "Un tutor de ESO prepara una entrevista con la familia de un alumno que presenta bajo rendimiento. Siguiendo las pautas sobre entrevistas con familias, ¿cómo debe plantear el encuentro?",
         "options": {
-            "A": "Centrándose en señalar los errores educativos cometidos en el hogar para corregirlos",
-            "B": "Manteniendo un tono acogedor, no culpabilizador y centrado en objetivos y soluciones compartidas",
+            "A": "Manteniendo un tono acogedor, no culpabilizador y centrado en objetivos y soluciones compartidas",
+            "B": "Centrándose en señalar los errores educativos cometidos en el hogar para corregirlos",
             "C": "Limitándose a leer el boletín de notas de forma unidireccional para ahorrar tiempo",
             "D": "Posponiendo cualquier reunión hasta final de curso para disponer de calificaciones definitivas"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Las entrevistas entre tutoría y familias deben ser habituales, acogedoras, no culpabilizadoras y estar centradas en objetivos y soluciones compartidas."
     },
     {
@@ -316,12 +316,12 @@
         "num": 25,
         "question": "¿Qué tres tipos de barreras pueden explicar una baja participación de las familias en el centro educativo?",
         "options": {
-            "A": "Informativas, organizativas y culturales",
+            "A": "Curriculares, evaluativas y metodológicas",
             "B": "Cognitivas, axiológicas y emocionales",
             "C": "Jurídicas, demográficas y tecnológicas",
-            "D": "Curriculares, evaluativas y metodológicas"
+            "D": "Informativas, organizativas y culturales"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El tema identifica tres tipos de barreras que dificultan la participación familiar en el centro escolar: informativas, organizativas y culturales."
     },
     {
@@ -329,12 +329,12 @@
         "num": 26,
         "question": "¿Sobre qué cuatro pilares se apoya la armonía familiar para favorecer el desarrollo y aprendizaje del alumnado?",
         "options": {
-            "A": "Comunicación empática, resolución dialogada de conflictos, disciplina consistente y vínculo afectivo",
+            "A": "Homogeneidad de creencias, ausencia de discrepancias, horarios estrictos y delegación escolar",
             "B": "Autoridad rígida, supervisión académica constante, premios materiales y aislamiento digital",
-            "C": "Homogeneidad de creencias, ausencia de discrepancias, horarios estrictos y delegación escolar",
+            "C": "Comunicación empática, resolución dialogada de conflictos, disciplina consistente y vínculo afectivo",
             "D": "Evaluación continua, tutorización externa, actividades extraescolares y control parental"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La armonía familiar se sustenta en cuatro elementos clave: comunicación empática, resolución dialogada de conflictos, disciplina consistente y vínculo afectivo."
     },
     {
@@ -342,12 +342,12 @@
         "num": 27,
         "question": "¿Cuál de las siguientes funciones corresponde específicamente al rol del tutor en su relación con las familias?",
         "options": {
-            "A": "Informar, asesorar, escuchar, coordinar y facilitar la cooperación educativa",
+            "A": "Sustituir a los progenitores en la toma de decisiones sobre la crianza afectiva",
             "B": "Evaluar el nivel socioeconómico del hogar para determinar las calificaciones",
-            "C": "Sustituir a los progenitores en la toma de decisiones sobre la crianza afectiva",
+            "C": "Informar, asesorar, escuchar, coordinar y facilitar la cooperación educativa",
             "D": "Restringir el contacto con las familias únicamente a casos de sanción disciplinaria"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El tutor cumple el papel de informar, asesorar, escuchar, coordinar y facilitar la cooperación educativa continua entre el centro y las familias."
     },
     {
@@ -355,12 +355,12 @@
         "num": 28,
         "question": "Un equipo directivo detecta que las familias migrantes apenas acuden a las reuniones porque las circulares solo se envían en un idioma técnico y las reuniones coinciden con sus jornadas laborales. ¿Qué barreras están operando principalmente?",
         "options": {
-            "A": "Barreras culturales, informativas y organizativas",
-            "B": "Barreras estrictamente cognitivas e instrumentales",
+            "A": "Barreras estrictamente cognitivas e instrumentales",
+            "B": "Barreras culturales, informativas y organizativas",
             "C": "Barreras legales derivadas de la LOE",
             "D": "Barreras de resocialización terciaria"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El lenguaje técnico y la falta de adaptación idiomática constituyen barreras informativas y culturales, mientras que la incompatibilidad de horarios representa una barrera organizativa del centro."
     },
     {
@@ -382,11 +382,11 @@
         "question": "En el modelo TPACK, ¿qué representa el componente PCK (Pedagogical Content Knowledge)?",
         "options": {
             "A": "El dominio técnico de los dispositivos y programas informáticos",
-            "B": "El conocimiento de cómo las herramientas tecnológicas modifican el aula",
-            "C": "La capacidad de transformar un contenido disciplinar para hacerlo comprensible al alumnado",
+            "B": "La capacidad de transformar un contenido disciplinar para hacerlo comprensible al alumnado",
+            "C": "El conocimiento de cómo las herramientas tecnológicas modifican el aula",
             "D": "La integración simultánea de tecnología, pedagogía y contenido en un contexto"
         },
-        "correct": "C",
+        "correct": "B",
         "justification": "PCK (conocimiento pedagógico del contenido) consiste en saber transformar un contenido específico de la materia para que el alumnado pueda comprenderlo y aprenderlo."
     },
     {
@@ -395,11 +395,11 @@
         "question": "Según la 'regla de examen' destacada en el modelo TPACK, ¿qué aspecto es esencial para una integración eficaz de las tecnologías?",
         "options": {
             "A": "La suma aislada de los conocimientos técnico, pedagógico y disciplinar",
-            "B": "La interacción entre los conocimientos y la consideración del contexto educativo",
+            "B": "La sustitución de la metodología didáctica por plataformas digitales estandarizadas",
             "C": "El dominio exclusivo del conocimiento tecnológico (TK) por encima de la materia",
-            "D": "La sustitución de la metodología didáctica por plataformas digitales estandarizadas"
+            "D": "La interacción entre los conocimientos y la consideración del contexto educativo"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El modelo TPACK no consiste en sumar tres conocimientos aislados, sino en su interacción dinámica, incorporando además el contexto educativo que condiciona qué combinación es adecuada."
     },
     {
@@ -421,11 +421,11 @@
         "question": "Un profesor de Historia diseña una actividad preguntándose «¿Qué y cómo aprenderán mejor mis alumnos el concepto de transición política utilizando esta línea de tiempo interactiva?». ¿En qué enfoque se sitúa?",
         "options": {
             "A": "Enfoque TIC centrado en el soporte",
-            "B": "Enfoque TAC centrado en el aprendizaje y el conocimiento",
+            "B": "Enfoque instrumental de Prensky (2001)",
             "C": "Enfoque de dotación tecnológica según Cobo (2016)",
-            "D": "Enfoque instrumental de Prensky (2001)"
+            "D": "Enfoque TAC centrado en el aprendizaje y el conocimiento"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La pregunta clave del enfoque TAC es «¿Qué y cómo aprenderemos mejor con ella?», frente a la pregunta instrumental de las TIC («¿Qué herramienta usamos?»)."
     },
     {
@@ -434,11 +434,11 @@
         "question": "¿Qué idea central aporta Cristóbal Cobo (2016) respecto a la incorporación de tecnología en los centros educativos?",
         "options": {
             "A": "Que dotar de dispositivos digitales a las aulas garantiza automáticamente la innovación educativa",
-            "B": "Que equipar no equivale a transformar, siendo necesarios cambios profesionales y organizativos",
+            "B": "Que la competencia digital debe adquirirse únicamente en la etapa adulta",
             "C": "Que los nacidos después de 1990 poseen competencia digital innata sin necesidad de formación",
-            "D": "Que la competencia digital debe adquirirse únicamente en la etapa adulta"
+            "D": "Que equipar no equivale a transformar, siendo necesarios cambios profesionales y organizativos"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Cobo (2016) advierte que equipar tecnológicamente los centros no equivale a transformar la educación, ya que se requieren cambios profesionales y organizativos."
     },
     {
@@ -446,12 +446,12 @@
         "num": 35,
         "question": "¿Cuáles son las cinco dimensiones de la alfabetización o competencia digital propuestas por Área y Pessoa (2012)?",
         "options": {
-            "A": "Instrumental, cognitiva, comunicativa, axiológica y emocional",
+            "A": "Informativa, organizativa, cultural, social y ética",
             "B": "Técnica, pedagógica, curricular, evaluativa y contextual",
-            "C": "Informativa, organizativa, cultural, social y ética",
+            "C": "Instrumental, cognitiva, comunicativa, axiológica y emocional",
             "D": "Crítica, creativa, segura, participativa y colaborativa"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Área y Pessoa (2012) estructuran la competencia digital en cinco dimensiones: instrumental, cognitiva, comunicativa, axiológica y emocional."
     },
     {
@@ -459,12 +459,12 @@
         "num": 36,
         "question": "¿Qué distinción conceptual realiza Mario Kaplún (1998) entre 'comunicar' y 'comunicarse'?",
         "options": {
-            "A": "Comunicar es dialogar y compartir, mientras que comunicarse es transmitir información",
-            "B": "Comunicar es transmitir, mientras que comunicarse implica dialogar y compartir",
+            "A": "Comunicar es transmitir, mientras que comunicarse implica dialogar y compartir",
+            "B": "Comunicar es dialogar y compartir, mientras que comunicarse es transmitir información",
             "C": "Comunicar requiere medios digitales y comunicarse solo ocurre de forma presencial",
             "D": "Comunicar es un proceso bidireccional y comunicarse es un acto unidireccional"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Kaplún (1998) distingue entre comunicar (acto de transmitir) y comunicarse (proceso de dialogar y compartir en reciprocidad)."
     },
     {
@@ -472,12 +472,12 @@
         "num": 37,
         "question": "¿Cuántas áreas y competencias comprende el marco europeo DigComp 2.0 (2016) recogido en el temario?",
         "options": {
-            "A": "Cinco áreas y 21 competencias",
+            "A": "Cuatro áreas y 16 competencias",
             "B": "Siete áreas y 15 competencias",
-            "C": "Cuatro áreas y 16 competencias",
+            "C": "Cinco áreas y 21 competencias",
             "D": "Nueve áreas y 27 competencias"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El marco europeo DigComp 2.0 (2016) se estructura en cinco áreas y 21 competencias digitales."
     },
     {
@@ -498,12 +498,12 @@
         "num": 39,
         "question": "¿Qué conclusión relevante extraen los datos de PISA 2025 / OCDE (2026) citados en el material sobre el uso digital en educación?",
         "options": {
-            "A": "Que a mayor número de horas frente a pantallas siempre se obtiene mejor rendimiento académico",
-            "B": "Que el propósito y la intensidad del uso digital importan, y que asociación no equivale a causalidad",
+            "A": "Que el propósito y la intensidad del uso digital importan, y que asociación no equivale a causalidad",
+            "B": "Que a mayor número de horas frente a pantallas siempre se obtiene mejor rendimiento académico",
             "C": "Que el uso de herramientas digitales elimina por completo las desigualdades de origen social",
             "D": "Que el alumnado considerado nativo digital no requiere orientación docente para buscar información"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El material señala respecto a PISA 2025 / OCDE (2026) que tanto el propósito como la intensidad del uso digital son determinantes, advirtiendo además que la asociación estadística no implica causalidad."
     },
     {
@@ -512,11 +512,11 @@
         "question": "¿Qué diferencia establece el tema sobre habilidades socioeducativas entre 'habilidades sociales' y 'competencia social'?",
         "options": {
             "A": "Las habilidades sociales son innatas y la competencia social se adquiere en la escuela",
-            "B": "Las habilidades sociales son conductas específicas, aprendidas y ajustadas al contexto, mientras que la competencia social es la valoración global que se apoya en ellas",
+            "B": "Las habilidades sociales corresponden al ámbito emocional y la competencia social al ámbito cognitivo",
             "C": "Las habilidades sociales se aplican solo con el alumnado y la competencia social solo con las familias",
-            "D": "Las habilidades sociales corresponden al ámbito emocional y la competencia social al ámbito cognitivo"
+            "D": "Las habilidades sociales son conductas específicas, aprendidas y ajustadas al contexto, mientras que la competencia social es la valoración global que se apoya en ellas"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Las habilidades sociales se definen como conductas específicas, aprendidas y ajustadas a la situación y contexto cultural, mientras que la competencia social es la valoración global sustentada en dichas habilidades."
     },
     {
@@ -538,11 +538,11 @@
         "question": "Según la clasificación de estilos de relación de Caballo (1993), ¿qué caracteriza al estilo asertivo frente al pasivo y al agresivo?",
         "options": {
             "A": "Evitar expresar las propias opiniones para no generar conflicto con los demás",
-            "B": "Expresar y defender los propios derechos y opiniones respetando los de los demás",
+            "B": "Ceder sistemáticamente ante las demandas ajenas ocultando el malestar emocional",
             "C": "Imponer el propio criterio vulnerando los derechos del interlocutor para lograr el objetivo",
-            "D": "Ceder sistemáticamente ante las demandas ajenas ocultando el malestar emocional"
+            "D": "Expresar y defender los propios derechos y opiniones respetando los de los demás"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La asertividad permite expresar y defender lo propio respetando simultáneamente los derechos y la dignidad de los demás, a diferencia de la pasividad y la agresión."
     },
     {
@@ -564,11 +564,11 @@
         "question": "¿En qué consiste la técnica del 'parafraseo' dentro de la escucha reflexiva?",
         "options": {
             "A": "En repetir palabra por palabra el discurso del interlocutor sin alterar ninguna expresión",
-            "B": "En reformular con propias palabras lo que se ha entendido del mensaje del interlocutor",
+            "B": "En interrumpir el relato emocional para ofrecer inmediatamente una solución técnica",
             "C": "En formular preguntas cerradas para verificar la veracidad de los hechos relatados",
-            "D": "En interrumpir el relato emocional para ofrecer inmediatamente una solución técnica"
+            "D": "En reformular con propias palabras lo que se ha entendido del mensaje del interlocutor"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El parafraseo es una técnica de escucha reflexiva que consiste en reformular lo entendido para confirmar la comprensión y demostrar atención empática."
     },
     {
@@ -589,12 +589,12 @@
         "num": 46,
         "question": "Según Tapia-Gutiérrez y Cubo-Delgado (2017), ¿qué consecuencias tiene una buena relación entre familia y profesorado?",
         "options": {
-            "A": "Mejora el clima del centro y la comunicación, repercutiendo positivamente en el aprendizaje y rendimiento del alumnado",
-            "B": "Reduce la necesidad de realizar seguimiento tutorial durante la etapa de Educación Secundaria",
+            "A": "Reduce la necesidad de realizar seguimiento tutorial durante la etapa de Educación Secundaria",
+            "B": "Mejora el clima del centro y la comunicación, repercutiendo positivamente en el aprendizaje y rendimiento del alumnado",
             "C": "Sustituye la intervención de los departamentos de orientación en los conflictos familiares",
             "D": "Garantiza que todas las familias adopten un estilo parental democrático de forma inmediata"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Tapia-Gutiérrez y Cubo-Delgado (2017) señalan que una buena relación familia-profesorado mejora el clima del centro y la comunicación, lo que repercute en el aprendizaje y el rendimiento, favoreciendo aprendizajes duraderos."
     },
     {
@@ -602,12 +602,12 @@
         "num": 47,
         "question": "¿Qué cualidades propone cultivar Palomero-Fernández (2009) en el profesorado para desarrollar su competencia socioemocional?",
         "options": {
-            "A": "Disposición fenomenológica, autonomía, responsabilidad, independencia de criterio y disposición cooperadora",
+            "A": "Extroversión comunicativa, liderazgo carismático, flexibilidad normativa, intuición y competitividad",
             "B": "Autoridad jerárquica, distancia emocional, dominio técnico, rigor sancionador y neutralidad afectiva",
-            "C": "Extroversión comunicativa, liderazgo carismático, flexibilidad normativa, intuición y competitividad",
+            "C": "Disposición fenomenológica, autonomía, responsabilidad, independencia de criterio y disposición cooperadora",
             "D": "Competencia digital avanzada, dominio curricular, erudición teórica, evaluación objetiva y obediencia institucional"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Palomero-Fernández (2009) propone desarrollar la disposición fenomenológica (percibir los propios pensamientos, emociones y conductas), la autonomía, la responsabilidad, la independencia de criterio y la disposición cooperadora."
     },
     {
@@ -628,12 +628,12 @@
         "num": 49,
         "question": "¿Qué tres tipos de destrezas distingue el temario dentro de las habilidades socioeducativas del profesorado?",
         "options": {
-            "A": "Pensar, sentir y actuar",
+            "A": "Escuchar, hablar y negociar",
             "B": "Conocer, hacer y convivir",
-            "C": "Escuchar, hablar y negociar",
+            "C": "Pensar, sentir y actuar",
             "D": "Observar, planificar y evaluar"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El material sobre habilidades socioeducativas distingue tres tipos de destrezas: pensar, sentir y actuar, junto a seis grupos de habilidades y siete claves de comunicación eficaz."
     },
     {
@@ -641,12 +641,12 @@
         "num": 50,
         "question": "De acuerdo con Díaz Fouz (2014), ¿qué papel desempeñan las familias y los docentes respecto al desarrollo socioemocional del alumnado?",
         "options": {
-            "A": "Actúan como modelos del desarrollo socioemocional, vinculándose el autoconcepto docente con la eficacia profesional y el rendimiento del alumnado",
+            "A": "Influyen únicamente en la etapa infantil, perdiendo relevancia como modelos en la adolescencia",
             "B": "Deben delegar la educación emocional exclusivamente en especialistas externos para mantener la objetividad",
-            "C": "Influyen únicamente en la etapa infantil, perdiendo relevancia como modelos en la adolescencia",
+            "C": "Actúan como modelos del desarrollo socioemocional, vinculándose el autoconcepto docente con la eficacia profesional y el rendimiento del alumnado",
             "D": "Su impacto depende exclusivamente de la formación teórica recibida en psicología clínica"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Díaz Fouz (2014) sostiene que familias y docentes son modelos del desarrollo socioemocional y vincula el autoconcepto positivo del docente con su eficacia profesional y con el desarrollo y rendimiento del alumnado."
     },
     {
@@ -654,12 +654,12 @@
         "num": 51,
         "question": "Según la definición pedagógica recogida en el material, ¿cómo se caracteriza epistemológicamente la Sociología de la Educación?",
         "options": {
-            "A": "Como una ciencia descriptiva, positiva y auxiliar de la Pedagogía con método positivo-plural",
-            "B": "Como una rama normativa de la Filosofía dedicada a prescribir los fines ideales de la enseñanza",
+            "A": "Como una rama normativa de la Filosofía dedicada a prescribir los fines ideales de la enseñanza",
+            "B": "Como una ciencia descriptiva, positiva y auxiliar de la Pedagogía con método positivo-plural",
             "C": "Como una disciplina psicológica centrada en los procesos cognitivos individuales del aprendizaje",
             "D": "Como una ciencia exclusivamente teórica que prescinde de enfoques y métodos empíricos"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El material define la Sociología de la Educación, desde el punto de vista pedagógico, como una ciencia descriptiva, positiva y auxiliar de la Pedagogía, con campo de investigación propio y método positivo-plural que emplea enfoques y métodos empíricos."
     },
     {
@@ -668,11 +668,11 @@
         "question": "¿Cuál de las siguientes preguntas corresponde específicamente a la escala de análisis de la macrosociología de la educación?",
         "options": {
             "A": "¿Cómo influyen las relaciones cotidianas entre alumnado y profesorado en la dinámica del aula?",
-            "B": "¿Cómo influye la desigualdad social en las oportunidades educativas y el sistema educativo?",
+            "B": "¿De qué manera negocia un docente las normas de convivencia en su grupo de tutoría?",
             "C": "¿Qué roles informales surgen dentro de un grupo de iguales durante el recreo escolar?",
-            "D": "¿De qué manera negocia un docente las normas de convivencia en su grupo de tutoría?"
+            "D": "¿Cómo influye la desigualdad social en las oportunidades educativas y el sistema educativo?"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La macrosociología analiza las relaciones amplias entre sociedad y educación (estructura social, instituciones, clases, políticas y sistema educativo), respondiendo a cuestiones como la influencia de la desigualdad social en las oportunidades educativas."
     },
     {
@@ -680,12 +680,12 @@
         "num": 53,
         "question": "En el contexto de la Revolución Industrial, ¿qué relación establece Karl Marx entre el modo de producción y la educación?",
         "options": {
-            "A": "El modo de producción condiciona los fenómenos sociales y la organización del trabajo influye en la educación que recibe cada persona",
+            "A": "La educación neutraliza el conflicto de clases al homogeneizar las posiciones sociales de partida",
             "B": "El modo de producción es independiente de la cultura escolar y garantiza la movilidad meritocrática",
             "C": "La institución escolar determina por sí sola las relaciones económicas entre burguesía y proletariado",
-            "D": "La educación neutraliza el conflicto de clases al homogeneizar las posiciones sociales de partida"
+            "D": "El modo de producción condiciona los fenómenos sociales y la organización del trabajo influye en la educación que recibe cada persona"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Desde el materialismo histórico de Marx, el modo de producción condiciona los fenómenos sociales, de modo que el trabajo organiza la cultura y la posición social, influyendo en la educación que recibe cada persona."
     },
     {
@@ -706,12 +706,12 @@
         "num": 55,
         "question": "Aunque Max Weber no formuló una teoría específica de la Sociología de la Educación, ¿qué conceptos suyos influyen en la corriente neoweberiana?",
         "options": {
-            "A": "La dominación simbólica, el poder, la legitimidad y los grupos de estatus",
-            "B": "La doble red de escolarización y los aparatos ideológicos del Estado",
+            "A": "La doble red de escolarización y los aparatos ideológicos del Estado",
+            "B": "La dominación simbólica, el poder, la legitimidad y los grupos de estatus",
             "C": "Las funciones manifiestas y latentes del subsistema escolar",
             "D": "La distinción entre clase ociosa y clase trabajadora en el Kindergarten"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Weber estudia la acción social, el poder, la dominación y la legitimidad; sus ideas sobre dominación simbólica y grupos de estatus influyen posteriormente en la corriente neoweberiana."
     },
     {
@@ -719,12 +719,12 @@
         "num": 56,
         "question": "En el marco curricular de la LOMLOE recogido en el temario, ¿qué elemento conecta las competencias clave con los saberes básicos y los criterios de evaluación?",
         "options": {
-            "A": "Las competencias específicas",
-            "B": "Los objetivos generales de etapa",
+            "A": "Los objetivos generales de etapa",
+            "B": "Las competencias específicas",
             "C": "Las funciones latentes del centro",
             "D": "Los pilares del Informe Delors"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Según la tabla de conceptos curriculares LOMLOE, las competencias específicas son los desempeños que el alumnado debe desplegar en actividades o situaciones y conectan las competencias clave con los saberes básicos y los criterios de evaluación."
     },
     {
@@ -732,12 +732,12 @@
         "num": 57,
         "question": "¿Cuál es la diferencia normativa entre la Ley Orgánica 3/2020 (LOMLOE) y el Real Decreto 217/2022 respecto a las ocho competencias clave en Educación Secundaria Obligatoria?",
         "options": {
-            "A": "La LOMLOE modifica la LO 2/2006, mientras que el artículo 11 y el anexo I del RD 217/2022 enumeran expresamente las ocho competencias clave y regulan el Perfil de salida para ESO",
+            "A": "La LOMLOE jerarquiza las ocho competencias según su carga lectiva y el RD 217/2022 elimina el Perfil de salida",
             "B": "La LOMLOE regula únicamente el Bachillerato y el RD 217/2022 establece las enseñanzas mínimas de Educación Infantil",
             "C": "El RD 217/2022 deroga por completo la Ley Orgánica 2/2006 y sustituye las competencias clave por saberes memorísticos",
-            "D": "La LOMLOE jerarquiza las ocho competencias según su carga lectiva y el RD 217/2022 elimina el Perfil de salida"
+            "D": "La LOMLOE modifica la LO 2/2006, mientras que el artículo 11 y el anexo I del RD 217/2022 enumeran expresamente las ocho competencias clave y regulan el Perfil de salida para ESO"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La precisión normativa del material aclara que la LO 3/2020 modifica la LO 2/2006, mientras que para ESO es el artículo 11 y el anexo I del Real Decreto 217/2022, de 29 de marzo, donde se enumeran las ocho competencias clave y se regula el Perfil de salida."
     },
     {
@@ -758,12 +758,12 @@
         "num": 59,
         "question": "En el análisis de Émile Durkheim sobre la función socializadora de la escuela, ¿qué diferencia la 'dimensión instrumental' de la 'dimensión expresiva'?",
         "options": {
-            "A": "La instrumental refiere a habilidades y capacidades cognitivas para la vida adulta, y la expresiva a la interiorización de valores sociales para integrarse en la sociedad",
-            "B": "La instrumental consiste en la obediencia a las normas familiares, y la expresiva en el dominio de las herramientas digitales del aula",
+            "A": "La instrumental consiste en la obediencia a las normas familiares, y la expresiva en el dominio de las herramientas digitales del aula",
+            "B": "La instrumental refiere a habilidades y capacidades cognitivas para la vida adulta, y la expresiva a la interiorización de valores sociales para integrarse en la sociedad",
             "C": "La instrumental evalúa la conducta moral del alumnado, y la expresiva mide exclusivamente sus calificaciones académicas",
             "D": "La instrumental se desarrolla en la familia durante la infancia, y la expresiva corresponde únicamente a la formación profesional"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "En el esquema sobre Durkheim, la dimensión instrumental es la adquisición de habilidades y capacidades cognitivas para desenvolverse en la vida adulta, mientras que la expresiva es la adquisición e interiorización de valores sociales necesarios para integrarse en la sociedad."
     },
     {
@@ -771,12 +771,12 @@
         "num": 60,
         "question": "Según Talcott Parsons, ¿sobre qué dos tipos de criterios clasifica y selecciona la escuela al alumnado de cara a la futura distribución del trabajo?",
         "options": {
-            "A": "Criterios cognitivos (resultados en contenidos curriculares) y criterios morales o de conducta (responsabilidad y disciplina)",
+            "A": "Criterios de edad cronológica y criterios de afiliación cultural de los progenitores",
             "B": "Criterios socioeconómicos (renta familiar) y criterios geográficos (lugar de residencia)",
-            "C": "Criterios de edad cronológica y criterios de afiliación cultural de los progenitores",
+            "C": "Criterios cognitivos (resultados en contenidos curriculares) y criterios morales o de conducta (responsabilidad y disciplina)",
             "D": "Criterios de currículo oculto y criterios de capital simbólico heredado"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Parsons señala que la clasificación escolar se basa en criterios cognitivos (resultados de aprendizaje) y criterios morales o de conducta (responsabilidad, disciplina y comportamiento hacia el aprendizaje, compañeros y profesorado)."
     },
     {
@@ -797,12 +797,12 @@
         "num": 62,
         "question": "¿Qué autores dentro de las teorías de la reproducción escribieron 'La escuela capitalista en Francia' y se vinculan con la idea de una doble red de escolarización?",
         "options": {
-            "A": "Christian Baudelot y Roger Establet",
+            "A": "Pierre Bourdieu y Jean-Claude Passeron",
             "B": "Samuel Bowles y Herbert Gintis",
-            "C": "Pierre Bourdieu y Jean-Claude Passeron",
+            "C": "Christian Baudelot y Roger Establet",
             "D": "Émile Durkheim y Talcott Parsons"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Christian Baudelot y Roger Establet (1971/1976) son los autores de 'La escuela capitalista en Francia' y se relacionan en el material con la noción de una doble red de escolarización."
     },
     {
@@ -810,12 +810,12 @@
         "num": 63,
         "question": "¿Qué autor es señalado en el material como iniciador de las teorías de la reproducción en Sociología de la Educación (1970/1988)?",
         "options": {
-            "A": "Louis Althusser",
+            "A": "Max Weber",
             "B": "Robert K. Merton",
             "C": "Thorstein Veblen",
-            "D": "Max Weber"
+            "D": "Louis Althusser"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La tabla de autores de la reproducción identifica explícitamente a Louis Althusser (1970/1988) como quien inicia las teorías de la reproducción en sociología de la educación."
     },
     {
@@ -823,12 +823,12 @@
         "num": 64,
         "question": "Un centro educativo aplica exactamente las mismas pruebas lingüísticas y normas formales a todo su alumnado, pero los estudiantes procedentes de hogares con mayor capital cultural obtienen sistemáticamente mejores resultados. ¿Cómo explican este fenómeno Bourdieu y Passeron?",
         "options": {
-            "A": "La escuela aparenta neutralidad mediante reglas formalmente iguales, pero favorece a quienes ya dominan los códigos culturales valorados por la institución",
-            "B": "Las pruebas objetivas demuestran que la escuela garantiza la igualdad real de oportunidades al margen del entorno familiar",
+            "A": "Las pruebas objetivas demuestran que la escuela garantiza la igualdad real de oportunidades al margen del entorno familiar",
+            "B": "La escuela aparenta neutralidad mediante reglas formalmente iguales, pero favorece a quienes ya dominan los códigos culturales valorados por la institución",
             "C": "Se trata de una situación patológica excepcional derivada de una mala gestión directiva del centro",
             "D": "El rendimiento desigual obedece únicamente a diferencias genéticas en extraversión y neuroticismo"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Para Bourdieu y Passeron, la escuela parece neutral al aplicar reglas formalmente iguales, pero esas prácticas favorecen a quienes ya poseen el lenguaje y los códigos culturales valorados por la institución, agravando las diferencias de partida."
     },
     {
@@ -836,12 +836,12 @@
         "num": 65,
         "question": "¿Cuáles son las cuatro funciones sociales principales de la escuela identificadas en el estudio de las funciones sociales de la educación?",
         "options": {
-            "A": "Preparar para el trabajo, distribuir posiciones sociales, integrar y controlar socialmente, y formar ciudadanía",
+            "A": "Acreditar títulos universitarios, sustituir a la familia en la crianza, seleccionar élites políticas y regular el mercado laboral",
             "B": "Custodiar menores, financiar servicios públicos, homogeneizar creencias religiosas y suprimir el conflicto político",
-            "C": "Acreditar títulos universitarios, sustituir a la familia en la crianza, seleccionar élites políticas y regular el mercado laboral",
+            "C": "Preparar para el trabajo, distribuir posiciones sociales, integrar y controlar socialmente, y formar ciudadanía",
             "D": "Transmitir saberes técnicos, eliminar la estratificación social, fomentar el consumo y estandarizar el ocio"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El material enumera cuatro funciones sociales principales de la escuela: preparar para el trabajo, distribuir posiciones sociales, integrar y controlar socialmente, y formar ciudadanía."
     },
     {
@@ -849,12 +849,12 @@
         "num": 66,
         "question": "Además de las dimensiones formal y real del currículo, ¿qué otras dos dimensiones curriculares destaca el temario para explicar que no todo lo que se aprende está escrito ni todo lo relevante se enseña?",
         "options": {
-            "A": "Currículo oculto y currículo nulo",
+            "A": "Currículo manifiesto y currículo compensatorio",
             "B": "Currículo transversal y currículo optativo",
             "C": "Currículo expresivo y currículo instrumental",
-            "D": "Currículo manifiesto y currículo compensatorio"
+            "D": "Currículo oculto y currículo nulo"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El currículo presenta cuatro dimensiones: formal, real, oculta y nula, reflejando que no todo lo que se aprende está escrito (oculto) y no todo lo relevante llega a enseñarse (nulo)."
     },
     {
@@ -862,12 +862,12 @@
         "num": 67,
         "question": "¿Cómo caracteriza el material la transición contemporánea entre la escuela y el mundo del trabajo?",
         "options": {
-            "A": "Como trayectorias más flexibles, inciertas y discontinuas, acompañadas de la exigencia de formación continua",
+            "A": "Como una desconexión total entre las credenciales educativas y el acceso al empleo",
             "B": "Como un paso único, lineal y definitivo tras finalizar la educación obligatoria",
             "C": "Como un proceso garantizado por la posesión de un título académico sin necesidad de actualización posterior",
-            "D": "Como una desconexión total entre las credenciales educativas y el acceso al empleo"
+            "D": "Como trayectorias más flexibles, inciertas y discontinuas, acompañadas de la exigencia de formación continua"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La transición escuela-trabajo ha dejado de ser un paso único y definitivo: predominan trayectorias flexibles, inciertas y discontinuas junto con la exigencia de formación continua."
     },
     {
@@ -888,12 +888,12 @@
         "num": 69,
         "question": "Según el material sobre socialización, ¿qué dos rasgos de personalidad vinculados a la genética se mencionan expresamente como factores que modulan la socialización?",
         "options": {
-            "A": "Extraversión y neuroticismo",
+            "A": "Introversión y empatía cognitiva",
             "B": "Impulsividad y resiliencia",
-            "C": "Introversión y empatía cognitiva",
+            "C": "Extraversión y neuroticismo",
             "D": "Apertura a la experiencia y autocontrol"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Al analizar los factores que modulan la socialización, el texto indica que influye la genética y menciona especialmente la extraversión y el neuroticismo, junto con los factores ambientales."
     },
     {
@@ -901,12 +901,12 @@
         "num": 70,
         "question": "¿Qué tendencia describe el material respecto a la relación entre el nivel educativo de los progenitores y sus prácticas de socialización familiar?",
         "options": {
-            "A": "Niveles educativos más altos se asocian con mayor énfasis en autonomía, razonamiento y expresión emocional, y niveles más bajos con mayor énfasis en obediencia y conformidad",
-            "B": "Niveles educativos más altos se asocian con disciplina autoritaria rígida, y niveles más bajos con estilos educativos permisivos",
+            "A": "Niveles educativos más altos se asocian con disciplina autoritaria rígida, y niveles más bajos con estilos educativos permisivos",
+            "B": "Niveles educativos más altos se asocian con mayor énfasis en autonomía, razonamiento y expresión emocional, y niveles más bajos con mayor énfasis en obediencia y conformidad",
             "C": "El nivel educativo de los progenitores no guarda ninguna relación observable con las estrategias de crianza",
             "D": "Niveles educativos más bajos favorecen la expresión emocional libre mientras los más altos priorizan la conformidad acrítica"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El material recoge como tendencia (no regla universal) que niveles educativos parentales más altos se asocian con mayor énfasis en autonomía, razonamiento y expresión emocional, mientras que niveles más bajos enfatizan más la obediencia y conformidad."
     },
     {
@@ -927,12 +927,12 @@
         "num": 72,
         "question": "Unos padres muestran un nivel bajo de afecto y comunicación hacia su hijo adolescente, pero imponen normas muy estrictas, control rígido y escaso margen para el diálogo. ¿A qué estilo educativo parental de López (2005) corresponde este perfil?",
         "options": {
-            "A": "Autoritario",
+            "A": "Indulgente",
             "B": "Permisivo",
             "C": "Democrático",
-            "D": "Indulgente"
+            "D": "Autoritario"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "En el esquema de dos dimensiones de López (2005), el estilo autoritario combina un alto control/disciplina con un bajo nivel de afecto/comunicación."
     },
     {
@@ -940,12 +940,12 @@
         "num": 73,
         "question": "¿Qué caracteriza al estilo educativo parental 'permisivo' en función de las dimensiones de afecto/comunicación y control/disciplina?",
         "options": {
-            "A": "Alto nivel de afecto y comunicación combinado con bajo nivel de control y disciplina",
-            "B": "Bajo nivel de afecto y comunicación combinado con bajo nivel de control y disciplina",
+            "A": "Bajo nivel de afecto y comunicación combinado con bajo nivel de control y disciplina",
+            "B": "Alto nivel de afecto y comunicación combinado con bajo nivel de control y disciplina",
             "C": "Alto nivel de afecto y comunicación combinado con alto nivel de control y disciplina",
             "D": "Bajo nivel de afecto y comunicación combinado con alto nivel de control y disciplina"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El estilo permisivo se define por presentar altos niveles de afecto y comunicación junto con bajos niveles de control y exigencia disciplinaria."
     },
     {
@@ -953,12 +953,12 @@
         "num": 74,
         "question": "¿Cuál de las siguientes situaciones ejemplifica un 'entorno no compartido' como factor ambiental modulador de la socialización familiar?",
         "options": {
-            "A": "Dos hermanos que viven en el mismo hogar tienen grupos de amigos distintos y reciben un trato diferenciado según su edad y temperamento",
+            "A": "Dos hermanos heredan idéntica predisposición genética hacia la extraversión",
             "B": "Dos hermanos comparten exactamente los mismos ingresos económicos familiares y el mismo barrio de residencia",
             "C": "Todos los miembros de la familia pertenecen al mismo momento histórico y contexto cultural",
-            "D": "Dos hermanos heredan idéntica predisposición genética hacia la extraversión"
+            "D": "Dos hermanos que viven en el mismo hogar tienen grupos de amigos distintos y reciben un trato diferenciado según su edad y temperamento"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Los entornos no compartidos por hermanos son experiencias y condiciones ambientales diferentes dentro o fuera del hogar (trato diferenciado, amigos distintos, orden de nacimiento) que modulan de modo distinto la socialización."
     },
     {
@@ -966,12 +966,12 @@
         "num": 75,
         "question": "¿Qué ley española de 2005 modificó el Código Civil y la Ley de Enjuiciamiento Civil en materia de separación y divorcio?",
         "options": {
-            "A": "Ley 15/2005, de 8 de julio",
+            "A": "Ley Orgánica 8/2013, de 9 de diciembre",
             "B": "Ley 13/2005, de 1 de julio",
-            "C": "Ley Orgánica 8/2013, de 9 de diciembre",
+            "C": "Ley 15/2005, de 8 de julio",
             "D": "Ley Orgánica 3/2020, de 29 de diciembre"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La Ley 15/2005, de 8 de julio, reguló la reforma en materia de separación y divorcio, diferenciándose de la Ley 13/2005 que reguló el derecho a contraer matrimonio."
     },
     {
@@ -979,12 +979,12 @@
         "num": 76,
         "question": "Según Cardona (2001), ¿por qué se considera insustituible el papel de la familia frente a la institución escolar?",
         "options": {
-            "A": "Porque es el ámbito primordial para que el niño se reconozca como persona desde el inicio de la socialización y la crianza",
+            "A": "Porque las presiones socioeconómicas nunca afectan al tiempo de contacto educativo en el hogar",
             "B": "Porque posee mayor especialización didáctica que el profesorado en contenidos curriculares",
             "C": "Porque la escuela carece de capacidad para transmitir normas de convivencia social",
-            "D": "Porque las presiones socioeconómicas nunca afectan al tiempo de contacto educativo en el hogar"
+            "D": "Porque es el ámbito primordial para que el niño se reconozca como persona desde el inicio de la socialización y la crianza"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Cardona (2001) destaca el carácter insustituible de la familia para que el niño se reconozca como persona, iniciando la socialización y la crianza mientras la escuela da continuidad a la labor educativa."
     },
     {
@@ -992,12 +992,12 @@
         "num": 77,
         "question": "¿Qué efecto señala el temario que pueden tener las presiones socioeconómicas sobre la dinámica educativa familiar?",
         "options": {
-            "A": "Pueden reducir el tiempo de contacto educativo en casa",
+            "A": "Eliminan las diferencias entre los estilos educativos autoritario y democrático",
             "B": "Aumentan automáticamente la participación de los progenitores en el consejo escolar",
-            "C": "Eliminan las diferencias entre los estilos educativos autoritario y democrático",
+            "C": "Pueden reducir el tiempo de contacto educativo en casa",
             "D": "Sustituyen la función afectiva de la familia por la función asistencial del centro"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El texto señala explícitamente que las presiones socioeconómicas pueden reducir el tiempo de contacto educativo en el hogar."
     },
     {
@@ -1005,12 +1005,12 @@
         "num": 78,
         "question": "Un centro educativo establece canales digitales complejos sin formación previa para los padres y redacta comunicados con tecnicismos pedagógicos que muchas familias no comprenden. ¿Qué tipo de barrera a la participación familiar predomina en este caso?",
         "options": {
-            "A": "Barrera informativa",
+            "A": "Barrera de estilo parental negligente",
             "B": "Barrera de bondad de ajuste",
             "C": "Barrera de socialización terciaria",
-            "D": "Barrera de estilo parental negligente"
+            "D": "Barrera informativa"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Dentro de las tres barreras a la participación (informativas, organizativas y culturales), la falta de claridad comunicativa y el uso de canales o lenguajes poco accesibles constituyen barreras informativas."
     },
     {
@@ -1018,12 +1018,12 @@
         "num": 79,
         "question": "¿Cuál de las siguientes actuaciones docentes favorece mejor la 'bondad de ajuste' entre el alumnado y su entorno educativo?",
         "options": {
-            "A": "Adaptar las estrategias pedagógicas y de tutoría para lograr un encaje adecuado entre las características personales del estudiante y los contextos familiar y escolar",
+            "A": "Limitar la comunicación con las familias únicamente a notificaciones escritas cuando exista suspenso generalizado",
             "B": "Exigir que todos los estudiantes respondan de manera idéntica ante un único método de enseñanza sin considerar su contexto familiar",
-            "C": "Limitar la comunicación con las familias únicamente a notificaciones escritas cuando exista suspenso generalizado",
+            "C": "Adaptar las estrategias pedagógicas y de tutoría para lograr un encaje adecuado entre las características personales del estudiante y los contextos familiar y escolar",
             "D": "Separar al alumnado según su estructura familiar para homogeneizar las expectativas del aula"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La bondad de ajuste se produce cuando las variables personales del alumnado encajan adecuadamente con las características de sus entornos ambiental, familiar y escolar."
     },
     {
@@ -1044,12 +1044,12 @@
         "num": 81,
         "question": "En el modelo TPACK de Mishra y Koehler, ¿qué representa la intersección TCK (Technological Content Knowledge)?",
         "options": {
-            "A": "El conocimiento de cómo las tecnologías transforman y permiten representar los contenidos de una disciplina",
+            "A": "El conocimiento de los criterios de evaluación establecidos en la normativa curricular",
             "B": "El dominio técnico del funcionamiento del hardware y software sin relación con ninguna materia",
             "C": "La capacidad de organizar dinámicas grupales en el aula sin emplear dispositivos digitales",
-            "D": "El conocimiento de los criterios de evaluación establecidos en la normativa curricular"
+            "D": "El conocimiento de cómo las tecnologías transforman y permiten representar los contenidos de una disciplina"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "En el modelo TPACK, TCK (conocimiento tecnológico del contenido) alude a comprender cómo la tecnología y los contenidos disciplinares se influyen mutuamente y cómo representar la materia con herramientas digitales."
     },
     {
@@ -1057,12 +1057,12 @@
         "num": 82,
         "question": "¿Qué representa el componente TPK (Technological Pedagogical Knowledge) dentro del modelo TPACK?",
         "options": {
-            "A": "El conocimiento de cómo cambian la enseñanza y el aprendizaje al utilizar determinadas herramientas tecnológicas",
+            "A": "La habilidad para reparar averías técnicas en los equipos informáticos del centro",
             "B": "El dominio exclusivo de los contenidos científicos de una especialidad docente",
-            "C": "La habilidad para reparar averías técnicas en los equipos informáticos del centro",
+            "C": "El conocimiento de cómo cambian la enseñanza y el aprendizaje al utilizar determinadas herramientas tecnológicas",
             "D": "La capacidad de enseñar una materia sin ningún tipo de mediación tecnológica"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "TPK (conocimiento tecnológico pedagógico) consiste en saber cómo diversas tecnologías pueden usarse en la enseñanza y cómo su uso transforma las estrategias pedagógicas y el aprendizaje."
     },
     {
@@ -1070,12 +1070,12 @@
         "num": 83,
         "question": "Un docente domina los contenidos de Biología (CK), conoce estrategias de aprendizaje cooperativo (PK) y sabe manejar simuladores virtuales (TK), pero al integrarlos en un aula real no tiene en cuenta la conectividad ni el nivel previo del grupo. ¿Qué elemento fundamental del modelo TPACK está omitiendo?",
         "options": {
-            "A": "El contexto educativo que rodea y condiciona la integración TPACK",
+            "A": "La función manifiesta de Merton",
             "B": "La dimensión axiológica de Área y Pessoa",
-            "C": "La función manifiesta de Merton",
+            "C": "El contexto educativo que rodea y condiciona la integración TPACK",
             "D": "El estilo parental democrático"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El modelo TPACK subraya que la integración de tecnología, pedagogía y contenido ocurre siempre dentro de un contexto específico que condiciona qué combinación resulta adecuada."
     },
     {
@@ -1083,12 +1083,12 @@
         "num": 84,
         "question": "En las cinco dimensiones de la alfabetización digital de Área y Pessoa (2012), ¿qué evalúa la 'dimensión axiológica'?",
         "options": {
-            "A": "Los valores éticos, democráticos y el uso responsable y crítico de la tecnología",
-            "B": "El dominio técnico y mecánico de programas, aplicaciones y dispositivos",
+            "A": "El dominio técnico y mecánico de programas, aplicaciones y dispositivos",
+            "B": "Los valores éticos, democráticos y el uso responsable y crítico de la tecnología",
             "C": "La capacidad de expresar sentimientos y gestionar emociones en entornos virtuales",
             "D": "La habilidad para buscar, seleccionar y analizar información en bases de datos"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Dentro del modelo de Área y Pessoa (2012), la dimensión axiológica se refiere a los valores éticos y democráticos, así como al uso cívico, responsable y crítico de las tecnologías."
     },
     {
@@ -1096,12 +1096,12 @@
         "num": 85,
         "question": "Dentro del mismo modelo de Área y Pessoa (2012), ¿a qué hace referencia la 'dimensión emocional'?",
         "options": {
-            "A": "Al conjunto de afectos, sentimientos y regulación emocional activados en la interacción con entornos digitales",
+            "A": "A la destreza instrumental para configurar redes inalámbricas y sistemas operativos",
             "B": "Al conocimiento de las normas de propiedad intelectual y licencias de uso",
-            "C": "A la destreza instrumental para configurar redes inalámbricas y sistemas operativos",
+            "C": "Al conjunto de afectos, sentimientos y regulación emocional activados en la interacción con entornos digitales",
             "D": "A la capacidad técnica para producir archivos audiovisuales en alta definición"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La dimensión emocional propuesta por Área y Pessoa (2012) aborda los afectos, sentimientos y control de emociones impulsivas que intervienen en las experiencias e interacciones digitales."
     },
     {
@@ -1109,12 +1109,12 @@
         "num": 86,
         "question": "¿Cuál es la pregunta clave que guía el enfoque TIC frente al enfoque TAC según Lozano (2011)?",
         "options": {
-            "A": "En TIC se pregunta «¿Qué herramienta usamos?» y en TAC «¿Qué y cómo aprenderemos mejor con ella?»",
-            "B": "En TIC se pregunta «¿Cómo evaluamos competencias?» y en TAC «¿Cuántos ordenadores tiene el aula?»",
+            "A": "En TIC se pregunta «¿Cómo evaluamos competencias?» y en TAC «¿Cuántos ordenadores tiene el aula?»",
+            "B": "En TIC se pregunta «¿Qué herramienta usamos?» y en TAC «¿Qué y cómo aprenderemos mejor con ella?»",
             "C": "En TIC se pregunta «¿Qué valores éticos transmite la red?» y en TAC «¿Qué sistema operativo instalamos?»",
             "D": "En TIC se pregunta «¿Cómo dialogan las familias?» y en TAC «¿Cómo se transmite el currículo oculto?»"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El material sintetiza el tránsito de TIC a TAC mediante el cambio de pregunta: del instrumental «¿Qué herramienta usamos?» (TIC) al pedagógico «¿Qué y cómo aprenderemos mejor con ella?» (TAC)."
     },
     {
@@ -1122,12 +1122,12 @@
         "num": 87,
         "question": "¿Qué critica o matiza el material respecto al concepto de 'nativos digitales' popularizado por Prensky?",
         "options": {
-            "A": "Que haber nacido rodeado de pantallas no garantiza automáticamente competencia digital crítica, cognitiva ni educativa",
+            "A": "Que el profesorado no debe intervenir en la alfabetización digital para no frenar la intuición del alumnado",
             "B": "Que los jóvenes nacidos en la era digital carecen por completo de habilidades instrumentales básicas",
-            "C": "Que el profesorado no debe intervenir en la alfabetización digital para no frenar la intuición del alumnado",
+            "C": "Que haber nacido rodeado de pantallas no garantiza automáticamente competencia digital crítica, cognitiva ni educativa",
             "D": "Que la brecha digital ha desaparecido totalmente en todos los estratos socioeconómicos"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El temario advierte frente al mito del nativo digital que la familiaridad instrumental con dispositivos no equivale a poseer competencia digital crítica, informacional o de aprendizaje."
     },
     {
@@ -1148,12 +1148,12 @@
         "num": 89,
         "question": "¿Qué diferencia el 'ciberacoso' de otros riesgos digitales como el acceso a contenidos inadecuados según Ortega-Barón y cols. (2016)?",
         "options": {
-            "A": "El ciberacoso consiste específicamente en el hostigamiento entre iguales mediante medios electrónicos",
-            "B": "El ciberacoso ocurre únicamente cuando un adulto desconocido suplanta la identidad de un docente",
+            "A": "El ciberacoso ocurre únicamente cuando un adulto desconocido suplanta la identidad de un docente",
+            "B": "El ciberacoso consiste específicamente en el hostigamiento entre iguales mediante medios electrónicos",
             "C": "El ciberacoso se produce exclusivamente dentro del horario lectivo y en equipos del centro",
             "D": "El ciberacoso se refiere únicamente a la adicción fisiológica a los videojuegos en línea"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Ortega-Barón y cols. (2016) definen el ciberacoso de forma precisa como el hostigamiento entre iguales realizado a través de medios electrónicos."
     },
     {
@@ -1161,12 +1161,12 @@
         "num": 90,
         "question": "En el ámbito de la ciudadanía digital (Ribble, Bailey y Ross), ¿qué aspecto se enfatiza para una integración saludable de las tecnologías en la escuela?",
         "options": {
-            "A": "El uso ético, seguro, responsable y cívico de la tecnología junto con la alfabetización crítica",
-            "B": "La prohibición absoluta de cualquier recurso digital en las etapas de educación obligatoria",
+            "A": "La prohibición absoluta de cualquier recurso digital en las etapas de educación obligatoria",
+            "B": "El uso ético, seguro, responsable y cívico de la tecnología junto con la alfabetización crítica",
             "C": "La delegación exclusiva de la seguridad digital en los filtros técnicos de las empresas proveedoras",
             "D": "La sustitución de la convivencia presencial por interacciones exclusivamente virtuales"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "La ciudadanía digital abordada en el material promueve normas de conducta apropiadas, responsables, seguras y éticas en el uso de la tecnología."
     },
     {
@@ -1174,12 +1174,12 @@
         "num": 91,
         "question": "Según el estudio sobre competencia social, ¿por qué se afirma que las habilidades sociales son 'situacionales y culturales'?",
         "options": {
-            "A": "Porque son conductas específicas aprendidas cuya adecuación depende del contexto concreto y de las normas culturales",
+            "A": "Porque solo pueden manifestarse en situaciones de conflicto grave dentro del aula",
             "B": "Porque se heredan genéticamente y varían únicamente según el nivel socioeconómico del país",
-            "C": "Porque solo pueden manifestarse en situaciones de conflicto grave dentro del aula",
+            "C": "Porque son conductas específicas aprendidas cuya adecuación depende del contexto concreto y de las normas culturales",
             "D": "Porque son rasgos fijos de personalidad que no cambian ante distintos interlocutores"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El material define las habilidades sociales como conductas específicas, aprendidas y ajustadas a la situación y al contexto cultural en que se producen."
     },
     {
@@ -1187,12 +1187,12 @@
         "num": 92,
         "question": "Un docente novato observa cómo un compañero veterano gestiona con calma y empatía una queja familiar y posteriormente incorpora esa forma de actuar en sus propias tutorías. ¿Qué vía de aprendizaje de las habilidades sociales ha operado?",
         "options": {
-            "A": "Aprendizaje por observación (modelado)",
-            "B": "Aprendizaje por instrucción verbal escrita",
+            "A": "Aprendizaje por instrucción verbal escrita",
+            "B": "Aprendizaje por observación (modelado)",
             "C": "Aprendizaje por aserción negativa",
             "D": "Aprendizaje por extinción operante"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Entre las cuatro vías de aprendizaje de las habilidades sociales (experiencia directa, observación, instrucción verbal y retroalimentación interpersonal), aprender viendo modelos de conducta corresponde a la observación."
     },
     {
@@ -1200,12 +1200,12 @@
         "num": 93,
         "question": "¿En qué se diferencia el estilo de relación 'pasivo' del estilo 'agresivo' según Caballo (1993)?",
         "options": {
-            "A": "El pasivo inhibe sus propios derechos y opiniones para evitar conflictos, mientras el agresivo impone los suyos vulnerando los derechos ajenos",
+            "A": "El pasivo utiliza la interrogación negativa, mientras el agresivo emplea exclusivamente el parafraseo",
             "B": "El pasivo defiende sus derechos respetando al otro, mientras el agresivo busca acuerdos colaborativos mediante el diálogo",
-            "C": "El pasivo utiliza la interrogación negativa, mientras el agresivo emplea exclusivamente el parafraseo",
+            "C": "El pasivo inhibe sus propios derechos y opiniones para evitar conflictos, mientras el agresivo impone los suyos vulnerando los derechos ajenos",
             "D": "El pasivo aparece únicamente en el alumnado y el agresivo únicamente en las familias"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Caballo (1993) distingue tres estilos: el pasivo (no defiende sus derechos ni expresa sus necesidades), el agresivo (impone su postura vulnerando los derechos del otro) y el asertivo (defiende lo propio respetando al otro)."
     },
     {
@@ -1213,12 +1213,12 @@
         "num": 94,
         "question": "Durante una reunión tensa, un familiar insiste en exigir que se cambie una nota sin aportar argumentos, y el profesor mantiene con serenidad y respeto su postura: «Entiendo su preocupación, pero la calificación responde a los criterios publicados y no puedo modificarla». ¿Qué técnica asertiva emplea el docente?",
         "options": {
-            "A": "Disco rayado",
+            "A": "Inversión de roles",
             "B": "Interrogación negativa",
             "C": "Aserción negativa",
-            "D": "Inversión de roles"
+            "D": "Disco rayado"
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "La técnica del disco rayado consiste en repetir de manera tranquila, firme y respetuosa el propio punto de vista o negativa sin dejarse desviar por provocaciones ni entrar en discusiones estériles."
     },
     {
@@ -1226,12 +1226,12 @@
         "num": 95,
         "question": "¿Cuál es la finalidad principal de la técnica asertiva del 'banco de niebla'?",
         "options": {
-            "A": "Reconocer la parte de verdad o posibilidad en lo que dice el interlocutor sin ceder en el propio criterio ni entrar en confrontación directa",
+            "A": "Rechazar tajantemente cualquier comentario crítico interrumpiendo la conversación",
             "B": "Solicitar al interlocutor que especifique todos los fallos cometidos para corregirlos de inmediato",
-            "C": "Rechazar tajantemente cualquier comentario crítico interrumpiendo la conversación",
+            "C": "Reconocer la parte de verdad o posibilidad en lo que dice el interlocutor sin ceder en el propio criterio ni entrar en confrontación directa",
             "D": "Repetir literalmente las últimas palabras del interlocutor para ganar tiempo"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El banco de niebla permite dar la razón en lo que pueda haber de cierto o posible en la crítica del otro (amortiguando la hostilidad), pero manteniendo la propia decisión o criterio."
     },
     {
@@ -1239,12 +1239,12 @@
         "num": 96,
         "question": "En el ámbito de la escucha activa y reflexiva, ¿qué diferencia el 'reflejo de sentimientos' del 'parafraseo'?",
         "options": {
-            "A": "El reflejo de sentimientos verbaliza la emoción percibida en el interlocutor, mientras el parafraseo reformula el contenido cognitivo de su mensaje",
-            "B": "El reflejo de sentimientos evalúa la veracidad de los hechos, mientras el parafraseo impone una solución normativa",
+            "A": "El reflejo de sentimientos evalúa la veracidad de los hechos, mientras el parafraseo impone una solución normativa",
+            "B": "El reflejo de sentimientos verbaliza la emoción percibida en el interlocutor, mientras el parafraseo reformula el contenido cognitivo de su mensaje",
             "C": "El reflejo de sentimientos se usa solo en escritos oficiales, mientras el parafraseo se emplea únicamente en llamadas telefónicas",
             "D": "El reflejo de sentimientos interrumpe el discurso, mientras el parafraseo guarda silencio absoluto"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Mientras el parafraseo reformula con propias palabras el contenido informativo del mensaje, el reflejo de sentimientos identifica y devuelve al interlocutor la emoción que está expresando."
     },
     {
@@ -1252,12 +1252,12 @@
         "num": 97,
         "question": "¿Qué significa la 'disposición fenomenológica' que Palomero-Fernández (2009) recomienda cultivar en el profesorado?",
         "options": {
-            "A": "La capacidad de percibir y tomar conciencia de los propios pensamientos, emociones y conductas en la relación educativa",
-            "B": "El dominio exclusivo de las teorías filosóficas europeas del siglo XX",
+            "A": "El dominio exclusivo de las teorías filosóficas europeas del siglo XX",
+            "B": "La capacidad de percibir y tomar conciencia de los propios pensamientos, emociones y conductas en la relación educativa",
             "C": "La tendencia a delegar en el departamento de orientación cualquier conflicto emocional del aula",
             "D": "La aplicación mecánica de protocolos disciplinarios sin atender a la subjetividad del alumnado"
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El material define la disposición fenomenológica de Palomero-Fernández (2009) como la capacidad docente de percibir los propios pensamientos, emociones y conductas."
     },
     {
@@ -1291,12 +1291,12 @@
         "num": 100,
         "question": "De acuerdo con el artículo 100 de la Ley Orgánica 2/2006 (LOE) citado en la ampliación normativa sobre formación docente, ¿qué exige la formación inicial del profesorado?",
         "options": {
-            "A": "Capacitación para afrontar los retos del sistema y adaptarse a nuevas necesidades formativas, junto con la titulación y la formación pedagógica y didáctica correspondientes",
+            "A": "Únicamente experiencia laboral previa en el sector empresarial relacionada con la especialidad",
             "B": "Exclusivamente la posesión de un título de grado universitario sin necesidad de formación pedagógica ni didáctica",
-            "C": "Únicamente experiencia laboral previa en el sector empresarial relacionada con la especialidad",
+            "C": "Capacitación para afrontar los retos del sistema y adaptarse a nuevas necesidades formativas, junto con la titulación y la formación pedagógica y didáctica correspondientes",
             "D": "La superación de pruebas de competencia digital avanzada sin requisitos de titulación académica"
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La ampliación sobre el art. 100 de la LO 2/2006 indica que la formación inicial exige capacitación para afrontar los retos del sistema y adaptarse a nuevas necesidades formativas, junto con la titulación y la formación pedagógica y didáctica correspondientes."
     }
 ]

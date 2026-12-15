@@ -84,10 +84,10 @@
         "options": {
             "A": "El cuestionario multidimensional de H. W. Marsh.",
             "B": "La escala de estrategias de Joan Vaello.",
-            "C": "La Escala de Rosenberg.",
-            "D": "El inventario de dilemas morales de Lawrence Kohlberg."
+            "C": "El inventario de dilemas morales de Lawrence Kohlberg.",
+            "D": "La Escala de Rosenberg."
         },
-        "correct": "C",
+        "correct": "D",
         "justification": "La Escala de Rosenberg es el instrumento cuantitativo y validado citado en el material que consta de 10 afirmaciones y 4 opciones de respuesta para estimar la autoestima global."
     },
     {
@@ -188,10 +188,10 @@
         "options": {
             "A": "Obedecer estrictamente por miedo a recibir una sanción de la autoridad.",
             "B": "Agradar y cumplir las expectativas de las personas próximas para encajar en el grupo.",
-            "C": "Seguir la norma si aporta un beneficio personal o permite un intercambio conveniente.",
-            "D": "Cumplir el deber cívico para proteger el funcionamiento y el bien común de la sociedad."
+            "C": "Cumplir el deber cívico para proteger el funcionamiento y el bien común de la sociedad.",
+            "D": "Seguir la norma si aporta un beneficio personal o permite un intercambio conveniente."
         },
-        "correct": "C",
+        "correct": "D",
         "justification": "Dentro del nivel preconvencional, el estadio 2 (recompensa e interés propio) se caracteriza por seguir la norma cuando aporta un beneficio personal o facilita un intercambio conveniente."
     },
     {

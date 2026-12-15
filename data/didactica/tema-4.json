@@ -18,11 +18,11 @@
         "question": "¿Cómo se define la didáctica en su relación complementaria con el currículo?",
         "options": {
             "A": "Como el marco normativo que determina las intenciones educativas y los fines generales del sistema escolar.",
-            "B": "Como la ciencia aplicada de la enseñanza y el aprendizaje que estudia métodos, estrategias e interacciones en el aula.",
+            "B": "Como la técnica exclusiva de evaluación de resultados aplicada al finalizar cada unidad de programación.",
             "C": "Como el documento administrativo de centro que concreta los valores transversales sin intervenir en la práctica docente.",
-            "D": "Como la técnica exclusiva de evaluación de resultados aplicada al finalizar cada unidad de programación."
+            "D": "Como la ciencia aplicada de la enseñanza y el aprendizaje que estudia métodos, estrategias e interacciones en el aula."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La didáctica se define como la ciencia aplicada de la enseñanza y el aprendizaje que estudia métodos, estrategias e interacciones entre docente, alumnado, contenidos y contexto, complementando al currículo."
     },
     {
@@ -30,12 +30,12 @@
         "num": 3,
         "question": "En el diseño curricular propuesto por Coll (1987), ¿qué pregunta fundamental resuelve la fuente epistemológica?",
         "options": {
-            "A": "¿Qué merece aprenderse para participar activamente en la sociedad?",
+            "A": "¿Qué conceptos de la materia hacen falta para entender los siguientes?",
             "B": "¿Qué puede comprender este grupo de alumnos y cómo aprende?",
-            "C": "¿Qué conceptos de la materia hacen falta para entender los siguientes?",
+            "C": "¿Qué merece aprenderse para participar activamente en la sociedad?",
             "D": "¿Qué formas de enseñar ayudan mejor a aprender ese contenido?"
         },
-        "correct": "C",
+        "correct": "A",
         "justification": "La fuente epistemológica se apoya en la estructura y relaciones internas del conocimiento disciplinar, resolviendo qué conceptos de la materia son necesarios para comprender los siguientes."
     },
     {
@@ -44,11 +44,11 @@
         "question": "Un equipo docente analiza el nivel evolutivo de su grupo y sus procesos cognitivos para decidir qué contenidos pueden asimilar. ¿En qué fuente del currículo de Coll (1987) se apoya esta decisión?",
         "options": {
             "A": "Fuente sociológica.",
-            "B": "Fuente psicológica.",
+            "B": "Fuente epistemológica.",
             "C": "Fuente pedagógica.",
-            "D": "Fuente epistemológica."
+            "D": "Fuente psicológica."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La fuente psicológica se apoya en el desarrollo del alumnado y los procesos de aprendizaje para determinar qué puede comprender un grupo concreto y cómo aprende."
     },
     {
@@ -56,12 +56,12 @@
         "num": 5,
         "question": "¿Qué fuente del diseño curricular se fundamenta en la experiencia docente y en las teorías educativas para decidir las estrategias de enseñanza más adecuadas?",
         "options": {
-            "A": "Fuente pedagógica.",
-            "B": "Fuente sociológica.",
+            "A": "Fuente sociológica.",
+            "B": "Fuente pedagógica.",
             "C": "Fuente epistemológica.",
             "D": "Fuente psicológica."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "La fuente pedagógica se apoya en la experiencia docente y en las teorías educativas para responder a qué formas de enseñar ayudan a aprender un determinado contenido."
     },
     {
@@ -69,12 +69,12 @@
         "num": 6,
         "question": "¿Cuál de los siguientes autores se asocia con el modelo técnico del currículo centrado en los objetivos y la evaluación de sus resultados?",
         "options": {
-            "A": "Schwab (1969).",
-            "B": "Tyler (1949).",
+            "A": "Tyler (1949).",
+            "B": "Schwab (1969).",
             "C": "Jackson (1968).",
             "D": "Kemmis (1988)."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Tyler (1949) representa el modelo técnico del currículo, centrado en la formulación de objetivos y en la evaluación de sus resultados."
     },
     {
@@ -82,12 +82,12 @@
         "num": 7,
         "question": "¿Qué rasgo distingue al modelo práctico de Schwab (1969) frente a la concepción crítica de Apple (1979) y Kemmis (1988)?",
         "options": {
-            "A": "El modelo práctico se centra en la deliberación situada, mientras que la concepción crítica aborda la ideología y la emancipación.",
+            "A": "El modelo práctico analiza las necesidades psicológicas básicas, mientras que la concepción crítica define los niveles de concreción normativa.",
             "B": "El modelo práctico prioriza la evaluación de objetivos medibles, mientras que la concepción crítica estudia las rutinas implícitas del aula.",
-            "C": "El modelo práctico analiza las necesidades psicológicas básicas, mientras que la concepción crítica define los niveles de concreción normativa.",
+            "C": "El modelo práctico se centra en la deliberación situada, mientras que la concepción crítica aborda la ideología y la emancipación.",
             "D": "El modelo práctico regula la gestión del espacio y los tiempos, mientras que la concepción crítica se ocupa del dominio del contenido disciplinar."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Según el material, Schwab (1969) propone el modelo práctico basado en la deliberación situada, mientras que Apple (1979) y Kemmis (1988) desarrollan la concepción crítica centrada en la ideología y la emancipación."
     },
     {
@@ -96,11 +96,11 @@
         "question": "¿Cómo se denomina el concepto acuñado por Jackson (1968) para referirse a los aprendizajes implícitos transmitidos a través de normas, rutinas y relaciones escolares?",
         "options": {
             "A": "Currículum transversal.",
-            "B": "Currículum oculto.",
-            "C": "Concreción meso.",
+            "B": "Concreción meso.",
+            "C": "Currículum oculto.",
             "D": "Deliberación situada."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "Jackson (1968) introduce el concepto de currículum oculto para explicar los mensajes y aprendizajes implícitos presentes en las normas, rutinas y relaciones de la vida escolar."
     },
     {
@@ -108,12 +108,12 @@
         "num": 9,
         "question": "¿Qué diferencia fundamental existe entre el currículum oculto y los valores transversales según el material?",
         "options": {
-            "A": "El currículum oculto se planifica en el nivel macro y los valores transversales pertenecen exclusivamente al nivel micro.",
-            "B": "El currículum oculto transmite mensajes implícitos mediante la vida escolar, mientras que los valores transversales se trabajan intencionadamente a través de distintas materias.",
+            "A": "El currículum oculto transmite mensajes implícitos mediante la vida escolar, mientras que los valores transversales se trabajan intencionadamente a través de distintas materias.",
+            "B": "El currículum oculto se planifica en el nivel macro y los valores transversales pertenecen exclusivamente al nivel micro.",
             "C": "El currículum oculto corresponde a la dimensión técnica de la intervención y los valores transversales a la dimensión de control.",
             "D": "El currículum oculto evalúa competencias profesionales y los valores transversales regulan el uso de materiales mediadores."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El material distingue ambos conceptos señalando que el currículum oculto consiste en mensajes implícitos de la vida escolar y las rutinas, mientras que los valores transversales son valores trabajados intencionadamente a través de las distintas materias."
     },
     {
@@ -135,11 +135,11 @@
         "question": "Según la ampliación normativa sobre la Educación Secundaria Obligatoria vigente (RD 217/2022), ¿qué elementos expresan el nivel de desempeño esperado del alumnado?",
         "options": {
             "A": "Los estándares de aprendizaje evaluables, que figuran como elemento obligatorio en el artículo 13.1.",
-            "B": "Los criterios de evaluación, mientras que los estándares de aprendizaje aparecen solo en una disposición transitoria para 2.º y 4.º de ESO en 2022-2023.",
+            "B": "Las rutinas de aula definidas en el proyecto educativo de cada centro.",
             "C": "Los resultados de aprendizaje, que sustituyen a los objetivos en toda la educación básica.",
-            "D": "Las rutinas de aula definidas en el proyecto educativo de cada centro."
+            "D": "Los criterios de evaluación, mientras que los estándares de aprendizaje aparecen solo en una disposición transitoria para 2.º y 4.º de ESO en 2022-2023."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "De acuerdo con el Real Decreto 217/2022 (arts. 2.d y 13.1 y disposición transitoria primera), en la ESO vigente los criterios de evaluación expresan el nivel de desempeño esperado y los estándares de aprendizaje evaluables no figuran como elemento curricular obligatorio."
     },
     {
@@ -147,12 +147,12 @@
         "num": 12,
         "question": "Según el artículo 6.1 de la LOE modificado por la LOMLOE (LO 3/2020), ¿en qué enseñanza se incluyen específicamente los resultados de aprendizaje como elemento del currículo?",
         "options": {
-            "A": "En Educación Secundaria Obligatoria.",
-            "B": "En Formación Profesional.",
+            "A": "En Formación Profesional.",
+            "B": "En Educación Secundaria Obligatoria.",
             "C": "En Bachillerato.",
             "D": "En Educación Primaria."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "El material indica en su glosario normativo que el artículo 6.1 de la LOE (modificado por la LO 3/2020) define los elementos del currículo e incluye los resultados de aprendizaje en Formación Profesional."
     },
     {
@@ -161,11 +161,11 @@
         "question": "¿Cuál es la aportación principal de Zabalza (2003 y 2012) vinculada a la intervención didáctica?",
         "options": {
             "A": "El estudio de las emociones positivas y el entusiasmo como motores del aprendizaje.",
-            "B": "La gestión de la dinámica de clase (2003) y la toma de decisiones fundamentadas sobre qué, cómo y para qué enseñar (2012).",
-            "C": "La formulación de las tres necesidades psicológicas básicas que sustentan la motivación intrínseca.",
+            "B": "La formulación de las tres necesidades psicológicas básicas que sustentan la motivación intrínseca.",
+            "C": "La gestión de la dinámica de clase (2003) y la toma de decisiones fundamentadas sobre qué, cómo y para qué enseñar (2012).",
             "D": "La definición de la escucha activa, la empatía y la percepción de apoyo en el aula."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El material atribuye a Zabalza dos aportaciones: en 2003, la gestión de la dinámica de clase, y en 2012, las decisiones fundamentadas sobre qué, cómo y para qué enseñar."
     },
     {
@@ -174,11 +174,11 @@
         "question": "¿Cómo se distribuyen los 28 ítems que componen la evaluación de la intervención didáctica?",
         "options": {
             "A": "Dimensión técnica (ítems 1-10), dimensión socioafectiva (ítems 11-20) y dimensión de control (ítems 21-28).",
-            "B": "Dimensión técnica (ítems 1-13), dimensión socioafectiva (ítems 14-21) y dimensión de control (ítems 22-28).",
+            "B": "Dimensión técnica (ítems 1-12), dimensión socioafectiva (ítems 13-21) y dimensión de control (ítems 22-28).",
             "C": "Dimensión técnica (ítems 1-14), dimensión socioafectiva (ítems 15-22) y dimensión de control (ítems 23-28).",
-            "D": "Dimensión técnica (ítems 1-12), dimensión socioafectiva (ítems 13-21) y dimensión de control (ítems 22-28)."
+            "D": "Dimensión técnica (ítems 1-13), dimensión socioafectiva (ítems 14-21) y dimensión de control (ítems 22-28)."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La intervención didáctica reúne 28 ítems distribuidos en tres dimensiones: técnica (ítems 1 a 13), socioafectiva (ítems 14 a 21) y de control (ítems 22 a 28)."
     },
     {
@@ -186,12 +186,12 @@
         "num": 15,
         "question": "¿Qué aspectos observa específicamente la dimensión socioafectiva de la intervención didáctica?",
         "options": {
-            "A": "El dominio del contenido, la claridad expositiva y la adecuación de los recursos a los objetivos.",
-            "B": "La relación con el grupo, la motivación, la inclusión y el bienestar emocional.",
+            "A": "La relación con el grupo, la motivación, la inclusión y el bienestar emocional.",
+            "B": "El dominio del contenido, la claridad expositiva y la adecuación de los recursos a los objetivos.",
             "C": "La organización del espacio, la gestión del tiempo, los agrupamientos, los roles y la seguridad.",
             "D": "La secuencia progresiva de contenidos y el ajuste del registro lingüístico a la madurez del grupo."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La dimensión socioafectiva (ítems 14-21) observa la relación con el grupo, la motivación, la inclusión y el bienestar emocional del alumnado."
     },
     {
@@ -201,10 +201,10 @@
         "options": {
             "A": "Dimensión técnica.",
             "B": "Dimensión socioafectiva.",
-            "C": "Dimensión de control.",
-            "D": "Dimensión epistemológica."
+            "C": "Dimensión epistemológica.",
+            "D": "Dimensión de control."
         },
-        "correct": "C",
+        "correct": "D",
         "justification": "La dimensión de control (ítems 22-28) es la encargada de observar la organización del espacio, el tiempo, los agrupamientos, los roles y la seguridad en el aula."
     },
     {
@@ -213,11 +213,11 @@
         "question": "En la dimensión técnica de la intervención didáctica, ¿qué actuación docente evalúa el ítem 1 («Objetivos»)?",
         "options": {
             "A": "Sitúa el contenido en una progresión indicando qué se trabajó antes y para qué objetivo futuro prepara.",
-            "B": "Al iniciar la clase o la tarea, explica con claridad qué se aprenderá expresándolo en términos comprensibles para el grupo.",
-            "C": "Justifica la utilidad práctica de cada actividad conectándola con la siguiente tarea de la sesión.",
+            "B": "Justifica la utilidad práctica de cada actividad conectándola con la siguiente tarea de la sesión.",
+            "C": "Al iniciar la clase o la tarea, explica con claridad qué se aprenderá expresándolo en términos comprensibles para el grupo.",
             "D": "Formula preguntas durante la explicación para que el alumnado compare ideas y construya respuestas."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El ítem 1 («Objetivos») evalúa que el docente, al iniciar la clase o la tarea, explique con claridad qué se aprenderá y lo exprese en términos que el grupo comprenda."
     },
     {
@@ -238,12 +238,12 @@
         "num": 19,
         "question": "Durante una clase de Matemáticas, el profesor explica al alumnado que aprender a calcular porcentajes les servirá para averiguar el precio final de un producto con descuento en una tienda y poder realizar la siguiente actividad de simulación de compra. ¿Qué ítem de la dimensión técnica se refleja en este ejemplo?",
         "options": {
-            "A": "Ítem 3 · Utilidad de las tareas.",
-            "B": "Ítem 9 · Aprender del error.",
+            "A": "Ítem 9 · Aprender del error.",
+            "B": "Ítem 3 · Utilidad de las tareas.",
             "C": "Ítem 10 · Discurso adaptado.",
             "D": "Ítem 11 · Dominio del contenido."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El ítem 3 («Utilidad de las tareas») consiste en explicar para qué sirve cada tarea y su conexión con la siguiente, ilustrando en el documento el cálculo de un descuento para dar sentido al trabajo con porcentajes."
     },
     {
@@ -252,11 +252,11 @@
         "question": "¿Cuál es la finalidad de la actuación docente descrita en el ítem 4 («Implicación») de la dimensión técnica?",
         "options": {
             "A": "Ajustar el vocabulario, la entonación y el ritmo del discurso a la madurez del alumnado.",
-            "B": "Introducir preguntas durante la explicación para que el alumnado participe, compare y construya una respuesta.",
-            "C": "Seleccionar recursos didácticos físicos que permitan visualizar estructuras abstractas.",
+            "B": "Seleccionar recursos didácticos físicos que permitan visualizar estructuras abstractas.",
+            "C": "Introducir preguntas durante la explicación para que el alumnado participe, compare y construya una respuesta.",
             "D": "Exponer el tema con seguridad y un hilo argumental ordenado para generar confianza en el grupo."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "El ítem 4 («Implicación») observa si el docente introduce preguntas durante la explicación para lograr que el alumnado participe, compare y construya una respuesta."
     },
     {
@@ -277,12 +277,12 @@
         "num": 22,
         "question": "¿Qué diferencia a los ítems 10 («Discurso adaptado») y 11 («Dominio del contenido») dentro de la dimensión técnica?",
         "options": {
-            "A": "El ítem 10 evalúa el ajuste de vocabulario, registro, expresión, entonación y ritmo al alumnado, mientras que el 11 evalúa exponer con seguridad, orden y un hilo argumental claro.",
+            "A": "El ítem 10 pertenece a la dimensión socioafectiva y el ítem 11 corresponde a la dimensión de control.",
             "B": "El ítem 10 evalúa la selección de materiales mediadores para el aula, mientras que el 11 evalúa la capacidad de corregir errores individuales.",
             "C": "El ítem 10 evalúa la conexión entre contenidos previos y nuevos, mientras que el 11 evalúa la formulación de preguntas participativas.",
-            "D": "El ítem 10 pertenece a la dimensión socioafectiva y el ítem 11 corresponde a la dimensión de control."
+            "D": "El ítem 10 evalúa el ajuste de vocabulario, registro, expresión, entonación y ritmo al alumnado, mientras que el 11 evalúa exponer con seguridad, orden y un hilo argumental claro."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "En la dimensión técnica, el ítem 10 («Discurso adaptado») observa el ajuste de vocabulario, registro, expresión, entonación y ritmo a la edad y madurez del alumnado, mientras que el ítem 11 («Dominio del contenido») evalúa exponer con seguridad, orden y un hilo argumental claro ajustado al contexto."
     },
     {
@@ -290,12 +290,12 @@
         "num": 23,
         "question": "En una clase de Química, el docente lleva una maqueta tridimensional de una molécula para que los estudiantes comprendan su geometría espacial, cumpliendo así con el objetivo de aprendizaje. ¿Qué ítem de la dimensión técnica ilustra esta decisión?",
         "options": {
-            "A": "Ítem 12 · Material mediador.",
-            "B": "Ítem 3 · Utilidad de las tareas.",
+            "A": "Ítem 3 · Utilidad de las tareas.",
+            "B": "Ítem 12 · Material mediador.",
             "C": "Ítem 10 · Discurso adaptado.",
             "D": "Ítem 1 · Objetivos."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El ítem 12 («Material mediador») evalúa que el docente elija recursos por su función al servicio del objetivo, poniendo precisamente como ejemplo en el documento el uso de un modelo molecular para observar una estructura difícil de imaginar."
     },
     {
@@ -303,12 +303,12 @@
         "num": 24,
         "question": "¿Qué autores fundamentan el concepto de necesidades psicológicas básicas (autonomía, competencia y relación con los demás) y motivación intrínseca en el material?",
         "options": {
-            "A": "Deci y Ryan (2000).",
+            "A": "Ruiz Omeñaca y colaboradores.",
             "B": "Apple (1979) y Kemmis (1988).",
-            "C": "Ruiz Omeñaca y colaboradores.",
+            "C": "Deci y Ryan (2000).",
             "D": "Tyler (1949) y Schwab (1969)."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El material atribuye a Deci y Ryan (2000) el desarrollo de las necesidades psicológicas básicas (autonomía, competencia y relación con los demás) y la motivación intrínseca."
     },
     {
@@ -316,12 +316,12 @@
         "num": 25,
         "question": "¿Qué aportación teórica se vincula a Carl Rogers (1983) en el estudio de la intervención didáctica?",
         "options": {
-            "A": "La escucha activa, la empatía y la percepción de apoyo.",
+            "A": "La distinción entre los niveles macro, meso y micro del currículo.",
             "B": "La clasificación de la práctica en completa, por partes o combinada.",
-            "C": "La distinción entre los niveles macro, meso y micro del currículo.",
+            "C": "La escucha activa, la empatía y la percepción de apoyo.",
             "D": "El análisis del currículum oculto en las rutinas escolares."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Rogers (1983) aparece vinculado en el material a la escucha activa, la empatía y la percepción de apoyo en la intervención educativa."
     },
     {
@@ -329,12 +329,12 @@
         "num": 26,
         "question": "Según Fredrickson (2001), ¿con qué elementos de la intervención docente se relacionan las emociones positivas?",
         "options": {
-            "A": "Con el entusiasmo y la ampliación de posibilidades de acción del alumnado.",
+            "A": "Con la evaluación sumativa de los criterios de desempeño al final del trimestre.",
             "B": "Con el control disciplinario, la asignación de roles y la seguridad física en el aula.",
             "C": "Con la secuenciación epistemológica de los contenidos disciplinares.",
-            "D": "Con la evaluación sumativa de los criterios de desempeño al final del trimestre."
+            "D": "Con el entusiasmo y la ampliación de posibilidades de acción del alumnado."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El material vincula a Fredrickson (2001) con las emociones positivas, el entusiasmo (diap. 61) y la ampliación de posibilidades de acción."
     },
     {
@@ -342,12 +342,12 @@
         "num": 27,
         "question": "¿Qué inconsistencia interna advierte el material respecto a los ítems 18 y 19 de la dimensión socioafectiva?",
         "options": {
-            "A": "Ambos ítems omiten por completo el criterio de evaluación y se limitan a describir ejemplos de control del espacio.",
-            "B": "El ítem 18 se titula «relación con los demás» pero desarrolla el entusiasmo, mientras que el 19 se titula «Muestra entusiasmo» pero desarrolla la cooperación y relación social.",
+            "A": "El ítem 18 se titula «relación con los demás» pero desarrolla el entusiasmo, mientras que el 19 se titula «Muestra entusiasmo» pero desarrolla la cooperación y relación social.",
+            "B": "Ambos ítems omiten por completo el criterio de evaluación y se limitan a describir ejemplos de control del espacio.",
             "C": "El ítem 18 pertenece realmente a la dimensión técnica y el ítem 19 repite literalmente el enunciado del ítem 1 sobre objetivos.",
             "D": "Ambos ítems confunden los conceptos de currículum oculto y valores transversales dentro de la programación."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "En el apartado de dudas a revisar se indica que en las diapositivas 61-62 el ítem 18 se titula «relación con los demás» pero su fundamento, ejemplo y criterio hablan de entusiasmo, mientras que el 19 se titula «Muestra entusiasmo» pero desarrolla cooperación y relación social."
     },
     {
@@ -368,12 +368,12 @@
         "num": 29,
         "question": "Según las ampliaciones académicas incluidas en el glosario del material, ¿qué autores clasifican la práctica en completa, por partes o combinada?",
         "options": {
-            "A": "Ruiz Omeñaca y colaboradores.",
+            "A": "Apple y Kemmis.",
             "B": "Deci y Ryan.",
-            "C": "Apple y Kemmis.",
+            "C": "Ruiz Omeñaca y colaboradores.",
             "D": "Coll y Zabalza."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Las ampliaciones académicas del glosario atribuyen a Ruiz Omeñaca y cols. la distinción entre práctica completa, por partes o combinada."
     },
     {
@@ -381,12 +381,12 @@
         "num": 30,
         "question": "¿Cuál es el ciclo de actuación del docente reflexivo y la finalidad principal de evaluar su intervención didáctica?",
         "options": {
-            "A": "Planifica, actúa y evalúa su práctica con el fin de identificar qué cambiar para que el alumnado aprenda mejor.",
+            "A": "Observa, registra y archiva los 28 ítems con el único propósito de cumplir los requisitos administrativos del centro.",
             "B": "Diagnostica, califica y sanciona con el fin de clasificar al alumnado según su rendimiento.",
             "C": "Analiza, memoriza y reproduce el currículo normativo sin modificar su programación inicial.",
-            "D": "Observa, registra y archiva los 28 ítems con el único propósito de cumplir los requisitos administrativos del centro."
+            "D": "Planifica, actúa y evalúa su práctica con el fin de identificar qué cambiar para que el alumnado aprenda mejor."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El material establece que el docente reflexivo planifica, actúa y evalúa su práctica, comprobando qué ha aprendido el alumnado y revisando su propia actuación para identificar qué cambiar y ajustar la siguiente intervención."
     }
 ]

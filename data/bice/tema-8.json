@@ -30,12 +30,12 @@
         "num": 3,
         "question": "Un investigador registra el nivel de satisfacción del alumnado con una actividad en tres categorías: baja (4 estudiantes), media (9 estudiantes) y alta (7 estudiantes). ¿Qué tipo de variable es y qué frecuencia relativa acumulada corresponde a la categoría «media o baja»?",
         "options": {
-            "A": "Variable nominal politómica, con una frecuencia relativa acumulada de 0,45.",
-            "B": "Variable ordinal, con una frecuencia relativa acumulada de 0,65.",
+            "A": "Variable ordinal, con una frecuencia relativa acumulada de 0,65.",
+            "B": "Variable nominal politómica, con una frecuencia relativa acumulada de 0,45.",
             "C": "Variable cuantitativa discreta, con una frecuencia relativa acumulada de 0,65.",
             "D": "Variable ordinal, con una frecuencia relativa acumulada de 0,45."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La satisfacción (baja, media, alta) es una variable ordinal porque establece categorías con un orden interno, lo que permite acumular frecuencias sumando hasta la categoría incluida: (4 + 9) / 20 = 13 / 20 = 0,65."
     },
     {
@@ -44,11 +44,11 @@
         "question": "Al agrupar una variable cuantitativa en intervalos de clase, como el intervalo «de 5 a menos de 10 horas» con 8 casos registrados, ¿qué consecuencia metodológica implica esta agrupación y cuál es su marca de clase?",
         "options": {
             "A": "Se conserva el valor exacto de cada observación individual y su marca de clase es 5.",
-            "B": "Se pierde el valor exacto de cada caso individual y su marca de clase es 7,5.",
+            "B": "Se eliminan los límites exactos del intervalo y su marca de clase es 2,5.",
             "C": "Se incrementa la precisión de la desviación típica y su marca de clase es 8.",
-            "D": "Se eliminan los límites exactos del intervalo y su marca de clase es 2,5."
+            "D": "Se pierde el valor exacto de cada caso individual y su marca de clase es 7,5."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Agrupar datos en intervalos conlleva perder el valor exacto de cada caso individual; la marca de clase es el punto medio del intervalo, que entre 5 y 10 corresponde a 7,5 (con amplitud 5)."
     },
     {
@@ -88,32 +88,32 @@
             "D": "La estudiante iguala exactamente al cuartil 1 (Q1) de la distribución y su nota coincide con el promedio del 50 % central."
         },
         "correct": "B",
-        "justification": "El percentil P75 equivale a Q3 e indica que la puntuación iguala o supera aproximadamente al 75 % del grupo (con independencia del porcentaje de aciertos), mientras que z = (x − x̄)/s = +1 sitúa el valor una desviación típica por encima de la media."
+        "justification": "El percentil P75 equivale a Q3 e indica que la puntuación iguala o supera aproximadamente al 75 % del grupo (con independencia del porcentaje de aciertos), mientras que z = (x - x̄)/s = +1 sitúa el valor una desviación típica por encima de la media."
     },
     {
         "id": "BICE-T8-08",
         "num": 8,
         "question": "En la construcción de un diagrama de caja y bigotes (boxplot), ¿cómo se determinan los límites habituales para identificar valores atípicos y dónde termina cada bigote?",
         "options": {
-            "A": "Los límites se calculan mediante x̄ ± 2 × DT, y cada bigote se extiende exactamente hasta esos dos valores teóricos.",
-            "B": "Los límites se calculan como Q1 − 1,5 × RIC y Q3 + 1,5 × RIC, y cada bigote termina en el dato observado más extremo dentro de dichos límites.",
+            "A": "Los límites se calculan mediante x̄ ± 2 x DT, y cada bigote se extiende exactamente hasta esos dos valores teóricos.",
+            "B": "Los límites se fijan en P10 y P90, y cada bigote se prolonga hasta los valores que superan Q3 + 3 x RIC.",
             "C": "Los límites corresponden al mínimo y al máximo absolutos de la muestra, y cada bigote representa el 25 % de los casos atípicos.",
-            "D": "Los límites se fijan en P10 y P90, y cada bigote se prolonga hasta los valores que superan Q3 + 3 × RIC."
+            "D": "Los límites se calculan como Q1 - 1,5 x RIC y Q3 + 1,5 x RIC, y cada bigote termina en el dato observado más extremo dentro de dichos límites."
         },
-        "correct": "B",
-        "justification": "En el diagrama de caja, las cercas interiores se sitúan en Q1 − 1,5 × RIC y Q3 + 1,5 × RIC; cada bigote finaliza en el dato observado más extremo que aún permanece dentro de esos límites, señalándose por separado los puntos exteriores."
+        "correct": "D",
+        "justification": "En el diagrama de caja, las cercas interiores se sitúan en Q1 - 1,5 x RIC y Q3 + 1,5 x RIC; cada bigote finaliza en el dato observado más extremo que aún permanece dentro de esos límites, señalándose por separado los puntos exteriores."
     },
     {
         "id": "BICE-T8-09",
         "num": 9,
         "question": "¿Qué efecto produce una distribución con asimetría positiva marcada sobre la forma y las medidas de tendencia central?",
         "options": {
-            "A": "Presenta una cola alargada hacia los valores bajos, desplazando la media hacia la izquierda respecto a la mediana.",
-            "B": "Presenta una cola alargada hacia los valores altos, lo que puede desplazar la media hacia la derecha.",
+            "A": "Presenta una cola alargada hacia los valores altos, lo que puede desplazar la media hacia la derecha.",
+            "B": "Presenta una cola alargada hacia los valores bajos, desplazando la media hacia la izquierda respecto a la mediana.",
             "C": "Muestra ambos lados con una forma simétrica pero con colas mucho más ligeras que la distribución normal.",
             "D": "Hace que la media, la mediana y la moda coincidan exactamente en el centro de la caja intercuartílica."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La asimetría positiva se caracteriza por una cola extendida hacia los valores altos de la distribución, lo cual atrae y desplaza la media aritmética hacia la derecha."
     },
     {
@@ -148,11 +148,11 @@
         "question": "En un estudio educativo se calcula un intervalo de confianza (IC) del 95 % para la diferencia de medias entre dos metodologías en un contraste bilateral, obteniendo el intervalo [−0,16; 0,66]. ¿Qué conclusión debe extraerse al nivel α = 0,05?",
         "options": {
             "A": "Se rechaza la hipótesis nula porque el extremo superior del intervalo es positivo y supera el valor de 0,50.",
-            "B": "No se rechaza la hipótesis nula al 5 % porque el intervalo de confianza incluye el valor 0 dentro de sus límites.",
+            "B": "La estimación posee una precisión máxima porque el intervalo abarca tanto diferencias negativas como positivas.",
             "C": "Hay un 95 % de probabilidad de que el parámetro poblacional varíe aleatoriamente dentro de ese intervalo en cada medición.",
-            "D": "La estimación posee una precisión máxima porque el intervalo abarca tanto diferencias negativas como positivas."
+            "D": "No se rechaza la hipótesis nula al 5 % porque el intervalo de confianza incluye el valor 0 dentro de sus límites."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En un contraste bilateral y un IC del 95 % calculados con el mismo método, si el intervalo de confianza de la diferencia incluye el 0, los datos son compatibles con ausencia de efecto y no se rechaza H₀ al 5 %."
     },
     {
@@ -173,12 +173,12 @@
         "num": 14,
         "question": "En una tabla de contingencia de 2 × 2 con N = 40 estudiantes que relaciona recibir tutoría (20 con tutoría y 20 sin tutoría) con aprobar (23 aprobados y 17 suspensos), ¿cuál es la frecuencia esperada (E) de estudiantes con tutoría que aprueban bajo la hipótesis de independencia?",
         "options": {
-            "A": "14,0",
-            "B": "11,5",
+            "A": "11,5",
+            "B": "14,0",
             "C": "8,5",
             "D": "10,0"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Bajo la hipótesis de independencia, la frecuencia esperada de una celda se calcula como (total de fila × total de columna) / N. En este caso: (20 × 23) / 40 = 460 / 40 = 11,5."
     },
     {
@@ -200,11 +200,11 @@
         "question": "¿Por qué resulta necesario acompañar el estadístico chi-cuadrado (χ²) con medidas como la V de Cramér o |φ| al analizar la relación entre variables categóricas?",
         "options": {
             "A": "Porque χ² solo indica si la relación entre las categorías es lineal o curvilínea, pero no detecta asociaciones monótonas.",
-            "B": "Porque χ² depende del tamaño muestral N y de los grados de libertad, por lo que una asociación pequeña puede resultar significativa en muestras grandes.",
+            "B": "Porque |φ| permite calcular el intervalo de confianza de la diferencia de medias en tablas de cualquier dimensión.",
             "C": "Porque la V de Cramér corrige los sesgos de muestreo cuando los mismos estudiantes participan en medidas repetidas.",
-            "D": "Porque |φ| permite calcular el intervalo de confianza de la diferencia de medias en tablas de cualquier dimensión."
+            "D": "Porque χ² depende del tamaño muestral N y de los grados de libertad, por lo que una asociación pequeña puede resultar significativa en muestras grandes."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El valor de χ² aumenta con el tamaño muestral N y su distribución depende de los grados de libertad; coeficientes como V de Cramér o |φ| permiten cuantificar la intensidad real de la asociación independientemente del tamaño de la muestra."
     },
     {
@@ -251,12 +251,12 @@
         "num": 20,
         "question": "¿Cuál de las siguientes correspondencias entre diseño de investigación y prueba alternativa basada en rangos es correcta?",
         "options": {
-            "A": "Dos medidas relacionadas (antes y después en el mismo alumnado) → Prueba U de Mann–Whitney.",
-            "B": "Tres o más grupos independientes → Prueba de Kruskal–Wallis.",
+            "A": "Tres o más grupos independientes → Prueba de Kruskal-Wallis.",
+            "B": "Dos medidas relacionadas (antes y después en el mismo alumnado) → Prueba U de Mann-Whitney.",
             "C": "Tres o más medidas relacionadas en las mismas personas → Prueba de Wilcoxon de rangos con signo.",
             "D": "Dos grupos independientes → Prueba de Friedman."
         },
-        "correct": "B",
-        "justification": "Según la correspondencia de diseños y pruebas basadas en rangos: U de Mann–Whitney corresponde a 2 grupos independientes; Wilcoxon de rangos con signo a 2 medidas relacionadas; Kruskal–Wallis a 3 o más grupos independientes; y Friedman a 3 o más medidas relacionadas."
+        "correct": "A",
+        "justification": "Según la correspondencia de diseños y pruebas basadas en rangos: U de Mann-Whitney corresponde a 2 grupos independientes; Wilcoxon de rangos con signo a 2 medidas relacionadas; Kruskal-Wallis a 3 o más grupos independientes; y Friedman a 3 o más medidas relacionadas."
     }
 ]

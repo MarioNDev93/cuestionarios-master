@@ -70,11 +70,11 @@
         "question": "¿Cuál es la función principal del identificador ORCID iD en la firma de un artículo científico?",
         "options": {
             "A": "Localizar y compartir de forma permanente la obra publicada mediante un enlace web único asignado por la revista.",
-            "B": "Identificar de forma persistente a la persona autora, incluso cuando existen variantes en su firma u homónimos.",
+            "B": "Vincular mediante superíndices a cada persona firmante con el departamento y el nombre oficial de su institución.",
             "C": "Certificar que el manuscrito ha superado el cribado editorial y cumple los requisitos éticos de anonimización.",
-            "D": "Vincular mediante superíndices a cada persona firmante con el departamento y el nombre oficial de su institución."
+            "D": "Identificar de forma persistente a la persona autora, incluso cuando existen variantes en su firma u homónimos."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El ORCID iD identifica de forma persistente a la persona investigadora (evitando confusiones por variantes del nombre u homónimos), a diferencia del DOI, que permite localizar y compartir la obra mediante un enlace."
     },
     {
@@ -82,12 +82,12 @@
         "num": 7,
         "question": "¿Qué cinco elementos esenciales debe condensar el resumen de un estudio empírico original?",
         "options": {
-            "A": "Título abreviado, marco teórico extenso, citas de autores clave, tablas descriptivas y agradecimientos.",
-            "B": "Antecedente que sitúa el problema, objetivo, método, resultado principal y conclusión acorde con los datos.",
+            "A": "Antecedente que sitúa el problema, objetivo, método, resultado principal y conclusión acorde con los datos.",
+            "B": "Título abreviado, marco teórico extenso, citas de autores clave, tablas descriptivas y agradecimientos.",
             "C": "Hipótesis nula, lista de referencias principales, criterios de inclusión, apéndices y declaración de financiación.",
             "D": "Justificación editorial, revisión exhaustiva de la literatura, diseño, figuras de dispersión y propuestas de futuro."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "En un estudio original, el resumen debe condensar cinco elementos: antecedente que sitúa el problema, objetivo, método (diseño, muestra, medidas y análisis), resultado principal (con una cifra si aclara su magnitud) y conclusión acorde con los datos."
     },
     {
@@ -109,11 +109,11 @@
         "question": "En la estructura de embudo de la introducción, ¿qué secuencia lógica siguen los cinco pasos que debe comprender el lector?",
         "options": {
             "A": "Objetivo e hipótesis → Justificación → Relación entre variables → Variables o conceptos → Tema general.",
-            "B": "Tema general → Variables o conceptos → Relación entre variables → Justificación → Objetivo e hipótesis.",
+            "B": "Tema general → Justificación → Objetivo e hipótesis → Variables o conceptos → Relación entre variables.",
             "C": "Variables o conceptos → Tema general → Objetivo e hipótesis → Relación entre variables → Justificación.",
-            "D": "Tema general → Justificación → Objetivo e hipótesis → Variables o conceptos → Relación entre variables."
+            "D": "Tema general → Variables o conceptos → Relación entre variables → Justificación → Objetivo e hipótesis."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "La introducción sigue una estructura de embudo que va de lo general a lo específico en cinco pasos: 1) tema general, 2) variables o conceptos, 3) relación entre variables (antecedentes), 4) justificación y 5) objetivo e hipótesis."
     },
     {
@@ -134,12 +134,12 @@
         "num": 11,
         "question": "Un investigador evalúa la eficacia de un programa de lectura trabajando con dos grupos de 2.º de ESO ya constituidos en un centro educativo, aplicando el programa a un aula y manteniendo la enseñanza habitual en la otra sin asignar al azar al alumnado. ¿Qué diseño está empleando?",
         "options": {
-            "A": "Experimento entre grupos con contrabalanceo.",
-            "B": "Cuasiexperimento.",
+            "A": "Cuasiexperimento.",
+            "B": "Experimento entre grupos con contrabalanceo.",
             "C": "Estudio transversal descriptivo.",
             "D": "Metaanálisis por conglomerados."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "En un cuasiexperimento el equipo investigador interviene aplicando una condición, pero sin asignación aleatoria de los participantes, como ocurre al trabajar con aulas o grupos ya formados."
     },
     {
@@ -148,11 +148,11 @@
         "question": "¿Cuál es la función del contrabalanceo en un diseño donde cada participante pasa por varias condiciones experimentales?",
         "options": {
             "A": "Dividir el nivel de significación global entre el número de contrastes para evitar falsos positivos.",
-            "B": "Variar el orden de presentación de las condiciones para repartir los efectos de práctica o cansancio.",
+            "B": "Eliminar los registros duplicados antes de iniciar el cribado de títulos y resúmenes.",
             "C": "Asignar a cada participante a un único grupo de control mediante un sorteo aleatorio simple.",
-            "D": "Eliminar los registros duplicados antes de iniciar el cribado de títulos y resúmenes."
+            "D": "Variar el orden de presentación de las condiciones para repartir los efectos de práctica o cansancio."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Cuando cada persona pasa por varias condiciones, el contrabalanceo consiste en variar su orden de aplicación con el fin de repartir los efectos de práctica o cansancio entre las condiciones."
     },
     {
@@ -200,11 +200,11 @@
         "question": "¿Cómo se deben formatear las citas y la lista de referencias según las normas APA 7 recogidas en el tema?",
         "options": {
             "A": "En obras con tres o más autores se escribe el apellido de todos ellos en cada cita; y en la lista final se aplica sangría inicial de 1,27 cm en la primera línea.",
-            "B": "En obras con tres o más autores se emplea el apellido del primer autor seguido de «et al.» desde la primera cita; y en la lista final se aplica sangría francesa de 1,27 cm.",
+            "B": "Las obras distintas de una misma autoría y año se diferencian mediante números romanos; y los títulos de revistas se escriben en redonda sin cursiva.",
             "C": "Las comunicaciones personales deben incluirse siempre en la lista final ordenadas cronológicamente; y el DOI se escribe como código numérico sin enlace.",
-            "D": "Las obras distintas de una misma autoría y año se diferencian mediante números romanos; y los títulos de revistas se escriben en redonda sin cursiva."
+            "D": "En obras con tres o más autores se emplea el apellido del primer autor seguido de «et al.» desde la primera cita; y en la lista final se aplica sangría francesa de 1,27 cm."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En APA 7, para tres autores o más se usa normalmente el apellido del primer autor seguido de «et al.» desde la primera cita, y la lista final de referencias se ordena alfabéticamente utilizando sangría francesa de 1,27 cm (primera línea al margen y las siguientes desplazadas hacia dentro)."
     },
     {

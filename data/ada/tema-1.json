@@ -17,12 +17,12 @@
         "num": 2,
         "question": "¿Qué rasgo caracteriza a la adolescencia actual de los siglos XX y XXI frente a etapas históricas anteriores?",
         "options": {
-            "A": "La incorporación temprana al estatus adulto y el abandono prematuro del sistema educativo.",
-            "B": "La permanencia en la enseñanza obligatoria, la dependencia prolongada de los progenitores y una cultura adolescente propia.",
+            "A": "La permanencia en la enseñanza obligatoria, la dependencia prolongada de los progenitores y una cultura adolescente propia.",
+            "B": "La incorporación temprana al estatus adulto y el abandono prematuro del sistema educativo.",
             "C": "La desaparición del grupo de iguales como referente principal de apego en favor exclusivo de la familia.",
             "D": "La ausencia de preocupaciones diferenciadas respecto a la infancia y la plena autonomía económica desde los 14 años."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La adolescencia actual se caracteriza por la escolarización obligatoria, la dependencia de los padres durante toda la etapa, el desplazamiento del apego hacia amistades o pareja, el desarrollo de una cultura adolescente propia y la incorporación tardía al estatus adulto."
     },
     {
@@ -45,10 +45,10 @@
         "options": {
             "A": "La niñez media (7-11 años).",
             "B": "La adultez temprana (30-40 años).",
-            "C": "La adultez emergente o juventud (20-30 años).",
-            "D": "La adultez media (40-65 años)."
+            "C": "La adultez media (40-65 años).",
+            "D": "La adultez emergente o juventud (20-30 años)."
         },
-        "correct": "C",
+        "correct": "D",
         "justification": "En la división del ciclo vital del temario, tras la adolescencia (11-20 años) se sitúa la adultez emergente o juventud (20-30 años), seguida de la adultez temprana (30-40 años)."
     },
     {
@@ -95,12 +95,12 @@
         "num": 8,
         "question": "En el marco de los contextos de desarrollo, ¿qué expresa la fórmula de Lewin $C = f(PA)$?",
         "options": {
-            "A": "Que el crecimiento físico es función de la pubertad y la alimentación.",
-            "B": "Que la conducta está en función de la interacción entre la Persona y el Ambiente.",
+            "A": "Que la conducta está en función de la interacción entre la Persona y el Ambiente.",
+            "B": "Que el crecimiento físico es función de la pubertad y la alimentación.",
             "C": "Que el cronosistema depende de la personalidad y el aprendizaje formal.",
             "D": "Que la cultura adolescente es fruto de la presión grupal y la autonomía."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La fórmula de Lewin $C = f(PA)$ indica que la conducta ($C$) está en función de la Persona ($P$) y el Ambiente ($A$), entendido este último como el mundo fuera del yo y el aprendizaje desde la experiencia."
     },
     {
@@ -122,11 +122,11 @@
         "question": "De acuerdo con los datos recogidos sobre el uso normalizado de dispositivos, ¿cuál es la edad media de acceso al primer dispositivo (INE) y el tiempo diario aproximado de uso en adolescentes?",
         "options": {
             "A": "14 años de edad media y 3 horas diarias de uso.",
-            "B": "11 años de edad media y 7 horas diarias de uso.",
+            "B": "12 años de edad media y 2 horas diarias de uso.",
             "C": "9 años de edad media y 5 horas y 45 minutos diarios de uso.",
-            "D": "12 años de edad media y 2 horas diarias de uso."
+            "D": "11 años de edad media y 7 horas diarias de uso."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Según los datos del INE y del temario, la edad media del primer dispositivo es de 11 años (9 de cada 10 adolescentes tiene móvil) y el uso diario aproximado en adolescentes y Generación Z (18-24 años) alcanza las 7 horas, frente a las 5 h y 45 min en adultos."
     },
     {
@@ -173,12 +173,12 @@
         "num": 14,
         "question": "¿Por qué factores neurobiológicos resulta especialmente vulnerable el cerebro adolescente ante el uso de las TICOs y las conductas de riesgo?",
         "options": {
-            "A": "Porque la corteza prefrontal ya ha completado su maduración a los 12 años, pero disminuye la sensibilidad a la dopamina.",
-            "B": "Porque la corteza prefrontal es la última área en desarrollarse (hasta los 20 años aprox.) y existe una sensibilidad máxima a la dopamina y a la oxitocina.",
+            "A": "Porque la corteza prefrontal es la última área en desarrollarse (hasta los 20 años aprox.) y existe una sensibilidad máxima a la dopamina y a la oxitocina.",
+            "B": "Porque la corteza prefrontal ya ha completado su maduración a los 12 años, pero disminuye la sensibilidad a la dopamina.",
             "C": "Porque se reduce la velocidad de conexión entre áreas cerebrales y desaparece la búsqueda de gratificación social.",
             "D": "Porque la menor inteligencia lógica del adolescente le impide comprender las normas básicas de seguridad digital."
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La corteza prefrontal (encargada del autocontrol, planificación, atención, toma de decisiones y regulación emocional) tarda en desarrollarse hasta los 20 años aproximadamente, coincidiendo con una máxima sensibilidad a la dopamina (placer) y la oxitocina (gratificación social), lo que hace valorar la recompensa del riesgo de forma distinta al adulto."
     },
     {
@@ -200,11 +200,11 @@
         "question": "¿Cómo explica el material el funcionamiento adictivo de los algoritmos en las redes sociales?",
         "options": {
             "A": "Muestran todas las publicaciones en estricto orden cronológico para obligar al usuario a revisar la aplicación constantemente.",
-            "B": "Recopilan preferencias y comportamientos para mostrar contenido estimado como relevante, reforzando el enganche al ofrecer publicaciones similares a las que generan interacción.",
+            "B": "Eliminan las notificaciones sociales para que el adolescente dependa exclusivamente de la oxitocina generada fuera de la red.",
             "C": "Bloquean el acceso a contenidos afines al usuario tras dos horas de conexión para fomentar la búsqueda de estímulos novedosos.",
-            "D": "Eliminan las notificaciones sociales para que el adolescente dependa exclusivamente de la oxitocina generada fuera de la red."
+            "D": "Recopilan preferencias y comportamientos para mostrar contenido estimado como relevante, reforzando el enganche al ofrecer publicaciones similares a las que generan interacción."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Los algoritmos sustituyen el orden cronológico por una personalización basada en preferencias y comportamientos: cuando el usuario interactúa con determinados contenidos, el sistema le ofrece más publicaciones similares para mantener el enganche, generando un funcionamiento altamente adictivo."
     },
     {
@@ -213,11 +213,11 @@
         "question": "En el ámbito de la educación formal, ¿cuál de los siguientes elementos constituye un beneficio del uso académico y pedagógico de las TICOs frente a su mal uso en el aula?",
         "options": {
             "A": "La sustitución de la interacción cara a cara por el uso libre del teléfono durante los recreos y descansos.",
-            "B": "La estimulación cognitiva (memoria, concentración y planificación) y la personalización para avanzar a ritmo propio.",
-            "C": "La reducción de las horas de estudio domiciliario gracias al acceso continuo a aplicaciones de mensajería.",
+            "B": "La reducción de las horas de estudio domiciliario gracias al acceso continuo a aplicaciones de mensajería.",
+            "C": "La estimulación cognitiva (memoria, concentración y planificación) y la personalización para avanzar a ritmo propio.",
             "D": "La homogeneización del ritmo de aprendizaje de todo el grupo mediante el consumo pasivo de redes sociales."
         },
-        "correct": "B",
+        "correct": "C",
         "justification": "Entre los beneficios del uso académico y pedagógico de las TICOs destacan la flexibilidad y personalización para avanzar a ritmo propio, el acceso a información global, la interactividad, la comunicación familia-centro, la estimulación cognitiva (memoria, concentración, planificación) y la preparación digital."
     },
     {

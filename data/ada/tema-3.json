@@ -148,11 +148,11 @@
         "question": "¿Qué logro cognitivo caracteriza de forma distintiva a la etapa sensoriomotora (0-2 años) en la teoría de Piaget?",
         "options": {
             "A": "El uso del juego simbólico para representar un objeto mediante otro diferente.",
-            "B": "La permanencia del objeto, al comprender que los objetos siguen existiendo aunque no estén a la vista.",
+            "B": "El razonamiento hipotético-deductivo para formular y contrastar múltiples posibilidades.",
             "C": "La reversibilidad mental para imaginar el proceso inverso de una transformación física.",
-            "D": "El razonamiento hipotético-deductivo para formular y contrastar múltiples posibilidades."
+            "D": "La permanencia del objeto, al comprender que los objetos siguen existiendo aunque no estén a la vista."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Durante la etapa sensoriomotora (0-2 años), el bebé construye una imagen estable de los objetos y desarrolla la permanencia del objeto, comprendiendo que siguen existiendo aunque no los vea."
     },
     {
@@ -200,11 +200,11 @@
         "question": "¿Qué dos matizaciones introducen las investigaciones neo-piagetianas respecto a las etapas del desarrollo cognitivo?",
         "options": {
             "A": "Que las etapas se recorren en orden inverso en culturas no occidentales y que el pensamiento formal se alcanza siempre antes de los 10 años.",
-            "B": "Que el pensamiento formal no es universal y que en algunas personas aparece un pensamiento postformal más propio de la adultez.",
+            "B": "Que el desarrollo cognitivo no depende de factores sociales y que el pensamiento postformal sustituye al lenguaje como herramienta mental.",
             "C": "Que la permanencia del objeto surge en la adolescencia y que el pensamiento concreto desaparece por completo al llegar a la edad adulta.",
-            "D": "Que el desarrollo cognitivo no depende de factores sociales y que el pensamiento postformal sustituye al lenguaje como herramienta mental."
+            "D": "Que el pensamiento formal no es universal y que en algunas personas aparece un pensamiento postformal más propio de la adultez."
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Las investigaciones posteriores matizan a Piaget señalando que el pensamiento formal no es universal (depende de factores personales y socioculturales) y que en algunas personas surge un pensamiento postformal, situado normalmente a partir de los 20 años."
     },
     {

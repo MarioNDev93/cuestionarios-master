@@ -4,12 +4,12 @@
         "num": 1,
         "question": "¿Cuál es la finalidad principal de revisar los estudios previos antes de iniciar una nueva investigación?",
         "options": {
-            "A": "Sustituir la recogida de datos empíricos mediante el consenso de opiniones expertas del centro educativo",
-            "B": "Evitar investigaciones redundantes, orientar el diseño metodológico, comparar resultados y fundamentar la pregunta",
+            "A": "Evitar investigaciones redundantes, orientar el diseño metodológico, comparar resultados y fundamentar la pregunta",
+            "B": "Sustituir la recogida de datos empíricos mediante el consenso de opiniones expertas del centro educativo",
             "C": "Garantizar que los hallazgos futuros coincidan exactamente con las conclusiones de la literatura publicada",
             "D": "Descartar de manera sistemática cualquier información relevante que no haya sido publicada en revistas científicas"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "La revisión de la literatura permite evitar estudios redundantes o irrelevantes, orientar el diseño metodológico, comparar los resultados propios con la evidencia previa y fundamentar la pregunta de investigación con referencias actualizadas."
     },
     {
@@ -57,11 +57,11 @@
         "question": "Dentro del vocabulario controlado MeSH (Medical Subject Headings), ¿para qué se utilizan los subdescriptores?",
         "options": {
             "A": "Para sustituir los encabezamientos jerárquicos por lenguaje natural y abreviaturas",
-            "B": "Para precisar el aspecto concreto del concepto que interesa, como etiología, diagnóstico o tratamiento",
+            "B": "Para combinar búsquedas parciales numeradas dentro del historial de una misma sesión",
             "C": "Para eliminar automáticamente los registros duplicados procedentes de distintas bases de datos",
-            "D": "Para combinar búsquedas parciales numeradas dentro del historial de una misma sesión"
+            "D": "Para precisar el aspecto concreto del concepto que interesa, como etiología, diagnóstico o tratamiento"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "En el vocabulario controlado MeSH, los subdescriptores (subheadings) permiten especificar una dimensión o aspecto concreto del concepto principal que interesa investigar, como su etiología, diagnóstico, tratamiento o pronóstico."
     },
     {
@@ -135,11 +135,11 @@
         "question": "¿Cuál es el principal riesgo asociado al uso del operador booleano NOT al construir una sintaxis de búsqueda?",
         "options": {
             "A": "Ampliar excesivamente el número de resultados irrelevantes al unir sinónimos",
-            "B": "Eliminar registros pertinentes si el término excluido aparece mencionado de forma secundaria en un estudio válido",
+            "B": "Limitar la búsqueda exclusivamente a documentos publicados en idioma inglés",
             "C": "Alterar la jerarquía de los paréntesis e impedir el uso de truncamientos en la misma ecuación",
-            "D": "Limitar la búsqueda exclusivamente a documentos publicados en idioma inglés"
+            "D": "Eliminar registros pertinentes si el término excluido aparece mencionado de forma secundaria en un estudio válido"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El operador NOT excluye el término que le sigue, por lo que su uso inadecuado puede eliminar estudios pertinentes que simplemente mencionen el término excluido (por ejemplo, al comparar grupos)."
     },
     {
@@ -161,11 +161,11 @@
         "question": "En el proceso de evaluación de los estudios, ¿en qué consiste una estrategia 'a priori'?",
         "options": {
             "A": "En comparar los resultados obtenidos atendiendo a criterios de calidad una vez leídos y revisados todos los estudios",
-            "B": "En establecer los criterios de inclusión y exclusión antes de iniciar la selección de los estudios",
+            "B": "En modificar la pregunta de investigación después de comprobar qué documentos están disponibles a texto completo",
             "C": "En calcular estadísticamente la heterogeneidad de los estudios incluidos antes de redactar el informe final",
-            "D": "En modificar la pregunta de investigación después de comprobar qué documentos están disponibles a texto completo"
+            "D": "En establecer los criterios de inclusión y exclusión antes de iniciar la selección de los estudios"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "Las estrategias 'a priori' consisten en fijar explícitamente los criterios de inclusión y exclusión (como idioma, edad de la muestra o tipo de estudio) antes de proceder a seleccionar los documentos."
     },
     {
@@ -199,12 +199,12 @@
         "num": 16,
         "question": "En un diagrama de flujo de una revisión sistemática, ¿qué fase tiene lugar inmediatamente después de la eliminación de duplicados y registros descartados antes del cribado?",
         "options": {
-            "A": "La inclusión final de los estudios en la síntesis cuantitativa o metaanálisis",
-            "B": "El cribado inicial de títulos y resúmenes junto con el registro de los excluidos",
+            "A": "El cribado inicial de títulos y resúmenes junto con el registro de los excluidos",
+            "B": "La inclusión final de los estudios en la síntesis cuantitativa o metaanálisis",
             "C": "La identificación inicial de registros en bases de datos y otras fuentes",
             "D": "La prueba piloto del formulario de extracción de datos entre dos revisores"
         },
-        "correct": "B",
+        "correct": "A",
         "justification": "Según la secuencia del diagrama de flujo descrita en el tema, tras la identificación (1) y la eliminación de duplicados (2), se realiza el cribado inicial de títulos y resúmenes registrando los excluidos (3), antes de pasar a la lectura del texto completo (4)."
     },
     {

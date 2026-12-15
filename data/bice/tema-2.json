@@ -18,11 +18,11 @@
         "question": "¿Cuál es la secuencia correcta de los seis pasos que componen el método hipotético-deductivo?",
         "options": {
             "A": "Problema → recogida de datos → preguntas/hipótesis → análisis → discusión/conclusiones → informe",
-            "B": "Problema → preguntas/hipótesis → recogida de datos → análisis → discusión/conclusiones → informe",
+            "B": "Problema → preguntas/hipótesis → análisis → recogida de datos → discusión/conclusiones → informe",
             "C": "Preguntas/hipótesis → problema → análisis → recogida de datos → informe → discusión/conclusiones",
-            "D": "Problema → preguntas/hipótesis → análisis → recogida de datos → discusión/conclusiones → informe"
+            "D": "Problema → preguntas/hipótesis → recogida de datos → análisis → discusión/conclusiones → informe"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El método hipotético-deductivo comprende exactamente seis pasos ordenados: problema, preguntas/hipótesis, recogida de datos, análisis, discusión/conclusiones e informe."
     },
     {
@@ -70,11 +70,11 @@
         "question": "¿En qué se diferencian las estrategias de confirmación y de falsación durante el contraste de hipótesis?",
         "options": {
             "A": "La confirmación busca datos que refuten la hipótesis y la falsación busca datos que la apoyen",
-            "B": "La confirmación busca datos que apoyen la hipótesis y la falsación busca datos que la refuten",
+            "B": "La confirmación conduce a una aceptación provisional y la falsación garantiza una verdad absoluta",
             "C": "La confirmación se aplica solo en investigación educativa y la falsación exclusivamente en filosofía",
-            "D": "La confirmación conduce a una aceptación provisional y la falsación garantiza una verdad absoluta"
+            "D": "La confirmación busca datos que apoyen la hipótesis y la falsación busca datos que la refuten"
         },
-        "correct": "B",
+        "correct": "D",
         "justification": "El contraste puede orientarse a la confirmación (búsqueda de datos que apoyen las hipótesis) o a la falsación (búsqueda de datos que refuten las hipótesis)."
     },
     {

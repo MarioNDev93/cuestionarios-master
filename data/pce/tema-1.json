@@ -4,12 +4,12 @@
         "num": 1,
         "question": "¿Cómo se define el sistema educativo según el material de estudio?",
         "options": {
-            "A": "Conjunto de estructuras, normas, instituciones y relaciones que organizan la educación.",
+            "A": "Reorganización profunda de las estructuras curriculares que ordenan qué y cómo se aprende.",
             "B": "Selección y organización de aquello que se considera enseñable y aprendible en un contexto educativo.",
-            "C": "Reorganización profunda de las estructuras curriculares que ordenan qué y cómo se aprende.",
+            "C": "Conjunto de estructuras, normas, instituciones y relaciones que organizan la educación.",
             "D": "Secuencia de situaciones de aprendizaje diseñadas para desarrollar las competencias clave."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El sistema educativo se define como el conjunto de estructuras, normas, instituciones y relaciones que organizan la educación, cuyo marco jurídico define su estructura y ordenamiento."
     },
     {
@@ -17,12 +17,12 @@
         "num": 2,
         "question": "¿Qué determina el marco jurídico dentro de un sistema educativo?",
         "options": {
-            "A": "La estructura y el ordenamiento del sistema.",
-            "B": "La selección de los saberes básicos de cada materia.",
+            "A": "La selección de los saberes básicos de cada materia.",
+            "B": "La estructura y el ordenamiento del sistema.",
             "C": "Las situaciones de aprendizaje que se aplican en el aula.",
             "D": "La evaluación de las programaciones didácticas del departamento."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Según los apuntes, el marco jurídico del sistema educativo es el encargado de definir su estructura y su ordenamiento."
     },
     {
@@ -30,12 +30,12 @@
         "num": 3,
         "question": "¿Con qué tres interrogantes fundamentales se relaciona el concepto de currículo?",
         "options": {
-            "A": "Qué, para qué y cómo enseñar.",
+            "A": "Qué, dónde y con qué presupuesto financiar.",
             "B": "Quién, cuándo y dónde evaluar.",
             "C": "Por qué, cuánto y a quién legislar.",
-            "D": "Qué, dónde y con qué presupuesto financiar."
+            "D": "Qué, para qué y cómo enseñar."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El currículo es la selección y organización de lo que se considera enseñable y aprendible, y se relaciona directamente con qué, para qué y cómo enseñar."
     },
     {
@@ -56,12 +56,12 @@
         "num": 5,
         "question": "¿Qué diferencia establece Carbonell (1996) entre innovación educativa y cambio curricular?",
         "options": {
-            "A": "La innovación es una renovación del currículo para mejorar la enseñanza-aprendizaje, mientras que el cambio curricular es una reorganización profunda de las estructuras curriculares.",
+            "A": "La innovación afecta exclusivamente a las leyes orgánicas, mientras que el cambio curricular se limita al perfil de salida.",
             "B": "La innovación es un reajuste normativo estatal, mientras que el cambio curricular es la elaboración anual de la programación de aula.",
-            "C": "La innovación afecta exclusivamente a las leyes orgánicas, mientras que el cambio curricular se limita al perfil de salida.",
+            "C": "La innovación es una renovación del currículo para mejorar la enseñanza-aprendizaje, mientras que el cambio curricular es una reorganización profunda de las estructuras curriculares.",
             "D": "La innovación reorganiza las etapas educativas obligatorias, mientras que el cambio curricular modifica los criterios de evaluación."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "De acuerdo con Carbonell (1996), la innovación educativa consiste en la renovación del currículo para mejorar el proceso de enseñanza-aprendizaje, mientras que el cambio curricular supone una reorganización profunda de las estructuras curriculares."
     },
     {
@@ -95,12 +95,12 @@
         "num": 8,
         "question": "Un equipo directivo observa que, tras aprobarse una nueva ley educativa, las prácticas docentes en las aulas siguen siendo idénticas a las anteriores. ¿Qué idea de los autores estudiados explica directamente esta situación?",
         "options": {
-            "A": "La advertencia de J. Meyer sobre el límite entre el proyecto reformador y su realización práctica.",
-            "B": "La definición de currículo como elemento exclusivamente administrativo y jurídico.",
+            "A": "La definición de currículo como elemento exclusivamente administrativo y jurídico.",
+            "B": "La advertencia de J. Meyer sobre el límite entre el proyecto reformador y su realización práctica.",
             "C": "La identificación del perfil de salida como el primer nivel de concreción curricular.",
             "D": "La consideración de la Ley Moyano como norma reguladora de la autonomía docente."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "La situación ejemplifica la advertencia de J. Meyer sobre la distancia o límite entre el proyecto reformador (la ley) y su realización práctica efectiva en los centros."
     },
     {
@@ -108,12 +108,12 @@
         "num": 9,
         "question": "¿Cuál es la diferencia conceptual entre enseñanzas y niveles educativos?",
         "options": {
-            "A": "Las enseñanzas son las vías concretas de formación, mientras que los niveles educativos son la agrupación que ordena esas enseñanzas.",
+            "A": "Las enseñanzas definen los criterios de evaluación, mientras que los niveles educativos establecen los saberes básicos.",
             "B": "Las enseñanzas son exclusivas de la educación obligatoria, mientras que los niveles educativos corresponden solo a la educación superior.",
             "C": "Las enseñanzas las aprueba el claustro de cada centro, mientras que los niveles educativos los diseña cada departamento didáctico.",
-            "D": "Las enseñanzas definen los criterios de evaluación, mientras que los niveles educativos establecen los saberes básicos."
+            "D": "Las enseñanzas son las vías concretas de formación, mientras que los niveles educativos son la agrupación que ordena esas enseñanzas."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "El texto distingue entre enseñanzas, que son las vías concretas de formación, y niveles educativos, que constituyen la agrupación que ordena dichas enseñanzas."
     },
     {
@@ -121,12 +121,12 @@
         "num": 10,
         "question": "¿En qué niveles educativos está presente la Formación Profesional según el ejemplo del material?",
         "options": {
-            "A": "En la educación básica, la secundaria postobligatoria y la superior, según el grado.",
+            "A": "Exclusivamente en la educación superior universitaria y en las enseñanzas de régimen especial.",
             "B": "Únicamente en la educación secundaria postobligatoria y en la formación de personas adultas.",
-            "C": "Exclusivamente en la educación superior universitaria y en las enseñanzas de régimen especial.",
+            "C": "En la educación básica, la secundaria postobligatoria y la superior, según el grado.",
             "D": "Solo en la educación básica obligatoria como alternativa a la Educación Primaria."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "Para ilustrar la diferencia entre enseñanzas y niveles educativos, el documento indica que la Formación Profesional está presente en la educación básica, secundaria postobligatoria y superior, según el grado."
     },
     {
@@ -134,12 +134,12 @@
         "num": 11,
         "question": "En el orden lógico de los elementos curriculares, ¿cuál es la función del perfil de salida?",
         "options": {
-            "A": "Concretar las competencias clave esperadas al acabar la educación básica.",
+            "A": "Definir los desafíos del siglo XXI previos a la formulación de competencias.",
             "B": "Establecer los saberes básicos mínimos de cada asignatura de Bachillerato.",
             "C": "Sustituir a los criterios de evaluación en las situaciones de aprendizaje.",
-            "D": "Definir los desafíos del siglo XXI previos a la formulación de competencias."
+            "D": "Concretar las competencias clave esperadas al acabar la educación básica."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Dentro de la relación lógica entre los elementos curriculares, el perfil de salida tiene como función concretar las competencias clave esperadas al acabar la educación básica."
     },
     {
@@ -147,12 +147,12 @@
         "num": 12,
         "question": "¿Qué elemento curricular lleva las competencias clave a cada materia o ámbito mediante desempeños concretos?",
         "options": {
-            "A": "Las competencias específicas.",
+            "A": "Los saberes básicos.",
             "B": "Los objetivos de etapa.",
             "C": "El perfil de salida.",
-            "D": "Los saberes básicos."
+            "D": "Las competencias específicas."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "Según el esquema lógico de los elementos curriculares, las competencias específicas son las que llevan las competencias clave a cada materia o ámbito mediante desempeños concretos."
     },
     {
@@ -173,12 +173,12 @@
         "num": 14,
         "question": "¿Cuál es la relación funcional entre criterios de evaluación y situaciones de aprendizaje?",
         "options": {
-            "A": "Los criterios de evaluación permiten valorar el desempeño esperado en las situaciones de aprendizaje, que son contextos donde el alumnado moviliza lo aprendido.",
+            "A": "Los criterios de evaluación determinan el marco jurídico del centro, mientras que las situaciones de aprendizaje regulan las leyes orgánicas.",
             "B": "Los criterios de evaluación diseñan los contextos de aula, mientras que las situaciones de aprendizaje fijan los objetivos generales de la etapa.",
             "C": "Los criterios de evaluación concretan el perfil de salida al finalizar Primaria, mientras que las situaciones de aprendizaje sustituyen a los saberes básicos.",
-            "D": "Los criterios de evaluación determinan el marco jurídico del centro, mientras que las situaciones de aprendizaje regulan las leyes orgánicas."
+            "D": "Los criterios de evaluación permiten valorar el desempeño esperado en las situaciones de aprendizaje, que son contextos donde el alumnado moviliza lo aprendido."
         },
-        "correct": "A",
+        "correct": "D",
         "justification": "En el esquema curricular, los criterios de evaluación permiten valorar el desempeño esperado en las situaciones de aprendizaje, definidas estas como los contextos y actividades donde el alumnado moviliza lo aprendido y desarrolla competencias."
     },
     {
@@ -186,12 +186,12 @@
         "num": 15,
         "question": "Un docente propone al alumnado comparar dos ofertas comerciales reales calculando porcentajes, justificando el procedimiento y comunicando su elección. ¿Qué enfoque curricular ilustra esta actividad?",
         "options": {
-            "A": "El enfoque competencial, ya que integra conocimientos, destrezas y actitudes en una situación contextualizada.",
+            "A": "El primer nivel de concreción curricular, al definir la línea pedagógica general del claustro.",
             "B": "El enfoque de reforma normativa, porque modifica los objetivos generales establecidos en la ley orgánica.",
-            "C": "El primer nivel de concreción curricular, al definir la línea pedagógica general del claustro.",
+            "C": "El enfoque competencial, ya que integra conocimientos, destrezas y actitudes en una situación contextualizada.",
             "D": "La ordenación por niveles educativos, al agrupar distintas vías formativas en un mismo grado."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "La ampliación del tema utiliza este ejemplo para explicar el enfoque competencial: no basta con conocer una fórmula, sino que el alumnado debe aplicarla en una situación contextualizada combinando conocimientos, destrezas y actitudes."
     },
     {
@@ -199,12 +199,12 @@
         "num": 16,
         "question": "¿Qué órgano aprueba y evalúa el primer nivel de concreción curricular según la secuencia desarrollada en el material?",
         "options": {
-            "A": "El claustro.",
-            "B": "Cada departamento didáctico.",
+            "A": "Cada departamento didáctico.",
+            "B": "El claustro.",
             "C": "El docente individual de cada materia.",
             "D": "La inspección educativa autonómica."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "En los tres niveles de concreción descritos, el primer nivel es la concreción curricular, que aprueba y evalúa el claustro para desarrollar los principios, objetivos y línea pedagógica propia del centro."
     },
     {
@@ -212,12 +212,12 @@
         "num": 17,
         "question": "¿Cuál es la función principal del segundo nivel de concreción curricular?",
         "options": {
-            "A": "Conectar la línea de centro y la concreción curricular con los elementos curriculares y las particularidades de cada materia mediante las propuestas pedagógicas de los departamentos.",
+            "A": "Definir los principios y la línea pedagógica general de todo el centro educativo tras su aprobación por el claustro.",
             "B": "Proyectar las intenciones educativas en el desarrollo de situaciones de aprendizaje adaptadas a cada estudiante en el aula.",
-            "C": "Definir los principios y la línea pedagógica general de todo el centro educativo tras su aprobación por el claustro.",
+            "C": "Conectar la línea de centro y la concreción curricular con los elementos curriculares y las particularidades de cada materia mediante las propuestas pedagógicas de los departamentos.",
             "D": "Establecer el marco jurídico estatal que ordena las diferentes enseñanzas y etapas del sistema."
         },
-        "correct": "A",
+        "correct": "C",
         "justification": "El segundo nivel corresponde a las propuestas pedagógicas de los departamentos, cuya función es conectar la línea de centro y la concreción curricular con los elementos curriculares y las particularidades de cada materia o ámbito."
     },
     {
@@ -225,12 +225,12 @@
         "num": 18,
         "question": "Un profesor de Secundaria adapta la organización de sus situaciones de aprendizaje a las características, intereses y necesidades individuales de su grupo de 3.º de ESO. ¿En qué nivel de concreción curricular está trabajando?",
         "options": {
-            "A": "En el tercer nivel, correspondiente a las programaciones de aula.",
-            "B": "En el primer nivel, correspondiente a la concreción curricular del claustro.",
+            "A": "En el primer nivel, correspondiente a la concreción curricular del claustro.",
+            "B": "En el tercer nivel, correspondiente a las programaciones de aula.",
             "C": "En el segundo nivel, correspondiente a las propuestas pedagógicas de departamento.",
             "D": "En el marco jurídico estatal, correspondiente al perfil de salida."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "Las programaciones de aula constituyen el tercer nivel de concreción curricular, elaborado y evaluado por cada docente para proyectar las intenciones educativas en situaciones de aprendizaje adaptadas al grupo y a cada estudiante."
     },
     {
@@ -251,12 +251,12 @@
         "num": 20,
         "question": "¿Cuál es la relación normativa entre la LOE (2006), la LOMCE (2013) y la LOMLOE (2020) según el glosario del tema?",
         "options": {
-            "A": "Tanto la LOMCE como la LOMLOE son leyes orgánicas que modificaron la LOE (Ley Orgánica 2/2006).",
-            "B": "La LOMCE derogó íntegramente la LOE y fue sustituida posteriormente por la LOCE en 2020.",
+            "A": "La LOMCE derogó íntegramente la LOE y fue sustituida posteriormente por la LOCE en 2020.",
+            "B": "Tanto la LOMCE como la LOMLOE son leyes orgánicas que modificaron la LOE (Ley Orgánica 2/2006).",
             "C": "La LOMLOE modificó exclusivamente la LOGSE de 1990 sin alterar la estructura de la LOE.",
             "D": "La LOE derogó la Constitución de 1978 y fue reformada únicamente por el Decreto 106/2022."
         },
-        "correct": "A",
+        "correct": "B",
         "justification": "El glosario normativo especifica que la LOE es la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y que tanto la LOMCE (Ley Orgánica 8/2013) como la LOMLOE (Ley Orgánica 3/2020) la modificaron."
     }
 ]
