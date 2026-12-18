@@ -1,1302 +1,1302 @@
 [
   {
-    "id": "ADA-global-01",
+    "id": "PCE-global-01",
     "num": 1,
-    "question": "¿Cuál es la diferencia fundamental entre pubertad y adolescencia?",
+    "question": "¿Cuál es la diferencia fundamental entre los conceptos de inteligencia emocional, competencia emocional y educación emocional?",
     "options": {
-      "A": "La pubertad es un proceso físico universal que lleva a la madurez sexual, mientras que la adolescencia es una transición psico-sociológica y cultural.",
-      "B": "La pubertad es un período psico-sociológico y cultural, mientras que la adolescencia es un proceso físico universal.",
-      "C": "La pubertad se vincula únicamente a la escolarización obligatoria, mientras que la adolescencia depende exclusivamente de la dotación genética.",
-      "D": "La pubertad ocurre solo en la cultura occidental contemporánea, mientras que la adolescencia es un fenómeno biológico invariable."
+      "A": "La inteligencia emocional es la aplicación práctica, la competencia emocional es el proceso pedagógico y la educación emocional es la capacidad innata.",
+      "B": "La inteligencia emocional es una rama de la psicología positiva, la competencia emocional es un rasgo de personalidad y la educación emocional es una terapia clínica.",
+      "C": "La inteligencia emocional se limita al ámbito escolar, la competencia emocional al familiar y la educación emocional al desarrollo personal a lo largo de la vida.",
+      "D": "La inteligencia emocional es una capacidad, la competencia emocional es su aplicación práctica y la educación emocional es el proceso pedagógico que la desarrolla."
     },
-    "correct": "A",
-    "justification": "La pubertad se define como un conjunto de cambios físicos universales que conducen a la madurez sexual, mientras que la adolescencia es un período de transición psico-sociológica y cultural entre la infancia y la adultez (aprox. 11-20 años)."
+    "correct": "D",
+    "justification": "El material distingue claramente estos tres términos: la inteligencia emocional designa una capacidad, la competencia emocional su aplicación práctica y la educación emocional el proceso pedagógico encargado de desarrollarla."
   },
   {
-    "id": "ADA-global-02",
+    "id": "PCE-global-02",
     "num": 2,
-    "question": "Según el Modelo Ecológico del Desarrollo Humano (MEDH) de Urie Bronfenbrenner, ¿cuáles son los contextos en los que se integra la persona?",
+    "question": "Según la secuencia propuesta para llevar la evidencia científica al aula en el ámbito emocional, ¿cuál es el orden correcto de las fases?",
     "options": {
-      "A": "Microsistema, mesosistema, exosistema, macrosistema y cronosistema.",
-      "B": "Herencia, ambiente, maduración, cultura y cronosistema.",
-      "C": "Microsistema, endosistema, exosistema, biosistema y macrosistema.",
-      "D": "Contexto familiar, contexto escolar, contexto digital, contexto laboral y contexto histórico."
+      "A": "Desarrollar competencias → investigar y evaluar → diseñar prácticas educativas.",
+      "B": "Investigar y evaluar → diseñar prácticas educativas → desarrollar competencias.",
+      "C": "Diseñar prácticas educativas → desarrollar competencias → investigar y evaluar.",
+      "D": "Investigar y evaluar → desarrollar competencias → diseñar prácticas educativas."
     },
-    "correct": "A",
-    "justification": "El MEDH de Bronfenbrenner concibe a la persona integrada en una red de cinco contextos interrelacionados: microsistema, mesosistema, exosistema, macrosistema y cronosistema."
+    "correct": "B",
+    "justification": "El paso de la evidencia al aula sigue la secuencia: investigar y evaluar → diseñar prácticas educativas → desarrollar competencias."
   },
   {
-    "id": "ADA-global-03",
+    "id": "PCE-global-03",
     "num": 3,
-    "question": "¿Qué significa el término FOMO en el contexto de las Tecnologías de la Información, la Comunicación y el Ocio (TICOs)?",
+    "question": "Un docente observa que un alumno siente simultáneamente ilusión por exponer un trabajo en clase y nerviosismo por cometer errores. Desde la perspectiva de la educación emocional, ¿cómo debe interpretarse esta situación?",
     "options": {
-      "A": "Miedo intenso a quedarse sin batería o cobertura móvil.",
-      "B": "Miedo a perderse algo importante o interesante (Fear of Missing Out).",
-      "C": "Rechazo a participar en redes sociales por acoso online.",
-      "D": "Dificultad para conciliar el sueño debido al uso nocturno de pantallas."
+      "A": "Las emociones desagradables deben eliminarse en el aula porque carecen de valor adaptativo y social.",
+      "B": "La emoción desagradable anula a la agradable y bloquea necesariamente la función motivacional del aprendizaje.",
+      "C": "Se trata de un indicador de baja inteligencia emocional que requiere la aplicación de medidas disciplinarias leves.",
+      "D": "Las emociones agradables y desagradables pueden coexistir y todas cumplen funciones adaptativa, social y motivacional."
     },
-    "correct": "B",
-    "justification": "FOMO son las siglas de Fear of Missing Out, que se refiere al miedo a perderse algo importante o interesante en el entorno digital o social. El miedo intenso a estar alejado del móvil o incomunicado corresponde a la nomofobia."
+    "correct": "D",
+    "justification": "El material establece que las emociones agradables y desagradables pueden coexistir y que todas cumplen funciones adaptativa, social y motivacional."
   },
   {
-    "id": "ADA-global-04",
+    "id": "PCE-global-04",
     "num": 4,
-    "question": "¿Cómo se define la nomofobia?",
+    "question": "De acuerdo con la revisión y metaanálisis de Vega et al. (2022) sobre agresividad en adolescentes, ¿qué componente de la inteligencia emocional presenta el vínculo más fuerte con una menor agresividad?",
     "options": {
-      "A": "El miedo intenso a estar alejado del teléfono móvil o incomunicado.",
-      "B": "La ansiedad derivada de recibir críticas o acoso a través de Internet.",
-      "C": "El uso excesivo de videojuegos que provoca aislamiento social.",
-      "D": "La tendencia a correr riesgos en línea buscando recompensas inmediatas."
+      "A": "La regulación emocional.",
+      "B": "La comprensión emocional.",
+      "C": "La percepción emocional.",
+      "D": "La conciencia social."
     },
     "correct": "A",
-    "justification": "La nomofobia es el miedo intenso a estar alejado del móvil o incomunicado."
+    "justification": "La revisión de Vega et al. (2022) concluye que a mayor inteligencia emocional hay menor agresión, siendo la regulación emocional el componente que presenta el vínculo más fuerte con una menor agresividad."
   },
   {
-    "id": "ADA-global-05",
+    "id": "PCE-global-05",
     "num": 5,
-    "question": "Según los datos de OCU 2023 recogidos en el material sobre los efectos del uso excesivo de Internet en jóvenes, ¿qué porcentaje refiere tener o haber tenido problemas para conciliar el sueño?",
+    "question": "¿Por qué la escuela se considera un espacio privilegiado para el trabajo emocional?",
     "options": {
-      "A": "El 31 %.",
-      "B": "El 48 %.",
-      "C": "El 64 %.",
-      "D": "El 58 %."
+      "A": "Porque la inteligencia emocional no puede mejorarse mediante entrenamiento y práctica fuera del horario lectivo.",
+      "B": "Porque sustituye por completo el papel educativo de la familia y garantiza un número mínimo exacto de sesiones eficaces.",
+      "C": "Porque permite intervenir temprano, llegar a gran parte del alumnado y colaborar con las familias para ampliar el impacto fuera del aula.",
+      "D": "Porque evita la necesidad de formación docente y de apoyo institucional cuando se aplica con psicología positiva."
     },
     "correct": "C",
-    "justification": "Los datos sobre los efectos del uso excesivo señalan que un 64 % tiene o ha tenido problemas para conciliar el sueño por pasar tanto tiempo en Internet."
+    "justification": "La escuela facilita el trabajo emocional por su alcance amplio, las posibilidades de prevención y promoción tempranas y el vínculo con las familias, aunque requiere formación, apoyo institucional y recursos."
   },
   {
-    "id": "ADA-global-06",
+    "id": "PCE-global-06",
     "num": 6,
-    "question": "¿Qué área cerebral es la última en desarrollarse durante la adolescencia (aproximadamente hasta los 20 años) y se encarga de funciones como el autocontrol, la planificación y la regulación emocional?",
+    "question": "¿Qué disciplina estudia las fortalezas y el funcionamiento humano óptimo antes de que la educación emocional lleve ese conocimiento a la práctica docente?",
     "options": {
-      "A": "La corteza prefrontal.",
-      "B": "El sistema límbico.",
-      "C": "La corteza occipital.",
-      "D": "El hipocampo."
+      "A": "El modelo de rasgos y factores.",
+      "B": "La pedagogía directiva.",
+      "C": "La psicometría clínica.",
+      "D": "La psicología positiva."
     },
-    "correct": "A",
-    "justification": "La corteza prefrontal es la última área del cerebro en madurar (aprox. hasta los 20 años) y regula el autocontrol, la planificación, la atención, la resolución de problemas, la toma de decisiones, la regulación emocional y la adaptación social."
+    "correct": "D",
+    "justification": "La psicología positiva estudia las fortalezas, el bienestar y el funcionamiento humano óptimo, y la educación emocional traslada ese conocimiento a la práctica docente."
   },
   {
-    "id": "ADA-global-07",
+    "id": "PCE-global-07",
     "num": 7,
-    "question": "¿A qué se atribuye principalmente la tendencia adolescente a correr riesgos según la neurobiología expuesta en el material?",
+    "question": "¿Qué afirma el material respecto al margen de mejora de la inteligencia emocional (IE) y su relación con otros constructos?",
     "options": {
-      "A": "A una menor capacidad intelectual para comprender las consecuencias negativas.",
-      "B": "A la ausencia total de influencias normativas de edad durante esta etapa.",
-      "C": "A una disminución drástica en la sensibilidad a la dopamina y la oxitocina.",
-      "D": "A que se valora la recompensa asociada al riesgo de forma diferente a como lo hace el adulto."
+      "A": "Es completamente independiente del cociente intelectual y de la personalidad, pero no puede modificarse.",
+      "B": "Determina de forma causal e idéntica el rendimiento académico en todos los contextos y medidas evaluadas.",
+      "C": "Se relaciona con el CI y la personalidad, y presenta margen de mejora mediante entrenamiento y práctica.",
+      "D": "Tiene un mínimo fijo y universal de sesiones eficaces comprobado por los metaanálisis sobre bienestar afectivo."
     },
-    "correct": "D",
-    "justification": "La tendencia a asumir riesgos no se debe a falta de inteligencia, sino a una valoración distinta de la recompensa asociada al riesgo y a una sensibilidad máxima a la dopamina."
+    "correct": "C",
+    "justification": "El material señala que la IE se relaciona con el CI y la personalidad, pero destaca que tiene margen de mejora mediante entrenamiento y práctica."
   },
   {
-    "id": "ADA-global-08",
+    "id": "PCE-global-08",
     "num": 8,
-    "question": "¿Cómo se distingue una influencia normativa de una no normativa en el desarrollo humano?",
+    "question": "Al interpretar resultados de investigaciones que vinculan la inteligencia emocional con el rendimiento, el bienestar y la convivencia, ¿qué precaución metodológica destaca el material?",
     "options": {
-      "A": "La normativa es heredada biológicamente y la no normativa es exclusivamente ambiental.",
-      "B": "La normativa es similar para la mayoría de un grupo (por edad o historia), mientras que la no normativa se refiere a acontecimientos inusuales y atípicos.",
-      "C": "La normativa afecta únicamente a la infancia y la no normativa solo a la adolescencia.",
-      "D": "La normativa depende de las TICOs y la no normativa depende de la escolarización obligatoria."
+      "A": "Correlación y causalidad son preguntas distintas, y además se desconoce el mínimo de sesiones eficaces.",
+      "B": "Los resultados no varían según la medida ni el contexto educativo en el que se apliquen.",
+      "C": "El rendimiento académico depende exclusivamente de las pruebas de ejecución y no de la percepción emocional.",
+      "D": "Todas las intervenciones emocionales producen los mismos efectos causales sin importar la formación docente."
     },
-    "correct": "B",
-    "justification": "Las influencias normativas son similares para la mayoría de las personas de un grupo (de edad o históricas), mientras que las no normativas consisten en acontecimientos inusuales y atípicos."
+    "correct": "A",
+    "justification": "Se advierte que los resultados sobre rendimiento, bienestar y convivencia varían con la medida y el contexto, que correlación y causalidad son preguntas distintas y que se desconoce el mínimo de sesiones eficaces."
   },
   {
-    "id": "ADA-global-09",
+    "id": "PCE-global-09",
     "num": 9,
-    "question": "¿Qué papel desempeña la desregulación de la serotonina en el cerebro adolescente según el material?",
+    "question": "Según la ampliación basada en Llamas-Díaz et al. (2022) sobre inteligencia emocional y bienestar subjetivo en adolescentes, ¿qué limitación metodológica se observó respecto al bienestar afectivo?",
     "options": {
-      "A": "Aumenta la velocidad de conexión entre las distintas áreas cerebrales.",
-      "B": "Hace que las relaciones sociales resulten más gratificantes.",
-      "C": "Permite el desarrollo del autocontrol y la toma de decisiones.",
-      "D": "Se relaciona con el estado cambiante del ánimo, el apetito y el sueño."
+      "A": "No se encontró ningún estudio publicado sobre inteligencia emocional en adolescentes.",
+      "B": "Los estudios incluidos solo evaluaban el contexto familiar y omitían por completo el ámbito escolar.",
+      "C": "Los 41 estudios reunidos fueron excluidos en su totalidad de los metaanálisis por falta de rigor.",
+      "D": "Para el bienestar afectivo solo se incluyó un estudio de IE medida mediante ejecución, lo que limita la comparación entre modelos."
     },
     "correct": "D",
-    "justification": "La desregulación de la serotonina se vincula con el estado cambiante del ánimo, así como con alteraciones en el apetito y el sueño. La oxitocina es la que hace más gratificantes las relaciones sociales."
+    "justification": "El artículo reunió 41 estudios e incorporó 37 a los metaanálisis, pero para el bienestar afectivo solo incluyó un estudio de IE medida mediante ejecución, lo que limita la comparación entre modelos."
   },
   {
-    "id": "ADA-global-10",
+    "id": "PCE-global-10",
     "num": 10,
-    "question": "De acuerdo con la resolución autonómica de la Comunitat Valenciana citada en el material (17/04/2024), ¿qué aspecto se regula?",
+    "question": "¿Por qué se afirma que la escuela funciona como un sistema abierto?",
     "options": {
-      "A": "La obligatoriedad de la educación sexual en 2.º y 3.º de ESO.",
-      "B": "Los criterios de evaluación de la competencia digital docente.",
-      "C": "La prohibición de las redes sociales para menores de 16 años en el ámbito doméstico.",
-      "D": "Determinados aspectos del uso de dispositivos móviles en centros no universitarios sostenidos con fondos públicos."
+      "A": "Porque sus elementos están conectados y se influyen mutuamente, interactuando con el entorno.",
+      "B": "Porque no requiere normas internas ni organización para responder a la incertidumbre.",
+      "C": "Porque sus puertas permanecen abiertas únicamente para actividades extracurriculares.",
+      "D": "Porque los contextos escolar, familiar y sociocultural actúan de forma totalmente aislada."
     },
-    "correct": "D",
-    "justification": "La resolución autonómica del 17/04/2024 regula determinados aspectos del uso de dispositivos móviles en centros no universitarios sostenidos con fondos públicos de la Comunitat Valenciana."
+    "correct": "A",
+    "justification": "La escuela se define como un sistema abierto en el que sus elementos están conectados y se influyen mutuamente, dentro de una relación constante con la familia y el entorno sociocultural."
   },
   {
-    "id": "ADA-global-11",
+    "id": "PCE-global-11",
     "num": 11,
-    "question": "En el estudio del desarrollo cognitivo, ¿cómo difiere la orientación cognitiva de la orientación sociocultural respecto a la relación entre desarrollo y aprendizaje?",
+    "question": "¿En qué tres ámbitos relacionados se organizan los contextos que influyen directamente en el alumnado?",
     "options": {
-      "A": "La cognitiva plantea que el aprendizaje precede al desarrollo; la sociocultural, que el desarrollo precede al aprendizaje.",
-      "B": "La cognitiva plantea la secuencia desarrollo → aprendizaje; la sociocultural plantea aprendizaje → desarrollo.",
-      "C": "La cognitiva niega la influencia de la experiencia; la sociocultural niega la existencia de capacidades previas.",
-      "D": "Ambas orientaciones sostienen que desarrollo y aprendizaje son procesos totalmente independientes."
+      "A": "Escolar, familiar y sociocultural.",
+      "B": "Político, económico y tecnológico.",
+      "C": "Clínico, psicométrico y vocacional.",
+      "D": "Formal, burocrático y administrativo."
     },
-    "correct": "B",
-    "justification": "La orientación cognitiva sostiene que el desarrollo posibilita el aprendizaje (desarrollo → aprendizaje), mientras que la sociocultural afirma que el aprendizaje impulsa el desarrollo (aprendizaje → desarrollo)."
+    "correct": "A",
+    "justification": "Los contextos que influyen directamente en el alumnado se organizan en tres ámbitos interrelacionados que no actúan de forma aislada: escolar, familiar y sociocultural."
   },
   {
-    "id": "ADA-global-12",
+    "id": "PCE-global-12",
     "num": 12,
-    "question": "En la teoría de Jean Piaget, ¿en qué consiste el proceso de asimilación?",
+    "question": "¿Qué rasgo define principalmente al liderazgo para el aprendizaje en un centro educativo?",
     "options": {
-      "A": "En modificar los esquemas cognitivos previos para poder incorporar información nueva.",
-      "B": "En imitar la conducta observada en un modelo adulto o igual.",
-      "C": "En retirar de forma gradual los apoyos externos hasta alcanzar la autonomía.",
-      "D": "En interpretar la información nueva utilizando los esquemas cognitivos previos."
+      "A": "Centralizar todas las decisiones pedagógicas exclusivamente en la dirección del centro.",
+      "B": "Colocar la enseñanza y el progreso del alumnado en el centro y distribuir responsabilidades.",
+      "C": "Sustituir la colaboración profesional por el trabajo individual de cada docente en su aula.",
+      "D": "Evitar cualquier cambio o flexibilidad para eliminar la incertidumbre en el centro."
     },
-    "correct": "D",
-    "justification": "La asimilación consiste en interpretar lo nuevo mediante esquemas previos. La modificación de los esquemas para incorporar lo nuevo corresponde a la acomodación."
+    "correct": "B",
+    "justification": "El liderazgo para el aprendizaje sitúa la enseñanza y el progreso del alumnado en el centro de su actuación y se caracteriza por distribuir responsabilidades."
   },
   {
-    "id": "ADA-global-13",
+    "id": "PCE-global-13",
     "num": 13,
-    "question": "¿Cuál es la característica definitoria del pensamiento formal según Piaget?",
+    "question": "¿Cuál es la finalidad principal de las comunidades profesionales de aprendizaje dentro de un centro escolar?",
     "options": {
-      "A": "Es un pensamiento relativo, práctico e integrador de la razón y la emoción.",
-      "B": "Es un pensamiento concreto limitado a objetos manipulables y presentes.",
-      "C": "Es un pensamiento abstracto e hipotético-deductivo donde lo real se concibe como un subconjunto de lo posible.",
-      "D": "Es un pensamiento que se alcanza de manera universal e inevitable a los 12 años."
+      "A": "Evaluar de forma estandarizada al alumnado para clasificarlo según su rendimiento.",
+      "B": "Permitir que el profesorado aprenda y mejore en colaboración.",
+      "C": "Sustituir la intervención de los departamentos de orientación en secundaria.",
+      "D": "Elaborar únicamente los protocolos administrativos de convivencia."
     },
-    "correct": "C",
-    "justification": "El pensamiento formal permite razonar con hipótesis y abstracciones, considerando lo real como un subconjunto de lo posible. El material advierte expresamente que no se alcanza de forma universal."
+    "correct": "B",
+    "justification": "Las comunidades profesionales de aprendizaje tienen como propósito que el profesorado aprenda y mejore de forma colaborativa."
   },
   {
-    "id": "ADA-global-14",
+    "id": "PCE-global-14",
     "num": 14,
-    "question": "¿Qué rasgos caracterizan al pensamiento postformal descrito en el material y ampliado por Labouvie-Vief y Blanchard-Fields?",
+    "question": "Cuando un docente tiene expectativas bajas sobre un grupo y eso acaba afectando negativamente al rendimiento de sus estudiantes, ¿qué elemento del contexto escolar está operando?",
     "options": {
-      "A": "Es rígido, lógico-matemático y prescinde por completo del contexto emocional.",
-      "B": "Se basa exclusivamente en la asociación entre estímulos y consecuencias observables.",
-      "C": "Consiste en la memorización mecánica de fuentes y argumentos.",
-      "D": "Es relativo, práctico y capaz de integrar la razón, la emoción y el contexto."
+      "A": "La evaluación formativa.",
+      "B": "El modelo de servicios.",
+      "C": "El diseño universal.",
+      "D": "El efecto Pigmalión."
     },
     "correct": "D",
-    "justification": "El pensamiento postformal se caracteriza por ser relativo, práctico y capaz de integrar la lógica (razón), la emoción y el contexto."
+    "justification": "Dentro de los elementos del contexto escolar se incluyen las expectativas del profesorado, conocidas como el efecto Pigmalión, que pueden favorecer o dificultar el aprendizaje."
   },
   {
-    "id": "ADA-global-15",
+    "id": "PCE-global-15",
     "num": 15,
-    "question": "En la teoría sociocultural de Lev Vygotsky, ¿cómo se define la Zona de Desarrollo Próximo (ZDP)?",
+    "question": "Antes de diseñar una intervención en el contexto escolar, ¿qué instrumentos recomienda utilizar el material para recoger información?",
     "options": {
-      "A": "La etapa en la que el adolescente alcanza el pensamiento hipotético-deductivo sin ayuda.",
-      "B": "El entorno inmediato formado por la familia, los iguales y la escuela.",
-      "C": "El conjunto de esquemas cognitivos que se modifican mediante la acomodación.",
-      "D": "La distancia entre el nivel real (lo que se hace solo) y el nivel potencial (lo que se logra con ayuda ajustada)."
+      "A": "Únicamente entrevistas clínicas individuales con el alumnado derivado.",
+      "B": "Tests psicométricos de selección vocacional propios de comienzos del siglo XX.",
+      "C": "Exclusivamente las calificaciones finales del curso anterior sin atender al clima del aula.",
+      "D": "Cuestionarios, registros, pruebas estandarizadas, protocolos de la GVA cuando proceda e información sobre el clima del aula y el proceso de enseñanza."
     },
     "correct": "D",
-    "justification": "La ZDP es la distancia entre el nivel real de desarrollo (capacidad de resolver una tarea de forma autónoma) y el nivel potencial (lo que se puede alcanzar con la guía o ayuda ajustada de otra persona)."
+    "justification": "Para conocer el clima del aula y el proceso de enseñanza antes de intervenir, el material recomienda utilizar cuestionarios y registros, pruebas estandarizadas, protocolos de la Generalitat Valenciana (GVA) cuando proceda e información sobre el clima y la enseñanza."
   },
   {
-    "id": "ADA-global-16",
+    "id": "PCE-global-16",
     "num": 16,
-    "question": "¿Qué significa el concepto de andamiaje en el marco sociocultural?",
+    "question": "En relación con los diez factores de un ambiente de aprendizaje positivo y eficaz, ¿en qué consiste la evaluación formativa?",
     "options": {
-      "A": "La imposición de límites rígidos por parte de la autoridad para evitar el castigo.",
-      "B": "El refuerzo positivo constante ante cualquier conducta del estudiante, aunque sea incorrecta.",
-      "C": "La aplicación de apoyos temporales y graduados que se retiran cuando el aprendiz alcanza autonomía.",
-      "D": "La observación pasiva de modelos de conducta en redes sociales."
+      "A": "En certificar la promoción del alumnado mediante una única prueba al final del curso.",
+      "B": "En ayudar al alumnado a reflexionar sobre su aprendizaje y al docente a ajustar la enseñanza.",
+      "C": "En comparar los resultados de un centro con los de otros del mismo sector educativo.",
+      "D": "En determinar si una falta cometida en el aula es leve o grave."
     },
-    "correct": "C",
-    "justification": "El andamiaje consiste en proporcionar apoyos temporales y graduados que se van retirando progresivamente a medida que el estudiante adquiere autonomía."
+    "correct": "B",
+    "justification": "La evaluación formativa es un factor clave porque ayuda al alumnado a reflexionar sobre su propio aprendizaje y permite al docente ajustar su enseñanza."
   },
   {
-    "id": "ADA-global-17",
+    "id": "PCE-global-17",
     "num": 17,
-    "question": "¿Qué autor explica el aprendizaje mediante la observación, el modelado y el determinismo recíproco?",
+    "question": "Dentro de los factores de un ambiente de aprendizaje positivo y eficaz, ¿qué papel desempeñan las actividades extracurriculares como el deporte y el arte?",
     "options": {
-      "A": "B. F. Skinner.",
-      "B": "Iván Pavlov.",
-      "C": "John B. Watson.",
-      "D": "Albert Bandura."
+      "A": "Sustituyen los saberes básicos del currículo relevante en la educación obligatoria.",
+      "B": "Sirven únicamente para compensar faltas de asistencia justificadas.",
+      "C": "Contribuyen al desarrollo integral del alumnado.",
+      "D": "Son medidas extraordinarias destinadas solo a alumnado con necesidades educativas especiales."
     },
-    "correct": "D",
-    "justification": "Albert Bandura desarrolló la teoría del aprendizaje social, basada en el aprendizaje por observación, modelado e imitación, así como en el determinismo recíproco."
+    "correct": "C",
+    "justification": "Los factores de un ambiente de aprendizaje positivo incluyen las actividades extracurriculares (como deporte y arte) porque contribuyen al desarrollo integral."
   },
   {
-    "id": "ADA-global-18",
+    "id": "PCE-global-18",
     "num": 18,
-    "question": "Dentro del enfoque conductista, ¿qué diferencia al condicionamiento clásico del operante?",
+    "question": "¿Cuál de las siguientes afirmaciones refleja correctamente la relación entre los contextos educativo-formales, no formales e informales?",
     "options": {
-      "A": "El clásico asocia estímulos (Pavlov); el operante asocia una conducta con sus consecuencias (Skinner).",
-      "B": "El clásico asocia una conducta con sus consecuencias; el operante asocia estímulos entre sí.",
-      "C": "El clásico se basa en la observación de modelos; el operante en la construcción de esquemas.",
-      "D": "El clásico solo utiliza refuerzos positivos; el operante solo utiliza castigos."
+      "A": "Son excluyentes entre sí y solo el contexto formal influye en el alumnado.",
+      "B": "Se complementan entre sí en la influencia educativa sobre el alumnado.",
+      "C": "El contexto informal anula siempre los aprendizajes del contexto escolar.",
+      "D": "El contexto no formal solo existe dentro del currículo obligatorio de secundaria."
     },
-    "correct": "A",
-    "justification": "El condicionamiento clásico (Iván Pavlov) explica el aprendizaje por asociación entre estímulos, mientras que el condicionamiento operante (B. F. Skinner) lo explica por las consecuencias que aumentan o disminuyen una conducta."
+    "correct": "B",
+    "justification": "Los contextos educativo-formales, informales y no formales se complementan y actúan en conjunto sobre el alumnado."
   },
   {
-    "id": "ADA-global-19",
+    "id": "PCE-global-19",
     "num": 19,
-    "question": "Un profesor retira a un alumno la obligación de hacer una tarea repetitiva porque ha demostrado dominar el contenido y mantiene una buena actitud. Desde el condicionamiento operante, ¿qué procedimiento ha aplicado para aumentar la conducta?",
+    "question": "Un centro educativo detecta necesidades de apoyo tras recoger información inicial. Según los principios de intervención contextual, ¿cuál debe ser el siguiente paso coherente?",
     "options": {
-      "A": "Refuerzo negativo.",
-      "B": "Refuerzo positivo.",
-      "C": "Castigo positivo.",
-      "D": "Castigo negativo."
+      "A": "Actuar únicamente con recursos externos sin implicar al claustro docente.",
+      "B": "Esperar a que finalice el curso para registrar las incidencias en el informe anual.",
+      "C": "Aplicar el mismo programa cerrado en todos los centros sin considerar el entorno sociocultural.",
+      "D": "Coordinar recursos internos y externos ajustando las actuaciones a las necesidades detectadas y al contexto."
     },
-    "correct": "A",
-    "justification": "El refuerzo negativo consiste en retirar algo aversivo o desagradable con el objetivo de aumentar la probabilidad de que una conducta se repita."
+    "correct": "D",
+    "justification": "La intervención debe partir de la recogida de información, detectar necesidades y coordinar recursos internos y externos, ajustándose a cada contexto."
   },
   {
-    "id": "ADA-global-20",
+    "id": "PCE-global-20",
     "num": 20,
-    "question": "Si una conducta disminuye porque se retira algo valioso para el estudiante (por ejemplo, perder un privilegio), ¿de qué tipo de consecuencia se trata?",
+    "question": "¿Cómo se define el factor de 'currículo relevante' dentro de un ambiente de aprendizaje positivo y eficaz?",
     "options": {
-      "A": "Refuerzo negativo.",
-      "B": "Castigo positivo.",
-      "C": "Castigo negativo.",
-      "D": "Asimilación conductual."
+      "A": "Un currículo rígido y cerrado centrado exclusivamente en objetivos operativos.",
+      "B": "Un currículo significativo, inclusivo y ajustado a las necesidades y contextos del alumnado.",
+      "C": "Un currículo idéntico en contenidos y metodología para todos los centros sin posibilidad de concreción.",
+      "D": "Un currículo orientado únicamente a la selección profesional temprana."
     },
-    "correct": "C",
-    "justification": "El castigo negativo consiste en retirar algo valioso para reducir la frecuencia de una conducta, mientras que el castigo positivo añade algo aversivo."
+    "correct": "B",
+    "justification": "Un currículo relevante es aquel que resulta significativo, inclusivo y ajustado a las necesidades y contextos del alumnado."
   },
   {
-    "id": "ADA-global-21",
+    "id": "PCE-global-21",
     "num": 21,
-    "question": "¿Cuál es la diferencia conceptual entre autoconcepto y autoestima?",
+    "question": "¿En qué contexto histórico y por qué motivos nació la orientación psicopedagógica?",
     "options": {
-      "A": "El autoconcepto es cómo me describo; la autoestima es cómo me valoro y cómo me siento al respecto.",
-      "B": "El autoconcepto es la valoración emocional que hago de mí; la autoestima es la descripción objetiva de mis rasgos.",
-      "C": "El autoconcepto es innato e inmutable; la autoestima solo se forma en la adultez.",
-      "D": "El autoconcepto se limita al ámbito académico; la autoestima solo abarca el aspecto físico."
+      "A": "A mediados del siglo XIX con la Ley Moyano para unificar los libros de texto.",
+      "B": "En 1990 con la promulgación de la LOGSE como herramienta de evaluación continua.",
+      "C": "A comienzos del siglo XX ligada a los cambios industriales y a la incorporación de la juventud al mundo laboral.",
+      "D": "En 2020 con la LOMLOE para implantar las situaciones de aprendizaje."
     },
-    "correct": "A",
-    "justification": "El autoconcepto responde a cómo me describo, mientras que la autoestima implica la valoración y los sentimientos asociados a esa descripción."
+    "correct": "C",
+    "justification": "La orientación psicopedagógica nace a comienzos del siglo XX ligada a los cambios industriales y a la incorporación de la juventud al mundo laboral, incorporando posteriormente dimensiones personales, académicas y sociales."
   },
   {
-    "id": "ADA-global-22",
+    "id": "PCE-global-22",
     "num": 22,
-    "question": "¿Cómo evoluciona el autoconcepto durante la adolescencia según el material?",
+    "question": "¿Cuál es la secuencia de evolución de los modelos históricos de orientación psicopedagógica?",
     "options": {
-      "A": "Pasa de descripciones psicológicas abstractas a centrarse exclusivamente en el cuerpo.",
-      "B": "Se vuelve menos explícito conforme avanza la autonomía respecto a la familia.",
-      "C": "Se mantiene estable y sin variaciones por ámbitos durante toda la adolescencia.",
-      "D": "Pasa del énfasis en el cuerpo a la descripción psicológica y social y, más tarde, a integrar los distintos «yoes»."
+      "A": "Modelo psicopedagógico actual → intervención clínica → diagnóstico psicométrico.",
+      "B": "Modelo de programas → modelo de servicios → diagnóstico psicométrico.",
+      "C": "Intervención clínica → modelo psicopedagógico actual → diagnóstico psicométrico.",
+      "D": "Diagnóstico psicométrico → intervención clínica → modelo psicopedagógico actual."
     },
     "correct": "D",
-    "justification": "Durante la adolescencia, el autoconcepto evoluciona desde un énfasis inicial en lo corporal hacia descripciones psicológicas y sociales, culminando en la integración de los distintos «yoes»."
+    "justification": "Los modelos históricos evolucionan desde el diagnóstico psicométrico y la intervención clínica hasta el modelo psicopedagógico actual, centrado en la prevención, el desarrollo integral y la inclusión."
   },
   {
-    "id": "ADA-global-23",
+    "id": "PCE-global-23",
     "num": 23,
-    "question": "Según el material, ¿qué suele ocurrir con la autoestima al inicio de la adolescencia?",
+    "question": "Un orientador asesora al profesorado de un curso y a las familias para que modifiquen sus estrategias en el aula y en casa, sin intervenir de forma directa con el alumno. ¿Qué modelo teórico de intervención está aplicando?",
     "options": {
-      "A": "Suele descender al inicio de la adolescencia y repuntar con la adaptación a los nuevos roles.",
-      "B": "Aumenta de forma constante hasta la adultez temprana.",
-      "C": "Desaparece la variación por ámbitos y pasa a ser un valor global único.",
-      "D": "No sufre ningún cambio hasta que se consolida la identidad vocacional."
+      "A": "Modelo clínico o counseling.",
+      "B": "Modelo de rasgos y factores.",
+      "C": "Modelo de consulta o asesoramiento.",
+      "D": "Modelo psicométrico puro."
     },
-    "correct": "A",
-    "justification": "La autoestima varía por ámbitos y habitualmente desciende al inicio de la adolescencia, para después repuntar conforme el adolescente se adapta a los nuevos roles."
+    "correct": "C",
+    "justification": "En el modelo de consulta o asesoramiento, el orientador trabaja indirectamente con el alumnado a través de docentes, familias o equipos directivos, lo que amplía el alcance y potencia la autonomía docente."
   },
   {
-    "id": "ADA-global-24",
+    "id": "PCE-global-24",
     "num": 24,
-    "question": "En la teoría del desarrollo moral de Jean Piaget, ¿qué cambio clave se produce hacia los 7-8 años en el paso de la moral heterónoma a la autónoma?",
+    "question": "¿Cuál es la principal limitación del modelo clínico o counseling en el ámbito escolar?",
     "options": {
-      "A": "El rechazo total a las reglas sociales impuestas por la convivencia.",
-      "B": "La obediencia ciega a la autoridad para evitar sanciones.",
-      "C": "La defensa exclusiva de los principios éticos universales frente a las leyes.",
-      "D": "La incorporación de la intencionalidad al juicio moral."
+      "A": "Suele intervenir después de aparecer el problema, tiene un alcance reducido y menor carácter preventivo.",
+      "B": "No permite ofrecer una atención personalizada ni profunda.",
+      "C": "Depende exclusivamente de la planificación grupal para todo el centro.",
+      "D": "Solo puede aplicarse en centros de titularidad privada."
     },
-    "correct": "D",
-    "justification": "Piaget identificó que hacia los 7-8 años se produce una transición en la que la intencionalidad adquiere peso en el juicio moral sobre las reglas y la justicia."
+    "correct": "A",
+    "justification": "Aunque ofrece atención personalizada y profunda, el modelo clínico es remedial o terapéutico, suele actuar tras aparecer el problema y presenta un alcance reducido y menor prevención."
   },
   {
-    "id": "ADA-global-25",
+    "id": "PCE-global-25",
     "num": 25,
-    "question": "En la teoría de Lawrence Kohlberg, ¿en cuántos niveles y estadios se clasifica el razonamiento moral?",
+    "question": "¿Qué característica define al modelo de intervención por programas?",
     "options": {
-      "A": "Dos niveles y cuatro estadios.",
-      "B": "Tres niveles y seis estadios.",
-      "C": "Cuatro niveles y ocho estadios.",
-      "D": "Tres niveles y cinco estadios."
+      "A": "Consiste en actuaciones planificadas, sistemáticas y evaluables dirigidas a grupos o a todo el centro.",
+      "B": "Se basa únicamente en la atención reactiva a los casos individuales derivados por el profesorado.",
+      "C": "Excluye cualquier forma de coordinación institucional para agilizar la respuesta.",
+      "D": "Se centra en la relación directa e individual entre el orientador y un alumno con un problema concreto."
     },
-    "correct": "B",
-    "justification": "Kohlberg clasifica el juicio moral en tres niveles (preconvencional, convencional y postconvencional) y seis estadios (dos por nivel)."
+    "correct": "A",
+    "justification": "El modelo de programas comprende actuaciones planificadas, sistemáticas y evaluables dirigidas a grupos o a todo el centro, destacando por su carácter preventivo y global."
   },
   {
-    "id": "ADA-global-26",
+    "id": "PCE-global-26",
     "num": 26,
-    "question": "Un estudiante decide no copiar en un examen porque teme que el profesor lo sorprenda y le ponga un cero. ¿En qué estadio de Kohlberg se sitúa su justificación?",
+    "question": "¿Qué diferencia al modelo de 'servicios actuando por programas' respecto al modelo tradicional de 'servicios'?",
     "options": {
-      "A": "Estadio 4: Responsabilidad ciudadana (Nivel convencional).",
-      "B": "Estadio 2: Recompensa e interés propio (Nivel preconvencional).",
-      "C": "Estadio 3: Aceptación y aprobación (Nivel convencional).",
-      "D": "Estadio 1: Evitación del castigo (Nivel preconvencional)."
+      "A": "Elimina la figura de los profesionales especialistas para delegar todo en las familias.",
+      "B": "Combina especialistas, programas preventivos, asesoramiento docente y atención individual cuando hace falta.",
+      "C": "Atiende exclusivamente casos individuales derivados desde el exterior sin planificar acciones preventivas.",
+      "D": "Solo puede implementarse en centros de Educación Infantil y Primaria."
     },
-    "correct": "D",
-    "justification": "En el estadio 1 (evitación del castigo), la persona obedece las normas externas por miedo a una sanción y por respeto a la autoridad que fija la norma."
+    "correct": "B",
+    "justification": "Mientras el modelo de servicios puede resultar reactivo y centrado en casos individuales, el de servicios actuando por programas integra especialistas, prevención, asesoramiento y atención individual."
   },
   {
-    "id": "ADA-global-27",
+    "id": "PCE-global-27",
     "num": 27,
-    "question": "Una adolescente cumple con las normas del grupo de amigos para agradar, encajar y satisfacer las expectativas de las personas próximas. ¿Qué estadio de Kohlberg ilustra?",
+    "question": "¿En qué consiste el enfoque de rasgos y factores dentro de la historia de la orientación?",
     "options": {
-      "A": "Estadio 3: Aceptación y aprobación.",
-      "B": "Estadio 2: Recompensa e interés propio.",
-      "C": "Estadio 4: Responsabilidad ciudadana.",
-      "D": "Estadio 5: Consenso social y derechos."
+      "A": "Exploración, comprensión/personalización y acción en tres fases sucesivas.",
+      "B": "Relación de ayuda no directiva basada en empatía, aceptación incondicional y autenticidad.",
+      "C": "Autoanálisis del sujeto, análisis de opciones u ocupaciones y emparejamiento razonado.",
+      "D": "Intervención comunitaria centrada en la eliminación de barreras socioeducativas."
     },
-    "correct": "A",
-    "justification": "El estadio 3 (aceptación y aprobación), frecuente entre adolescentes, se caracteriza por buscar agradar, encajar y cumplir las expectativas del entorno próximo."
+    "correct": "C",
+    "justification": "El enfoque de rasgos y factores se basa en el autoanálisis del sujeto, el análisis de las opciones u ocupaciones y el emparejamiento razonado entre ambos."
   },
   {
-    "id": "ADA-global-28",
+    "id": "PCE-global-28",
     "num": 28,
-    "question": "¿Qué estadio considera Kohlberg como el inicio de la verdadera autonomía moral?",
+    "question": "¿Qué tres fases componen el Helping Model propuesto por Carkhuff?",
     "options": {
-      "A": "Estadio 2: Recompensa e interés propio.",
-      "B": "Estadio 4: Responsabilidad ciudadana.",
-      "C": "Estadio 3: Aceptación y aprobación.",
-      "D": "Estadio 6: Principios éticos universales."
+      "A": "Diagnóstico, tratamiento y evaluación final.",
+      "B": "Exploración, comprensión/personalización y acción.",
+      "C": "Percepción, comprensión y regulación.",
+      "D": "Acceso, participación y permanencia."
     },
     "correct": "B",
-    "justification": "El estadio 4 (responsabilidad ciudadana), donde se cumple el deber para proteger el bien común, es considerado por Kohlberg el inicio de la verdadera autonomía moral."
+    "justification": "El Helping Model de Carkhuff se estructura en tres fases: exploración, comprensión/personalización y acción."
   },
   {
-    "id": "ADA-global-29",
+    "id": "PCE-global-29",
     "num": 29,
-    "question": "¿En qué se diferencia el estadio 5 del estadio 6 dentro del nivel postconvencional de Kohlberg?",
+    "question": "¿Cuáles son los tres pilares en los que se basa el counseling entendido como relación de ayuda no directiva centrada en el cliente?",
     "options": {
-      "A": "En el estadio 5 se respetan las leyes acordadas pero se cuestionan si vulneran derechos fundamentales; en el 6 se actúa por principios éticos universales como la dignidad humana incluso frente a leyes injustas.",
-      "B": "En el estadio 5 se obedecen las leyes por miedo al castigo; en el 6 por beneficio propio.",
-      "C": "En el estadio 5 prima el bien del grupo cercano; en el 6 prima el bien del país.",
-      "D": "El estadio 5 es propio de la niñez y el estadio 6 es el más frecuente en la mayoría de los adultos."
+      "A": "Autoridad, objetividad y neutralidad afectiva.",
+      "B": "Empatía, aceptación incondicional y autenticidad.",
+      "C": "Diagnóstico, consejo prescriptivo y seguimiento.",
+      "D": "Prevención, inclusión y compensación."
     },
-    "correct": "A",
-    "justification": "En el estadio 5 (consenso social y derechos) se respetan o cuestionan las leyes acordadas en función de los derechos fundamentales; en el estadio 6 (principios éticos universales) el compromiso con principios como la dignidad humana prevalece incluso frente a leyes que los vulneren (ej. Gandhi o Martin Luther King)."
+    "correct": "B",
+    "justification": "El counseling se define como una relación de ayuda no directiva, centrada en el cliente y basada en empatía, aceptación incondicional y autenticidad."
   },
   {
-    "id": "ADA-global-30",
+    "id": "PCE-global-30",
     "num": 30,
-    "question": "Según los estatus de identidad, ¿cómo se caracteriza a un adolescente en estatus de identidad hipotecada?",
+    "question": "¿Cuál es la principal fortaleza y el principal límite de un sistema de orientación externo?",
     "options": {
-      "A": "Compromiso firme asumiendo una elección ajena sin haber realizado exploración previa.",
-      "B": "Exploración activa en curso, pero aún sin una decisión firme.",
-      "C": "Ausencia de exploración y ausencia de compromiso.",
-      "D": "Compromiso propio, firme y duradero tras una etapa previa de búsqueda y reflexión."
+      "A": "Alta especialización, pero menor integración en la vida cotidiana del centro.",
+      "B": "Presencia permanente en el centro, pero menor especialización técnica.",
+      "C": "Facilita siempre la prevención diaria, pero carece de coordinación con la administración.",
+      "D": "Integración total en el claustro, pero imposibilidad de atender varios centros."
     },
     "correct": "A",
-    "justification": "En la identidad hipotecada hay compromiso sin exploración previa: la persona asume una elección ajena (por ejemplo, estudiar una carrera decidida por sus padres)."
+    "justification": "En el sistema externo, los equipos atienden varios centros sin formar parte estable de la plantilla; esto aporta alta especialización, pero conlleva menor integración en la vida cotidiana del centro."
   },
   {
-    "id": "ADA-global-31",
+    "id": "PCE-global-31",
     "num": 31,
-    "question": "Un joven sigue pensando y comparando opciones sobre con qué ideología política se identifica, sin haber tomado todavía una decisión definitiva. ¿En qué estatus de identidad se encuentra?",
+    "question": "Según la estructura valenciana de orientación basada en el Decreto 72/2021, ¿dónde actúan principalmente los Equipos de Orientación Educativa (EOE)?",
     "options": {
-      "A": "Difusa.",
-      "B": "Hipotecada.",
-      "C": "Moratoria.",
-      "D": "Lograda."
+      "A": "En centros de Educación Secundaria y centros integrados de Formación Profesional.",
+      "B": "Exclusivamente en las consejerías educativas de ámbito autonómico.",
+      "C": "En centros de Educación Infantil y Primaria.",
+      "D": "Solo en universidades y escuelas de adultos."
     },
     "correct": "C",
-    "justification": "El estatus de moratoria se define por una exploración activa en curso, aunque todavía no exista un compromiso o decisión firme."
+    "justification": "Los EOE actúan en centros de Educación Infantil y Primaria prestando apoyo y asesoramiento psicopedagógico a los centros y equipos docentes."
   },
   {
-    "id": "ADA-global-32",
+    "id": "PCE-global-32",
     "num": 32,
-    "question": "Si una persona ha decidido qué partido votará tras reflexionar, pero sigue explorando qué estudios cursará, ¿qué propiedad de la identidad se pone de manifiesto?",
+    "question": "¿Qué estructura de orientación de la Comunitat Valenciana realiza reuniones sistemáticas y periódicas entre el profesorado de orientación que atiende centros de la Generalitat adscritos a un mismo IES público para acordar criterios comunes?",
     "options": {
-      "A": "Que la identidad difusa impide tomar cualquier tipo de decisión.",
-      "B": "Que la identidad es multidimensional y el estatus puede variar según el ámbito.",
-      "C": "Que todos los adolescentes recorren cuatro pasos fijos e irreversibles en orden estricto.",
-      "D": "Que la identidad vocacional siempre se consolida antes que la política."
+      "A": "Las Unidades Especializadas de Orientación (UEO).",
+      "B": "Las Agrupaciones de Orientación de Zona (AOZ).",
+      "C": "Los Departamentos de Orientación Educativa y Profesional (DOEP).",
+      "D": "Los equipos de Atención Temprana externos."
     },
     "correct": "B",
-    "justification": "La identidad es multidimensional, por lo que una misma persona puede hallarse en distintos estatus de identidad según el ámbito vital (político, vocacional, religioso, etc.)."
+    "justification": "Las AOZ agrupan al profesorado de Orientación Educativa de centros públicos adscritos a un mismo IES para celebrar reuniones sistemáticas y periódicas y acordar criterios comunes según el contexto socio-comunitario."
   },
   {
-    "id": "ADA-global-33",
+    "id": "PCE-global-33",
     "num": 33,
-    "question": "¿En qué consiste la desatelización o individuación en la relación familiar adolescente?",
+    "question": "Un centro educativo necesita asesoramiento, recursos e intervención directa altamente especializada porque la situación supera los apoyos de proximidad del EOE o del DOEP. ¿Qué estructura del Decreto 72/2021 interviene?",
     "options": {
-      "A": "En la ruptura total de los vínculos afectivos con los progenitores.",
-      "B": "En aumentar la dependencia infantil para evitar conflictos familiares.",
-      "C": "En reclamar mayor control y criterio propio, haciendo que la relación gane igualdad y reciprocidad manteniendo el vínculo afectivo.",
-      "D": "En conceder siempre un grado alto de libertad desde el inicio de la pubertad."
+      "A": "La tutoría del grupo.",
+      "B": "El consejo escolar de centro.",
+      "C": "La comisión de actividades extracurriculares.",
+      "D": "Las Unidades Especializadas de Orientación (UEO)."
     },
-    "correct": "C",
-    "justification": "La desatelización o individuación supone un crecimiento gradual de la autonomía externa (vida fuera de casa) e interna (criterio propio) que es compatible con un vínculo afectivo intenso y cohesión."
+    "correct": "D",
+    "justification": "Las UEO son equipos interprofesionales destinados a situaciones que exigen más especialización, ofreciendo asesoramiento, recursos e intervención directa especializada como complemento a EOE y DOEP."
   },
   {
-    "id": "ADA-global-34",
+    "id": "PCE-global-34",
     "num": 34,
-    "question": "En las estrategias parentales de autonomía concedida, ¿a qué grado de autonomía corresponde la estrategia de negociación?",
+    "question": "¿Qué institución española de 1927 es presentada en el material como la primera normativa oficial de institucionalización de la orientación en España?",
     "options": {
-      "A": "Grado bajo.",
-      "B": "Grado alto.",
-      "C": "Grado medio.",
-      "D": "Grado nulo."
+      "A": "El Real Decreto de 31 de octubre: Estatuto de Enseñanza Industrial.",
+      "B": "El Museo Pedagógico Nacional.",
+      "C": "La Ley General de Educación (LGE).",
+      "D": "El Instituto de Orientación y Selección Profesional de Madrid."
     },
-    "correct": "C",
-    "justification": "La imposición corresponde a un grado bajo de autonomía concedida, la negociación a un grado medio y la libertad a un grado alto."
+    "correct": "A",
+    "justification": "El Real Decreto de 31 de octubre de 1927 (Estatuto de Enseñanza Industrial) aparece destacado como la primera normativa oficial de institucionalización de la orientación en España."
   },
   {
-    "id": "ADA-global-35",
+    "id": "PCE-global-35",
     "num": 35,
-    "question": "¿Qué elemento permite distinguir el estilo de crianza autorizativo del estilo autoritario cuando ambos presentan una alta exigencia?",
+    "question": "¿Qué ley educativa española de 1970 integró la orientación y la tutoría en el sistema educativo?",
     "options": {
-      "A": "La edad del adolescente.",
-      "B": "El grado de apoyo: el autorizativo razona los límites con cariño y el autoritario los impone.",
-      "C": "El número de normas que establecen en el hogar.",
-      "D": "Que el autorizativo carece de expectativas claras."
+      "A": "La Ley Moyano.",
+      "B": "La LOPEG.",
+      "C": "La LODE.",
+      "D": "La Ley General de Educación (LGE)."
     },
-    "correct": "B",
-    "justification": "Cuando la exigencia es alta, el apoyo diferencia ambos estilos: el autorizativo combina cariño, respeto y explicación razonada de los límites, mientras que el autoritario los impone."
+    "correct": "D",
+    "justification": "La LGE de 1970 supuso la integración de la orientación y la tutoría en el sistema educativo español."
   },
   {
-    "id": "ADA-global-36",
+    "id": "PCE-global-36",
     "num": 36,
-    "question": "¿Cuál es la diferencia principal entre el estilo de crianza permisivo y el negligente cuando ambos tienen baja exigencia?",
+    "question": "¿Qué normativa autonómica valenciana desarrolla los principios de equidad y de inclusión para garantizar el acceso, la participación, la permanencia y el progreso de todo el alumnado?",
     "options": {
-      "A": "No existe ninguna diferencia práctica entre ambos estilos.",
-      "B": "El permisivo promueve una alta competencia social y el negligente un elevado autocontrol.",
-      "C": "El permisivo es el más próximo al abandono y el negligente se caracteriza por el diálogo constante.",
-      "D": "El permisivo atiende al hijo y evita desaprobar para ahorrarle frustración, mientras que el negligente se desentiende y apenas ofrece afecto ni supervisión."
+      "A": "La Orden 10/2023.",
+      "B": "El Decreto 104/2018.",
+      "C": "El Real Decreto 217/2022.",
+      "D": "La Ley Orgánica 8/1985."
     },
-    "correct": "D",
-    "justification": "Con baja exigencia, el estilo permisivo mantiene atención hacia el hijo aunque con pocas normas; en cambio, el negligente se desentiende, apenas ofrece afecto, interés o límites y es el más próximo al abandono."
+    "correct": "B",
+    "justification": "El Decreto 104/2018, de 27 de julio, del Consell, desarrolla los principios de equidad e inclusión en el sistema educativo valenciano."
   },
   {
-    "id": "ADA-global-37",
+    "id": "PCE-global-37",
     "num": 37,
-    "question": "¿Qué caracteriza a la educación sexual holística según la OMS y el material docente?",
+    "question": "¿Qué artículo de la LOE (en su redacción vigente modificada por la LOMLOE) regula las Necesidades Específicas de Apoyo Educativo (NEAE)?",
     "options": {
-      "A": "Se limita exclusivamente a los aspectos biológicos y de prevención de embarazos.",
-      "B": "Sustituye la intervención de las familias por el aprendizaje en redes sociales.",
-      "C": "Es una actividad opcional impartida solo fuera del horario escolar.",
-      "D": "Combina dimensiones físicas, afectivas, sociales y culturales."
+      "A": "El artículo 91.1.c-d.",
+      "B": "El artículo 73.1.",
+      "C": "El artículo 71.2.",
+      "D": "El artículo 1.f)."
     },
-    "correct": "D",
-    "justification": "La OMS define la educación sexual holística como aquella que integra lo físico, afectivo, social y cultural."
+    "correct": "C",
+    "justification": "El artículo 71.2 de la LOE define las Necesidades Específicas de Apoyo Educativo (NEAE), mientras que el 73.1 regula las NEE y el 91.1.c-d las funciones docentes de tutoría y orientación."
   },
   {
-    "id": "ADA-global-38",
+    "id": "PCE-global-38",
     "num": 38,
-    "question": "¿En qué cursos de Educación Secundaria Obligatoria se aplicó el programa PIES (2017) de intervención en educación sexual?",
+    "question": "¿Con qué asocia el material el concepto de Necesidades de Compensación de Desigualdades (NCD)?",
     "options": {
-      "A": "2.º y 3.º de ESO.",
-      "B": "1.º y 2.º de ESO.",
-      "C": "3.º y 4.º de ESO.",
-      "D": "1.º y 4.º de ESO."
+      "A": "Con altas capacidades intelectuales no diagnosticadas.",
+      "B": "Con el alumnado que solicita cambiar de itinerario en Formación Profesional.",
+      "C": "Exclusivamente con discapacidades físicas severas.",
+      "D": "Con situaciones de vulnerabilidad socioeducativa."
     },
-    "correct": "A",
-    "justification": "El programa PIES (2017) consiste en una intervención en educación sexual dirigida a 2.º y 3.º de ESO, con participación voluntaria de los centros."
+    "correct": "D",
+    "justification": "El material asocia el concepto de Necesidades de Compensación de Desigualdades (NCD) a situaciones de vulnerabilidad socioeducativa."
   },
   {
-    "id": "ADA-global-39",
+    "id": "PCE-global-39",
     "num": 39,
-    "question": "Según los tres componentes de las habilidades sociales (HHSS), ¿qué abarca el componente cognitivo?",
+    "question": "Al resolver casos prácticos sobre los cuatro niveles de respuesta educativa en la Comunitat Valenciana, ¿en qué dos criterios conviene fijarse en orden?",
     "options": {
-      "A": "Lo que se dice y se hace de forma observable, como gestos y mirada.",
-      "B": "Los sentimientos, emociones y reacciones corporales asociadas, como la ansiedad.",
-      "C": "Los rasgos innatos de personalidad heredados biológicamente.",
-      "D": "La percepción, la interpretación de la situación y el diálogo interior."
+      "A": "Primero en la edad del alumno y después en la titularidad del centro.",
+      "B": "Primero en el presupuesto disponible y después en la calificación media del aula.",
+      "C": "Primero en a quién se dirige la medida (centro, grupo o persona) y después en si la respuesta es ordinaria o extraordinaria.",
+      "D": "Primero en la normativa estatal de 1970 y después en el reglamento de régimen interior."
     },
-    "correct": "D",
-    "justification": "El componente cognitivo engloba la percepción, la interpretación de la situación y el diálogo interior (lo que se piensa que significa una respuesta)."
+    "correct": "C",
+    "justification": "Para identificar el nivel de respuesta educativa correspondiente a una situación, hay que fijarse primero en a quién se dirige la medida (centro, grupo o persona) y después en si es ordinaria o extraordinaria."
   },
   {
-    "id": "ADA-global-40",
+    "id": "PCE-global-40",
     "num": 40,
-    "question": "¿Qué criterio permite distinguir los estilos de comunicación asertivo, pasivo y agresivo?",
+    "question": "¿Cuál es la posición que ocupan la tutoría y los equipos docentes dentro de la estructura de orientación valenciana?",
     "options": {
-      "A": "La velocidad a la que habla la persona.",
-      "B": "El nivel de inteligencia académica del hablante.",
-      "C": "Qué derechos se defienden en la interacción.",
-      "D": "La edad y el género de los interlocutores."
+      "A": "Una posición transversal, desarrollando la orientación en la práctica diaria y detectando barreras y necesidades.",
+      "B": "Una posición externa que solo interviene ante faltas graves.",
+      "C": "Una posición exclusivamente administrativa sin contacto con las familias.",
+      "D": "Una posición subsidiaria que actúa solo tras la intervención de las UEO."
     },
-    "correct": "C",
-    "justification": "Los estilos de comunicación se diferencian por qué derechos se defienden: en la pasividad se ceden los propios derechos, en la agresividad se vulneran los ajenos y en la asertividad se protegen los derechos de ambas partes."
+    "correct": "A",
+    "justification": "Todos los docentes orientan y, junto con la tutoría, ocupan una posición transversal desarrollando la orientación en la práctica diaria, detectando barreras y cooperando con las familias."
   },
   {
-    "id": "ADA-global-41",
+    "id": "PCE-global-41",
     "num": 41,
-    "question": "¿Cuál es la diferencia entre un déficit y una interferencia en el ámbito de las habilidades sociales?",
+    "question": "¿Qué diferencia conceptual existe entre 'reforma educativa', 'innovación educativa' y 'cambio curricular'?",
     "options": {
-      "A": "El déficit es siempre fisiológico; la interferencia es exclusivamente conductual.",
-      "B": "El déficit se produce solo en la infancia; la interferencia solo en la adultez.",
-      "C": "El déficit afecta al aprendizaje de la respuesta (falta la habilidad); la interferencia dificulta ejecutar una habilidad que ya se posee.",
-      "D": "No hay diferencia; ambos términos son sinónimos en el entrenamiento en habilidades sociales."
+      "A": "Son tres sinónimos exactos que designan cualquier modificación en el horario escolar.",
+      "B": "Reforma es un cambio normativo, innovación es una renovación para mejorar la enseñanza-aprendizaje y cambio curricular es una reorganización profunda.",
+      "C": "Reforma es una reorganización del mobiliario, innovación es un cambio legal y cambio curricular es la compra de ordenadores.",
+      "D": "Innovación es siempre impuesta por ley, mientras que reforma parte exclusivamente de la iniciativa de un docente."
     },
-    "correct": "C",
-    "justification": "El déficit implica que la persona no ha aprendido todavía la habilidad social, mientras que la interferencia ocurre cuando la persona posee la habilidad pero algo (por ejemplo, ansiedad o pensamientos rígidos) le impide ponerla en práctica."
+    "correct": "B",
+    "justification": "El material aclara que no son sinónimos: reforma educativa alude a un cambio normativo, innovación educativa a la renovación para mejorar la enseñanza-aprendizaje y cambio curricular a una reorganización profunda."
   },
   {
-    "id": "ADA-global-42",
+    "id": "PCE-global-42",
     "num": 42,
-    "question": "En el esquema A-B-C trabajado en habilidades sociales, ¿qué elemento explica la emoción que se experimenta tras un acontecimiento?",
+    "question": "¿Qué contraste pedagógico establece el material entre la LGE (1970) y la LOGSE (1990)?",
     "options": {
-      "A": "El propio acontecimiento objetivo (A).",
-      "B": "La interpretación o diálogo interior (B).",
-      "C": "La conducta observable de los demás (C).",
-      "D": "El refuerzo externo recibido posteriormente."
+      "A": "La LOGSE eliminó la evaluación continua que había sido creada por la Ley Moyano.",
+      "B": "La LGE introdujo el enfoque competencial actual y la LOGSE restableció la enseñanza mecánica.",
+      "C": "Ambas leyes mantuvieron exactamente el mismo currículo cerrado y sin metodologías activas.",
+      "D": "La LGE se asocia a un currículo más cerrado y enseñanza mecánica por objetivos, mientras que la LOGSE se asocia a flexibilidad curricular, constructivismo y evaluación continua."
     },
-    "correct": "B",
-    "justification": "En el esquema A-B-C (Acontecimiento, diálogo interior, emoción), es la interpretación o diálogo interior (B) la que explica la emoción resultante (C)."
+    "correct": "D",
+    "justification": "El material contrapone el currículo más cerrado, la enseñanza mecánica y por objetivos de la LGE (1970) frente a la apertura, flexibilidad curricular, constructivismo, metodologías activas y evaluación continua de la LOGSE (1990)."
   },
   {
-    "id": "ADA-global-43",
+    "id": "PCE-global-43",
     "num": 43,
-    "question": "¿Cuál de las siguientes secuencias recoge las seis técnicas del entrenamiento en habilidades sociales (EHS) descritas en el material?",
+    "question": "¿Qué norma constituye la referencia legal actual del sistema educativo español tras ser modificada por una ley de 2020?",
     "options": {
-      "A": "Castigo positivo, extinción, economía de fichas, debate, lectura y examen escrito.",
-      "B": "Instrucciones, modelado, dramatización, reforzamiento positivo, retroalimentación y tareas para casa.",
-      "C": "Asimilación, acomodación, andamiaje, modelado, evaluación y tutoría.",
-      "D": "Observación, registro, reprimenda, mediación, negociación y sanción."
+      "A": "La LOCE de 2002 en la redacción de la LOPEG de 1995.",
+      "B": "La Ley Moyano de 1857 modificada por la LOMCE de 2013.",
+      "C": "La LOGSE de 1990 en la redacción modificada por la LODE de 1985.",
+      "D": "La LOE de 2006 en la redacción modificada por la LOMLOE de 2020."
     },
-    "correct": "B",
-    "justification": "El EHS combina seis técnicas: instrucciones, modelado, dramatización (ensayo), reforzamiento positivo, retroalimentación (información sobre la ejecución) y tareas para casa (práctica cotidiana)."
+    "correct": "D",
+    "justification": "La referencia normativa actual es la LOE (Ley Orgánica 2/2006) en su redacción vigente modificada por la LOMLOE (Ley Orgánica 3/2020)."
   },
   {
-    "id": "ADA-global-44",
+    "id": "PCE-global-44",
     "num": 44,
-    "question": "¿Qué tres dimensiones se utilizan para analizar la atribución causal de los resultados académicos?",
+    "question": "¿Cuál es la primera gran ordenación general del sistema educativo español que destaca la cronología histórica en 1857?",
     "options": {
-      "A": "Lugar (locus), permanencia (estabilidad) y control.",
-      "B": "Atención, memoria y razonamiento.",
-      "C": "Energía, dirección y mantenimiento.",
-      "D": "Exigencia, apoyo y autonomía."
+      "A": "La Ley de Instrucción Pública o Ley Moyano.",
+      "B": "La Institución Libre de Enseñanza (ILE).",
+      "C": "La Ley Orgánica reguladora del Derecho a la Educación (LODE).",
+      "D": "El Estatuto de Enseñanza Industrial."
     },
     "correct": "A",
-    "justification": "Las atribuciones causales se analizan según su lugar (locus interno o externo), su permanencia y su grado de control."
+    "justification": "En 1857 se promulga la Ley de Instrucción Pública o Ley Moyano, considerada el antecedente y la primera gran ordenación general destacada en la cronología."
   },
   {
-    "id": "ADA-global-45",
+    "id": "PCE-global-45",
     "num": 45,
-    "question": "Según el material sobre gestión del aula y clima socioemocional, ¿qué puede provocar una reprimenda ante una conducta disruptiva cuando el alumno busca protagonismo?",
+    "question": "¿Qué hito histórico de 1876 se asocia en la cronología a un movimiento de renovación pedagógica?",
     "options": {
-      "A": "La extinción inmediata y definitiva de la conducta.",
-      "B": "La mejora inmediata de la atribución interna del estudiante.",
-      "C": "El paso automático a un estilo de comunicación asertivo.",
-      "D": "Un efecto de refuerzo, ya que la atención prestada puede hacer que la conducta se repita."
+      "A": "La Constitución Española.",
+      "B": "La Institución Libre de Enseñanza (ILE).",
+      "C": "Los Programas renovados.",
+      "D": "La Ley Orgánica de Calidad de la Educación (LOCE)."
     },
-    "correct": "D",
-    "justification": "La atención puede reforzar una conducta; incluso una reprimenda puede aumentar la probabilidad de que se repita si el estudiante buscaba llamar la atención."
+    "correct": "B",
+    "justification": "La Institución Libre de Enseñanza (ILE), fundada en 1876, figura como un movimiento clave de renovación pedagógica en España."
   },
   {
-    "id": "ADA-global-46",
+    "id": "PCE-global-46",
     "num": 46,
-    "question": "¿Qué requisito es indispensable para aplicar la mediación entre iguales en el centro educativo?",
+    "question": "¿En qué estado legal registra el BOE a la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación (LOCE)?",
     "options": {
-      "A": "Que se trate de un delito grave o de una situación de peligro físico.",
-      "B": "Que sea impuesta de forma obligatoria por la jefatura de estudios.",
-      "C": "Que exista voluntariedad y se reserve a conflictos de menor gravedad.",
-      "D": "Que participe únicamente el profesorado sin intervención del alumnado."
+      "A": "Como disposición derogada.",
+      "B": "En vigor con modificaciones parciales de la LOMLOE.",
+      "C": "Como norma marco únicamente para la Educación Primaria.",
+      "D": "Como normativa autonómica de la Comunitat Valenciana."
     },
-    "correct": "C",
-    "justification": "La mediación entre iguales requiere voluntariedad por parte de los implicados y debe reservarse a conflictos de menor gravedad."
+    "correct": "A",
+    "justification": "El material especifica expresamente que el BOE registra la LOCE de 2002 como una disposición derogada."
   },
   {
-    "id": "ADA-global-47",
+    "id": "PCE-global-47",
     "num": 47,
-    "question": "¿Qué diferencia existe entre el ritmo de aprendizaje y la preferencia de aprendizaje?",
+    "question": "¿Qué ley de 1995 reguló la participación, la evaluación y el gobierno de los centros docentes?",
     "options": {
-      "A": "El ritmo se refiere a los recursos digitales elegidos; la preferencia a la velocidad de lectura.",
-      "B": "El ritmo indica a qué velocidad y de qué manera se aprende; la preferencia indica qué recursos se eligen para estudiar.",
-      "C": "El ritmo es exclusivo de la adolescencia; la preferencia solo aparece en la edad adulta.",
-      "D": "Ambos conceptos significan exactamente lo mismo."
+      "A": "La LODE.",
+      "B": "La LOPEG.",
+      "C": "La LOMCE.",
+      "D": "La LOGSE."
     },
     "correct": "B",
-    "justification": "El ritmo indica la velocidad y la manera de aprender, mientras que la preferencia señala qué recursos elige el estudiante para estudiar."
+    "justification": "La Ley Orgánica 9/1995 (LOPEG) reguló la participación, la evaluación y el gobierno de los centros docentes."
   },
   {
-    "id": "ADA-global-48",
+    "id": "PCE-global-48",
     "num": 48,
-    "question": "¿Qué cuatro estrategias favorecen la consolidación de lo aprendido mediante el fortalecimiento de conexiones?",
+    "question": "¿Qué elementos articulan el enfoque curricular actual impulsado por la LOMLOE?",
     "options": {
-      "A": "La memorización literal, el castigo, la pasividad y la repetición sin sentido.",
-      "B": "La imitación automática, el aislamiento, la rapidez y la competencia externa.",
-      "C": "El repaso, la organización, la elaboración de lo aprendido y la implicación emocional.",
-      "D": "La lectura rápida, el subrayado exclusivo, la evaluación sumativa y la sanción."
+      "A": "Únicamente objetivos operativos, exámenes finales y repetición mecánica.",
+      "B": "Diagnóstico psicométrico, selección profesional y emparejamiento razonado.",
+      "C": "Estándares de aprendizaje evaluables, reválidas estatales y currículo cerrado.",
+      "D": "Competencias, perfil de salida, saberes básicos, criterios de evaluación y situaciones de aprendizaje."
     },
-    "correct": "C",
-    "justification": "Consolidar el aprendizaje exige fortalecer conexiones, lo cual se ve favorecido por el repaso, la organización, la elaboración de lo aprendido y la implicación emocional."
+    "correct": "D",
+    "justification": "El enfoque curricular actual se articula en torno a competencias, perfil de salida, saberes básicos, criterios de evaluación y situaciones de aprendizaje."
   },
   {
-    "id": "ADA-global-49",
+    "id": "PCE-global-49",
     "num": 49,
-    "question": "Según el ciclo vital expuesto en el material, ¿qué intervalo de edad aproximado corresponde a la adultez emergente o juventud?",
+    "question": "¿En qué niveles se concreta el currículo desde la normativa hasta el aula?",
     "options": {
-      "A": "11-20 años.",
-      "B": "30-40 años.",
-      "C": "20-30 años.",
-      "D": "40-65 años."
+      "A": "Concreción curricular del centro, propuestas pedagógicas de los departamentos y programaciones de aula.",
+      "B": "Programación de aula, ley orgánica estatal y consejo escolar.",
+      "C": "Inspección educativa, pruebas estandarizadas y libro de texto.",
+      "D": "Propuesta ministerial, departamento de orientación y tutoría individual."
     },
-    "correct": "C",
-    "justification": "En la división del ciclo vital, la adultez emergente o juventud abarca aproximadamente de los 20 a los 30 años, situándose entre la adolescencia (11-20) y la adultez temprana (30-40)."
+    "correct": "A",
+    "justification": "El currículo se concreta progresivamente en la concreción curricular del centro, las propuestas pedagógicas de los departamentos y las programaciones de aula."
   },
   {
-    "id": "ADA-global-50",
+    "id": "PCE-global-50",
     "num": 50,
-    "question": "¿Cuál de las siguientes etapas del ciclo vital comprende desde los 65 hasta los 75 años aproximadamente?",
+    "question": "Según el material histórico, ¿en qué dos modelos puede concebirse la función educativa y social de la escuela?",
     "options": {
-      "A": "Adultez media.",
-      "B": "Adultez temprana.",
-      "C": "Vejez.",
-      "D": "Adultez tardía o vejez inicial."
+      "A": "Modelo interno o modelo externo.",
+      "B": "Modelo clínico o modelo de servicios.",
+      "C": "Modelo reproductor o modelo transformador.",
+      "D": "Modelo psicométrico o modelo conductista."
     },
-    "correct": "D",
-    "justification": "La adultez tardía o vejez inicial se sitúa entre los 65 y los 75 años, mientras que la vejez propiamente dicha corresponde a mayores de 75 años."
+    "correct": "C",
+    "justification": "El modelo de escuela puede concebirse como reproductor o como transformador, en función de las funciones educativas y sociales que priorice."
   },
   {
-    "id": "ADA-global-51",
+    "id": "PCE-global-51",
     "num": 51,
-    "question": "A partir de los resultados de la Antropología y la Psicología sobre si la adolescencia es una etapa tortuosa o tranquila, ¿qué afirmación es correcta?",
+    "question": "¿Qué Real Decreto de 2022 establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria (ESO)?",
     "options": {
-      "A": "Los conflictos intergeneracionales son habitualmente dramáticos y universales.",
-      "B": "La mayoría de los adolescentes resuelve la etapa con un ajuste psicosocial adecuado, aunque los cambios suelen asociarse al estrés.",
-      "C": "Las crisis de identidad ocurren exclusivamente durante la adolescencia.",
-      "D": "Las dificultades en la adolescencia aparecen siempre de forma simultánea y generalizada."
+      "A": "El Real Decreto 217/2022, de 29 de marzo.",
+      "B": "El Real Decreto 157/2022, de 1 de marzo.",
+      "C": "El Real Decreto 72/2021, de 21 de mayo.",
+      "D": "El Real Decreto 104/2018, de 27 de julio."
     },
-    "correct": "B",
-    "justification": "El material cuestiona la idea de una crisis generalizada: aunque los cambios se asocian a estrés, la mayoría logra un ajuste psicosocial adecuado, los conflictos no suelen ser dramáticos y las dificultades aparecen secuencialmente."
+    "correct": "A",
+    "justification": "El Real Decreto 217/2022 regula la ordenación y enseñanzas mínimas de la ESO, mientras que el Real Decreto 157/2022 corresponde a Educación Primaria."
   },
   {
-    "id": "ADA-global-52",
+    "id": "PCE-global-52",
     "num": 52,
-    "question": "¿Qué representa la fórmula de Lewin C = f(PA) citada en el contexto del Modelo Ecológico del Desarrollo Humano?",
+    "question": "En el proceso de comunicación en el aula, ¿por qué se afirma que 'comunicar es interactuar'?",
     "options": {
-      "A": "Que la conducta es función únicamente de la dotación genética (P).",
-      "B": "Que el crecimiento físico depende del periodo histórico y la alimentación.",
-      "C": "Que la conducta está en función de la interacción entre la Persona y el Ambiente.",
-      "D": "Que el conflicto familiar es proporcional a la autonomía concedida."
+      "A": "Porque el docente habla de forma unidireccional y el alumnado solo toma apuntes.",
+      "B": "Porque las palabras aportan toda la información y el tono o el ritmo resultan irrelevantes.",
+      "C": "Porque solo existe comunicación cuando se utilizan plataformas virtuales.",
+      "D": "Porque docente y alumnado intercambian mensajes, y la respuesta del grupo permite detectar obstáculos y ajustar la explicación."
     },
-    "correct": "C",
-    "justification": "La fórmula de Lewin C = f(PA) expresa que la conducta está en función de la Persona por el Ambiente, reforzando la idea de que nadie puede comprenderse aislado de sus contextos."
+    "correct": "D",
+    "justification": "Comunicar implica un intercambio de mensajes entre docente y alumnado; la respuesta del grupo sirve para detectar obstáculos y ajustar la explicación."
   },
   {
-    "id": "ADA-global-53",
+    "id": "PCE-global-53",
     "num": 53,
-    "question": "En los ejercicios de aplicación sobre tipos de influencias en el desarrollo, ¿cómo se clasifica la malnutrición sufrida por una generación de entreguerras?",
+    "question": "Además de las palabras que aportan el contenido verbal, ¿qué elementos de la voz influyen en cómo se interpreta un mensaje en el aula?",
     "options": {
-      "A": "Influencia normativa de edad.",
-      "B": "Influencia no normativa.",
-      "C": "Influencia normativa de historia.",
-      "D": "Influencia exclusivamente hereditaria."
+      "A": "El tono, el volumen y el ritmo.",
+      "B": "Únicamente la corrección ortográfica en la pizarra.",
+      "C": "Exclusivamente la posición del mobiliario escolar.",
+      "D": "La duración total de la jornada lectiva."
     },
-    "correct": "C",
-    "justification": "La malnutrición de una generación de entreguerras afecta de forma similar a las personas de una misma generación, por lo que constituye una influencia normativa de historia."
+    "correct": "A",
+    "justification": "La voz también comunica: aunque las palabras aportan el contenido verbal, el tono, el volumen y el ritmo influyen directamente en cómo se interpreta el mensaje."
   },
   {
-    "id": "ADA-global-54",
+    "id": "PCE-global-54",
     "num": 54,
-    "question": "¿Cómo se clasifican las consecuencias personales derivadas de sufrir un grave accidente de tráfico o ganar la lotería?",
+    "question": "Cuando un docente practica la escucha activa con un estudiante que plantea una duda, ¿qué actitud resulta indispensable?",
     "options": {
-      "A": "Influencias normativas de edad.",
-      "B": "Influencias normativas de historia.",
-      "C": "Influencias del cronosistema.",
-      "D": "Influencias no normativas."
+      "A": "La interrupción rápida para ahorrar tiempo y avanzar en el temario.",
+      "B": "La empatía, para entender el punto de vista de quien habla y transmitirle acompañamiento.",
+      "C": "La evaluación inmediata mediante una calificación numérica.",
+      "D": "La neutralidad distante para evitar cualquier vínculo emocional."
     },
-    "correct": "D",
-    "justification": "Se consideran influencias no normativas porque consisten en acontecimientos inusuales y atípicos que no ocurren de forma similar a la mayoría del grupo."
+    "correct": "B",
+    "justification": "La escucha activa exige empatía, lo que permite comprender el punto de vista de quien habla, responder a sus dudas y transmitirle que se le acompaña."
   },
   {
-    "id": "ADA-global-55",
+    "id": "PCE-global-55",
     "num": 55,
-    "question": "Según los datos del material sobre el uso normalizado de dispositivos, ¿cuál es el tiempo diario aproximado de uso en la Generación Z (18-24 años) y adolescentes?",
+    "question": "En la gestión de la convivencia en los centros educativos, ¿qué diferencia la respuesta ante una falta leve de la respuesta ante una falta grave?",
     "options": {
-      "A": "Aproximadamente 3 horas diarias.",
-      "B": "Aproximadamente 5 horas y 45 minutos diarios.",
-      "C": "Aproximadamente 7 horas diarias.",
-      "D": "Aproximadamente 9 horas diarias."
+      "A": "A las faltas leves les corresponden medidas disciplinarias y a las graves, medidas correctoras.",
+      "B": "Ambas se sancionan exclusivamente con la expulsión temporal del centro.",
+      "C": "A las faltas leves les corresponden medidas correctoras y a las graves, medidas disciplinarias.",
+      "D": "Solo las faltas graves se abordan desde la normativa del centro; las leves no requieren respuesta."
     },
     "correct": "C",
-    "justification": "El material recoge un uso diario aproximado de 7 horas en Generación Z y adolescentes, frente a unas 5 horas y 45 minutos en adultos."
+    "justification": "La gravedad de la falta determina la respuesta proporcional: a las faltas leves les corresponden medidas correctoras y a las graves, medidas disciplinarias."
   },
   {
-    "id": "ADA-global-56",
+    "id": "PCE-global-56",
     "num": 56,
-    "question": "Según el dato del INE citado en el material, ¿cuál es la edad media de obtención del primer dispositivo móvil y qué proporción de adolescentes dispone de él?",
+    "question": "¿En qué consiste el modelo de espacio escolar asociado a los años setenta y a la Ley 14/1970 (LGE)?",
     "options": {
-      "A": "9 años y 7 de cada 10 adolescentes.",
-      "B": "11 años y 9 de cada 10 adolescentes.",
-      "C": "12 años y 8 de cada 10 adolescentes.",
-      "D": "14 años y 10 de cada 10 adolescentes."
+      "A": "Aulas flexibles y abiertas impulsadas por European Schoolnet.",
+      "B": "Entornos virtuales sin paredes físicas ni aulas de referencia.",
+      "C": "Un espacio compartimentado de dimensiones iguales con pasillos largos entre aulas compactas y escasa luz natural directa.",
+      "D": "Zonas diferenciadas de investigación, creación e interacción sin pasillos."
     },
-    "correct": "B",
-    "justification": "El material señala que 9 de cada 10 adolescentes dispone de móvil y que la edad media del primer dispositivo es de 11 años según el INE."
+    "correct": "C",
+    "justification": "El modelo de los años setenta (LGE) se caracteriza por un espacio compartimentado de dimensiones iguales, con pasillos largos entre aulas compactas y escasa luz natural directa que dificulta orientarse."
   },
   {
-    "id": "ADA-global-57",
+    "id": "PCE-global-57",
     "num": 57,
-    "question": "En el gráfico sobre dispositivos de adultos españoles (Qustodio/Ipsos, vía epdata.es), ¿qué dos dispositivos aparecen como los más extendidos?",
+    "question": "¿Qué organismo impulsa el Aula del Futuro en España a partir del Future Classroom Lab de European Schoolnet (2012)?",
     "options": {
-      "A": "Smart TV (~39 %) y tablet (~24 %).",
-      "B": "Smartphone (~90 %) y ordenador (~79 %).",
-      "C": "Smartphone (~90 %) y Smart TV (~39 %).",
-      "D": "Ordenador (~79 %) y videojuegos (~9 %)."
+      "A": "El Instituto de Orientación y Selección Profesional.",
+      "B": "Las Agrupaciones de Orientación de Zona.",
+      "C": "La Institución Libre de Enseñanza.",
+      "D": "El INTEF."
     },
-    "correct": "B",
-    "justification": "Según el gráfico citado, el smartphone es el dispositivo más extendido (~90 %), seguido del ordenador (~79 %)."
+    "correct": "D",
+    "justification": "El INTEF impulsa el Aula del Futuro tomando como referencia el Future Classroom Lab de European Schoolnet (2012), reorganizando espacios, materiales y entornos virtuales."
   },
   {
-    "id": "ADA-global-58",
+    "id": "PCE-global-58",
     "num": 58,
-    "question": "Según los datos de OCU 2023 sobre actividades online declaradas por adolescentes, ¿cuál de las siguientes alcanza el mayor porcentaje?",
+    "question": "¿Cómo se trabaja y se aprende la convivencia en los centros educativos según las ideas clave del tema?",
     "options": {
-      "A": "Redes sociales (Instagram, TikTok, Facebook...).",
-      "B": "Navegar en la web (no por razones escolares).",
-      "C": "Actividades escolares (aula virtual, búsqueda de información...).",
-      "D": "Plataformas de música en streaming."
+      "A": "Mediante el diálogo, la igualdad de trato, la participación y el respeto por las emociones.",
+      "B": "Mediante la sanción ejemplar y el aislamiento del alumnado conflictivo.",
+      "C": "Mediante la prohibición de interacciones grupales durante las clases.",
+      "D": "Mediante la uniformidad de ritmos de aprendizaje para todo el grupo."
     },
     "correct": "A",
-    "justification": "En los datos de OCU 2023, las redes sociales lideran las actividades online declaradas con un 77 %, seguidas de las actividades escolares (75 %) y navegar en la web (72 %)."
+    "justification": "La convivencia se aprende y se trabaja mediante el diálogo, la igualdad de trato, la participación y el respeto por las emociones."
   },
   {
-    "id": "ADA-global-59",
+    "id": "PCE-global-59",
     "num": 59,
-    "question": "De acuerdo con los datos de OCU 2023, ¿qué porcentaje de adolescentes declara utilizar Internet para leer noticias?",
+    "question": "¿Qué principio de equidad justifica la educación en la diversidad?",
     "options": {
-      "A": "14 %.",
-      "B": "30 %.",
-      "C": "45 %.",
-      "D": "57 %."
+      "A": "Una misma propuesta puede ser accesible para unos estudiantes y dejar fuera a otros.",
+      "B": "Ofrecer exactamente los mismos recursos idénticos a todo el alumnado garantiza la igualdad de resultados.",
+      "C": "Solo el alumnado con discapacidad necesita adaptaciones en el diseño didáctico.",
+      "D": "La equidad exige separar al alumnado en aulas distintas según su nivel socioeconómico."
     },
-    "correct": "B",
-    "justification": "Leer noticias es declarado por un 30 % de los adolescentes, frente a compras online (45 %), juegos online individuales (57 %) y páginas web de contenido para adultos (14 %)."
+    "correct": "A",
+    "justification": "El principio de equidad parte de que una misma propuesta educativa puede resultar accesible para unos estudiantes y dejar fuera a otros, por lo que es necesario detectar barreras y diseñar opciones diversas."
   },
   {
-    "id": "ADA-global-60",
+    "id": "PCE-global-60",
     "num": 60,
-    "question": "Según los datos del INE (2022) sobre uso de redes sociales por edad en España, ¿qué porcentaje de la población de 16 a 24 años participó en redes sociales en los últimos tres meses?",
+    "question": "¿Qué relación conceptual existe entre las Necesidades Educativas Especiales (NEE) y las Necesidades Específicas de Apoyo Educativo (NEAE)?",
     "options": {
-      "A": "92,6 %.",
-      "B": "83,2 %.",
-      "C": "60,9 %.",
-      "D": "45,1 %."
+      "A": "Son conceptos opuestos sin ninguna relación normativa.",
+      "B": "Las NEE solo existen en Educación Infantil y las NEAE en Secundaria.",
+      "C": "Las NEAE son un subtipo concreto dentro de las NEE.",
+      "D": "Las NEE son uno de los supuestos incluidos dentro de las NEAE."
     },
-    "correct": "A",
-    "justification": "El porcentaje de participación en redes sociales (INE, 2022) fue del 92,6 % en el grupo de 16 a 24 años, descendiendo progresivamente en grupos de mayor edad."
+    "correct": "D",
+    "justification": "El material aclara que las necesidades educativas especiales (NEE) son uno de los supuestos de necesidad específica de apoyo educativo (NEAE)."
   },
   {
-    "id": "ADA-global-61",
+    "id": "PCE-global-61",
     "num": 61,
-    "question": "En la comparativa entre adolescentes y padres sobre las redes sociales más usadas (OCU 2023), ¿en qué red social se observa una mayor discrepancia porcentual por desconocimiento parental?",
+    "question": "¿Qué tres ámbitos prevé el Diseño Universal para el Aprendizaje (DUA) al ofrecer opciones para todo el grupo?",
     "options": {
-      "A": "Twitter (39 % adolescentes vs. 15 % padres).",
-      "B": "Facebook (16 % adolescentes vs. 16 % padres).",
-      "C": "Instagram (85 % adolescentes vs. 85 % padres).",
-      "D": "Discord (38 % adolescentes vs. 14 % padres)."
+      "A": "Escuchar, copiar y reproducir el libro de texto.",
+      "B": "Memorizar, repetir y aprobar exámenes estandarizados.",
+      "C": "Diagnosticar, derivar y sancionar.",
+      "D": "Implicarse, acceder a la información y demostrar lo aprendido."
     },
-    "correct": "A",
-    "justification": "Entre las opciones presentadas, Twitter y Discord muestran una diferencia de 24 puntos porcentuales (39 % vs. 15 % y 38 % vs. 14 %); en el conjunto de la tabla, BeReal (21 % vs. 0 %) y Twitter/Discord destacan por la baja estimación parental."
+    "correct": "D",
+    "justification": "El DUA prevé distintas vías y opciones para implicarse, acceder a la información y demostrar lo aprendido."
   },
   {
-    "id": "ADA-global-62",
+    "id": "PCE-global-62",
     "num": 62,
-    "question": "Según la tabla de tiempo diario en redes sociales (OCU 2023), ¿qué intervalo concentra el mayor porcentaje de adolescentes?",
+    "question": "Según el ejemplo de Claudia en el aula, si la alumna escucha una explicación grabada en audio y posteriormente graba su propia respuesta, ¿qué principios del DUA está utilizando respectivamente?",
     "options": {
-      "A": "Menos de 1 hora (14 %).",
-      "B": "De 1 h a 1 h 59 min (31 %).",
-      "C": "De 2 h a 2 h 59 min (21 %).",
-      "D": "De 3 h a 3 h 59 min (16 %)."
+      "A": "Representación primero, y acción y expresión después.",
+      "B": "Acción y expresión primero, y representación después.",
+      "C": "Implicación primero, y evaluación sumativa después.",
+      "D": "Adaptación curricular significativa y modificación de criterios."
     },
-    "correct": "B",
-    "justification": "El tramo de 1 h a 1 h 59 min es el más frecuente, agrupando al 31 % de los adolescentes."
+    "correct": "A",
+    "justification": "Al escuchar la explicación utiliza otra forma de representación; al grabar su respuesta cambia la acción y expresión."
   },
   {
-    "id": "ADA-global-63",
+    "id": "PCE-global-63",
     "num": 63,
-    "question": "¿Cuál es la recomendación recogida en el material sobre el tiempo diario de pantallas para menores de 12 años?",
+    "question": "¿Cuál de las siguientes afirmaciones describe correctamente lo que NO es el Diseño Universal para el Aprendizaje (DUA)?",
     "options": {
-      "A": "Prohibición absoluta de cualquier dispositivo antes de los 16 años.",
-      "B": "Entre 2 y 3 horas diarias sin necesidad de supervisión.",
-      "C": "Más de 3 horas diarias siempre que sea con fines de ocio.",
-      "D": "Máximo 1 hora diaria, guiados y supervisados por adultos."
+      "A": "No es una metodología, una adaptación curricular, una clasificación por estilos de aprendizaje ni una lista de verificación.",
+      "B": "No es un enfoque para diseñar opciones flexibles desde el principio.",
+      "C": "No está pensado para todo el alumnado del grupo clase.",
+      "D": "No permite utilizar distintos medios de representación."
     },
-    "correct": "D",
-    "justification": "Para menores de 12 años se recomienda un máximo de 1 hora diaria, con guía y supervisión adulta; el umbral de 2-3 horas máximo es el consenso de expertos para mayores de 12 años."
+    "correct": "A",
+    "justification": "El DUA orienta el diseño para todo el alumnado; no es una metodología, una adaptación curricular, una clasificación por estilos de aprendizaje ni una lista de verificación, y tampoco se reduce a usar vídeos o aumentar la letra."
   },
   {
-    "id": "ADA-global-64",
+    "id": "PCE-global-64",
     "num": 64,
-    "question": "En los datos sobre efectos del uso excesivo de Internet declarados por adolescentes (OCU 2023), ¿qué porcentaje refiere sufrir cambios de humor?",
+    "question": "Según la referencia a la taxonomía de Bloom en el contexto de inclusión educativa, ¿qué debe procurarse con todo el alumnado?",
     "options": {
-      "A": "22 %.",
-      "B": "31 %.",
-      "C": "58 %.",
-      "D": "48 %."
+      "A": "Que el alumnado con necesidades se limite a los niveles de memorizar y comprender.",
+      "B": "Que se eliminen los niveles inferiores para priorizar únicamente la creación.",
+      "C": "Que solo el alumnado de altas capacidades acceda a los niveles superiores.",
+      "D": "Que todo el alumnado trabaje los seis niveles, desde memorizar hasta crear, con los apoyos que precise."
     },
-    "correct": "C",
-    "justification": "Un 58 % declara cambios de humor, mientras que un 48 % señala ataques de ira y un 48 % ansiedad."
+    "correct": "D",
+    "justification": "En una escuela inclusiva, todo el alumnado debe trabajar los seis niveles de Bloom, desde memorizar hasta crear, contando con los apoyos que necesite."
   },
   {
-    "id": "ADA-global-65",
+    "id": "PCE-global-65",
     "num": 65,
-    "question": "Según los datos de OCU 2023 sobre efectos del uso excesivo de Internet, ¿qué porcentaje considera que sus notas se han resentido por el tiempo de conexión?",
+    "question": "¿Por qué se dice que los cuatro niveles de respuesta educativa son 'progresivos y sumatorios'?",
     "options": {
-      "A": "13 %.",
-      "B": "22 %.",
-      "C": "31 %.",
-      "D": "64 %."
+      "A": "Porque al pasar a un nivel superior se eliminan y sustituyen las medidas anteriores.",
+      "B": "Porque se aplican de forma aleatoria según la preferencia del equipo docente.",
+      "C": "Porque las medidas generales de centro y de aula se mantienen cuando se añaden apoyos más concretos o especializados.",
+      "D": "Porque solo se suman cuando el alumno suspende todas las asignaturas."
     },
-    "correct": "B",
-    "justification": "El 22 % de los adolescentes encuestados considera que sus calificaciones escolares se han resentido debido al excesivo tiempo de conexión."
+    "correct": "C",
+    "justification": "Son progresivos y sumatorios porque primero se diseñan medidas generales y, si resultan insuficientes, se añaden apoyos ordinarios o especializados sin perder las medidas anteriores."
   },
   {
-    "id": "ADA-global-66",
+    "id": "PCE-global-66",
     "num": 66,
-    "question": "¿Cuál de los siguientes indicadores se encuadra dentro de los factores de «personalidad» que reducen el riesgo de problemas con el móvil?",
+    "question": "¿Qué diferencia existe entre el Plan de Actuación Personalizado (PAP) y una Adaptación Curricular Individual Significativa (ACIS)?",
     "options": {
-      "A": "Si hace sus deberes y recoge su cuarto.",
-      "B": "Si comunica al profesorado anuncios que le desagradan.",
-      "C": "Seguridad en sí mismo/a, elevada autoestima y amistades fuera de la red.",
-      "D": "Si utiliza cuentas privadas y se deja guiar."
+      "A": "Son exactamente el mismo documento con distinto nombre en Primaria y Secundaria.",
+      "B": "La ACIS es el documento general del centro y el PAP es una sanción por faltas graves.",
+      "C": "El PAP organiza la respuesta individual y una ACIS puede formar parte del plan fijando criterios para evaluar y decidir la promoción.",
+      "D": "El PAP solo sirve para alumnado de altas capacidades y la ACIS para actividades extracurriculares."
     },
     "correct": "C",
-    "justification": "En el bloque de personalidad se destaca la seguridad en sí mismo/a, la elevada autoestima y las amistades fuera de la red como elementos protectores frente a la ansiedad e impulsividad en el uso diario."
+    "justification": "El PAP organiza la respuesta individualizada al alumnado, mientras que una ACIS es una medida que puede formar parte del PAP y fija criterios específicos para evaluar y decidir la promoción."
   },
   {
-    "id": "ADA-global-67",
+    "id": "PCE-global-67",
     "num": 67,
-    "question": "¿Por qué el material relaciona la personalización de los algoritmos en redes sociales con un funcionamiento altamente adictivo?",
+    "question": "Según Reina (2024), ¿qué es una actitud docente y cuáles son sus tres componentes?",
     "options": {
-      "A": "Porque muestran el contenido estrictamente en orden cronológico.",
-      "B": "Porque bloquean el acceso a las redes después de 1 hora de uso.",
-      "C": "Porque recopilan preferencias y comportamientos para mostrar contenido similar al que ya generó interacción y mantener el enganche.",
-      "D": "Porque impiden que los usuarios interactúen con publicaciones."
+      "A": "Una idea con carga emocional que predispone a actuar de cierta manera, integrada por cognición, emoción y componente comportamental.",
+      "B": "Una norma legal compuesta por currículo, evaluación y promoción.",
+      "C": "Un rasgo innato e inmodificable compuesto por percepción, comprensión y regulación.",
+      "D": "Una estrategia didáctica formada por inicio, desarrollo y cierre."
     },
-    "correct": "C",
-    "justification": "Los algoritmos dejan de lado el orden cronológico y presentan publicaciones según la relevancia e interés estimados para el usuario, reforzando el enganche."
+    "correct": "A",
+    "justification": "Para Reina (2024), una actitud es una idea con carga emocional que predispone a actuar de cierta manera ante situaciones sociales, y consta de tres componentes: cognición (lo que pienso), emoción (lo que siento) y comportamental (cómo me predispongo a actuar)."
   },
   {
-    "id": "ADA-global-68",
+    "id": "PCE-global-68",
     "num": 68,
-    "question": "Según la definición del Dr. Luis de la Herrán Gascón citada en el material, ¿cuándo se considera que existe adicción al teléfono móvil?",
+    "question": "¿Cuál es la forma jurídicamente precisa de citar el principio que presenta la orientación educativa y profesional como medio para personalizar la formación y educar integralmente en conocimientos, destrezas y valores?",
     "options": {
-      "A": "Cuando el móvil se usa más de 2 horas al día.",
-      "B": "Cuando se convierte en el motivo de felicidad o realización de la persona, hasta asumirlo como parte de sí misma.",
-      "C": "Cuando el adolescente prefiere usar Instagram antes que Facebook.",
-      "D": "Cuando se utiliza en el aula con fines pedagógicos."
+      "A": "Artículo 1 de la Ley Moyano de 1857.",
+      "B": "Artículo 73.1 de la LODE de 1985.",
+      "C": "Artículo 10 de la LOCE de 2002.",
+      "D": "Artículo 1.f) de la LOE, en su redacción vigente."
     },
-    "correct": "B",
-    "justification": "Existe adicción cuando el móvil se convierte en el motivo de felicidad o realización personal, de forma que si el móvil funciona la persona funciona, y si se estropea la persona se estropea."
+    "correct": "D",
+    "justification": "Aunque algunas diapositivas lo atribuyen al artículo 1 de la LOMLOE, la LOMLOE modifica la LOE mediante un artículo único; por tanto, la forma precisa de citarlo es «art. 1.f) de la LOE, en su redacción vigente»."
   },
   {
-    "id": "ADA-global-69",
+    "id": "PCE-global-69",
     "num": 69,
-    "question": "¿Cuál de las siguientes situaciones es un desencadenante descrito de los síntomas de nomofobia?",
+    "question": "¿Cuál fue la idea central asociada a la educación progresiva de John Dewey en los orígenes de la orientación?",
     "options": {
-      "A": "Realizar deporte en familia.",
-      "B": "Leer noticias digitales en el ordenador del centro.",
-      "C": "Configurar las cuentas de redes sociales como privadas.",
-      "D": "Quedarse sin batería, tener problemas de señal u olvidar el móvil en casa."
+      "A": "Reducir la escuela a la memorización mecánica para facilitar la selección profesional.",
+      "B": "Separar al alumnado según su origen socioeconómico desde la infancia mediante pruebas psicométricas.",
+      "C": "Defender una escuela orientada a la vida y a la democracia, impulsando la adaptación de los programas a las características reales del alumnado.",
+      "D": "Eliminar la dimensión educativa de la orientación para limitarla al consejo clínico individual."
     },
-    "correct": "D",
-    "justification": "Los síntomas de nomofobia (estrés elevado, malestar, pensamientos obsesivos, dificultad para dormir o pánico) pueden aparecer al no encontrar el móvil, quedarse sin batería, perder señal u olvidarlo en casa."
+    "correct": "C",
+    "justification": "La educación progresiva, asociada a John Dewey, defendía una escuela orientada a la vida y a la democracia, no solo a memorizar, lo que impulsó la adaptación de los programas a las características reales del alumnado."
   },
   {
-    "id": "ADA-global-70",
+    "id": "PCE-global-70",
     "num": 70,
-    "question": "Según el dato de prensa (Europa Press, 07-05-2024) incluido en el material, ¿qué evolución han tenido las notificaciones por uso inapropiado del móvil desde 2019?",
+    "question": "¿Qué objetivo perseguía el principio de 'eficiencia social' en los inicios de la orientación vocacional?",
     "options": {
-      "A": "Se han reducido a la mitad.",
-      "B": "Se han mantenido estables.",
-      "C": "Se han duplicado, y los casos de ciberacoso han aumentado casi el 50 %.",
-      "D": "Se han triplicado, mientras que el ciberacoso ha desaparecido."
+      "A": "Sustituir las entrevistas individuales por programas comunitarios de educación emocional.",
+      "B": "Situar a cada persona en una ocupación adecuada, previniendo el fracaso vocacional en beneficio propio y social.",
+      "C": "Garantizar la evaluación formativa continua en todas las etapas de la educación obligatoria.",
+      "D": "Promover el liderazgo distribuido dentro de los equipos directivos de los centros públicos."
     },
-    "correct": "C",
-    "justification": "El dato recogido de Europa Press (07-05-2024) indica que desde 2019 se duplican las notificaciones por uso inapropiado del móvil y los casos de ciberacoso aumentan casi un 50 %."
+    "correct": "B",
+    "justification": "La eficiencia social perseguía situar a cada persona en una ocupación adecuada, considerando que la prevención del fracaso vocacional beneficiaba tanto al individuo como a la sociedad."
   },
   {
-    "id": "ADA-global-71",
+    "id": "PCE-global-71",
     "num": 71,
-    "question": "¿Qué referencia normativa autonómica anterior también aparece citada en el material junto a la de 17/04/2024 sobre uso de dispositivos móviles en centros educativos de la Comunitat Valenciana?",
+    "question": "En el counseling de Carl Rogers, ¿qué significa el concepto de 'tendencia actualizante'?",
     "options": {
-      "A": "La resolución de 07/05/2019.",
-      "B": "La resolución de 17/04/2021.",
-      "C": "El decreto de 2017 del programa PIES.",
-      "D": "La ley de ordenación de 2022."
+      "A": "La necesidad de aplicar pruebas estandarizadas al inicio de cada curso escolar.",
+      "B": "La actualización periódica del currículo según los cambios legislativos de cada década.",
+      "C": "La confianza en la capacidad de la persona para crecer, comprenderse y tomar decisiones si encuentra un clima adecuado.",
+      "D": "La obligación del orientador de ofrecer un consejo prescriptivo y directivo ante cualquier conflicto."
     },
-    "correct": "B",
-    "justification": "El material recoge tanto la resolución autonómica de 17/04/2024 como una referencia a la resolución autonómica de 17/04/2021."
+    "correct": "C",
+    "justification": "Carl Rogers plantea la tendencia actualizante como la confianza en el potencial y la capacidad de la persona para crecer, comprenderse y tomar decisiones en un clima relacional adecuado."
   },
   {
-    "id": "ADA-global-72",
+    "id": "PCE-global-72",
     "num": 72,
-    "question": "¿Cuál es la diferencia entre caracteres sexuales primarios y secundarios en la pubertad?",
+    "question": "¿Por qué el modelo de orientación actual supera la rigidez del enfoque psicométrico tradicional?",
     "options": {
-      "A": "Los primarios son los rasgos externos como el vello púbico; los secundarios son los órganos reproductores.",
-      "B": "Los primarios son culturales y los secundarios son universales.",
-      "C": "Los primarios aparecen solo en chicos; los secundarios solo en chicas.",
-      "D": "Los primarios son los órganos reproductores; los secundarios son los rasgos externos asociados a la maduración sexual."
+      "A": "Porque prohíbe cualquier forma de evaluación del alumnado durante la etapa obligatoria.",
+      "B": "Porque sustituye a todos los especialistas por entrevistas no directivas realizadas por las familias.",
+      "C": "Porque un diagnóstico centrado solo en tests puede etiquetar al alumnado y relegar las barreras del contexto.",
+      "D": "Porque reduce la orientación académica a una elección puntual al terminar 4.º de ESO."
     },
-    "correct": "D",
-    "justification": "Los caracteres sexuales primarios corresponden a los órganos reproductores, mientras que los secundarios son los rasgos externos asociados a la maduración sexual."
+    "correct": "C",
+    "justification": "El enfoque actual advierte que centrarse únicamente en tests puede etiquetar al alumnado y dejar en segundo plano las barreras del contexto, por lo que concibe la orientación como un proceso continuo e inclusivo."
   },
   {
-    "id": "ADA-global-73",
+    "id": "PCE-global-73",
     "num": 73,
-    "question": "¿Qué eje hormonal se activa de forma coordinada en la pubertad junto con el del crecimiento?",
+    "question": "¿Qué diferencia temporal e histórica establece la evolución de la orientación en España entre los periodos 1950-1980 y desde la LOGSE (1990)?",
     "options": {
-      "A": "El eje prefrontal-límbico-motor.",
-      "B": "El eje hipotálamo-hipófisis-gonadal.",
-      "C": "El eje digestivo-metabólico.",
-      "D": "El eje cortical-occipital."
+      "A": "En 1950-1980 predominó el enfoque psicométrico y desde 1990 el modelo clínico.",
+      "B": "En 1950-1980 predominaron los modelos clínico y de servicios, y desde 1990 el enfoque psicopedagógico e inclusivo.",
+      "C": "En 1950-1980 se eliminó la atención individual y desde 1990 se prohibieron las actuaciones preventivas.",
+      "D": "Ambas etapas se caracterizaron exclusivamente por la selección profesional mediante pruebas de aptitud."
     },
     "correct": "B",
-    "justification": "La pubertad supone la activación coordinada de los ejes hipotálamo-hipófisis-gonadal y del crecimiento, generando maduración sexual y cambios en la composición corporal."
+    "justification": "En España, entre 1950 y 1980 predominaron los modelos clínico y de servicios centrados en la atención individual, mientras que desde la LOGSE (1990) se impuso el predominio del modelo psicopedagógico e inclusivo."
   },
   {
-    "id": "ADA-global-74",
+    "id": "PCE-global-74",
     "num": 74,
-    "question": "¿En qué edad aproximada suele iniciarse el estirón adolescente según el glosario del tema de desarrollo físico?",
+    "question": "Un orientador planifica y evalúa un programa de prevención del acoso escolar dirigido a todo un curso de ESO. ¿Qué modelo teórico de intervención está utilizando?",
     "options": {
-      "A": "Alrededor de los 7 años.",
-      "B": "Exactamente a los 14 años en ambos sexos.",
-      "C": "Alrededor de los 10 años, con variación individual.",
-      "D": "Al finalizar la adolescencia, hacia los 18 años."
+      "A": "Modelo de programas.",
+      "B": "Modelo clínico o counseling.",
+      "C": "Modelo de consulta.",
+      "D": "Modelo de servicios puro."
     },
-    "correct": "C",
-    "justification": "El estirón adolescente se define como la aceleración del crecimiento que suele iniciarse alrededor de los 10 años, existiendo variación individual."
+    "correct": "A",
+    "justification": "El modelo de programas consiste en actuaciones planificadas, sistemáticas y evaluables dirigidas a grupos o a todo el centro, como un programa de prevención del acoso o de educación emocional."
   },
   {
-    "id": "ADA-global-75",
+    "id": "PCE-global-75",
     "num": 75,
-    "question": "¿A qué hito de la maduración puberal corresponde el término «telarquia»?",
+    "question": "Un equipo especializado externo acude a un centro educativo únicamente para realizar una evaluación psicopedagógica tras recibir la solicitud del centro. ¿Qué modelo ilustra este ejemplo?",
     "options": {
-      "A": "Primera menstruación.",
-      "B": "Desarrollo mamario.",
-      "C": "Aparición de vello púbico.",
-      "D": "Primera eyaculación."
+      "A": "Modelo de programas.",
+      "B": "Modelo de consulta.",
+      "C": "Modelo de servicios.",
+      "D": "Modelo de rasgos y factores."
     },
-    "correct": "B",
-    "justification": "En el glosario puberal: telarquia es desarrollo mamario; pubarquia es aparición de vello púbico; menarquia es primera menstruación; y espermaquia es primera eyaculación."
+    "correct": "C",
+    "justification": "El modelo de servicios organiza la atención desde una estructura especializada que recibe demandas y atiende principalmente los casos derivados por el centro."
   },
   {
-    "id": "ADA-global-76",
+    "id": "PCE-global-76",
     "num": 76,
-    "question": "¿Qué se entiende por «espermaquia»?",
+    "question": "¿Cuál es la finalidad principal de los modelos organizativos de orientación (institucionales o particulares)?",
     "options": {
-      "A": "La primera menstruación.",
-      "B": "El inicio del estirón adolescente.",
-      "C": "La primera eyaculación.",
-      "D": "La aparición de vello facial."
+      "A": "Describir la técnica concreta de entrevista utilizada en el counseling.",
+      "B": "Estructurar y distribuir la orientación: ubicación de orientadores, asignación de recursos y relación con el profesorado y la administración.",
+      "C": "Definir las tres fases del Helping Model propuesto por Carkhuff.",
+      "D": "Establecer los criterios de evaluación y promoción de una ACIS."
     },
-    "correct": "C",
-    "justification": "La espermaquia designa la primera eyaculación en los chicos."
+    "correct": "B",
+    "justification": "Los modelos organizativos no se refieren a técnicas de entrevista, sino a cómo se estructura y distribuye la orientación, dónde se ubican los profesionales, cómo se asignan recursos y cómo se coordinan con el profesorado y la administración."
   },
   {
-    "id": "ADA-global-77",
+    "id": "PCE-global-77",
     "num": 77,
-    "question": "Según el material sobre el ritmo de maduración, ¿qué consecuencia puede tener una pubertad precoz en los chicos?",
+    "question": "¿Qué institución española creada en 1924 forma parte de las primeras entidades de orientación destacadas en la cronología histórica?",
     "options": {
-      "A": "Aumento de la ventaja física inicial y del estatus entre iguales, pero también mayor exposición a riesgos y a expectativas para las que quizá no estén preparados.",
-      "B": "Reducción automática de la autoestima por percibirse como pequeños o débiles.",
-      "C": "Exposición exclusiva a problemas alimentarios de restricción.",
-      "D": "Aislamiento inevitable del grupo de iguales durante toda la ESO."
+      "A": "El Museo Social de Barcelona.",
+      "B": "El Museo Pedagógico Nacional y su laboratorio.",
+      "C": "El Instituto de Orientación y Selección Profesional de Madrid.",
+      "D": "El Instituto de Psicopedagogía Aplicada y Psicotecnia de Barcelona."
     },
-    "correct": "A",
-    "justification": "En los chicos, la maduración precoz puede aportar ventaja física y mejorar el estatus inicial, aunque eleva la exposición a riesgos y expectativas impropias para su edad emocional."
+    "correct": "C",
+    "justification": "La cronología recoge: 1902 (Museo Pedagógico Nacional), 1908 (Museo Social de Barcelona), 1915 (Instituto de Psicopedagogía Aplicada y Psicotecnia de Barcelona) y 1924 (Instituto de Orientación y Selección Profesional de Madrid)."
   },
   {
-    "id": "ADA-global-78",
+    "id": "PCE-global-78",
     "num": 78,
-    "question": "¿Qué efectos puede producir la pubertad tardía en los chicos según el material?",
+    "question": "¿Qué normativa autonómica valenciana de 2019 regula la organización de la respuesta educativa para la inclusión del alumnado en centros sostenidos con fondos públicos?",
     "options": {
-      "A": "Mejor estatus inmediato entre iguales gracias a la ventaja física.",
-      "B": "Ningún impacto posible en la autoestima ni en la pertenencia grupal.",
-      "C": "Mayor vulnerabilidad temprana a la sexualización adulta.",
-      "D": "Que las comparaciones con compañeros más desarrollados les hagan percibirse como pequeños o débiles, erosionando autoestima y pertenencia al grupo."
+      "A": "La Orden 20/2019, de 30 de abril.",
+      "B": "La Orden 10/2023, de 22 de mayo.",
+      "C": "La Orden 62/2014, de 1 de agosto.",
+      "D": "El Decreto 72/2021, de 21 de mayo."
     },
-    "correct": "D",
-    "justification": "Los chicos con pubertad tardía pueden verse afectados al compararse con iguales más desarrollados, lo que puede dañar su autoestima y sentido de pertenencia."
+    "correct": "A",
+    "justification": "La Orden 20/2019, de 30 de abril, regula la organización de la respuesta educativa para la inclusión del alumnado en los centros sostenidos con fondos públicos."
   },
   {
-    "id": "ADA-global-79",
+    "id": "PCE-global-79",
     "num": 79,
-    "question": "¿Cómo se define la homeostasis en el bloque de nutrición e imagen corporal?",
+    "question": "¿Qué norma autonómica valenciana de 2023 concreta aspectos de la organización y funcionamiento de la orientación educativa y profesional?",
     "options": {
-      "A": "El aumento proporcional de masa muscular durante el estirón.",
-      "B": "La percepción subjetiva del propio cuerpo en comparación con ideales estéticos.",
-      "C": "La relación entre el peso en kilogramos y la estatura al cuadrado.",
-      "D": "El equilibrio interno del organismo, sostenido por nutrientes, vitaminas y minerales."
+      "A": "El Decreto 104/2018, de 27 de julio.",
+      "B": "La Orden 10/2023, de 22 de mayo.",
+      "C": "La Orden 20/2019, de 30 de abril.",
+      "D": "El Real Decreto 217/2022, de 29 de marzo."
     },
-    "correct": "D",
-    "justification": "La homeostasis es el equilibrio interno del organismo, mantenido gracias a los nutrientes, vitaminas y minerales; la malnutrición por exceso o defecto la altera."
+    "correct": "B",
+    "justification": "La Orden 10/2023, de 22 de mayo, concreta aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema valenciano."
   },
   {
-    "id": "ADA-global-80",
+    "id": "PCE-global-80",
     "num": 80,
-    "question": "¿Qué criterio permite diferenciar los tres trastornos de la conducta alimentaria (TCA) citados: anorexia (AN), bulimia (BN) y trastorno por atracones (TA)?",
+    "question": "¿Qué tres dimensiones componen la autonomía de los centros docentes públicos?",
     "options": {
-      "A": "El patrón de ingesta y la presencia o ausencia de conductas compensatorias.",
-      "B": "La edad exacta de inicio del trastorno.",
-      "C": "El sexo biológico de la persona afectada.",
-      "D": "El valor aislado del Índice de Masa Corporal (IMC)."
+      "A": "Clínica, psicométrica y vocacional.",
+      "B": "Pedagógica, organizativa y de gestión.",
+      "C": "Exclusión, segregación e integración.",
+      "D": "Formal, no formal e informal."
     },
-    "correct": "A",
-    "justification": "Se distinguen por el patrón de ingesta y la compensación: AN implica restricción y peso significativamente bajo; BN atracones con compensación; y TA atracones sin compensación."
+    "correct": "B",
+    "justification": "La autonomía de los centros educativos públicos abarca tres dimensiones: pedagógica, organizativa y de gestión, las cuales se concretan mediante documentos específicos."
   },
   {
-    "id": "ADA-global-81",
+    "id": "PCE-global-81",
     "num": 81,
-    "question": "¿Qué terapia específica se cita en el glosario para el tratamiento de los trastornos de la conducta alimentaria?",
+    "question": "Dentro de los órganos de un centro educativo público, ¿qué función cumple respectivamente el equipo directivo, el Consejo Escolar y el Claustro?",
     "options": {
-      "A": "TCC-E (Terapia cognitivo-conductual específica para TCA).",
-      "B": "EHS (Entrenamiento en Habilidades Sociales).",
-      "C": "MEDH (Modelo Ecológico del Desarrollo Humano).",
-      "D": "PIES (Programa de Intervención en Educación Sexual)."
+      "A": "Los tres órganos tienen exactamente las mismas funciones ejecutivas y de representación.",
+      "B": "El Claustro es el órgano ejecutivo, el equipo directivo canaliza la participación familiar y el Consejo Escolar solo agrupa a docentes.",
+      "C": "El Consejo Escolar redacta exclusivamente las ACIS, el equipo directivo las aprueba y el Claustro las deriva a la inspección.",
+      "D": "El equipo directivo es el órgano ejecutivo, el Consejo Escolar canaliza la participación de distintos sectores y el Claustro es el órgano propio del profesorado."
     },
-    "correct": "A",
-    "justification": "El glosario del tema de desarrollo físico cita la TCC-E como terapia cognitivo-conductual específica para trastornos de la conducta alimentaria."
+    "correct": "D",
+    "justification": "El equipo directivo actúa como órgano ejecutivo y coordina el funcionamiento general; el Consejo Escolar canaliza la participación de los distintos sectores; y el Claustro es el órgano de participación propio del profesorado."
   },
   {
-    "id": "ADA-global-82",
+    "id": "PCE-global-82",
     "num": 82,
-    "question": "Respecto al Índice de Masa Corporal (IMC), ¿qué advertencia realiza el material docente?",
+    "question": "¿Qué función cumplen el Proyecto Educativo de Centro (PEC), el Plan de Actuación para la Mejora (PAM) y la memoria anual?",
     "options": {
-      "A": "Que es el único indicador necesario para diagnosticar un TCA.",
-      "B": "Que carece por completo de categorías de referencia.",
-      "C": "Que solo es aplicable a mayores de 20 años.",
-      "D": "Que la valoración clínica no debe basarse en un único valor."
+      "A": "El PEC vertebra las decisiones del centro, el PAM concreta las intervenciones de mejora y la memoria evalúa el funcionamiento y los resultados.",
+      "B": "El PEC evalúa los resultados finales, el PAM regula la admisión y la memoria sustituye al currículo.",
+      "C": "El PAM vertebra las decisiones generales, la memoria concreta las mejoras y el PEC es un informe de faltas leves.",
+      "D": "Los tres documentos son de uso exclusivo de los equipos externos de orientación."
     },
-    "correct": "D",
-    "justification": "Aunque el material incluye categorías de IMC, advierte explícitamente que la valoración clínica no debe basarse en un único valor."
+    "correct": "A",
+    "justification": "El PEC vertebra las decisiones del centro, el PAM concreta las intervenciones de mejora y la memoria anual evalúa el funcionamiento y los resultados."
   },
   {
-    "id": "ADA-global-83",
+    "id": "PCE-global-83",
     "num": 83,
-    "question": "En la detección escolar de un posible problema alimentario o de imagen corporal, ¿qué pauta de actuación recoge el material?",
+    "question": "¿Qué diferencia el 'liderazgo positivo' de una mera dirección administrativa en un centro educativo?",
     "options": {
-      "A": "Observar señales, hablar sin estigmatizar, coordinarse con orientación y familia y derivar según protocolos.",
-      "B": "Ignorar las señales hasta que la familia solicite ayuda formal.",
-      "C": "Emitir un diagnóstico clínico en el aula utilizando el DSM-5.",
-      "D": "Comentar la sospecha abiertamente ante el grupo clase para buscar apoyo de los iguales."
+      "A": "El liderazgo positivo elimina los órganos de coordinación docente para agilizar las decisiones unipersonales.",
+      "B": "El liderazgo positivo no se limita a dirigir, sino que moviliza y coordina los esfuerzos de la comunidad educativa hacia objetivos comunes.",
+      "C": "El liderazgo positivo impide la colaboración con servicios municipales o instituciones externas.",
+      "D": "La dirección administrativa se ocupa de la convivencia y el liderazgo positivo únicamente del presupuesto."
     },
-    "correct": "A",
-    "justification": "El protocolo educativo de detección indica observar señales, conversar sin estigmatizar, coordinarse con orientación y familia y derivar según los protocolos establecidos."
+    "correct": "B",
+    "justification": "El liderazgo positivo moviliza a la comunidad educativa para lograr objetivos comunes; no consiste solo en dirigir, sino en coordinar los esfuerzos del resto de la comunidad."
   },
   {
-    "id": "ADA-global-84",
+    "id": "PCE-global-84",
     "num": 84,
-    "question": "En el ámbito del consumo de sustancias, ¿cómo se diferencia el «uso» del «consumo problemático»?",
+    "question": "Según el modelo de Reina (2024) sobre formas de organizar la participación, ¿qué diferencia a la 'integración' de la 'inclusión'?",
     "options": {
-      "A": "El uso es un contacto sin deterioro; el consumo problemático implica un patrón con interferencia o daño.",
-      "B": "El uso implica pérdida de control y deterioro clínicamente significativo; el consumo problemático es esporádico.",
-      "C": "El uso ocurre solo con sustancias legales; el consumo problemático solo con ilegales.",
-      "D": "No existe diferencia clínica ni educativa entre ambos."
+      "A": "En la integración el alumnado comparte el entorno general pero en un subgrupo diferenciado, mientras que en la inclusión todo el alumnado forma parte del mismo grupo y participa en él.",
+      "B": "En la integración parte del alumnado queda fuera del sistema, y en la inclusión se escolariza en un centro separado.",
+      "C": "En la integración se aplican medidas ordinarias y en la inclusión se prohíbe cualquier apoyo especializado.",
+      "D": "Ambos términos son sinónimos y describen la escolarización en aulas separadas."
     },
     "correct": "A",
-    "justification": "El material distingue tres niveles: uso (contacto sin deterioro), consumo problemático (patrón con interferencia o daño) y adicción (patrón persistente con pérdida de control y deterioro clínicamente significativo)."
+    "justification": "En el modelo de Reina (2024), la integración implica compartir el entorno general permaneciendo en un subgrupo diferenciado, mientras que en la inclusión todo el alumnado forma parte del mismo grupo y participa en él."
   },
   {
-    "id": "ADA-global-85",
+    "id": "PCE-global-85",
     "num": 85,
-    "question": "¿A qué población se dirige la encuesta ESPAD citada en el material sobre consumo de sustancias?",
+    "question": "Un estudiante necesita una adaptación de acceso que no requiere materiales singulares y un refuerzo específico transitorio. ¿En qué nivel de respuesta educativa se sitúa esta medida?",
     "options": {
-      "A": "Estudiantes españoles.",
-      "B": "Alumnado europeo.",
-      "C": "Población general y jóvenes en España.",
-      "D": "Adultos mayores de 65 años."
+      "A": "Nivel III (Respuesta diferenciada ordinaria).",
+      "B": "Nivel II (Grupo-clase).",
+      "C": "Nivel I (Centro y entorno).",
+      "D": "Nivel IV (Respuesta individualizada extraordinaria)."
     },
-    "correct": "B",
-    "justification": "En el glosario se diferencia entre ESTUDES (estudiantes españoles), ESPAD (alumnado europeo) y EDADES (población general/jóvenes)."
+    "correct": "A",
+    "justification": "El nivel III comprende apoyos ordinarios adicionales para quien los necesite, como enriquecimiento o refuerzo específico, adaptaciones de acceso sin materiales singulares y apoyos transitorios en contextos externos."
   },
   {
-    "id": "ADA-global-86",
+    "id": "PCE-global-86",
     "num": 86,
-    "question": "¿Por qué las indicaciones largas o ambiguas pueden dificultar la organización de una tarea en el aula adolescente?",
+    "question": "Para un alumno con NEAE que precisa una ACIS y apoyos especializados adicionales en el nivel IV de respuesta educativa, ¿qué documentos son preceptivos?",
     "options": {
-      "A": "Porque la corteza prefrontal, implicada en la planificación, el razonamiento y el control de impulsos, aún está madurando.",
-      "B": "Porque los adolescentes carecen de memoria auditiva.",
-      "C": "Porque el sistema educativo prescinde del enfoque sociocultural.",
-      "D": "Porque las expectativas de resultado desaparecen en la adolescencia."
+      "A": "Únicamente la memoria anual del centro y el acta de evaluación final.",
+      "B": "Solo un registro de observaciones del tutor sin intervención de orientación.",
+      "C": "La evaluación sociopsicopedagógica, el informe correspondiente y el Plan de Actuación Personalizado (PAP).",
+      "D": "Un programa de diversificación curricular sin informe previo."
     },
-    "correct": "A",
-    "justification": "Dado que la corteza prefrontal (planificación, razonamiento, control de impulsos) todavía está en proceso de maduración, las instrucciones largas o ambiguas dificultan la organización."
+    "correct": "C",
+    "justification": "En el nivel IV son preceptivos la evaluación sociopsicopedagógica y el informe correspondiente, y el Plan de Actuación Personalizado (PAP) concreta la respuesta propuesta en dicho informe."
   },
   {
-    "id": "ADA-global-87",
+    "id": "PCE-global-87",
     "num": 87,
-    "question": "¿Qué se entiende por «control percibido» en el marco de la motivación y la impotencia aprendida?",
+    "question": "¿En qué consiste la 'continuidad educativa en el nivel III' de respuesta a la inclusión?",
     "options": {
-      "A": "El grado en que una persona cree poder influir en lo que hace, aprende y consigue.",
-      "B": "La capacidad del docente para imponer silencio absoluto en el aula.",
-      "C": "El miedo irracional a perder el teléfono móvil.",
-      "D": "El conjunto de normas establecidas en el estilo de crianza autoritario."
+      "A": "En repetir automáticamente el curso escolar ante cualquier falta de asistencia.",
+      "B": "En sustituir las clases presenciales por tutorías privadas pagadas por las familias.",
+      "C": "En ofrecer apoyos ordinarios fuera del centro ante enfermedad, desprotección, medidas judiciales u otro riesgo temporal de exclusión.",
+      "D": "En aplicar una ACIS permanente a todo el alumnado que cambia de etapa educativa."
     },
-    "correct": "A",
-    "justification": "El control percibido refleja hasta qué punto alguien cree poder influir en sus acciones, aprendizajes y resultados, favoreciendo el inicio y mantenimiento del esfuerzo."
+    "correct": "C",
+    "justification": "La continuidad educativa en el nivel III garantiza apoyos ordinarios fuera del centro en situaciones de enfermedad, desprotección, medidas judiciales u otro riesgo temporal de exclusión."
   },
   {
-    "id": "ADA-global-88",
+    "id": "PCE-global-88",
     "num": 88,
-    "question": "¿En qué se diferencian las expectativas de autoeficacia de las expectativas de resultado?",
+    "question": "¿Qué finalidad persigue el Plan de Acompañamiento a la Continuidad / PAC descrito en los apuntes de inclusión educativa?",
     "options": {
-      "A": "La autoeficacia depende de la suerte; la de resultado depende del esfuerzo.",
-      "B": "La autoeficacia pregunta «¿puedo realizar la tarea?»; la de resultado pregunta «¿qué conseguiré si la hago?».",
-      "C": "La autoeficacia solo influye en el ocio; la de resultado solo en el ámbito escolar.",
-      "D": "Ambas se refieren únicamente a la capacidad heredada."
+      "A": "Sustituir la escolarización obligatoria en los dos primeros cursos de la ESO.",
+      "B": "Organizar únicamente las actividades extracurriculares de deporte y arte.",
+      "C": "Clasificar al alumnado según sus resultados en las pruebas estandarizadas externas.",
+      "D": "Reducir el absentismo y el abandono temprano, reforzar competencias clave, fomentar la cooperación y favorecer el máximo desarrollo personal, intelectual, social y emocional."
     },
-    "correct": "B",
-    "justification": "El control percibido afecta a dos expectativas distintas: la de autoeficacia («¿puedo realizar la tarea?») y la de resultado («¿qué conseguiré si la hago?»)."
+    "correct": "D",
+    "justification": "El PAC busca reducir el absentismo y el abandono temprano, reforzar competencias clave, fomentar la cooperación y favorecer el máximo desarrollo personal, intelectual, social y emocional."
   },
   {
-    "id": "ADA-global-89",
+    "id": "PCE-global-89",
     "num": 89,
-    "question": "Un estudiante afirma: «Al resumir los apuntes entiendo mucho mejor la materia». ¿A cuál de las tres creencias que influyen en el esfuerzo corresponde?",
+    "question": "¿Qué precisa la ampliación normativa respecto a la diferencia entre PMAR/PR y los programas de diversificación curricular del artículo 24 del RD 217/2022?",
     "options": {
-      "A": "Creencia de capacidad.",
-      "B": "Creencia de estrategia.",
-      "C": "Creencia de control externo.",
-      "D": "Impotencia aprendida."
+      "A": "Que son exactamente equivalentes de forma automática en todas las comunidades autónomas.",
+      "B": "Que los programas de diversificación curricular se destinan únicamente a Educación Primaria.",
+      "C": "Que el art. 24 del RD 217/2022 regula los programas de diversificación curricular (generalmente de 3.º a 4.º en dos años) y no cabe asumir una equivalencia automática con PMAR y PR.",
+      "D": "Que el RD 217/2022 derogó por completo la posibilidad de facilitar la titulación en la ESO."
     },
-    "correct": "B",
-    "justification": "La creencia de estrategia responde a «¿qué método funciona?» (ej. resumir para entender mejor) e influye en la elección de técnicas, planificación y autorregulación."
+    "correct": "C",
+    "justification": "La ampliación advierte que el tema presenta PMAR y PR por separado, mientras que el art. 24 del RD 217/2022 regula los programas de diversificación curricular para facilitar la titulación (generalmente de 3.º a 4.º en dos años), por lo que no cabe asumir una equivalencia automática."
   },
   {
-    "id": "ADA-global-90",
+    "id": "PCE-global-90",
     "num": 90,
-    "question": "¿En qué influye principalmente la creencia de capacidad («¿tengo las habilidades necesarias?»)?",
+    "question": "¿Con qué concepto se asocia a Senge (2020) en el análisis de los centros escolares como organizaciones que aprenden?",
     "options": {
-      "A": "En el valor asignado a las recompensas materiales.",
-      "B": "En la aparición de pubertad precoz o tardía.",
-      "C": "En la elección exclusiva de recursos multimedia.",
-      "D": "En la confianza para afrontar o evitar retos y la persistencia ante las dificultades."
+      "A": "Con el modelo clínico o counseling no directivo.",
+      "B": "Con la clasificación de las faltas leves y graves de convivencia.",
+      "C": "Con la Teoría de los Rasgos y Factores vocacionales.",
+      "D": "Con las organizaciones creadoras de conocimiento y las organizaciones que aprenden."
     },
     "correct": "D",
-    "justification": "La creencia de capacidad incide en la confianza con la que el estudiante afronta o evita los retos y en su persistencia cuando surgen dificultades."
+    "justification": "Senge (2020, citado en las diapositivas) se asocia con la idea de organizaciones creadoras de conocimiento y organizaciones que aprenden."
   },
   {
-    "id": "ADA-global-91",
+    "id": "PCE-global-91",
     "num": 91,
-    "question": "¿Qué riesgo aumenta cuando un estudiante mantiene la creencia de que nada depende de sus propias acciones (control externo)?",
+    "question": "¿Qué se entiende por 'autoconocimiento organizacional' en un centro educativo que aprende?",
     "options": {
-      "A": "El riesgo de indefensión o impotencia aprendida.",
-      "B": "El desarrollo acelerado del pensamiento postformal.",
-      "C": "El alcance inmediato de la identidad lograda.",
-      "D": "La aparición de asimilación sin acomodación."
+      "A": "La evaluación psicométrica individual de cada docente realizada por la dirección.",
+      "B": "La elaboración exclusiva del presupuesto económico anual del centro.",
+      "C": "El proceso por el que la institución construye una identidad, una visión y unos valores compartidos.",
+      "D": "La aplicación de pruebas estandarizadas al alumnado al finalizar la etapa."
     },
-    "correct": "A",
-    "justification": "Cuando la persona percibe que los resultados no dependen de sus propias acciones sino de la suerte o el profesor, aumenta el riesgo de indefensión."
+    "correct": "C",
+    "justification": "El autoconocimiento organizacional es el proceso mediante el cual la institución construye una identidad, una visión y unos valores compartidos, facilitando que las personas compartan conocimientos y experiencias."
   },
   {
-    "id": "ADA-global-92",
+    "id": "PCE-global-92",
     "num": 92,
-    "question": "Según el resumen del bloque de desarrollo cognitivo, ¿cómo es la relación entre desarrollo cognitivo y aprendizaje?",
+    "question": "¿Qué tres dimensiones distingue Fullan en relación con los procesos de cambio y mejora en el ámbito educativo?",
     "options": {
-      "A": "Unidireccional: solo el desarrollo determina el aprendizaje.",
-      "B": "Bidireccional: se condicionan mutuamente.",
-      "C": "Independiente: no se influyen entre sí.",
-      "D": "Exclusivamente determinada por el condicionamiento clásico."
-    },
-    "correct": "B",
-    "justification": "El desarrollo cognitivo y el aprendizaje mantienen una relación bidireccional: aprendemos gracias a nuestras capacidades y, a la vez, las desarrollamos mediante experiencia, interacción y consecuencias."
-  },
-  {
-    "id": "ADA-global-93",
-    "num": 93,
-    "question": "¿Qué actividades concretas menciona el material para enseñar y practicar el pensamiento crítico?",
-    "options": {
-      "A": "Memorizar listas de datos sin discutirlos.",
-      "B": "Debatir, resolver problemas abiertos y evaluar fuentes y argumentos.",
-      "C": "Evitar las tareas complejas para reducir el estrés.",
-      "D": "Aplicar exclusivamente refuerzos negativos en el aula."
-    },
-    "correct": "B",
-    "justification": "El material destaca que el pensamiento crítico se enseña y practica mediante el debate, la resolución de problemas abiertos y la evaluación de fuentes y argumentos."
-  },
-  {
-    "id": "ADA-global-94",
-    "num": 94,
-    "question": "Según la teoría de Albert Bandura recogida en el material, ¿quiénes pueden actuar como modelos en el aprendizaje por observación?",
-    "options": {
-      "A": "Adultos, iguales o creadores de contenido.",
-      "B": "Solo los docentes dentro del aula formal.",
-      "C": "Únicamente los progenitores biológicos.",
-      "D": "Exclusivamente personajes históricos."
+      "A": "Contenido (qué), contexto (dónde/en qué entorno) y proceso (cómo se implementa).",
+      "B": "Inicio, desarrollo y cierre.",
+      "C": "Cognición, emoción y conducta.",
+      "D": "Exclusión, segregación e integración."
     },
     "correct": "A",
-    "justification": "En el aprendizaje por observación y modelado de Bandura, los modelos que influyen en los adolescentes pueden ser adultos, iguales o creadores de contenido."
+    "justification": "Fullan distingue tres dimensiones: el contenido (qué), el contexto (dónde o en qué entorno) y el proceso (cómo se implementa)."
   },
   {
-    "id": "ADA-global-95",
+    "id": "PCE-global-93",
+    "num": 93,
+    "question": "¿Qué aporte específico introduce la 'Teoría del Caos' aplicada a la comprensión de la escuela como sistema complejo?",
+    "options": {
+      "A": "Que las escuelas funcionan de forma completamente predecible y rígida si se aplican normas estrictas.",
+      "B": "Que los elementos del centro actúan de manera independiente sin influirse mutuamente.",
+      "C": "Que no debe existir ningún tipo de planificación pedagógica ni proyecto educativo.",
+      "D": "Que la incertidumbre, el cambio y la flexibilidad forman parte de la gestión de la escuela como sistema complejo."
+    },
+    "correct": "D",
+    "justification": "La Teoría del Caos concibe la escuela como un sistema complejo en el que la incertidumbre, el cambio y la flexibilidad forman parte de su gestión."
+  },
+  {
+    "id": "PCE-global-94",
+    "num": 94,
+    "question": "¿Qué evalúa la escala CES citada en el glosario de los contextos educativos?",
+    "options": {
+      "A": "El cociente intelectual verbal y manipulativo del alumnado.",
+      "B": "El clima socioescolar, las relaciones y la organización del aula.",
+      "C": "La competencia digital docente de los equipos directivos.",
+      "D": "El nivel de empleabilidad de los titulados en Formación Profesional."
+    },
+    "correct": "B",
+    "justification": "La escala CES se cita en el material para evaluar el clima socioescolar, las relaciones y la organización del aula."
+  },
+  {
+    "id": "PCE-global-95",
     "num": 95,
-    "question": "¿De qué depende en parte la coherencia entre los distintos «yoes» del adolescente al asumir nuevos roles?",
+    "question": "En el ámbito de los factores familiares, ¿qué caracteriza al 'estilo democrático familiar'?",
     "options": {
-      "A": "De la puntuación obtenida en el Índice de Masa Corporal.",
-      "B": "Del tiempo exacto de exposición diaria a redes sociales.",
-      "C": "De cuánto difieran las expectativas que plantean la familia, las amistades, la pareja y la escuela.",
-      "D": "De haber superado el estadio 6 de Kohlberg."
+      "A": "La ausencia total de normas y límites para potenciar la autonomía sin acompañamiento.",
+      "B": "El equilibrio entre afecto, comunicación y límites claros.",
+      "C": "La imposición rígida de normas basadas exclusivamente en el miedo al castigo.",
+      "D": "La delegación completa de la crianza en el centro escolar y los servicios sociales."
     },
-    "correct": "C",
-    "justification": "Los nuevos roles aportan expectativas distintas (ej. obediencia en familia, lealtad con amigos, compromiso en pareja, esfuerzo en escuela); la coherencia entre «yoes» depende en parte de cuánto difieran dichas expectativas."
+    "correct": "B",
+    "justification": "El estilo democrático familiar se define por mantener un equilibrio entre afecto, comunicación y límites claros."
   },
   {
-    "id": "ADA-global-96",
+    "id": "PCE-global-96",
     "num": 96,
-    "question": "¿Qué aporta la construcción de la identidad en la adolescencia según el material?",
+    "question": "¿Qué significa el concepto de 'disciplina inteligente' dentro del entorno familiar positivo?",
     "options": {
-      "A": "La eliminación definitiva de los conflictos con los iguales.",
-      "B": "La separación irreversible de la familia.",
-      "C": "La adopción obligatoria de las decisiones tomadas por los progenitores.",
-      "D": "Una visión coherente del «yo» que reúne metas, valores y creencias, aportando integridad personal y preparación para los retos adultos."
+      "A": "El uso de sanciones disciplinarias proporcionales a las faltas graves.",
+      "B": "La aplicación sistemática de premios económicos por cada tarea escolar terminada.",
+      "C": "La aceptación razonada de normas, no basada principalmente en el miedo o el premio.",
+      "D": "Evitar transmitir cualquier tipo de expectativa sobre el comportamiento o el rendimiento."
     },
-    "correct": "D",
-    "justification": "La identidad integra metas, valores y creencias en una visión coherente del «yo», generando continuidad, integridad personal y preparación para la adultez."
+    "correct": "C",
+    "justification": "La disciplina inteligente consiste en la aceptación razonada de las normas, en lugar de basarse principalmente en el miedo o en el premio."
   },
   {
-    "id": "ADA-global-97",
+    "id": "PCE-global-97",
     "num": 97,
-    "question": "¿Por qué se afirma en el material que la familia es un «sistema vivo y dinámico»?",
+    "question": "En el análisis del entorno familiar, ¿qué supone el factor 'modelado de conductas positivas'?",
     "options": {
-      "A": "Porque sus normas permanecen idénticas desde la infancia hasta la adultez.",
-      "B": "Porque solo interacciona con el macrosistema cultural.",
-      "C": "Porque el cambio de un miembro exige reajustes en las normas y relaciones de todos.",
-      "D": "Porque la autonomía adolescente es incompatible con el vínculo afectivo."
+      "A": "Explicar verbalmente las normas sin necesidad de cumplirlas en la vida diaria.",
+      "B": "Contratar tutores particulares para reforzar la memorización de contenidos.",
+      "C": "Que los adultos muestran conductas saludables y éticas y cómo afrontar retos y conflictos.",
+      "D": "Establecer rutinas rígidas que impidan la toma de decisiones según la edad."
     },
     "correct": "C",
-    "justification": "Al concebirse la familia como un sistema vivo y dinámico, la transformación de uno de sus miembros (como el paso del hijo a la adolescencia) requiere reajustes en las normas y relaciones del conjunto."
+    "justification": "El modelado de conductas positivas implica que los adultos muestren con su ejemplo conductas saludables y éticas, así como maneras constructivas de afrontar retos y conflictos."
   },
   {
-    "id": "ADA-global-98",
+    "id": "PCE-global-98",
     "num": 98,
-    "question": "¿Qué papel juega la cercanía emocional de la infancia en las relaciones familiares durante la adolescencia?",
+    "question": "Dentro de los diez agentes que favorecen un entorno sociocultural positivo, ¿qué papel cumplen los 'líderes comunitarios'?",
     "options": {
-      "A": "Impide que el adolescente desarrolle autonomía interna.",
-      "B": "Obliga a utilizar siempre un estilo permisivo.",
-      "C": "Determina biológicamente el momento exacto de la pubertad.",
-      "D": "Influye en la apertura al diálogo y en los conflictos posteriores."
+      "A": "Sustituir a las familias como primer entorno de socialización.",
+      "B": "Movilizar a la comunidad hacia objetivos comunes y promover el bienestar social.",
+      "C": "Aprobar las leyes educativas y las políticas públicas de vivienda.",
+      "D": "Sustituir la labor de los departamentos de orientación en secundaria."
+    },
+    "correct": "B",
+    "justification": "Los líderes comunitarios favorecen el entorno sociocultural al movilizar a la comunidad hacia objetivos comunes y promover el bienestar social."
+  },
+  {
+    "id": "PCE-global-99",
+    "num": 99,
+    "question": "¿Por qué se subraya la importancia de que la escuela teja 'redes tecnológicas, colaborativas y organizativas' según Azorín (2022)?",
+    "options": {
+      "A": "Para sustituir el trabajo presencial en el aula por la enseñanza exclusivamente virtual.",
+      "B": "Para centralizar la innovación educativa en una única empresa privada.",
+      "C": "Para reducir la participación de las familias en la toma de decisiones escolares.",
+      "D": "Para garantizar el acceso a la educación y el éxito de todos."
     },
     "correct": "D",
-    "justification": "La cercanía emocional previa influye en la disposición al diálogo y en cómo se desarrollan y gestionan los conflictos posteriores durante la adolescencia."
+    "justification": "Azorín (2022, citado en las diapositivas) señala que la escuela debe tejer redes tecnológicas, colaborativas y organizativas para garantizar el acceso a la educación y el éxito de todos, fomentando además culturas colaborativas desde edades tempranas."
   },
   {
-    "id": "ADA-global-99",
-    "num": 99,
-    "question": "En el marco de la gestión del aula y la modificación de conducta, ¿en qué consiste la técnica de «sobrecorrección»?",
-    "options": {
-      "A": "Retirar la atención que mantiene una conducta leve y reforzar simultáneamente la conducta adecuada.",
-      "B": "Explicar una vez y repetir el límite de manera serena ante la insistencia del estudiante.",
-      "C": "Reparar el daño causado y practicar la conducta correcta varias veces.",
-      "D": "Interrumpir temporalmente la interacción, mantener la supervisión y volver posteriormente a la tarea pendiente."
-    },
-    "correct": "C",
-    "justification": "Según el glosario de gestión del aula, la sobrecorrección consiste en reparar el daño ocasionado y practicar la conducta correcta varias veces."
-  },
-  {
-    "id": "ADA-global-100",
+    "id": "PCE-global-100",
     "num": 100,
-    "question": "¿Qué diferencia al aprendizaje colaborativo del cooperativo respecto al papel del docente y el liderazgo en el grupo?",
+    "question": "En el marco de la 'paternidad positiva' descrita en el glosario de los contextos del alumnado, ¿qué actuaciones se consideran esenciales?",
     "options": {
-      "A": "En el colaborativo el docente es coordinador y ostenta el liderazgo; en el cooperativo el liderazgo es compartido.",
-      "B": "En el colaborativo la comunicación es vertical y controlada por el docente; en el cooperativo es horizontal y dialógica.",
-      "C": "En el colaborativo el docente es orientador y el liderazgo es compartido; en el cooperativo el docente es coordinador y ostenta el liderazgo.",
-      "D": "En ambos modelos el responsable principal de la organización es exclusivamente el docente."
+      "A": "Limitar la comunicación abierta para mantener la autoridad distante.",
+      "B": "Responder a necesidades, favorecer autonomía y desarrollo integral y transmitir valoración.",
+      "C": "Delegar toda la estimulación educativa y cultural exclusivamente en las ONG.",
+      "D": "Sustituir las rutinas estables por improvisación constante."
     },
-    "correct": "C",
-    "justification": "En el cuadro comparativo del material, en el aprendizaje colaborativo el liderazgo es compartido y el docente actúa como orientador (con comunicación dialógica y responsabilidad del estudiante), mientras que en el cooperativo el liderazgo es del docente, quien actúa como coordinador."
+    "correct": "B",
+    "justification": "La paternidad positiva se define por responder a las necesidades de los hijos, favorecer su autonomía y desarrollo integral y transmitirles valoración."
   }
 ]

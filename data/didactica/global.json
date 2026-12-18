@@ -1,0 +1,1302 @@
+[
+    {
+        "id": "DIDA-global-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre el objeto de estudio de la Didáctica y el de la Pedagogía?",
+        "options": {
+            "A": "La Didáctica se centra en el cómo enseñar, mientras que la Pedagogía establece los fines generales de la educación",
+            "B": "La Didáctica establece los fines generales de la educación, mientras que la Pedagogía diseña los recursos del aula",
+            "C": "La Didáctica se ocupa exclusivamente de la educación superior, mientras que la Pedagogía abarca la etapa escolar",
+            "D": "La Didáctica tiene una naturaleza exclusivamente teórica, mientras que la Pedagogía es una técnica aplicada"
+        },
+        "correct": "A",
+        "justification": "La Didáctica se centra en el cómo enseñar para organizar y mejorar el proceso de enseñanza-aprendizaje, mientras que la Pedagogía establece los fines generales de la educación."
+    },
+    {
+        "id": "DIDA-global-02",
+        "num": 2,
+        "question": "¿Qué elementos integran la naturaleza híbrida de la Didáctica?",
+        "options": {
+            "A": "Política, economía y sociología educativa",
+            "B": "Diagnóstico, intervención y calificación sumativa",
+            "C": "Arte (creatividad y empatía), técnica (métodos) y ciencia (teoría y sistematicidad)",
+            "D": "Currículo oculto, programación de aula y normativa estatal"
+        },
+        "correct": "C",
+        "justification": "La Didáctica presenta una naturaleza híbrida que combina arte (creatividad y empatía), técnica (métodos) y ciencia (teoría y sistematicidad)."
+    },
+    {
+        "id": "DIDA-global-03",
+        "num": 3,
+        "question": "¿De qué términos griegos procede etimológicamente la palabra Didáctica?",
+        "options": {
+            "A": "Paidos (niño) y agogos (conducir)",
+            "B": "Didáskein o didaktiké (enseñar) y tékhne (arte, técnica)",
+            "C": "Episteme (conocimiento) y logos (estudio o tratado)",
+            "D": "Mimetiké (imitar) y praxis (práctica educativa)"
+        },
+        "correct": "B",
+        "justification": "Etimológicamente, Didáctica procede del griego didáskein ('enseñar') y didaktiké ('enseñar'), junto con tékhne ('arte, técnica'), de donde surge la idea de 'arte de enseñar'."
+    },
+    {
+        "id": "DIDA-global-04",
+        "num": 4,
+        "question": "¿Qué metodología de investigación se menciona como propia de la Didáctica en cuanto disciplina científica aplicada e interdisciplinaria?",
+        "options": {
+            "A": "Los ensayos clínicos aleatorizados y la farmacología educativa",
+            "B": "La etnografía histórica y el análisis documental exclusivo",
+            "C": "La investigación-acción y los estudios de caso",
+            "D": "La introspección filosófica y la deducción formal"
+        },
+        "correct": "C",
+        "justification": "Como disciplina científica aplicada e interdisciplinaria, la Didáctica utiliza metodologías de investigación como la investigación-acción y los estudios de caso."
+    },
+    {
+        "id": "DIDA-global-05",
+        "num": 5,
+        "question": "¿En qué periodo histórico se sitúa la fase artesanal en la evolución de la Didáctica?",
+        "options": {
+            "A": "Hasta el año 1600",
+            "B": "Durante el siglo XIX",
+            "C": "A partir de la década de 1970",
+            "D": "Entre 1600 y 1800"
+        },
+        "correct": "A",
+        "justification": "En la evolución histórica de la Didáctica, la fase artesanal se sitúa hasta el año 1600, antes del paso progresivo hacia las fases metódica, filosófica y aplicativa."
+    },
+    {
+        "id": "DIDA-global-06",
+        "num": 6,
+        "question": "¿Qué aspectos diferencian respectivamente a las tradiciones didácticas europea y anglosajona?",
+        "options": {
+            "A": "La europea pone el acento en la planificación curricular y la anglosajona en el acto didáctico",
+            "B": "La europea pone el acento en el acto didáctico y la formación integral, y la anglosajona en la planificación curricular",
+            "C": "La europea se basa en el modelo transmisivo y la anglosajona excluye cualquier enfoque activo",
+            "D": "La europea rechaza la evaluación formativa y la anglosajona prescinde de los contenidos disciplinares"
+        },
+        "correct": "B",
+        "justification": "Las tradiciones europea y anglosajona ponen el acento, respectivamente, en el acto didáctico y la formación integral, y en la planificación curricular, aunque ambas confluyen en la didáctica actual."
+    },
+    {
+        "id": "DIDA-global-07",
+        "num": 7,
+        "question": "Según la Teoría de la Autodeterminación, ¿qué tres necesidades básicas se destacan en relación con la motivación y los factores afectivos?",
+        "options": {
+            "A": "Recompensa, disciplina y memorización",
+            "B": "Claridad, credibilidad y control",
+            "C": "Hedonía, eudaimonía y empatía",
+            "D": "Autonomía, competencia y relación"
+        },
+        "correct": "D",
+        "justification": "La motivación y los factores afectivos son inseparables de lo cognitivo, y la Teoría de la Autodeterminación destaca la autonomía, la competencia y la relación."
+    },
+    {
+        "id": "DIDA-global-08",
+        "num": 8,
+        "question": "¿Qué diferencia a la eudaimonía de la hedonía como formas de entender la felicidad en el ámbito psicopedagógico?",
+        "options": {
+            "A": "La eudaimonía se centra únicamente en recompensas externas inmediatas en el aula",
+            "B": "La eudaimonía destaca el valor duradero del propósito frente a la hedonía como otra forma de entender la felicidad",
+            "C": "La hedonía describe la capacidad de memorizar conceptos abstractos sin esfuerzo",
+            "D": "La eudaimonía sustituye a la motivación intrínseca dentro de los modelos transmisivos"
+        },
+        "correct": "B",
+        "justification": "Hedonía y eudaimonía representan dos formas de entender la felicidad, destacando especialmente el valor duradero del propósito asociado a la eudaimonía."
+    },
+    {
+        "id": "DIDA-global-09",
+        "num": 9,
+        "question": "¿Cuál es la secuencia correcta de la cadena metodológica que va de lo más general a lo más específico?",
+        "options": {
+            "A": "Técnica → estrategia → metodología → método → modelo pedagógico",
+            "B": "Estrategia → método → técnica → modelo pedagógico → metodología",
+            "C": "Metodología → modelo pedagógico → estrategia → recursos → método",
+            "D": "Modelo pedagógico → método → metodología → estrategia → técnica"
+        },
+        "correct": "D",
+        "justification": "La cadena metodológica sigue el orden: modelo pedagógico → método → metodología → estrategia → técnica, mientras que los recursos son medios subordinados a objetivos y estrategia."
+    },
+    {
+        "id": "DIDA-global-10",
+        "num": 10,
+        "question": "¿Qué distinción fundamental se establece entre competencias y objetivos?",
+        "options": {
+            "A": "Las competencias son metas observables y alcanzables, mientras que los objetivos son capacidades amplias y transferibles",
+            "B": "Las competencias se refieren solo a actitudes, mientras que los objetivos abarcan solo conceptos",
+            "C": "Las competencias son capacidades amplias y transferibles, mientras que los objetivos son metas observables y alcanzables",
+            "D": "Las competencias se aplican en la evaluación sumativa y los objetivos exclusivamente en la evaluación diagnóstica"
+        },
+        "correct": "C",
+        "justification": "En el mapa terminológico didáctico, las competencias se definen como capacidades amplias y transferibles, y los objetivos como metas observables y alcanzables."
+    },
+    {
+        "id": "DIDA-global-11",
+        "num": 11,
+        "question": "¿Qué autor introduce el concepto de zona de desarrollo próximo (ZDP) y destaca la dimensión social y cultural del aprendizaje?",
+        "options": {
+            "A": "Piaget (1972)",
+            "B": "Bruner (1961)",
+            "C": "Tyler (1973)",
+            "D": "Vygotsky (1979)"
+        },
+        "correct": "D",
+        "justification": "Vygotsky (1979) destaca la dimensión social y cultural del aprendizaje y propone el concepto de zona de desarrollo próximo (ZDP), mientras que Piaget y Bruner subrayan el carácter constructivo y activo."
+    },
+    {
+        "id": "DIDA-global-12",
+        "num": 12,
+        "question": "¿Cómo define Camilloni (1994) el concepto de enseñanza?",
+        "options": {
+            "A": "Como el conjunto de acciones intencionales del docente para facilitar el aprendizaje, incluyendo planificación, mediación y evaluación",
+            "B": "Como la repetición mecánica de contenidos conceptuales por parte del alumnado",
+            "C": "Como el camino organizado que sigue el docente para conducir la enseñanza según una secuencia fija",
+            "D": "Como el proceso exclusivo de calificación numérica al final de un periodo escolar"
+        },
+        "correct": "A",
+        "justification": "Camilloni (1994) define la enseñanza como el conjunto de acciones intencionales del docente para facilitar el aprendizaje, que incluye planificación, mediación y evaluación, ajustando el currículo al grupo."
+    },
+    {
+        "id": "DIDA-global-13",
+        "num": 13,
+        "question": "Según Zabalza (2009), ¿qué abarca la intervención didáctica?",
+        "options": {
+            "A": "Únicamente la gestión administrativa de los recursos materiales del centro educativo",
+            "B": "La observación pasiva del aprendizaje autónomo sin mediación del profesorado",
+            "C": "La elaboración de las leyes educativas que regulan el currículo oficial",
+            "D": "La planificación, desarrollo y evaluación de situaciones de enseñanza-aprendizaje centradas en docente-estudiante-contenido"
+        },
+        "correct": "D",
+        "justification": "La intervención didáctica es un concepto más específico que la enseñanza e implica la planificación, desarrollo y evaluación de situaciones de enseñanza-aprendizaje (Zabalza, 2009), centrada en la tríada docente-estudiante-contenido."
+    },
+    {
+        "id": "DIDA-global-14",
+        "num": 14,
+        "question": "¿Cómo define Tyler (1973) el método didáctico?",
+        "options": {
+            "A": "Como una matriz que cruza criterios y niveles de desempeño para evaluar una tarea",
+            "B": "Como la capacidad del docente para conectar emocionalmente y despertar afinidad en el grupo",
+            "C": "Como el camino organizado que sigue el docente para conducir la enseñanza, traduciendo el modelo en acciones estructuradas",
+            "D": "Como la repetición espaciada de conceptos para evitar la sobrecarga cognitiva"
+        },
+        "correct": "C",
+        "justification": "Tyler (1973) define el método didáctico como el camino organizado que sigue el docente para conducir la enseñanza, traduciendo la visión del modelo en una secuencia de acciones relativamente estructurada."
+    },
+    {
+        "id": "DIDA-global-15",
+        "num": 15,
+        "question": "Según Coll (1987, 1991), ¿qué función cumple el currículo en la educación?",
+        "options": {
+            "A": "Sustituir la práctica reflexiva del docente mediante guiones de clase cerrados",
+            "B": "Regular únicamente los criterios de evaluación sumativa y la promoción de curso",
+            "C": "Limitar la enseñanza a la dimensión conceptual de las materias troncales",
+            "D": "Orientar el desarrollo del alumnado y su incorporación a la cultura, fijando objetivos escolares y proponiendo un plan para alcanzarlos"
+        },
+        "correct": "D",
+        "justification": "Para Coll (1987), el currículo orienta el desarrollo del alumnado y su incorporación a la cultura; en 1991, destaca que fija objetivos escolares y propone un plan para alcanzarlos."
+    },
+    {
+        "id": "DIDA-global-16",
+        "num": 16,
+        "question": "En la intervención didáctica analizada en la concreción curricular, ¿cómo se distribuyen los 28 ítems entre sus tres dimensiones?",
+        "options": {
+            "A": "Dimensión técnica (1–10), socioafectiva (11–20) y control (21–28)",
+            "B": "Dimensión técnica (1–14), socioafectiva (15–22) y control (23–28)",
+            "C": "Dimensión técnica (1–13), socioafectiva (14–21) y control (22–28)",
+            "D": "Dimensión técnica (1–12), socioafectiva (13–20) y control (21–28)"
+        },
+        "correct": "C",
+        "justification": "La intervención didáctica reúne 28 ítems distribuidos en tres dimensiones: técnica (ítems 1–13), socioafectiva (ítems 14–21) y de control (ítems 22–28)."
+    },
+    {
+        "id": "DIDA-global-17",
+        "num": 17,
+        "question": "En la clasificación de los métodos didácticos, ¿qué criterios distinguen 'tradicional vs. activo' y 'deductivo vs. inductivo' respectivamente?",
+        "options": {
+            "A": "La participación (quién lleva el peso de la actividad) y el razonamiento (de la regla al caso o del caso a la regla)",
+            "B": "El acceso al conocimiento y la modalidad de evaluación",
+            "C": "El recurso predominante y el tratamiento del contenido",
+            "D": "El tratamiento analítico y el tratamiento sintético de la información"
+        },
+        "correct": "A",
+        "justification": "La participación y el razonamiento son dos criterios distintos: tradicional y activo describen quién lleva el peso de la actividad, mientras que deductivo e inductivo indican cómo se pasa de la regla al caso o del caso a la regla."
+    },
+    {
+        "id": "DIDA-global-18",
+        "num": 18,
+        "question": "Si un docente de Informática pide al alumnado resolver un problema de código antes de estudiar la teoría para extraer de ahí una regla general, ¿qué enfoque está aplicando?",
+        "options": {
+            "A": "Inducción",
+            "B": "Deducción",
+            "C": "Método explicativo tradicional",
+            "D": "Tratamiento analítico pasivo"
+        },
+        "correct": "A",
+        "justification": "Resolver un problema de código antes de estudiar la teoría para extraer una regla ejemplifica la inducción, porque el caso concreto lleva al concepto o regla."
+    },
+    {
+        "id": "DIDA-global-19",
+        "num": 19,
+        "question": "¿Qué rasgo distingue a un método analítico de uno sintético según el tratamiento del contenido?",
+        "options": {
+            "A": "El analítico guía el descubrimiento del alumnado, mientras que el sintético expone el saber de forma estructurada",
+            "B": "El analítico utiliza imágenes y diagramas, mientras que el sintético usa exclusivamente la palabra oral",
+            "C": "El analítico divide un todo en partes para estudiarlas, mientras que el sintético reúne las partes y explica cómo se relacionan",
+            "D": "El analítico se centra en el caso práctico, mientras que el sintético parte siempre de la ley general"
+        },
+        "correct": "C",
+        "justification": "Según el criterio de tratamiento del contenido, el método analítico divide un todo en partes para estudiarlas, mientras que el sintético reúne las partes y explica cómo se relacionan."
+    },
+    {
+        "id": "DIDA-global-20",
+        "num": 20,
+        "question": "¿Cuál es la característica distintiva del modelo pedagógico alternativo de Freinet en el aula?",
+        "options": {
+            "A": "El aprendizaje es cooperativo y utiliza la imprenta escolar para elaborar y compartir textos como tarea común",
+            "B": "El alumnado gana autonomía trabajando individualmente con materiales manipulativos",
+            "C": "El aprendizaje se apoya prioritariamente en la expresión artística y la creación libre",
+            "D": "El docente controla el ritmo de exposición y el alumnado toma apuntes para memorizar"
+        },
+        "correct": "A",
+        "justification": "En el modelo Freinet el aprendizaje es cooperativo y la imprenta escolar permite elaborar y compartir textos como tarea común. La autonomía con materiales corresponde a Montessori y la creación artística a Waldorf."
+    },
+    {
+        "id": "DIDA-global-21",
+        "num": 21,
+        "question": "¿Qué siete momentos didácticos componen la brújula metodológica?",
+        "options": {
+            "A": "Diagnóstico, diseño, ejecución, corrección, calificación, tutoría y archivo",
+            "B": "Inicio, instrucción, exploración, transferencia, metacognición, evaluación y cierre",
+            "C": "Motivación, lectura, resumen, examen, recuperación, coevaluación y cierre",
+            "D": "Planificación, explicación, memorización, repetición, prueba, nota y revisión"
+        },
+        "correct": "B",
+        "justification": "La brújula metodológica distingue siete momentos didácticos: inicio, instrucción, exploración, transferencia, metacognición, evaluación y cierre."
+    },
+    {
+        "id": "DIDA-global-22",
+        "num": 22,
+        "question": "En el metaanálisis de Freeman et al. (2014) sobre 225 estudios STEM, ¿qué resultados se obtuvieron al comparar el aprendizaje activo con la clase magistral?",
+        "options": {
+            "A": "La clase magistral aumentó el rendimiento un 15 % y redujo el abandono en un 40 %",
+            "B": "El aprendizaje activo aumentó el rendimiento un 6 % y la clase magistral elevó el riesgo relativo de fracaso en un 55 %",
+            "C": "Ambos métodos obtuvieron idéntico rendimiento, pero el activo mejoró únicamente la percepción subjetiva",
+            "D": "El aprendizaje activo aumentó la sobrecarga cognitiva y redujo la retención a largo plazo un 6 %"
+        },
+        "correct": "B",
+        "justification": "Freeman et al. (2014) analizaron 225 estudios STEM y hallaron un incremento del rendimiento del 6 % con aprendizaje activo y un riesgo relativo de fracaso un 55 % mayor con la clase magistral."
+    },
+    {
+        "id": "DIDA-global-23",
+        "num": 23,
+        "question": "¿Qué fenómeno observaron Deslauriers et al. (2019) en los estudios de física al comparar el rendimiento real y la percepción del alumnado?",
+        "options": {
+            "A": "Quienes aprendieron más con actividades guiadas y activas sintieron que habían aprendido menos",
+            "B": "El alumnado percibió un mayor aprendizaje precisamente cuando sus calificaciones reales fueron más bajas",
+            "C": "La fluidez verbal del docente garantizó tanto un mayor aprendizaje real como una mayor satisfacción",
+            "D": "No existió ninguna diferencia entre la percepción subjetiva y el rendimiento real en las pruebas"
+        },
+        "correct": "A",
+        "justification": "En los estudios de física (Deslauriers et al., 2019), rendimiento y percepción divergieron: quienes aprendieron más con actividades guiadas sintieron que habían aprendido menos."
+    },
+    {
+        "id": "DIDA-global-24",
+        "num": 24,
+        "question": "¿Qué valores de tamaño del efecto señalan Hattie (2009) para el punto de referencia del barómetro y Donohoo, Hattie y Eells (2018) para la eficacia docente colectiva?",
+        "options": {
+            "A": "d = 0,40 y d = 1,57",
+            "B": "d = 0,20 y d = 0,80",
+            "C": "d = 0,55 y d = 1,20",
+            "D": "d = 0,60 y d = 2,00"
+        },
+        "correct": "A",
+        "justification": "Hattie (2009) fija la referencia del barómetro en d = 0,40, mientras que Donohoo, Hattie y Eells (2018) reportan un tamaño del efecto de d = 1,57 para la eficacia docente colectiva."
+    },
+    {
+        "id": "DIDA-global-25",
+        "num": 25,
+        "question": "¿Qué aportación específica realiza el lenguaje cognitivo del docente eficaz?",
+        "options": {
+            "A": "Gestiona las emociones que acompañan al aprendizaje creando un clima de confianza",
+            "B": "Demuestra dominio del contenido y lo explica de forma comprensible",
+            "C": "Adapta el mensaje al grupo para influir e inspirar afinidad personal",
+            "D": "Sustituye la explicación verbal por el uso exclusivo de materiales manipulativos"
+        },
+        "correct": "B",
+        "justification": "En los tres lenguajes del docente eficaz, el cognitivo se refiere al dominio del contenido y su explicación comprensible (destacado por Robert R. H. Anholt); el emocional gestiona las emociones y el relacional adapta el mensaje al grupo."
+    },
+    {
+        "id": "DIDA-global-26",
+        "num": 26,
+        "question": "¿Cuándo aparece la sobrecarga cognitiva según Sweller (1988)?",
+        "options": {
+            "A": "Cuando el docente introduce pausas y preguntas de reflexión durante el cierre de la clase",
+            "B": "Cuando la información que hay que procesar a la vez supera la capacidad de la memoria de trabajo y dificulta el aprendizaje",
+            "C": "Cuando el alumnado relaciona los nuevos conceptos con sus conocimientos previos disponibles",
+            "D": "Cuando la emoción positiva desactiva la atención durante la explicación oral"
+        },
+        "correct": "B",
+        "justification": "Según Sweller (1988), la sobrecarga cognitiva aparece cuando la información que debe procesarse simultáneamente supera la capacidad de la memoria de trabajo, dificultando el aprendizaje."
+    },
+    {
+        "id": "DIDA-global-27",
+        "num": 27,
+        "question": "¿Qué diferencia el aprendizaje basado en proyectos, problemas y retos dentro de los métodos activos?",
+        "options": {
+            "A": "En proyectos se memoriza una teoría, en problemas se redacta un ensayo y en retos se hace un examen oral",
+            "B": "En proyectos el docente expone los contenidos, en problemas el grupo copia el algoritmo y en retos se evalúa sin rúbrica",
+            "C": "En proyectos se crea un producto o solución, en problemas se investiga para resolver una cuestión y en retos se actúa sobre una necesidad real del entorno",
+            "D": "En proyectos se trabaja solo de forma individual, mientras que problemas y retos son estrictamente competitivos"
+        },
+        "correct": "C",
+        "justification": "En el aprendizaje basado en proyectos se crea un producto o solución; en el basado en problemas se investiga para resolver una cuestión; y en el basado en retos se actúa sobre una necesidad real del entorno."
+    },
+    {
+        "id": "DIDA-global-28",
+        "num": 28,
+        "question": "¿Qué condición resulta indispensable para hablar de verdadera cooperación en el trabajo en equipo?",
+        "options": {
+            "A": "Que todos los integrantes realicen exactamente la misma tarea por separado sin comunicarse",
+            "B": "Que el miembro con mayor rendimiento asuma la redacción final para garantizar la nota grupal",
+            "C": "Que el equipo necesite la contribución de todos y que cada integrante responda de su aprendizaje",
+            "D": "Que la evaluación sea exclusivamente sumativa y anónima al terminar el trimestre"
+        },
+        "correct": "C",
+        "justification": "La cooperación exige interdependencia y responsabilidad individual: el equipo debe necesitar la contribución de todos y cada integrante debe responder de su propio aprendizaje."
+    },
+    {
+        "id": "DIDA-global-29",
+        "num": 29,
+        "question": "¿Qué diferencia la evaluación diagnóstica, formativa, sumativa y auténtica?",
+        "options": {
+            "A": "La auténtica sustituye por completo a las evaluaciones diagnóstica, formativa y sumativa",
+            "B": "La diagnóstica califica al final, la formativa se usa solo al inicio, la sumativa revisa borradores y la auténtica excluye el trabajo práctico",
+            "C": "La diagnóstica y la sumativa se aplican únicamente mediante portafolios, mientras que la formativa y la auténtica solo usan exámenes tipo test",
+            "D": "La diagnóstica sitúa el punto de partida, la formativa guía el progreso, la sumativa valora el resultado y la auténtica comprueba cómo se actúa en contexto"
+        },
+        "correct": "D",
+        "justification": "Los cuatro tipos se complementan: la diagnóstica sitúa el punto de partida, la formativa guía el progreso, la sumativa valora el resultado y la auténtica comprueba cómo se actúa en contexto."
+    },
+    {
+        "id": "DIDA-global-30",
+        "num": 30,
+        "question": "¿Qué instrumento de evaluación se define como una selección estructurada de evidencias a lo largo del tiempo que muestra el proceso, los avances y los productos finales?",
+        "options": {
+            "A": "La rúbrica de evaluación",
+            "B": "La prueba diagnóstica inicial",
+            "C": "El portafolios de aprendizaje",
+            "D": "La escala de calificación normativa"
+        },
+        "correct": "C",
+        "justification": "El portafolios de aprendizaje es una selección estructurada de evidencias a lo largo del tiempo que permite reflexionar sobre la evolución, autoevaluarse y ofrecer una visión integral del aprendizaje y del desempeño en contextos auténticos."
+    },
+    {
+        "id": "DIDA-global-31",
+        "num": 31,
+        "question": "Según el planteamiento de Comenio en 1657, ¿qué propósito central recoge su obra Didáctica Magna?",
+        "options": {
+            "A": "Desarrollar la educación liberadora frente a la educación bancaria",
+            "B": "Centrar la educación en el paidocentrismo y la educación natural",
+            "C": "Sustituir la experiencia directa por la instrucción programada",
+            "D": "Enseñar todo a todos"
+        },
+        "correct": "D",
+        "justification": "Comenio (1657) es el autor de Didáctica Magna y formula el principio de «enseñar todo a todos». El paidocentrismo corresponde a Rousseau y la educación liberadora a Freire (1970)."
+    },
+    {
+        "id": "DIDA-global-32",
+        "num": 32,
+        "question": "¿Qué aportación fundamental se atribuye a Pestalozzi en la evolución de la pedagogía?",
+        "options": {
+            "A": "El método intuitivo apoyado en la experiencia directa",
+            "B": "La pedagogía científica basada en pasos metódicos",
+            "C": "El enfoque tecnológico centrado en objetivos medibles",
+            "D": "La crítica a la educación bancaria y la pedagogía crítica"
+        },
+        "correct": "A",
+        "justification": "Pestalozzi defiende el método intuitivo basado en la experiencia directa, mientras que Herbart formula la pedagogía científica y Skinner el enfoque tecnológico."
+    },
+    {
+        "id": "DIDA-global-33",
+        "num": 33,
+        "question": "¿Qué autor propuso la Escuela Nueva bajo el principio de «aprender haciendo»?",
+        "options": {
+            "A": "Schön",
+            "B": "Rousseau",
+            "C": "Herbart",
+            "D": "Dewey"
+        },
+        "correct": "D",
+        "justification": "Dewey representa la Escuela Nueva y el principio de «aprender haciendo». Rousseau defendió el paidocentrismo, Herbart la pedagogía científica y Schön el modelo práctico-reflexivo."
+    },
+    {
+        "id": "DIDA-global-34",
+        "num": 34,
+        "question": "¿Qué concepto clave caracteriza el modelo práctico-reflexivo desarrollado por Schön?",
+        "options": {
+            "A": "La equilibración cognitiva",
+            "B": "La reflexión en la acción",
+            "C": "El aprendizaje por descubrimiento guiado",
+            "D": "La zona de desarrollo próximo"
+        },
+        "correct": "B",
+        "justification": "Schön desarrolla el enfoque práctico-reflexivo centrado en la «reflexión en la acción» del docente."
+    },
+    {
+        "id": "DIDA-global-35",
+        "num": 35,
+        "question": "¿Qué autor formuló la crítica a la «educación bancaria» en 1970 y propuso una educación liberadora?",
+        "options": {
+            "A": "Apple",
+            "B": "Kemmis",
+            "C": "Freire",
+            "D": "Jackson"
+        },
+        "correct": "C",
+        "justification": "Freire (1970) plantea la educación liberadora y la pedagogía crítica, denunciando la educación bancaria."
+    },
+    {
+        "id": "DIDA-global-36",
+        "num": 36,
+        "question": "¿Con qué modelo de enseñanza se asocia el enfoque conductista y tecnológico basado en objetivos medibles?",
+        "options": {
+            "A": "Constructivista",
+            "B": "Competencial / funcional",
+            "C": "Cooperativo / colaborativo",
+            "D": "Tradicional / técnico / transmisivo"
+        },
+        "correct": "D",
+        "justification": "El modelo tradicional/técnico/transmisivo se caracteriza por el docente transmisor, la enseñanza unidireccional y su asociación al conductismo y al enfoque tecnológico."
+    },
+    {
+        "id": "DIDA-global-37",
+        "num": 37,
+        "question": "¿Cuál es la principal limitación señalada para el modelo tradicional o transmisivo?",
+        "options": {
+            "A": "Falta de claridad y orden en la exposición",
+            "B": "Imposibilidad de cubrir el temario previsto",
+            "C": "Excesiva complejidad en la evaluación auténtica",
+            "D": "Aprendizaje memorístico, poca reflexión y riesgo de aprendizaje superficial"
+        },
+        "correct": "D",
+        "justification": "Aunque ofrece claridad, orden y cobertura del temario, el modelo tradicional tiende al aprendizaje memorístico, escasa reflexión y riesgo de aprendizaje superficial, ignorando la diversidad y el pensamiento crítico."
+    },
+    {
+        "id": "DIDA-global-38",
+        "num": 38,
+        "question": "Según la clasificación de Kolb, ¿qué cuatro estilos de aprendizaje se distinguen?",
+        "options": {
+            "A": "Visual, auditivo, kinestésico y verbal",
+            "B": "Activo, reflexivo, teórico y pragmático",
+            "C": "Inductivo, deductivo, analítico y sintético",
+            "D": "Hedónico, eudaimónico, intrínseco y extrínseco"
+        },
+        "correct": "B",
+        "justification": "Kolb distingue cuatro estilos de aprendizaje: activo, reflexivo, teórico y pragmático."
+    },
+    {
+        "id": "DIDA-global-39",
+        "num": 39,
+        "question": "¿Qué autores estudiaron respectivamente las dimensiones de la felicidad eudaimónica y la orientación hedónica?",
+        "options": {
+            "A": "Johnson et al. (1981) y Kyndt et al. (2013)",
+            "B": "Deci & Ryan (2000) y Fredrickson (2001)",
+            "C": "Mora (2013) y Morgado (2014)",
+            "D": "Ryff & Singer (1995) y Huta & Ryan (2010)"
+        },
+        "correct": "D",
+        "justification": "Ryff & Singer (1995) abordan las dimensiones de la felicidad eudaimónica, mientras que Huta & Ryan (2010) estudian la orientación hedónica y la satisfacción vital."
+    },
+    {
+        "id": "DIDA-global-40",
+        "num": 40,
+        "question": "¿Qué concepto clave aporta Ausubel (1963) al ámbito del aprendizaje?",
+        "options": {
+            "A": "El método de pasos metódicos formales",
+            "B": "La equilibración entre asimilación y acomodación",
+            "C": "La teoría de las inteligencias múltiples",
+            "D": "El aprendizaje significativo al conectar lo nuevo con los conocimientos previos"
+        },
+        "correct": "D",
+        "justification": "Ausubel (1963) define el aprendizaje significativo como aquel que se produce al conectar los nuevos contenidos con los conocimientos previos del estudiante."
+    },
+    {
+        "id": "DIDA-global-41",
+        "num": 41,
+        "question": "¿Qué tres dimensiones de los contenidos educativos indican qué enseñar en el currículo?",
+        "options": {
+            "A": "Conceptual, procedimental y actitudinal",
+            "B": "Técnica, socioafectiva y de control",
+            "C": "Macro, meso y micro",
+            "D": "Diagnóstica, formativa y sumativa"
+        },
+        "correct": "A",
+        "justification": "Los contenidos curriculares responden al qué enseñar y se organizan en tres dimensiones: conceptual, procedimental y actitudinal."
+    },
+    {
+        "id": "DIDA-global-42",
+        "num": 42,
+        "question": "¿Qué caracteriza el currículum oculto según Jackson (1968)?",
+        "options": {
+            "A": "Los valores trabajados de forma intencionada y explícita a través de las distintas materias",
+            "B": "Los mensajes implícitos transmitidos por las normas, rutinas y relaciones de la vida escolar",
+            "C": "El conjunto de criterios de evaluación publicados en la normativa oficial",
+            "D": "Los objetivos mínimos que el centro no logra cubrir por falta de tiempo"
+        },
+        "correct": "B",
+        "justification": "Jackson (1968) define el currículum oculto como el conjunto de mensajes implícitos presentes en las normas, rutinas y relaciones cotidianas de la vida escolar."
+    },
+    {
+        "id": "DIDA-global-43",
+        "num": 43,
+        "question": "¿Cómo se diferencian los modelos curriculares de Tyler (1949), Schwab (1969) y Apple (1979) / Kemmis (1988)?",
+        "options": {
+            "A": "Técnico (ideología), práctico (normativa estatal) y crítico (evaluación sumativa)",
+            "B": "Crítico (objetivos medibles), técnico (deliberación en el aula) y práctico (emancipación social)",
+            "C": "Práctico (resultados de aprendizaje), técnico (valores transversales) y crítico (rutinas escolares)",
+            "D": "Técnico (objetivos y evaluación), práctico (deliberación situada) y crítico (ideología y emancipación)"
+        },
+        "correct": "D",
+        "justification": "Tyler (1949) representa el modelo técnico centrado en objetivos y evaluación; Schwab (1969) el modelo práctico basado en la deliberación situada; y Apple (1979) y Kemmis (1988) la concepción crítica orientada a la ideología y emancipación."
+    },
+    {
+        "id": "DIDA-global-44",
+        "num": 44,
+        "question": "¿Qué tres niveles de concreción curricular se distinguen para adaptar el marco normativo al aula?",
+        "options": {
+            "A": "Macro, meso y micro",
+            "B": "Inicial, intermedio y final",
+            "C": "Conceptual, procedimental y actitudinal",
+            "D": "Estatal, europeo y local"
+        },
+        "correct": "A",
+        "justification": "La concreción curricular se estructura en tres niveles: macro (marco normativo), meso (adaptación al centro) y micro (programación para un grupo concreto)."
+    },
+    {
+        "id": "DIDA-global-45",
+        "num": 45,
+        "question": "Según la técnica ABC del reconocimiento efectivo en la dimensión técnica, ¿qué tres pasos debe seguir el docente?",
+        "options": {
+            "A": "Acción, impacto y sentimiento",
+            "B": "Actitud, beneficio y calificación",
+            "C": "Análisis, balance y corrección",
+            "D": "Atención, brevedad y compromiso"
+        },
+        "correct": "A",
+        "justification": "El ABC del reconocimiento efectivo incluye: A (Acción: conducta concreta valorada), B (Impacto: resultado producido o a quién ayudó) y C (Sentimiento: emoción positiva generada)."
+    },
+    {
+        "id": "DIDA-global-46",
+        "num": 46,
+        "question": "¿Qué autor fundamenta la escucha activa, la empatía y la percepción de apoyo en la dimensión socioafectiva?",
+        "options": {
+            "A": "Jackson (1968)",
+            "B": "Zabalza (2003)",
+            "C": "Tyler (1949)",
+            "D": "Rogers (1983)"
+        },
+        "correct": "D",
+        "justification": "Rogers (1983) fundamenta la escucha activa, la empatía y la percepción de apoyo dentro del clima emocional positivo de la dimensión socioafectiva."
+    },
+    {
+        "id": "DIDA-global-47",
+        "num": 47,
+        "question": "¿Qué aspecto específico evalúa el ítem 22 de la dimensión de control en la intervención didáctica?",
+        "options": {
+            "A": "Cómo se disponen las mesas y el espacio físico para el alumnado",
+            "B": "La anticipación de riesgos físicos en el laboratorio",
+            "C": "El ajuste del tiempo previsto al ritmo real de aprendizaje del grupo",
+            "D": "La ubicación y movilidad del docente para dar instrucciones y repartir la atención"
+        },
+        "correct": "D",
+        "justification": "El ítem 22 observa la ubicación y movilidad del docente (dónde se sitúa y cómo se desplaza), mientras que el ítem 26 valora cómo se dispone el espacio y al alumnado."
+    },
+    {
+        "id": "DIDA-global-48",
+        "num": 48,
+        "question": "Si un profesor de Tecnología forma grupos heterogéneos para una práctica de laboratorio y asigna las funciones de portavocía, coordinación y gestión de materiales, ¿qué ítems de control está aplicando?",
+        "options": {
+            "A": "Ítem 23 (agrupamientos) e ítem 24 (reparto de roles)",
+            "B": "Ítem 22 (ubicación) e ítem 27 (gestión del tiempo)",
+            "C": "Ítem 25 (seguridad) e ítem 26 (uso del espacio)",
+            "D": "Ítem 24 (reparto de roles) e ítem 28 (cierre metacognitivo)"
+        },
+        "correct": "A",
+        "justification": "El ítem 23 se centra en los agrupamientos acordes al objetivo (como grupos heterogéneos) y el ítem 24 en el reparto de roles y responsabilidades claras para evitar la pasividad."
+    },
+    {
+        "id": "DIDA-global-49",
+        "num": 49,
+        "question": "¿Cuál es la diferencia principal entre el ítem 7 (dimensión técnica) y el ítem 28 (dimensión de control) en relación con la metacognición?",
+        "options": {
+            "A": "El ítem 7 evalúa exclusivamente la conducta socioafectiva y el ítem 28 la seguridad del aula",
+            "B": "El ítem 7 se aplica al final de la sesión y el ítem 28 al inicio para detectar ideas previas",
+            "C": "El ítem 7 usa la indagación durante el aprendizaje y el ítem 28 recupera lo aprendido al cierre en una síntesis compartida",
+            "D": "El ítem 7 es responsabilidad exclusiva del alumnado y el ítem 28 del equipo directivo"
+        },
+        "correct": "C",
+        "justification": "Ambos ítems promueven la metacognición, pero el 7 utiliza la indagación durante el proceso de aprendizaje y el 28 recupera lo aprendido al cierre para construir una síntesis compartida."
+    },
+    {
+        "id": "DIDA-global-50",
+        "num": 50,
+        "question": "Según el ítem 25 de la dimensión de control, ¿qué actuación docente ejemplifica adecuadamente el foco de seguridad?",
+        "options": {
+            "A": "Disponer las mesas en forma de U para facilitar el debate en clase",
+            "B": "Formular preguntas de reflexión sobre las técnicas empleadas al final de la clase",
+            "C": "Dar más tiempo a quien lo necesita para concluir una actividad de Matemáticas",
+            "D": "Revisar los productos químicos antes de comenzar una práctica de Física y Química"
+        },
+        "correct": "D",
+        "justification": "El ítem 25 (Seguridad) implica anticipar riesgos, ajustar la dificultad y ofrecer ayudas para reducir lesiones, como revisar los productos antes de una práctica de Física y Química."
+    },
+    {
+        "id": "DIDA-global-51",
+        "num": 51,
+        "question": "¿Qué función específica cumple el ítem 27 (gestión del tiempo) en la dimensión de control?",
+        "options": {
+            "A": "Equilibrar el tiempo previsto con el desempeño real, ajustando la duración a los ritmos de aprendizaje",
+            "B": "Cumplir rígidamente la temporalización programada sin atender al desempeño real",
+            "C": "Determinar el orden en que deben salir los grupos al patio",
+            "D": "Asegurar que todos los equipos terminen la tarea mediante la intervención directa del profesor"
+        },
+        "correct": "A",
+        "justification": "El ítem 27 consiste en equilibrar el tiempo previsto con el desempeño real, ajustando la duración de las tareas a los distintos ritmos de aprendizaje."
+    },
+    {
+        "id": "DIDA-global-52",
+        "num": 52,
+        "question": "¿Qué normativa estatal citada como ampliación regula la ESO estableciendo los criterios de evaluación como referentes del desempeño?",
+        "options": {
+            "A": "RD 217/2022",
+            "B": "LO 3/2020 exclusivamente",
+            "C": "LO 2/2006 en su disposición adicional única",
+            "D": "Reglamento de Ordenación Docente de 1991"
+        },
+        "correct": "A",
+        "justification": "El RD 217/2022 regula la ESO y establece los criterios de evaluación como referentes del desempeño del alumnado."
+    },
+    {
+        "id": "DIDA-global-53",
+        "num": 53,
+        "question": "En la clasificación de métodos según el recurso predominante, ¿qué distingue al método icónico del manipulativo?",
+        "options": {
+            "A": "El icónico emplea la palabra oral o escrita y el manipulativo usa diagramas estáticos",
+            "B": "El icónico representa mediante imágenes, mapas o diagramas, y el manipulativo permite actuar sobre objetos o recursos interactivos",
+            "C": "El icónico se limita a la explicación magistral y el manipulativo al dictado de apuntes",
+            "D": "El icónico es exclusivo de Educación Artística y el manipulativo de Educación Física"
+        },
+        "correct": "B",
+        "justification": "El método icónico representa la información mediante imágenes, mapas o diagramas, mientras que el manipulativo permite actuar directamente sobre objetos, experimentos o recursos interactivos."
+    },
+    {
+        "id": "DIDA-global-54",
+        "num": 54,
+        "question": "¿Qué diferencia el método explicativo del heurístico según el criterio de acceso al conocimiento?",
+        "options": {
+            "A": "En el explicativo se trabaja en equipo y en el heurístico de forma estrictamente individual",
+            "B": "En el explicativo el docente presenta el saber estructurado; en el heurístico el alumnado investiga y descubre relaciones con guía",
+            "C": "En el explicativo se usa la inducción y en el heurístico se prohíbe formular hipótesis",
+            "D": "En el explicativo se evalúa mediante rúbricas y en el heurístico mediante exámenes tipo test"
+        },
+        "correct": "B",
+        "justification": "Según el acceso al conocimiento, en el método explicativo el docente presenta el saber de forma estructurada, mientras que en el heurístico el alumnado investiga y descubre relaciones con la guía del docente."
+    },
+    {
+        "id": "DIDA-global-55",
+        "num": 55,
+        "question": "¿Qué rasgo identifica al modelo pedagógico alternativo de Montessori?",
+        "options": {
+            "A": "La imprenta escolar para la elaboración cooperativa de textos",
+            "B": "El aprendizaje centrado exclusivamente en la creación artística y la expresión libre",
+            "C": "La autonomía del alumnado mediante el trabajo con materiales manipulativos",
+            "D": "La memorización estructurada de reglas gramaticales"
+        },
+        "correct": "C",
+        "justification": "En el modelo Montessori el alumnado gana autonomía trabajando con materiales que puede manipular. Freinet utiliza la imprenta escolar y Waldorf se apoya en la creación y expresión artística."
+    },
+    {
+        "id": "DIDA-global-56",
+        "num": 56,
+        "question": "¿Qué actividad en el aula corresponde al modelo pedagógico Waldorf?",
+        "options": {
+            "A": "La instrucción directa seguida de pruebas cronometradas",
+            "B": "El uso exclusivo de algoritmos mecánicos en hojas de cálculo",
+            "C": "La rotación de expertos mediante la técnica cooperativa Jigsaw",
+            "D": "El apoyo prioritario en la experiencia, la creación y la expresión artística"
+        },
+        "correct": "D",
+        "justification": "En el modelo Waldorf el aprendizaje se apoya fundamentalmente en la experiencia, la creación y la expresión artística."
+    },
+    {
+        "id": "DIDA-global-57",
+        "num": 57,
+        "question": "¿Qué tipo de razonamiento describe el término «espiral» en la clasificación de métodos?",
+        "options": {
+            "A": "Ir exclusivamente de la regla general al caso concreto",
+            "B": "Alternar ambos recorridos (deductivo e inductivo) en el proceso de aprendizaje",
+            "C": "Ir exclusivamente de los casos concretos a la regla general",
+            "D": "Dividir el contenido en partes aisladas sin volver a integrarlas"
+        },
+        "correct": "B",
+        "justification": "Mientras la deducción va de la regla al caso y la inducción de los casos a la regla, la espiral alterna ambos recorridos."
+    },
+    {
+        "id": "DIDA-global-58",
+        "num": 58,
+        "question": "Si un profesor de Informática explica primero un algoritmo en la pizarra y pide después a los alumnos que lo programen, ¿qué enfoque está utilizando?",
+        "options": {
+            "A": "Deducción",
+            "B": "Inducción",
+            "C": "Método heurístico puro",
+            "D": "Aprendizaje basado en retos"
+        },
+        "correct": "A",
+        "justification": "Explicar un algoritmo y pedir después que se programe ejemplifica la deducción, ya que el principio general guía la ejecución concreta."
+    },
+    {
+        "id": "DIDA-global-59",
+        "num": 59,
+        "question": "En la brújula metodológica, ¿qué métodos se sugieren para el momento de «Inicio / Motivación»?",
+        "options": {
+            "A": "Deductivo, tradicional y explicativo",
+            "B": "Algorítmico y memorístico",
+            "C": "Analítico, sintético y tradicional",
+            "D": "Inductivo y activo"
+        },
+        "correct": "D",
+        "justification": "Para el momento 1 (Inicio / Motivación), la brújula metodológica sugiere métodos inductivo y activo para recuperar saberes previos y despertar la curiosidad mediante retos, mapas mentales o vídeos."
+    },
+    {
+        "id": "DIDA-global-60",
+        "num": 60,
+        "question": "¿Cuál es la finalidad principal del momento 7 «Síntesis / Cierre» en la brújula metodológica?",
+        "options": {
+            "A": "Introducir contenidos nuevos por primera vez mediante una exposición magistral",
+            "B": "Realizar una dinámica para romper el hielo al comienzo del curso",
+            "C": "Integrar aprendizajes y conectar teoría y práctica resumiendo, argumentando y relacionando conceptos",
+            "D": "Automatizar una secuencia fija de operaciones mediante repetición"
+        },
+        "correct": "C",
+        "justification": "El momento de Síntesis / Cierre busca integrar los aprendizajes y conectar teoría y práctica, apoyándose en diagramas, mapas conceptuales y debates finales."
+    },
+    {
+        "id": "DIDA-global-61",
+        "num": 61,
+        "question": "Según la ampliación del metaanálisis de Freeman et al. (2014), ¿cuáles fueron las tasas medias de suspenso en la clase magistral frente al aprendizaje activo?",
+        "options": {
+            "A": "21,8 % en clase magistral frente a 33,8 % en aprendizaje activo",
+            "B": "55 % en clase magistral frente a 6 % en aprendizaje activo",
+            "C": "33,8 % en clase magistral frente a 21,8 % en aprendizaje activo",
+            "D": "45 % en clase magistral frente a 15 % en aprendizaje activo"
+        },
+        "correct": "C",
+        "justification": "Las tasas medias de suspenso fueron del 33,8 % en clase magistral y del 21,8 % en aprendizaje activo (una diferencia de 12 puntos porcentuales que supone un riesgo relativo aproximadamente un 55 % mayor)."
+    },
+    {
+        "id": "DIDA-global-62",
+        "num": 62,
+        "question": "¿Qué dos variables y tamaños del efecto distingue el metaanálisis de Tutal y Yazar (2023) en etapas escolares K–12?",
+        "options": {
+            "A": "Participación (300 estudios, g = 1,60) y calificación (200 estudios, d = 0,60)",
+            "B": "Asistencia (225 estudios, d = 0,40) y abandono (88 estudios, d = 1,57)",
+            "C": "Motivación (100 estudios, g = 0,50) y percepción (50 estudios, g = 0,20)",
+            "D": "Rendimiento (398 estudios, g = 1,005) y retención (88 estudios, g = 1,204)"
+        },
+        "correct": "D",
+        "justification": "El metaanálisis de Tutal y Yazar (2023) en etapas K–12 distingue rendimiento (398 estudios, g = 1,005) y retención (88 estudios, g = 1,204)."
+    },
+    {
+        "id": "DIDA-global-63",
+        "num": 63,
+        "question": "¿Qué fenómeno demostraron Carpenter et al. (2013) sobre la relación entre la fluidez del docente y el aprendizaje?",
+        "options": {
+            "A": "La fluidez del docente aumenta la percepción de aprendizaje sin incrementar necesariamente el aprendizaje real",
+            "B": "Un docente con mayor fluidez verbal duplica siempre la retención diferida del alumnado",
+            "C": "La fluidez verbal reduce la motivación intrínseca en los estudios universitarios",
+            "D": "La percepción del estudiante coincide exactamente con su rendimiento en las pruebas objetivas"
+        },
+        "correct": "A",
+        "justification": "Carpenter et al. (2013) mostraron que la fluidez del instructor aumenta la percepción de aprendizaje en el alumnado sin que esto implique un aumento real del aprendizaje."
+    },
+    {
+        "id": "DIDA-global-64",
+        "num": 64,
+        "question": "¿Qué cinco obstáculos identificaron Stains et al. (2018) para explicar por qué persiste la lección magistral en la docencia STEM universitaria?",
+        "options": {
+            "A": "Bajo rendimiento en el aprendizaje activo, coste de la imprenta escolar, exceso de apoyos departamentales, falta de temario y desinterés por las notas",
+            "B": "Exceso de presupuesto, falta de aulas grandes, rechazo del alumnado a los exámenes, escasa formación disciplinar y ausencia de libros de texto",
+            "C": "Prohibición normativa, exceso de tiempo lectivo, obligatoriedad del dictado, falta de internet y ausencia de rúbricas",
+            "D": "Falta de tiempo, recursos limitados, escaso apoyo departamental, presión por cubrir el temario y preocupación por las evaluaciones docentes"
+        },
+        "correct": "D",
+        "justification": "Los cinco obstáculos señalados son: falta de tiempo, recursos limitados, escaso apoyo departamental, presión por cubrir el temario y preocupación por las evaluaciones de la docencia."
+    },
+    {
+        "id": "DIDA-global-65",
+        "num": 65,
+        "question": "¿Qué técnica de investigación educativa mencionada en el glosario de métodos emplearon Poh, Swenson y Picard (2010)?",
+        "options": {
+            "A": "Registro de actividad electrodérmica mediante pulsera",
+            "B": "Metaanálisis de pruebas estandarizadas de física",
+            "C": "Entrevistas semiestructuradas sobre percepción de fluidez",
+            "D": "Observación participante en escuelas Montessori"
+        },
+        "correct": "A",
+        "justification": "Poh, Swenson y Picard (2010) registraron la actividad electrodérmica del alumnado mediante una pulsera."
+    },
+    {
+        "id": "DIDA-global-66",
+        "num": 66,
+        "question": "¿Qué riesgo didáctico específico conlleva el abuso del método memorístico o de repetición?",
+        "options": {
+            "A": "La dispersión provocada por el exceso de materiales manipulativos",
+            "B": "La sobrecarga relacional entre los integrantes del equipo",
+            "C": "El aprendizaje inerte, cuando se olvida lo memorizado o cuesta aplicarlo a situaciones concretas",
+            "D": "La falta de estructura en la exposición de conceptos básicos"
+        },
+        "correct": "C",
+        "justification": "El método memorístico o de repetición presenta el riesgo de generar aprendizaje inerte si se olvida lo memorizado o cuesta aplicarlo, por lo que conviene vincular el recuerdo con la comprensión y el uso concreto."
+    },
+    {
+        "id": "DIDA-global-67",
+        "num": 67,
+        "question": "Si un docente de Informática proyecta en pantalla cómo introducir una fórmula y seleccionar sus referencias en una hoja de cálculo, ¿qué método transmisivo predomina?",
+        "options": {
+            "A": "Expositivo o clase magistral",
+            "B": "Memorístico o de repetición",
+            "C": "Demostrativo",
+            "D": "Dialógico limitado"
+        },
+        "correct": "C",
+        "justification": "En el método demostrativo el profesor realiza una técnica o procedimiento a la vista del grupo para que observen qué hace y en qué orden, como proyectar cómo introducir una fórmula."
+    },
+    {
+        "id": "DIDA-global-68",
+        "num": 68,
+        "question": "¿Qué caracteriza al método transmisivo «algorítmico o mecánico»?",
+        "options": {
+            "A": "El alumnado sigue una secuencia fija de operaciones para automatizar el procedimiento mediante práctica repetida",
+            "B": "El profesor dirige un intercambio mediante preguntas cerradas con respuesta prevista",
+            "C": "El alumnado investiga libremente sin instrucciones previas para descubrir una ley",
+            "D": "El docente organiza y explica verbalmente mucha información en poco tiempo"
+        },
+        "correct": "A",
+        "justification": "En el método algorítmico o mecánico el alumnado sigue una secuencia fija de operaciones cuya práctica repetida permite automatizar el procedimiento."
+    },
+    {
+        "id": "DIDA-global-69",
+        "num": 69,
+        "question": "Si un profesor pregunta en clase «¿Qué función se utiliza para sumar un rango?» esperando únicamente el nombre exacto de la función, ¿qué método está empleando?",
+        "options": {
+            "A": "Demostrativo",
+            "B": "Heurístico",
+            "C": "Dialógico limitado",
+            "D": "Cooperativo"
+        },
+        "correct": "C",
+        "justification": "El método dialógico limitado consiste en que el profesor dirige el intercambio con preguntas cerradas que admiten una respuesta prevista para comprobar qué recuerda el grupo."
+    },
+    {
+        "id": "DIDA-global-70",
+        "num": 70,
+        "question": "¿Qué mejora didáctica se propone para superar las limitaciones del método dialógico limitado?",
+        "options": {
+            "A": "Sustituir las preguntas por una lectura silenciosa individual",
+            "B": "Aumentar el número de preguntas cerradas por minuto",
+            "C": "Abrir la pregunta, pedir una justificación o solicitar un contraejemplo para explorar la comprensión",
+            "D": "Calificar numéricamente cada respuesta inmediata del alumnado"
+        },
+        "correct": "C",
+        "justification": "Como acertar una pregunta cerrada aporta poca información sobre el razonamiento, conviene abrir la pregunta, pedir una justificación o solicitar un contraejemplo."
+    },
+    {
+        "id": "DIDA-global-71",
+        "num": 71,
+        "question": "¿Qué tres metaanálisis clásicos muestran las ventajas del aprendizaje cooperativo frente a los métodos tradicionales en rendimiento y motivación?",
+        "options": {
+            "A": "Johnson et al. (1981), Springer et al. (1999) y Kyndt et al. (2013)",
+            "B": "Freeman et al. (2014), Stains et al. (2018) y Tutal y Yazar (2023)",
+            "C": "Carpenter et al. (2013), Deslauriers et al. (2019) y Hattie (2009)",
+            "D": "Tyler (1949), Schwab (1969) y Coll (1987)"
+        },
+        "correct": "A",
+        "justification": "Los metaanálisis citados que respaldan las ventajas del aprendizaje cooperativo frente a métodos tradicionales son Johnson et al. (1981), Springer et al. (1999) y Kyndt et al. (2013)."
+    },
+    {
+        "id": "DIDA-global-72",
+        "num": 72,
+        "question": "En el ejemplo de aplicación de la técnica cooperativa STAD en Álgebra Lineal, ¿qué mejora en el porcentaje de aprobados se registró?",
+        "options": {
+            "A": "Pasó del 65 % al 85 % de aprobados",
+            "B": "Pasó del 50 % al 70 % de aprobados",
+            "C": "Pasó del 75 % al 95 % de aprobados",
+            "D": "Pasó del 40 % al 60 % de aprobados"
+        },
+        "correct": "A",
+        "justification": "En el ejemplo de Álgebra Lineal citado en el material, la aplicación de la técnica STAD permitió pasar del 65 % al 85 % de aprobados."
+    },
+    {
+        "id": "DIDA-global-73",
+        "num": 73,
+        "question": "¿Qué tamaño del efecto aproximado se atribuye al aprendizaje basado en proyectos en educación superior según Meng (2023)?",
+        "options": {
+            "A": "d = 0,40",
+            "B": "d ≈ 0,5",
+            "C": "g ≈ 1,6",
+            "D": "g = 1,005"
+        },
+        "correct": "C",
+        "justification": "Según los datos clave recogidos en el glosario, Meng (2023) reporta un tamaño del efecto de g ≈ 1,6 para el aprendizaje basado en proyectos en educación superior, frente a d ≈ 0,5 para el cooperativo."
+    },
+    {
+        "id": "DIDA-global-74",
+        "num": 74,
+        "question": "¿Qué rasgo distingue el funcionamiento de las técnicas cooperativas Jigsaw y STAD?",
+        "options": {
+            "A": "Jigsaw es un método transmisivo pasivo; STAD es un modelo de educación artística",
+            "B": "Jigsaw se basa en el examen oral individual; STAD elimina cualquier tipo de evaluación individual",
+            "C": "Jigsaw se utiliza exclusivamente en Álgebra Lineal; STAD solo en Psicología Educativa",
+            "D": "Jigsaw reúne expertos que enseñan su parte al resto; STAD combina práctica grupal y prueba individual"
+        },
+        "correct": "D",
+        "justification": "En Jigsaw los estudiantes se reúnen en grupos de expertos y luego enseñan su parte al equipo base; STAD combina la práctica en grupo con una prueba individual."
+    },
+    {
+        "id": "DIDA-global-75",
+        "num": 75,
+        "question": "En la secuencia de ocho fases del aprendizaje cooperativo, ¿qué herramienta se utiliza en la fase 8 para mejorar el proceso?",
+        "options": {
+            "A": "La técnica ABC",
+            "B": "El ciclo PDCA",
+            "C": "El barómetro de Hattie",
+            "D": "La imprenta escolar"
+        },
+        "correct": "B",
+        "justification": "La fase 8 de la secuencia de ocho fases del aprendizaje cooperativo consiste en mejorar el proceso aplicando el ciclo PDCA."
+    },
+    {
+        "id": "DIDA-global-76",
+        "num": 76,
+        "question": "¿Cuál es la primera fase en las secuencias de proyectos y de problemas/retos frente a la del aprendizaje cooperativo?",
+        "options": {
+            "A": "Evaluar el producto en proyectos; formular el reto en cooperativo",
+            "B": "Analizar el contexto en proyectos y problemas/retos; diagnosticar el grupo en cooperativo",
+            "C": "Preparar la logística en proyectos; idear un prototipo en cooperativo",
+            "D": "Diseñar tareas interdependientes en las tres secuencias por igual"
+        },
+        "correct": "B",
+        "justification": "En las secuencias de ocho fases, tanto proyectos como problemas y retos comienzan con «Analizar el contexto», mientras que el aprendizaje cooperativo comienza con «Diagnosticar el grupo»."
+    },
+    {
+        "id": "DIDA-global-77",
+        "num": 77,
+        "question": "¿Qué diferencia el rol del lenguaje emocional del rol del lenguaje relacional en el docente eficaz?",
+        "options": {
+            "A": "El emocional gestiona las emociones y el clima de confianza; el relacional adapta el mensaje al grupo para influir e inspirar",
+            "B": "El emocional garantiza el dominio disciplinar; el relacional corrige los ejercicios mecánicos",
+            "C": "El emocional se centra en la calificación final; el relacional en la seguridad física del laboratorio",
+            "D": "El emocional sustituye la explicación verbal; el relacional evita la participación activa"
+        },
+        "correct": "A",
+        "justification": "En los tres lenguajes del docente eficaz, el emocional gestiona las emociones que acompañan al aprendizaje (curiosidad y clima de confianza), y el relacional adapta el mensaje al grupo para influir e inspirar."
+    },
+    {
+        "id": "DIDA-global-78",
+        "num": 78,
+        "question": "¿Qué técnica cooperativa y qué roles se ejemplifican para organizar un reto grupal?",
+        "options": {
+            "A": "Tutor (enseña la lección), repetidor (memoriza) y corrector (penaliza errores)",
+            "B": "Expositor (dicta apuntes), oyente (copia) y evaluador (califica al resto)",
+            "C": "Director (decide solo), observador (no interviene) y secretario (archiva los exámenes)",
+            "D": "Coordinador (organiza), investigador (busca información) y portavoz (comunica la respuesta conjunta)"
+        },
+        "correct": "D",
+        "justification": "En el ejemplo de reto grupal cooperativo, el coordinador organiza el trabajo, el investigador busca la información y el portavoz comunica la respuesta conjunta."
+    },
+    {
+        "id": "DIDA-global-79",
+        "num": 79,
+        "question": "¿En qué consiste el proceso de andamiaje en la intervención docente?",
+        "options": {
+            "A": "Dejar al alumnado sin ninguna orientación desde el primer momento para fomentar el descubrimiento puro",
+            "B": "Realizar la tarea completa en lugar del alumno para asegurar una calificación alta",
+            "C": "Explicar, guiar una práctica y retirar progresivamente la ayuda conforme el alumno gana autonomía",
+            "D": "Repetir exactamente la misma explicación magistral hasta que todos memoricen la definición"
+        },
+        "correct": "C",
+        "justification": "El andamiaje es un apoyo temporal: el profesor explica, guía una práctica y retira la ayuda conforme el alumno gana autonomía."
+    },
+    {
+        "id": "DIDA-global-80",
+        "num": 80,
+        "question": "¿Qué utilidad tiene la clasificación de Bloom citada como ampliación en el contexto de la planificación didáctica?",
+        "options": {
+            "A": "Clasificar objetivos educativos según las acciones intelectuales que se esperan del alumno",
+            "B": "Medir la actividad electrodérmica durante una exposición magistral",
+            "C": "Distribuir el mobiliario del aula en forma de U o semicírculo",
+            "D": "Calcular la diferencia porcentual entre tasas de suspenso en STEM"
+        },
+        "correct": "A",
+        "justification": "Bloom clasificó los objetivos educativos atendiendo a las distintas acciones intelectuales que se esperan del alumnado."
+    },
+    {
+        "id": "DIDA-global-81",
+        "num": 81,
+        "question": "Según la estructura de la intervención didáctica, ¿qué aspectos específicos observa la dimensión técnica (ítems 1–13)?",
+        "options": {
+            "A": "La organización del espacio, el tiempo, los agrupamientos, los roles y la seguridad",
+            "B": "La coordinación administrativa con el equipo directivo y las familias",
+            "C": "La relación con el grupo, la motivación, la inclusión y el bienestar emocional",
+            "D": "El dominio del contenido, la claridad al explicarlo y la adecuación de estrategias y recursos a los objetivos"
+        },
+        "correct": "D",
+        "justification": "La dimensión técnica (ítems 1–13) observa el dominio del contenido, la claridad al explicarlo y la adecuación de estrategias y recursos a los objetivos."
+    },
+    {
+        "id": "DIDA-global-82",
+        "num": 82,
+        "question": "¿Qué tres aspectos evalúa la dimensión socioafectiva (ítems 14–21) dentro de la intervención didáctica?",
+        "options": {
+            "A": "Ubicación del docente, movilidad y gestión del tiempo real",
+            "B": "Dominio disciplinar, secuenciación de tareas y uso de rúbricas",
+            "C": "Relación con el grupo, motivación, inclusión y bienestar emocional",
+            "D": "Prevención de riesgos físicos y adaptación del mobiliario"
+        },
+        "correct": "C",
+        "justification": "La dimensión socioafectiva (ítems 14–21) observa la relación con el grupo, la motivación, la inclusión y el bienestar emocional para crear un clima positivo, motivador e inclusivo."
+    },
+    {
+        "id": "DIDA-global-83",
+        "num": 83,
+        "question": "¿Con qué cuatro fuentes del currículo (Coll, 1987) se corresponden respectivamente la sociedad, el aprendizaje, la disciplina y la experiencia educativa?",
+        "options": {
+            "A": "Epistemológica, sociológica, pedagógica y psicológica",
+            "B": "Sociológica, psicológica, epistemológica y pedagógica",
+            "C": "Filosófica, histórica, técnica y práctica",
+            "D": "Normativa, organizativa, didáctica y evaluativa"
+        },
+        "correct": "B",
+        "justification": "Las cuatro fuentes del currículo corresponden a: sociedad (sociológica), aprendizaje (psicológica), disciplina (epistemológica) y experiencia educativa (pedagógica)."
+    },
+    {
+        "id": "DIDA-global-84",
+        "num": 84,
+        "question": "¿Qué diferencia a la tradición europea (Bildung) de la anglosajona en cuanto a su origen y enfoque temporal?",
+        "options": {
+            "A": "La europea se centra en la eficacia desde el siglo XX y la anglosajona en la formación integral desde el siglo XVI",
+            "B": "La europea se centra en la formación integral desde el siglo XVII y la anglosajona en la planificación y eficacia desde los siglos XIX–XX",
+            "C": "Ambas surgen en el siglo XVIII y se centran exclusivamente en la evaluación normativa",
+            "D": "La europea prioriza la gestión del aula y la anglosajona el currículum oculto"
+        },
+        "correct": "B",
+        "justification": "La tradición europea se asocia al concepto de Bildung y formación integral (siglo XVII), mientras que la anglosajona se enfoca en la planificación y eficacia (siglos XIX–XX)."
+    },
+    {
+        "id": "DIDA-global-85",
+        "num": 85,
+        "question": "Según la normativa educativa citada como ampliación (LOE modificada por la LOMLOE), ¿qué artículo define los elementos del currículo e incluye los resultados de aprendizaje en FP?",
+        "options": {
+            "A": "El artículo 2.d de la LOMLOE",
+            "B": "El artículo 13.1 del RD 217/2022",
+            "C": "El artículo 6.1 de la LOE",
+            "D": "La disposición transitoria primera de la LO 2/2006"
+        },
+        "correct": "C",
+        "justification": "El artículo 6.1 de la LOE (modificada por la LOMLOE, LO 3/2020) define los elementos del currículo e incluye los resultados de aprendizaje en Formación Profesional."
+    },
+    {
+        "id": "DIDA-global-86",
+        "num": 86,
+        "question": "¿Qué distinción fundamental establece el mapa terminológico entre «intervención educativa» e «intervención didáctica»?",
+        "options": {
+            "A": "La intervención educativa ocurre solo en primaria; la didáctica exclusivamente en secundaria y FP",
+            "B": "La intervención educativa es la acción formativa planificada en sentido amplio; la didáctica es su concreción en situaciones de enseñanza-aprendizaje",
+            "C": "La intervención educativa se refiere a la evaluación sumativa; la didáctica a la evaluación diagnóstica",
+            "D": "No existe ninguna diferencia, ambos términos son sinónimos exactos según Tyler (1973)"
+        },
+        "correct": "B",
+        "justification": "La intervención educativa es la acción formativa planificada en sentido amplio (Medina y Salvador, 2008), mientras que la intervención didáctica es su concreción en enseñanza-aprendizaje."
+    },
+    {
+        "id": "DIDA-global-87",
+        "num": 87,
+        "question": "En el glosario de definiciones fundamentales, ¿qué autores definen respectivamente el «modelo pedagógico» y el «currículo como construcción cultural y social»?",
+        "options": {
+            "A": "Gimeno Sacristán y Pérez Gómez (1992) y Gimeno Sacristán (1991)",
+            "B": "Tyler (1973) y Díaz Barriga (2006)",
+            "C": "Zabalza (2009) y Camilloni (1994)",
+            "D": "Coll (1990) y Stenhouse (1975)"
+        },
+        "correct": "A",
+        "justification": "Gimeno Sacristán y Pérez Gómez (1992) definen el modelo pedagógico como el marco global que orienta decisiones educativas, y Gimeno Sacristán (1991) define el currículo como construcción cultural y social."
+    },
+    {
+        "id": "DIDA-global-88",
+        "num": 88,
+        "question": "Según Díaz Barriga (2006) y Zabalza (2009), ¿cómo se diferencian la «metodología», la «estrategia» y la «técnica»?",
+        "options": {
+            "A": "La estrategia es sinónimo de recurso material; la técnica de modelo pedagógico; la metodología de objetivo observable",
+            "B": "La técnica es el marco teórico global; la metodología es un medio auxiliar; la estrategia es el criterio de evaluación",
+            "C": "La metodología es la concreción contextual del método; la estrategia es un plan flexible que articula técnicas y recursos; la técnica es un procedimiento específico",
+            "D": "La metodología es rígida e inamovible; la técnica se aplica solo al cierre; la estrategia solo en educación superior"
+        },
+        "correct": "C",
+        "justification": "La metodología es la concreción contextual y flexible del método (Díaz Barriga, 2006), la estrategia es un plan flexible que articula técnicas y recursos (Zabalza, 2009) y la técnica es un procedimiento específico dentro de una estrategia (Díaz Barriga, 2006)."
+    },
+    {
+        "id": "DIDA-global-89",
+        "num": 89,
+        "question": "¿Qué diferencia establece Tyler (1973) entre «criterios» y «estándares» de evaluación?",
+        "options": {
+            "A": "Los criterios son calificaciones numéricas y los estándares son preguntas de reflexión metacognitiva",
+            "B": "Los criterios son referentes sobre qué se valora y los estándares son indicadores observables del nivel esperado",
+            "C": "Los criterios se aplican en la evaluación inicial y los estándares únicamente en las pruebas finales",
+            "D": "Los criterios miden la actitud del docente y los estándares el uso del espacio físico"
+        },
+        "correct": "B",
+        "justification": "Según Tyler (1973), los criterios son los referentes sobre qué se valora, mientras que los estándares son los indicadores observables del nivel esperado."
+    },
+    {
+        "id": "DIDA-global-90",
+        "num": 90,
+        "question": "¿Qué tres críticas principales formula Marina (2017) en defensa de la precisión terminológica en Didáctica?",
+        "options": {
+            "A": "Crítica al constructivismo, al aprendizaje cooperativo y a las rúbricas de evaluación",
+            "B": "Crítica a las «palabras mágicas», a la burocratización y a la fetichización tecnológica",
+            "C": "Crítica a la escuela nueva, a la pedagogía crítica y a los métodos inductivos",
+            "D": "Crítica a la educación basada en evidencia, al DUA y a la neurodidáctica"
+        },
+        "correct": "B",
+        "justification": "Marina (2017) critica las «palabras mágicas», la burocratización y la fetichización tecnológica, defendiendo la precisión terminológica."
+    },
+    {
+        "id": "DIDA-global-91",
+        "num": 91,
+        "question": "¿En qué consiste la distinción entre el «objeto material» y el «objeto formal» de la Didáctica?",
+        "options": {
+            "A": "El objeto material son los actos y recursos de enseñanza; el objeto formal es la perspectiva teórica desde la que se analizan los procesos de enseñanza-aprendizaje",
+            "B": "El objeto material es el mobiliario del aula; el objeto formal es la normativa legal del centro",
+            "C": "El objeto material es la didáctica general; el objeto formal son las didácticas específicas",
+            "D": "El objeto material es la evaluación sumativa; el objeto formal es la evaluación formativa"
+        },
+        "correct": "A",
+        "justification": "El objeto material comprende los actos y recursos de enseñanza (clases, estrategias, materiales), mientras que el objeto formal es la perspectiva teórica desde la que se analizan los procesos de enseñanza-aprendizaje."
+    },
+    {
+        "id": "DIDA-global-92",
+        "num": 92,
+        "question": "¿Cómo dividió Juan Amós Comenio su obra Didáctica Magna (1657)?",
+        "options": {
+            "A": "En Pedagogía Científica, Escuela Nueva y Tecnología Educativa",
+            "B": "En Didáctica General, Didáctica Especial y Organización Escolar",
+            "C": "En Dimensión Técnica, Dimensión Socioafectiva y Dimensión de Control",
+            "D": "En Fase Artesanal, Fase Metódica y Fase Epistémica"
+        },
+        "correct": "B",
+        "justification": "Comenio divide Didáctica Magna en Didáctica General, Didáctica Especial (aplicada a materias específicas) y Organización Escolar, marcando el origen de la distinción entre didáctica general y didácticas específicas."
+    },
+    {
+        "id": "DIDA-global-93",
+        "num": 93,
+        "question": "¿En qué periodo histórico se sitúa la «fase epistémica» dentro de la evolución de la Didáctica?",
+        "options": {
+            "A": "Durante el siglo XVIII",
+            "B": "Entre 1980 y 2008",
+            "C": "Entre 1600 y 1700",
+            "D": "Desde 2025 en adelante"
+        },
+        "correct": "B",
+        "justification": "En la cronología de la evolución histórica de la Didáctica, la fase epistémica se sitúa entre 1980 y 2008."
+    },
+    {
+        "id": "DIDA-global-94",
+        "num": 94,
+        "question": "¿Qué disciplinas científicas se citan explícitamente como aquellas de las que se nutre la Didáctica, poniendo como ejemplo actual la neurodidáctica?",
+        "options": {
+            "A": "Filosofía analítica, historia del arte y lingüística",
+            "B": "Economía, derecho y estadística descriptiva",
+            "C": "Psicología, sociología y neurociencia",
+            "D": "Biología molecular, informática y antropología física"
+        },
+        "correct": "C",
+        "justification": "Como ciencia aplicada e interdisciplinaria, la Didáctica se nutre especialmente de la psicología, la sociología y la neurociencia, siendo la neurodidáctica un ejemplo actual."
+    },
+    {
+        "id": "DIDA-global-95",
+        "num": 95,
+        "question": "¿Qué diferencia esencial existe entre «tres lenguajes» y «tres canales» en la comunicación docente?",
+        "options": {
+            "A": "Verbal, paraverbal y no verbal describen qué gestiona el docente; cognitivo, emocional y relacional indican qué recursos digitales usa",
+            "B": "Cognitivo, emocional y relacional describen qué gestiona el docente; verbal, paraverbal y no verbal indican cómo transmite el mensaje",
+            "C": "Los tres lenguajes se aplican solo en la explicación teórica; los tres canales solo en la evaluación práctica",
+            "D": "Los tres lenguajes corresponden al alumnado y los tres canales exclusivamente al profesorado"
+        },
+        "correct": "B",
+        "justification": "Los tres lenguajes (cognitivo, emocional y relacional) describen qué gestiona el docente, mientras que los tres canales (verbal, paraverbal y no verbal) indican cómo transmite el mensaje."
+    },
+    {
+        "id": "DIDA-global-96",
+        "num": 96,
+        "question": "¿Cómo se diferencian los conceptos de «teacher clarity» (claridad) y «teacher credibility» (credibilidad)?",
+        "options": {
+            "A": "La claridad mide la empatía del grupo; la credibilidad mide la dificultad del examen",
+            "B": "La claridad se refiere al volumen de voz; la credibilidad al dominio de las herramientas tecnológicas",
+            "C": "La claridad precisa lo esperado; la credibilidad se apoya en la competencia, la confianza y la cercanía",
+            "D": "La claridad es un atributo exclusivo del currículo oficial; la credibilidad de los libros de texto"
+        },
+        "correct": "C",
+        "justification": "La claridad (teacher clarity) precisa lo esperado en el aprendizaje, mientras que la credibilidad (teacher credibility) se apoya en la competencia, la confianza y la cercanía."
+    },
+    {
+        "id": "DIDA-global-97",
+        "num": 97,
+        "question": "¿Qué pregunta clave distingue a la «metacognición» de la «transferencia»?",
+        "options": {
+            "A": "La metacognición pregunta «¿quién lo inventó?» y la transferencia «¿por qué debo memorizarlo?»",
+            "B": "La metacognición pregunta «¿qué nota he sacado?» y la transferencia «¿qué opinan mis compañeros?»",
+            "C": "La metacognición pregunta «¿dónde más puedo utilizarlo?» y la transferencia «¿cuánto tiempo tengo?»",
+            "D": "La metacognición pregunta «¿cómo he aprendido?» y la transferencia «¿dónde más puedo utilizarlo?»"
+        },
+        "correct": "D",
+        "justification": "La metacognición se centra en «¿cómo he aprendido?», mientras que la transferencia se enfoca en «¿dónde más puedo utilizarlo?»."
+    },
+    {
+        "id": "DIDA-global-98",
+        "num": 98,
+        "question": "¿Qué diferencia al «resumen» de la «tarjeta de salida» como recursos de cierre de sesión?",
+        "options": {
+            "A": "Resumir es una prueba calificada numéricamente; la tarjeta de salida es un trabajo grupal de larga duración",
+            "B": "Resumir recupera los puntos clave; la tarjeta de salida recoge una respuesta individual que permite ajustar la siguiente sesión",
+            "C": "Resumir se realiza al inicio de la clase; la tarjeta de salida solo al final del curso",
+            "D": "No hay diferencia operativa entre ambas herramientas según el material"
+        },
+        "correct": "B",
+        "justification": "Mientras que resumir recupera los puntos clave de la clase, la tarjeta de salida recoge una respuesta individual que permite al docente ajustar la siguiente sesión."
+    },
+    {
+        "id": "DIDA-global-99",
+        "num": 99,
+        "question": "Según los autores asociados a los seis principios de la comunicación y el diseño didáctico, ¿qué referencia se vincula al principio de «Feedback»?",
+        "options": {
+            "A": "Mayer (2009) y Sweller (1988)",
+            "B": "Hattie y Timperley (2007), Hattie (2009)",
+            "C": "Marzano (2007) y Bloom (1956)",
+            "D": "Meyer et al. (2019) y Rogers (1983)"
+        },
+        "correct": "B",
+        "justification": "Al principio de Feedback se asocian las referencias de Hattie y Timperley (2007) y Hattie (2009)."
+    },
+    {
+        "id": "DIDA-global-100",
+        "num": 100,
+        "question": "¿Qué aportación específica se atribuye a Moreno (2006) y a Willis (2018) en relación con la comunicación docente eficaz?",
+        "options": {
+            "A": "Moreno (2006) formula el currículum oculto; Willis (2018) propone la teoría de la autodeterminación",
+            "B": "Moreno (2006) estudia la actividad electrodérmica; Willis (2018) define las inteligencias múltiples",
+            "C": "Moreno (2006) crea el método de pasos metódicos; Willis (2018) diseña la tarjeta de salida",
+            "D": "Moreno (2006) propone eliminar palabras innecesarias; Willis (2018) vincula emoción y atención"
+        },
+        "correct": "D",
+        "justification": "Moreno (2006) se asocia con la eliminación de palabras innecesarias (junto a la sobrecarga de memoria de trabajo de Sweller), y Willis (2018) vincula la emoción y la atención."
+    }
+]
