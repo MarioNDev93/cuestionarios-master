@@ -2,261 +2,391 @@
     {
         "id": "BICE-T9-01",
         "num": 1,
-        "question": "¿Cuál es la diferencia fundamental entre el informe de investigación, el manuscrito y el artículo publicado?",
+        "question": "Un equipo docente redacta un texto siguiendo las normas de la revista para enviarlo a evaluación editorial. ¿En qué fase o versión se encuentra ese documento?",
         "options": {
-            "A": "El informe documenta la pregunta, el método y los resultados; el manuscrito es el texto preparado según los requisitos del destino; y el artículo publicado es la versión difundida tras el proceso editorial con maquetación definitiva.",
-            "B": "El informe es el texto enviado a la revista; el manuscrito es la versión evaluada en la revisión por pares; y el artículo publicado es el resumen divulgativo dirigido a la comunidad educativa.",
-            "C": "El informe contiene únicamente los datos brutos y anexos; el manuscrito sintetiza la revisión de la literatura; y el artículo publicado corresponde al depósito previo en un repositorio institucional.",
-            "D": "El informe se redacta exclusivamente para uso interno del equipo; el manuscrito es la versión anonimizada tras la aceptación; y el artículo publicado constituye el protocolo inicial del estudio."
+            "A": "Informe",
+            "B": "Artículo",
+            "C": "Manuscrito",
+            "D": "Resumen"
         },
-        "correct": "A",
-        "justification": "Según el material, el informe documenta la pregunta, el método y los resultados; el manuscrito es el texto preparado para su entrega conforme a los requisitos de la revista o destino; y el artículo publicado es la versión difundida por la revista tras el proceso editorial con su maquetación definitiva."
+        "correct": "C",
+        "justification": "El manuscrito es el texto preparado específicamente para su entrega según los requisitos del destino. En cambio, el informe documenta el estudio de forma general y el artículo publicado es la versión ya maquetada y difundida tras el proceso editorial."
     },
     {
         "id": "BICE-T9-02",
         "num": 2,
-        "question": "¿Qué diferencia a un artículo de revisión sistemática frente a un metaanálisis?",
+        "question": "¿Cuál de las siguientes NO es una de las tres funciones principales del informe de investigación?",
         "options": {
-            "A": "La revisión sistemática analiza únicamente datos empíricos recogidos directamente por el equipo, mientras que el metaanálisis examina en profundidad un solo caso o aula en su contexto.",
-            "B": "La revisión sistemática explicita cómo se buscaron, seleccionaron y sintetizaron estudios previos, mientras que el metaanálisis combina estadísticamente resultados de estudios suficientemente comparables.",
-            "C": "La revisión sistemática desarrolla y compara conceptos teóricos sin criterios explícitos de búsqueda, mientras que el metaanálisis evalúa la fiabilidad de un instrumento psicométrico.",
-            "D": "La revisión sistemática requiere obligatoriamente combinar los hallazgos mediante técnicas estadísticas, mientras que el metaanálisis se limita a describir de forma narrativa estudios de caso."
+            "A": "Comunicar el estudio",
+            "B": "Permitir su evaluación",
+            "C": "Sustituir la revisión",
+            "D": "Dejar constancia"
         },
-        "correct": "B",
-        "justification": "El documento establece que una revisión sistemática sintetiza estudios previos explicitando cómo se buscaron, seleccionaron y sintetizaron (pudiendo hacerse sin metaanálisis), mientras que el metaanálisis combina estadísticamente los resultados de estudios suficientemente comparables."
+        "correct": "C",
+        "justification": "El informe cumple tres funciones: comunicar el estudio, permitir que se evalúe y dejar constancia para que otros puedan revisarlo, citarlo o continuarlo. No sustituye a la revisión ni a la evaluación editorial."
     },
     {
         "id": "BICE-T9-03",
         "num": 3,
-        "question": "De acuerdo con las pautas generales de formato de la APA (7.ª edición) recogidas en el material, ¿cuál de las siguientes especificaciones es correcta?",
+        "question": "Según las pautas de formato general de APA 7, ¿qué afirmación es INCORRECTA?",
         "options": {
-            "A": "Márgenes de 1,27 cm, alineación justificada, interlineado sencillo en el cuerpo del texto y numeración de páginas únicamente a partir de la introducción.",
-            "B": "Márgenes de 2,54 cm, alineación a la izquierda, sangría inicial habitual de 1,27 cm, interlineado general doble y numeración arriba a la derecha desde la portada.",
-            "C": "Márgenes de 2,54 cm, sangría inicial de 2,54 cm en todos los párrafos, interlineado de 1,5 líneas y aclaraciones en citas textuales entre paréntesis.",
-            "D": "Márgenes de 2,00 cm, alineación a la izquierda, sangría francesa en el cuerpo del texto y desarrollo de todas las abreviaturas en cada aparición."
+            "A": "Los márgenes de la página deben ser de 2,54 cm",
+            "B": "El interlineado general del documento es doble",
+            "C": "La sangría inicial habitual es de 1,27 cm",
+            "D": "La numeración se sitúa abajo a la izquierda"
         },
-        "correct": "B",
-        "justification": "Las pautas de APA 7 especifican márgenes de 2,54 cm, alineación a la izquierda, sangría inicial habitual de 1,27 cm, interlineado general doble y numeración en la esquina superior derecha desde la portada."
+        "correct": "D",
+        "justification": "En APA 7, la numeración de las páginas se coloca arriba a la derecha desde la portada. Los márgenes de 2,54 cm, el interlineado doble y la sangría inicial de 1,27 cm sí son pautas correctas."
     },
     {
         "id": "BICE-T9-04",
         "num": 4,
-        "question": "En la jerarquía de los cinco niveles de encabezados del estilo APA 7, ¿qué característica comparten exclusivamente los niveles 4 y 5 frente a los niveles 1, 2 y 3?",
+        "question": "Si dentro de una cita textual añades una palabra aclaratoria que no estaba en el original, ¿qué signo debes utilizar según APA 7?",
         "options": {
-            "A": "Se escriben centrados en la página y el texto comienza en un párrafo aparte.",
-            "B": "Se alinean a la izquierda sin sangría y carecen de puntuación al final del encabezado.",
-            "C": "Llevan sangría, terminan con punto final y el texto comienza en la misma línea tras el punto.",
-            "D": "Se presentan exclusivamente en cursiva sin negrita y se reservan para tablas y figuras."
+            "A": "Paréntesis",
+            "B": "Comillas",
+            "C": "Guiones",
+            "D": "Corchetes"
         },
-        "correct": "C",
-        "justification": "Mientras los niveles 1, 2 y 3 inician el texto en un párrafo aparte, los niveles 4 (sangría, negrita y punto final) y 5 (sangría, negrita y cursiva, y punto final) comienzan el texto en la misma línea inmediatamente después del punto."
+        "correct": "D",
+        "justification": "Una aclaración añadida dentro de una cita textual se escribe entre corchetes para distinguirla de las palabras literales del autor original."
     },
     {
         "id": "BICE-T9-05",
         "num": 5,
-        "question": "Un equipo investigador realiza un estudio transversal observacional sobre retroalimentación docente y participación oral en secundaria. ¿Por qué no debe titular su artículo «Efecto causal del aumento de la retroalimentación docente en la participación oral del alumnado»?",
+        "question": "En el orden de presentación de un manuscrito, ¿qué elemento debe comenzar obligatoriamente en una página nueva tras el texto principal?",
         "options": {
-            "A": "Porque los títulos en estilo APA 7 prohíben mencionar las variables estudiadas y la población de referencia.",
-            "B": "Porque el criterio de precisión exige ajustar el título al objetivo y al diseño, y anunciar causalidad requeriría otro respaldo metodológico.",
-            "C": "Porque el criterio de concisión obliga a utilizar siglas para reducir el número de palabras del título.",
-            "D": "Porque en estudios con alumnado de secundaria el título debe formularse siempre en forma de pregunta."
+            "A": "Las referencias",
+            "B": "El título",
+            "C": "Las palabras clave",
+            "D": "La introducción"
         },
-        "correct": "B",
-        "justification": "El material señala que el título debe ser preciso y ajustarse al objetivo y al diseño; anunciar un efecto o aumento causado por una variable cuando el estudio solo explora la relación entre variables carece del respaldo del diseño."
+        "correct": "A",
+        "justification": "El orden de presentación es Portada, Resumen (en página propia si se exige), Texto y Referencias, las cuales deben empezar siempre en una página nueva."
     },
     {
         "id": "BICE-T9-06",
         "num": 6,
-        "question": "¿Cuál es la función principal del identificador ORCID iD en la firma de un artículo científico?",
+        "question": "Un encabezado está alineado a la izquierda, en negrita y cursiva, y el texto comienza en un párrafo aparte. ¿A qué nivel de APA 7 corresponde?",
         "options": {
-            "A": "Localizar y compartir de forma permanente la obra publicada mediante un enlace web único asignado por la revista.",
-            "B": "Vincular mediante superíndices a cada persona firmante con el departamento y el nombre oficial de su institución.",
-            "C": "Certificar que el manuscrito ha superado el cribado editorial y cumple los requisitos éticos de anonimización.",
-            "D": "Identificar de forma persistente a la persona autora, incluso cuando existen variantes en su firma u homónimos."
+            "A": "Nivel 3",
+            "B": "Nivel 2",
+            "C": "Nivel 4",
+            "D": "Nivel 5"
         },
-        "correct": "D",
-        "justification": "El ORCID iD identifica de forma persistente a la persona investigadora (evitando confusiones por variantes del nombre u homónimos), a diferencia del DOI, que permite localizar y compartir la obra mediante un enlace."
+        "correct": "A",
+        "justification": "El nivel 3 va alineado a la izquierda, en negrita y cursiva, con el texto en párrafo aparte. El nivel 2 no lleva cursiva y los niveles 4 y 5 llevan sangría, punto final y el texto en la misma línea."
     },
     {
         "id": "BICE-T9-07",
         "num": 7,
-        "question": "¿Qué cinco elementos esenciales debe condensar el resumen de un estudio empírico original?",
+        "question": "Una investigadora escribe un encabezado con sangría, en negrita, con punto final, y continúa redactando el texto en la misma línea. ¿Qué nivel utiliza?",
         "options": {
-            "A": "Antecedente que sitúa el problema, objetivo, método, resultado principal y conclusión acorde con los datos.",
-            "B": "Título abreviado, marco teórico extenso, citas de autores clave, tablas descriptivas y agradecimientos.",
-            "C": "Hipótesis nula, lista de referencias principales, criterios de inclusión, apéndices y declaración de financiación.",
-            "D": "Justificación editorial, revisión exhaustiva de la literatura, diseño, figuras de dispersión y propuestas de futuro."
+            "A": "Nivel 1",
+            "B": "Nivel 4",
+            "C": "Nivel 3",
+            "D": "Nivel 5"
         },
-        "correct": "A",
-        "justification": "En un estudio original, el resumen debe condensar cinco elementos: antecedente que sitúa el problema, objetivo, método (diseño, muestra, medidas y análisis), resultado principal (con una cifra si aclara su magnitud) y conclusión acorde con los datos."
+        "correct": "B",
+        "justification": "El nivel 4 se presenta con sangría, en negrita y con punto final, comenzando el texto en la misma línea. El nivel 5 tiene la misma disposición pero añade cursiva."
     },
     {
         "id": "BICE-T9-08",
         "num": 8,
-        "question": "¿Cuál es el orden práctico recomendado para redactar las distintas secciones de un artículo de investigación?",
+        "question": "¿Cuál de las siguientes afirmaciones sobre la redacción del título de un artículo científico es CORRECTA?",
         "options": {
-            "A": "Redactar primero el título y el resumen definitivos, continuar con la discusión y finalizar con el método y los resultados.",
-            "B": "Redactar primero la introducción completa, después las conclusiones y finalmente el método y el resumen.",
-            "C": "Redactar el método a partir del protocolo, ordenar los resultados por preguntas, ajustar después introducción y discusión, y revisar al final título y resumen.",
-            "D": "Redactar simultáneamente las referencias y la discusión, elaborar después las tablas y cerrar con la redacción del procedimiento."
+            "A": "Debe incluir abundantes siglas para ahorrar espacio",
+            "B": "Conviene anunciar causalidad en cualquier diseño",
+            "C": "Debe ser conciso, claro y ajustado al diseño",
+            "D": "Es preferible empezar siempre con arranques vacíos"
         },
         "correct": "C",
-        "justification": "El orden práctico de redacción consiste en redactar el método a partir del protocolo y ordenar los resultados por preguntas; posteriormente ajustar la introducción y la discusión; y revisar al final que el título y el resumen representen fielmente el trabajo."
+        "justification": "El título debe ser conciso (sin arranques vacíos), claro (sin siglas oscuras ni jerga) y preciso (ajustado al objetivo y al diseño, sin anunciar causalidad si el diseño no la respalda)."
     },
     {
         "id": "BICE-T9-09",
         "num": 9,
-        "question": "En la estructura de embudo de la introducción, ¿qué secuencia lógica siguen los cinco pasos que debe comprender el lector?",
+        "question": "¿Qué función cumple el identificador ORCID iD en un artículo publicado?",
         "options": {
-            "A": "Objetivo e hipótesis → Justificación → Relación entre variables → Variables o conceptos → Tema general.",
-            "B": "Tema general → Justificación → Objetivo e hipótesis → Variables o conceptos → Relación entre variables.",
-            "C": "Variables o conceptos → Tema general → Objetivo e hipótesis → Relación entre variables → Justificación.",
-            "D": "Tema general → Variables o conceptos → Relación entre variables → Justificación → Objetivo e hipótesis."
+            "A": "Localizar el artículo mediante un enlace web",
+            "B": "Señalar el volumen y número de la revista",
+            "C": "Indicar el orden alfabético de las referencias",
+            "D": "Identificar de forma persistente a la persona"
         },
         "correct": "D",
-        "justification": "La introducción sigue una estructura de embudo que va de lo general a lo específico en cinco pasos: 1) tema general, 2) variables o conceptos, 3) relación entre variables (antecedentes), 4) justificación y 5) objetivo e hipótesis."
+        "justification": "El ORCID iD identifica de forma persistente a la persona autora, incluso ante variantes del nombre u homónimos. Por su parte, el DOI permite localizar y compartir la obra mediante un enlace."
     },
     {
         "id": "BICE-T9-10",
         "num": 10,
-        "question": "¿Qué diferencia conceptual existe entre la fiabilidad y la validez de un instrumento de medida?",
+        "question": "Si una investigadora quiere que el lector entienda rápidamente el antecedente, objetivo, método, resultado principal y conclusión de su estudio original, ¿dónde debe condensarlos?",
         "options": {
-            "A": "La fiabilidad exige evidencias de que las puntuaciones representan el concepto medido, mientras que la validez indica únicamente el tamaño de la muestra reclutada.",
-            "B": "La fiabilidad indica hasta qué punto las puntuaciones son consistentes, mientras que la validez exige evidencias de que representan el concepto que se pretende medir.",
-            "C": "La fiabilidad garantiza que una medida capta exactamente el rasgo teórico, mientras que la validez mide la velocidad de aplicación del cuestionario.",
-            "D": "La fiabilidad se aplica exclusivamente a diseños longitudinales y la validez se evalúa únicamente en estudios transversales."
+            "A": "En el resumen",
+            "B": "En la portada",
+            "C": "En la discusión",
+            "D": "En las referencias"
         },
-        "correct": "B",
-        "justification": "La fiabilidad se refiere a la consistencia de las puntuaciones obtenidas, mientras que la validez exige evidencias de que esas puntuaciones representan realmente el concepto que se pretende medir; de hecho, una medida puede ser consistente y estar captando otro rasgo."
+        "correct": "A",
+        "justification": "En un estudio original, el resumen condensa esos cinco elementos para que el lector pueda decidir si le interesa leer el trabajo completo."
     },
     {
         "id": "BICE-T9-11",
         "num": 11,
-        "question": "Un investigador evalúa la eficacia de un programa de lectura trabajando con dos grupos de 2.º de ESO ya constituidos en un centro educativo, aplicando el programa a un aula y manteniendo la enseñanza habitual en la otra sin asignar al azar al alumnado. ¿Qué diseño está empleando?",
+        "question": "Sobre la redacción del resumen en un artículo original, marca la INCORRECTA:",
         "options": {
-            "A": "Cuasiexperimento.",
-            "B": "Experimento entre grupos con contrabalanceo.",
-            "C": "Estudio transversal descriptivo.",
-            "D": "Metaanálisis por conglomerados."
+            "A": "Debe incorporar citas y referencias bibliográficas",
+            "B": "Incluye una cifra si aclara la magnitud del hallazgo",
+            "C": "Usa el tiempo pasado para lo realizado y encontrado",
+            "D": "Evita siglas innecesarias y detalles secundarios"
         },
         "correct": "A",
-        "justification": "En un cuasiexperimento el equipo investigador interviene aplicando una condición, pero sin asignación aleatoria de los participantes, como ocurre al trabajar con aulas o grupos ya formados."
+        "justification": "En el resumen deben evitarse las referencias, las siglas innecesarias y los detalles que obliguen a consultar el texto. Las otras tres opciones son pautas correctas."
     },
     {
         "id": "BICE-T9-12",
         "num": 12,
-        "question": "¿Cuál es la función del contrabalanceo en un diseño donde cada participante pasa por varias condiciones experimentales?",
+        "question": "¿Para qué sirven principalmente las palabras clave que acompañan al resumen?",
         "options": {
-            "A": "Dividir el nivel de significación global entre el número de contrastes para evitar falsos positivos.",
-            "B": "Eliminar los registros duplicados antes de iniciar el cribado de títulos y resúmenes.",
-            "C": "Asignar a cada participante a un único grupo de control mediante un sorteo aleatorio simple.",
-            "D": "Variar el orden de presentación de las condiciones para repartir los efectos de práctica o cansancio."
+            "A": "Para resumir las limitaciones del estudio",
+            "B": "Para sustituir las variables del método",
+            "C": "Para indicar los agradecimientos del equipo",
+            "D": "Para buscar e indizar el artículo en bases"
         },
         "correct": "D",
-        "justification": "Cuando cada persona pasa por varias condiciones, el contrabalanceo consiste en variar su orden de aplicación con el fin de repartir los efectos de práctica o cansancio entre las condiciones."
+        "justification": "Las palabras clave son términos o expresiones breves, específicos y representativos que sirven para buscar e indizar el artículo."
     },
     {
         "id": "BICE-T9-13",
         "num": 13,
-        "question": "En el ejemplo del diagrama de flujo de Rico-Bordera et al. (2024) sobre selección de estudios en una revisión sistemática, ¿cuántos estudios quedaron finalmente incluidos en el metaanálisis tras retirar duplicados, cribar, evaluar textos completos y excluir muestras duplicadas?",
+        "question": "Según el orden práctico de redacción recomendado, ¿qué apartado conviene redactar en primer lugar?",
         "options": {
-            "A": "28 estudios.",
-            "B": "24 estudios.",
-            "C": "12 estudios.",
-            "D": "6.688 estudios."
+            "A": "El título",
+            "B": "El resumen",
+            "C": "El método",
+            "D": "La discusión"
         },
-        "correct": "B",
-        "justification": "En el ejemplo de Rico-Bordera et al. (2024), de 12.679 registros iniciales se retiraron 5.991 duplicados, se cribaron 6.688, se evaluaron 2.946 textos completos y quedaron 28 estudios elegibles, de los cuales 4 duplicaban muestra, resultando finalmente 24 estudios en el metaanálisis."
+        "correct": "C",
+        "justification": "El orden práctico aconseja redactar primero el método a partir del protocolo y ordenar los resultados por preguntas; después se ajustan la introducción y la discusión, y al final se revisan título y resumen."
     },
     {
         "id": "BICE-T9-14",
         "num": 14,
-        "question": "¿Qué diferencia principal distingue a la sección de Resultados de la sección de Discusión en un artículo científico?",
+        "question": "La introducción sigue una estructura de embudo. ¿En qué paso se explica qué falta por aclarar y por qué merece realizarse un nuevo estudio?",
         "options": {
-            "A": "Resultados presenta los hallazgos descriptivos e inferenciales obtenidos sin interpretarlos especulativamente, mientras que Discusión contrasta esos hallazgos con la teoría y estudios previos y examina explicaciones alternativas.",
-            "B": "Resultados expone únicamente los análisis que alcanzaron significación estadística, mientras que Discusión incluye las tablas con los datos brutos y los análisis no significativos.",
-            "C": "Resultados describe la secuencia de reclutamiento y los aspectos éticos, mientras que Discusión presenta por primera vez los objetivos e hipótesis del estudio.",
-            "D": "Resultados se redacta siempre en tiempo presente, mientras que Discusión se redacta íntegramente en tiempo futuro."
+            "A": "Justificación",
+            "B": "Variables o conceptos",
+            "C": "Tema general",
+            "D": "Objetivo e hipótesis"
         },
         "correct": "A",
-        "justification": "El apartado de Resultados responde a «¿qué se encontró?» (informando de casos, descriptivos y contrastes previstos, incluso si no son significativos), mientras que la Discusión responde a «¿qué significa?», contrastando el hallazgo con la teoría y los antecedentes y distinguiendo lo observado de las explicaciones posibles."
+        "justification": "La justificación es el cuarto paso de la estructura de embudo y explica qué vacío existe y por qué es necesario un nuevo estudio o síntesis."
     },
     {
         "id": "BICE-T9-15",
         "num": 15,
-        "question": "En un estudio observacional, el alumnado que declaró recibir retroalimentación individual mostró 0,6 intervenciones orales más por semana que quienes recibieron retroalimentación general. ¿Cómo debe interpretarse este hallazgo en la discusión?",
+        "question": "En el apartado de método, ¿qué componente documenta las evidencias de fiabilidad y validez de las puntuaciones obtenidas?",
         "options": {
-            "A": "Como una demostración causal inequívoca de que la retroalimentación individual incrementó la participación oral.",
-            "B": "Como un dato compatible con una asociación, sin poder afirmar causalidad porque variables como la motivación previa podrían explicar ambos aspectos.",
-            "C": "Como un resultado inválido que debe omitirse del informe al no proceder de un ensayo controlado aleatorizado.",
-            "D": "Como una prueba de que la retroalimentación general reduce la motivación académica en toda la población escolar."
+            "A": "Participantes",
+            "B": "Instrumentos y medidas",
+            "C": "Procedimiento",
+            "D": "Diseño"
         },
         "correct": "B",
-        "justification": "Según el ejemplo del material, la diferencia observada es compatible con una asociación, pero los datos descritos no bastan para afirmar causalidad porque terceras variables (como la motivación previa) podrían relacionarse tanto con la retroalimentación recibida como con la participación."
+        "justification": "En el apartado de instrumentos y medidas se identifica la variable, el instrumento, sus ítems, las adaptaciones y las evidencias de fiabilidad y validez."
     },
     {
         "id": "BICE-T9-16",
         "num": 16,
-        "question": "¿Cómo se deben formatear las citas y la lista de referencias según las normas APA 7 recogidas en el tema?",
+        "question": "Un investigador detalla cómo obtuvo el consentimiento informado, la protección de datos y la secuencia temporal desde el reclutamiento hasta la última medida. ¿Dónde corresponde incluirlo?",
         "options": {
-            "A": "En obras con tres o más autores se escribe el apellido de todos ellos en cada cita; y en la lista final se aplica sangría inicial de 1,27 cm en la primera línea.",
-            "B": "Las obras distintas de una misma autoría y año se diferencian mediante números romanos; y los títulos de revistas se escriben en redonda sin cursiva.",
-            "C": "Las comunicaciones personales deben incluirse siempre en la lista final ordenadas cronológicamente; y el DOI se escribe como código numérico sin enlace.",
-            "D": "En obras con tres o más autores se emplea el apellido del primer autor seguido de «et al.» desde la primera cita; y en la lista final se aplica sangría francesa de 1,27 cm."
+            "A": "En la introducción",
+            "B": "En el análisis de datos",
+            "C": "En el procedimiento",
+            "D": "En las conclusiones"
         },
-        "correct": "D",
-        "justification": "En APA 7, para tres autores o más se usa normalmente el apellido del primer autor seguido de «et al.» desde la primera cita, y la lista final de referencias se ordena alfabéticamente utilizando sangría francesa de 1,27 cm (primera línea al margen y las siguientes desplazadas hacia dentro)."
+        "correct": "C",
+        "justification": "El procedimiento reconstruye la secuencia concreta de aplicación (quién, dónde, cuándo, instrucciones) e incluye el consentimiento, la protección de datos y la revisión ética."
     },
     {
         "id": "BICE-T9-17",
         "num": 17,
-        "question": "Según los criterios de elección entre texto, tabla y figura, ¿cuándo resulta más adecuado emplear una figura y qué tipo de gráfico conviene elegir para mostrar la evolución de una variable a lo largo del tiempo?",
+        "question": "En una revisión sistemática, ¿qué herramienta visual contabiliza en el apartado de resultados los registros identificados, cribados, evaluados y excluidos?",
         "options": {
-            "A": "Conviene usar una figura para reconocer un patrón, evolución o proceso, eligiendo un gráfico de líneas cuando el eje horizontal está ordenado, como el tiempo.",
-            "B": "Conviene usar una figura para consultar valores numéricos exactos, eligiendo un gráfico de sectores o de barras apiladas para series temporales.",
-            "C": "Conviene usar una figura exclusivamente cuando no se dispone de análisis inferenciales, eligiendo un diagrama de cajas para mostrar correlaciones lineales.",
-            "D": "Conviene usar una figura para sustituir por completo la explicación en el texto, eligiendo un gráfico de dispersión para representar frecuencias categóricas."
+            "A": "Una tabla de medias",
+            "B": "Una lista de referencias",
+            "C": "Un gráfico de dispersión",
+            "D": "Un diagrama de flujo"
         },
-        "correct": "A",
-        "justification": "El material indica que el texto destaca un hallazgo o comparación sencilla, la tabla permite consultar valores exactos y la figura sirve para reconocer un patrón, una evolución o un proceso; concretamente, el gráfico de líneas se emplea para mostrar la evolución con un eje horizontal ordenado, como el tiempo."
+        "correct": "D",
+        "justification": "El diagrama de flujo en los resultados de una revisión sistemática muestra paso a paso los registros identificados, cribados, evaluados y excluidos hasta llegar a los estudios incluidos."
     },
     {
         "id": "BICE-T9-18",
         "num": 18,
-        "question": "En una tabla estructurada según el estilo APA 7, ¿qué orden estricto deben seguir las notas situadas al pie de la tabla cuando es necesario incluirlas?",
+        "question": "¿Cuál es la diferencia fundamental entre una revisión sistemática y un metaanálisis?",
         "options": {
-            "A": "1. Nota de probabilidad, 2. Nota específica y 3. Nota general.",
-            "B": "1. Nota específica, 2. Nota general y 3. Nota de probabilidad.",
-            "C": "1. Nota general, 2. Nota específica y 3. Nota de probabilidad.",
-            "D": "1. Nota de fuente, 2. Nota de probabilidad y 3. Nota de abreviaturas."
+            "A": "La revisión no utiliza criterios de elegibilidad",
+            "B": "El metaanálisis no requiere búsqueda previa",
+            "C": "El metaanálisis combina resultados estadísticamente",
+            "D": "La revisión sistemática no evalúa el sesgo"
         },
         "correct": "C",
-        "justification": "Las notas al pie de una tabla APA deben conservar el siguiente orden cuando se incluyen: 1) nota general (aclara abreviaturas, unidades o aspectos globales), 2) nota específica (vinculada mediante letra en superíndice a una celda, fila o columna) y 3) nota de probabilidad (explica los símbolos de significación estadística)."
+        "justification": "La revisión sistemática explicita la búsqueda, selección y síntesis de estudios, mientras que el metaanálisis va un paso más allá al combinar estadísticamente los resultados comparables."
     },
     {
         "id": "BICE-T9-19",
         "num": 19,
-        "question": "En la tabla de Pineda et al. (2025) sobre pruebas t de Student con cuatro comparaciones múltiples y un nivel de significación global de 0,05, ¿por qué el umbral de significación por contraste se fija en p < .0125?",
+        "question": "¿A qué pregunta principal responde el apartado de discusión de un artículo de investigación?",
         "options": {
-            "A": "Porque corresponde al valor medio de la d de Cohen obtenido entre las cuatro dimensiones evaluadas.",
-            "B": "Porque aplica el ajuste de Bonferroni dividiendo el nivel global (0,05) entre las 4 comparaciones para limitar el riesgo de falsos positivos.",
-            "C": "Porque representa la desviación típica mínima exigida por la APA para muestras superiores a mil participantes.",
-            "D": "Porque corrige el sesgo de selección derivado de la diferencia de tamaño muestral entre mujeres y hombres."
+            "A": "Qué se investiga y por qué",
+            "B": "Cómo se realizó el estudio",
+            "C": "Qué hallazgos se encontraron",
+            "D": "Qué significan los resultados"
         },
-        "correct": "B",
-        "justification": "El ajuste de Bonferroni divide el nivel de significación global entre el número de comparaciones realizadas para limitar el riesgo de falsos positivos; al realizar cuatro contrastes con un nivel global de 0,05, el umbral resultante es 0,05 / 4 = 0,0125."
+        "correct": "D",
+        "justification": "Introducción responde qué se investiga y por qué; método, cómo se hizo; resultados, qué se encontró; y discusión, qué significa el hallazgo."
     },
     {
         "id": "BICE-T9-20",
         "num": 20,
-        "question": "¿Cuál es la secuencia correcta de las cuatro fases del proceso editorial tras preparar un manuscrito y qué debe hacer el equipo investigador si recibe una solicitud de revisión con comentarios?",
+        "question": "Sobre la redacción de los resultados, marca la afirmación INCORRECTA:",
         "options": {
-            "A": "Cribado editorial → Envío → Decisión → Revisión por pares; y responder únicamente a los comentarios del editor ignorando los de los revisores.",
-            "B": "Envío → Cribado editorial → Revisión por pares → Decisión; y responder reproduciendo cada observación, indicando qué cambió y dónde, o justificando metodológicamente si se mantiene una decisión.",
-            "C": "Revisión por pares → Envío → Cribado editorial → Decisión; y reenviar el manuscrito original sin modificar para preservar la versión aprobada inicialmente.",
-            "D": "Envío → Revisión por pares → Decisión → Cribado editorial; y publicar directamente los datos brutos en un repositorio antes de contestar a la revista."
+            "A": "Se debe informar también de los resultados no significativos",
+            "B": "Deben seguir el orden de los objetivos planteados",
+            "C": "Conviene volcar toda la salida bruta del programa",
+            "D": "Hay que indicar los casos incluidos y las pérdidas"
+        },
+        "correct": "C",
+        "justification": "En los resultados inferenciales deben seleccionarse las cifras que permiten juzgar el hallazgo, en lugar de volcar toda la salida del programa estadístico."
+    },
+    {
+        "id": "BICE-T9-21",
+        "num": 21,
+        "question": "En un artículo, un autor señala que un sesgo en el cuestionario empleado restringe la interpretación del rasgo medido y analiza explicaciones alternativas. ¿En qué sección se sitúa esta reflexión?",
+        "options": {
+            "A": "Agradecimientos",
+            "B": "Participantes",
+            "C": "Resumen",
+            "D": "Limitaciones"
+        },
+        "correct": "D",
+        "justification": "El apartado de limitaciones vincula cada límite concreto (como uno del instrumento) con la inferencia afectada y considera explicaciones alternativas plausibles."
+    },
+    {
+        "id": "BICE-T9-22",
+        "num": 22,
+        "question": "En una frase aparece el texto: «García (2024) señala que la participación mejora». ¿Qué tipo de cita en el texto se ha utilizado?",
+        "options": {
+            "A": "Cita parentética",
+            "B": "Cita textual",
+            "C": "Cita narrativa",
+            "D": "Comunicación personal"
+        },
+        "correct": "C",
+        "justification": "En la cita narrativa, el apellido forma parte de la oración y el año va entre paréntesis. En la parentética, ambos elementos van juntos dentro del paréntesis."
+    },
+    {
+        "id": "BICE-T9-23",
+        "num": 23,
+        "question": "Al citar por primera vez un trabajo escrito por tres o más autores según APA 7, ¿qué norma general se aplica?",
+        "options": {
+            "A": "Se pone el primer autor y «et al.»",
+            "B": "Se nombran todos los autores siempre",
+            "C": "Se omiten los apellidos y el año",
+            "D": "Se citan solo el primero y el último"
+        },
+        "correct": "A",
+        "justification": "En obras de tres autores o más, normalmente se emplea el apellido del primer autor seguido de «et al.» desde la primera cita en el texto."
+    },
+    {
+        "id": "BICE-T9-24",
+        "num": 24,
+        "question": "Respecto a la lista final de referencias en APA 7, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+        "options": {
+            "A": "Se ordena según el orden de aparición en el texto",
+            "B": "Utiliza sangría francesa de 1,27 cm",
+            "C": "Incluye siempre las comunicaciones personales",
+            "D": "Presenta el DOI como texto sin enlace"
         },
         "correct": "B",
-        "justification": "Las cuatro fases del proceso editorial son: 1) envío, 2) cribado editorial, 3) revisión por pares y 4) decisión. Ante una solicitud de revisión, se agrupan los comentarios por editor y revisor, se reproduce cada observación y se responde debajo indicando los cambios realizados y su ubicación exacta, o justificando con metodología o evidencia si se mantiene una decisión."
+        "justification": "La lista de referencias usa sangría francesa de 1,27 cm, se ordena alfabéticamente, presenta el DOI como enlace y no incluye comunicaciones personales."
+    },
+    {
+        "id": "BICE-T9-25",
+        "num": 25,
+        "question": "¿En qué apartado o elemento del manuscrito deben incluirse los conflictos de intereses, la financiación y la disponibilidad de datos?",
+        "options": {
+            "A": "Declaraciones",
+            "B": "Agradecimientos",
+            "C": "Apéndice",
+            "D": "Palabras clave"
+        },
+        "correct": "A",
+        "justification": "Las declaraciones recogen la financiación, la contribución de los firmantes, los conflictos de intereses, la disponibilidad de datos y materiales y la información ética."
+    },
+    {
+        "id": "BICE-T9-26",
+        "num": 26,
+        "question": "Un investigador necesita que el lector reconozca de un vistazo la evolución de una variable a lo largo de varios cursos escolares. ¿Qué recurso resulta más adecuado?",
+        "options": {
+            "A": "Una tabla",
+            "B": "Una figura",
+            "C": "Un apéndice",
+            "D": "Un resumen"
+        },
+        "correct": "B",
+        "justification": "La figura es el recurso idóneo para reconocer un patrón, una evolución o un proceso. La tabla se emplea para consultar valores exactos y el texto para destacar un hallazgo sencillo."
+    },
+    {
+        "id": "BICE-T9-27",
+        "num": 27,
+        "question": "Según la estructura de una tabla en APA 7, marca la INCORRECTA:",
+        "options": {
+            "A": "El número se coloca arriba de la tabla",
+            "B": "Debe usarse una cuadrícula completa de líneas",
+            "C": "El título se sitúa en cursiva debajo del número",
+            "D": "Se numera en el orden de su primera mención"
+        },
+        "correct": "B",
+        "justification": "En una tabla APA se usan líneas horizontales para separar partes y se evita expresamente la cuadrícula completa."
+    },
+    {
+        "id": "BICE-T9-28",
+        "num": 28,
+        "question": "Durante el proceso editorial, el equipo de la revista comprueba si el manuscrito encaja en su alcance y cumple los requisitos antes de enviarlo a especialistas. ¿Qué fase es?",
+        "options": {
+            "A": "Envío",
+            "B": "Decisión",
+            "C": "Revisión por pares",
+            "D": "Cribado editorial"
+        },
+        "correct": "D",
+        "justification": "El cribado editorial es la segunda fase, donde el equipo editorial comprueba el encaje y los requisitos para decidir si pasa a evaluación por especialistas (revisión por pares)."
+    },
+    {
+        "id": "BICE-T9-29",
+        "num": 29,
+        "question": "Al responder a los revisores tras una evaluación, ¿cómo debe proceder el equipo investigador?",
+        "options": {
+            "A": "Ignorar las sugerencias con las que disiente",
+            "B": "Indicar qué cambió y dónde se localiza",
+            "C": "Reescribir todo el estudio sin avisar",
+            "D": "Enviar el artículo a otra revista a la vez"
+        },
+        "correct": "B",
+        "justification": "Al responder a los revisores se reproduce cada observación y se indica debajo qué cambió y dónde (sección, página o líneas), o se justifica metodológicamente si se mantiene una decisión."
+    },
+    {
+        "id": "BICE-T9-30",
+        "num": 30,
+        "question": "Un grupo de investigación decide preparar un póster y una infografía para explicar a varios colegios sus hallazgos, manteniendo la fuente y los límites del estudio. ¿A qué acción corresponde?",
+        "options": {
+            "A": "Cribado editorial",
+            "B": "Difusión educativa",
+            "C": "Revisión sistemática",
+            "D": "Envío exclusivo"
+        },
+        "correct": "B",
+        "justification": "Al difundir a la comunidad educativa (centros y profesorado), se adapta el lenguaje y el formato mediante comunicaciones, pósteres o infografías, conservando siempre el vínculo con la fuente y los límites del estudio."
     }
 ]

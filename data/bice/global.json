@@ -2,1561 +2,1301 @@
   {
     "id": "BICE-global-01",
     "num": 1,
-    "question": "¿Cuál es el objetivo principal de la investigación científica en educación?",
+    "question": "Si un investigador parte de la observación de casos concretos en varias aulas para generar una conclusión general sobre el uso de dispositivos digitales, ¿qué tipo de razonamiento emplea?",
     "options": {
-      "A": "Sustituir la práctica docente tradicional por tecnologías digitales mediante encuestas de satisfacción aplicadas al claustro.",
-      "B": "Recopilar experiencias individuales del profesorado para validar opiniones pedagógicas sin necesidad de contraste empírico.",
-      "C": "Demostrar verdades absolutas e irrefutables sobre el aprendizaje humano mediante la aplicación exclusiva de la deducción lógica.",
-      "D": "Transformar preguntas y problemas en conocimiento fundamentado mediante razonamiento, observación, contraste de evidencia y revisión crítica."
+      "A": "Razonamiento deductivo",
+      "B": "Razonamiento inductivo",
+      "C": "Falsacionismo",
+      "D": "Empirismo lógico"
     },
-    "correct": "D",
-    "justification": "La investigación científica en educación busca transformar preguntas y problemas en conocimiento fundamentado mediante razonamiento, observación, contraste de evidencia y revisión crítica de las explicaciones."
+    "correct": "B",
+    "justification": "La inducción parte de casos concretos y genera conclusiones generales, siempre con incertidumbre. En cambio, la deducción parte de premisas generales para obtener conclusiones particulares."
   },
   {
     "id": "BICE-global-02",
     "num": 2,
-    "question": "¿Qué característica define al razonamiento inductivo en la investigación científica?",
+    "question": "¿Qué caracteriza al razonamiento deductivo cuando las premisas son verdaderas y la lógica es válida?",
     "options": {
-      "A": "Parte de premisas generales para obtener conclusiones particulares que se siguen necesariamente si las premisas son verdaderas.",
-      "B": "Consiste en descartar cualquier observación empírica previa para formular leyes universales desde la filosofía.",
-      "C": "Garantiza la certeza absoluta de las teorías educativas una vez observados varios casos favorables en el aula.",
-      "D": "Parte de casos concretos y genera conclusiones generales, conllevando siempre un margen de incertidumbre."
+      "A": "Genera conclusiones generales con incertidumbre",
+      "B": "Busca refutar teorías mediante contraejemplos",
+      "C": "Exige trabajo de campo prolongado",
+      "D": "Produce conclusiones particulares necesarias"
     },
     "correct": "D",
-    "justification": "La inducción parte de casos concretos y genera conclusiones generales, siempre con incertidumbre, a diferencia de la deducción que parte de premisas generales."
+    "justification": "La deducción parte de premisas generales para obtener conclusiones particulares que se siguen necesariamente si las premisas son verdaderas y el razonamiento es válido."
   },
   {
     "id": "BICE-global-03",
     "num": 3,
-    "question": "En el razonamiento deductivo, ¿cuándo se siguen necesariamente las conclusiones particulares obtenidas?",
+    "question": "Si un estudio educativo obtiene un resultado incompatible con la predicción teórica, ¿qué se puede concluir?",
     "options": {
-      "A": "Cuando las observaciones empíricas se repiten en al menos tres centros educativos diferentes.",
-      "B": "Cuando las premisas generales son verdaderas y el razonamiento aplicado es válido.",
-      "C": "Cuando el investigador utiliza técnicas cualitativas para interpretar las premisas iniciales.",
-      "D": "Cuando la hipótesis planteada logra superar una prueba de falsación sin resultados inesperados."
+      "A": "Las medidas o el diseño pudieron fallar",
+      "B": "La hipótesis es falsa con seguridad",
+      "C": "La teoría queda demostrada definitivamente",
+      "D": "El problema carece de interés científico"
     },
-    "correct": "B",
-    "justification": "La deducción parte de premisas generales para obtener conclusiones particulares que se siguen necesariamente si las premisas son verdaderas y el razonamiento es válido."
+    "correct": "A",
+    "justification": "En investigación educativa, un resultado inesperado no permite concluir automáticamente que la hipótesis sea falsa: también pueden fallar las medidas, la implementación, el diseño o los supuestos auxiliares."
   },
   {
     "id": "BICE-global-04",
     "num": 4,
-    "question": "¿Cómo conecta el método hipotético-deductivo las teorías con los datos?",
+    "question": "Marca la INCORRECTA respecto a la contrastación de hipótesis en el método hipotético-deductivo:",
     "options": {
-      "A": "Mediante la acumulación lineal de observaciones aisladas sin formulación previa de predicciones.",
-      "B": "Mediante un ciclo continuo de formulación, predicción, contraste y revisión.",
-      "C": "A través de la sustitución de las hipótesis iniciales por opiniones consensuadas del profesorado.",
-      "D": "Mediante la separación estricta entre el planteamiento teórico y la recogida empírica sin retroalimentación."
+      "A": "Puede proporcionar apoyo provisional",
+      "B": "Puede cuestionar la hipótesis planteada",
+      "C": "Permite demostrar una verdad absoluta",
+      "D": "Puede no permitir decidir claramente"
     },
-    "correct": "B",
-    "justification": "El método hipotético-deductivo conecta teorías y datos mediante un ciclo de formulación, predicción, contraste y revisión."
+    "correct": "C",
+    "justification": "La contrastación de hipótesis no equivale a demostrarlas como verdades absolutas; una hipótesis no refutada solo queda provisionalmente aceptada."
   },
   {
     "id": "BICE-global-05",
     "num": 5,
-    "question": "¿Qué implica exactamente la contrastación de una hipótesis en investigación educativa?",
+    "question": "¿En qué consiste la estrategia de falsación al contrastar una hipótesis?",
     "options": {
-      "A": "Proporcionar apoyo provisional a la hipótesis, cuestionarla o no permitir decidir sobre ella.",
-      "B": "Demostrar de forma definitiva que la hipótesis es una verdad absoluta e inamovible.",
-      "C": "Confirmar automáticamente la validez interna y externa del instrumento utilizado.",
-      "D": "Descartar para siempre cualquier explicación alternativa en el ámbito escolar estudiado."
+      "A": "En replicar encuestas con muestras grandes",
+      "B": "En buscar datos que apoyen la hipótesis",
+      "C": "En buscar datos que refuten la hipótesis",
+      "D": "En interpretar experiencias subjetivas en el aula"
     },
-    "correct": "A",
-    "justification": "La contrastación de hipótesis no equivale necesariamente a demostrarlas: puede proporcionar apoyo provisional, cuestionarlas o no permitir decidir."
+    "correct": "C",
+    "justification": "La falsación consiste en la búsqueda de datos que refuten las hipótesis, mientras que la confirmación busca datos que las apoyen."
   },
   {
     "id": "BICE-global-06",
     "num": 6,
-    "question": "En una investigación educativa, si se obtiene un resultado inesperado al contrastar una hipótesis, ¿qué conclusión debe extraerse?",
+    "question": "Si un investigador detecta que en su campo existen contradicciones entre marcos teóricos disponibles para explicar un nuevo hallazgo, ¿qué tipo de vacío origina su problema?",
     "options": {
-      "A": "Se debe concluir automáticamente que la hipótesis principal es falsa y abandonar la línea de estudio.",
-      "B": "Se demuestra que el método hipotético-deductivo es inaplicable en contextos educativos reales.",
-      "C": "Se debe modificar la hipótesis a posteriori para que coincida exactamente con los datos obtenidos.",
-      "D": "No se puede concluir automáticamente que la hipótesis sea falsa, pues también pueden haber fallado las medidas, el diseño o los supuestos auxiliares."
+      "A": "Vacío empírico",
+      "B": "Vacío teórico",
+      "C": "Vacío metodológico",
+      "D": "Vacío epistemológico"
     },
-    "correct": "D",
-    "justification": "En investigación educativa, un resultado inesperado no permite concluir automáticamente que la hipótesis sea falsa, ya que también pueden fallar las medidas, el diseño o los supuestos auxiliares."
+    "correct": "B",
+    "justification": "El vacío teórico ocurre cuando falta una teoría que explique el fenómeno, existen contradicciones entre marcos teóricos o la teoría disponible no explica nuevos hallazgos."
   },
   {
     "id": "BICE-global-07",
     "num": 7,
-    "question": "En el caso del claustro del I.E.S. Miguel Hernández sobre la introducción de tabletas en las aulas, ¿qué postura mantiene la profesora de Biología y qué plantea el material al respecto?",
+    "question": "Cuando en un área de estudio se utilizan instrumentos obsoletos o mal adaptados que no captan la complejidad del fenómeno, ¿qué tipo de vacío se presenta?",
     "options": {
-      "A": "Apoya su uso porque mejora la elaboración de los trabajos, aunque el material indica que falta evidencia estadística.",
-      "B": "Propone realizar un metaanálisis previo, y el material concluye que la experiencia docente es suficiente para tomar decisiones.",
-      "C": "Se opone porque ha observado más distracciones, y el material plantea que la experiencia profesional por sí sola no basta para decidir.",
-      "D": "Se opone por motivos presupuestarios, y el material sugiere realizar una etnografía de larga duración antes de comprarlas."
+      "A": "Vacío empírico",
+      "B": "Vacío teórico",
+      "C": "Vacío metodológico",
+      "D": "Vacío epistemológico"
     },
     "correct": "C",
-    "justification": "En el caso del I.E.S. Miguel Hernández, la profesora de Biología se opone porque ha observado más distracciones (mientras el profesor de Arte las defiende), y el material plantea si la experiencia profesional basta para decidir, señalando que se requiere investigar qué resultados considerar y cómo obtener información."
+    "justification": "El vacío metodológico aparece cuando se emplean métodos inadecuados, instrumentos obsoletos o mal adaptados, o técnicas de análisis que no captan la complejidad."
   },
   {
     "id": "BICE-global-08",
     "num": 8,
-    "question": "¿En qué momento histórico se reivindica la Psicología como disciplina científica separada de la Filosofía?",
+    "question": "Un investigador se cuestiona cómo se define realmente el fenómeno educativo y si se está aplicando la lógica adecuada para abordarlo. ¿Qué vacío está identificando?",
     "options": {
-      "A": "A finales del siglo XIX.",
-      "B": "A mediados del siglo XVIII.",
-      "C": "En la década de 1950.",
-      "D": "A partir del año 2010."
+      "A": "Vacío metodológico",
+      "B": "Vacío empírico",
+      "C": "Vacío epistemológico",
+      "D": "Falta de conocimiento práctico"
     },
-    "correct": "A",
-    "justification": "La Psicología se reivindica como disciplina científica a finales del siglo XIX y se separa de la Filosofía."
+    "correct": "C",
+    "justification": "El vacío epistemológico cuestiona los supuestos del campo: cómo se define el fenómeno, qué paradigmas dominan o si se aplica la lógica adecuada."
   },
   {
     "id": "BICE-global-09",
     "num": 9,
-    "question": "¿Cuál es la secuencia correcta de los seis pasos del método hipotético-deductivo?",
+    "question": "Si no se han replicado estudios previos en un contexto escolar concreto y la evidencia disponible está desactualizada, ¿qué tipo de vacío existe?",
     "options": {
-      "A": "Problema → preguntas/hipótesis → recogida de datos → análisis → discusión/conclusiones → informe.",
-      "B": "Preguntas/hipótesis → problema → diseño → recogida de datos → informe → discusión/conclusiones.",
-      "C": "Problema → recogida de datos → preguntas/hipótesis → discusión/conclusiones → análisis → informe.",
-      "D": "Revisión bibliográfica → análisis → problema → preguntas/hipótesis → recogida de datos → informe."
+      "A": "Vacío teórico",
+      "B": "Vacío metodológico",
+      "C": "Vacío epistemológico",
+      "D": "Vacío empírico"
     },
-    "correct": "A",
-    "justification": "El método hipotético-deductivo comprende seis pasos en este orden: problema → preguntas/hipótesis → recogida de datos → análisis → discusión/conclusiones → informe."
+    "correct": "D",
+    "justification": "El vacío empírico se produce cuando faltan datos que respalden o refuten una teoría, no se han replicado estudios en determinados contextos o existe evidencia insuficiente o desactualizada."
   },
   {
     "id": "BICE-global-10",
     "num": 10,
-    "question": "¿Cómo entiende el proceso de investigación la perspectiva cualitativa frente a la perspectiva clásica?",
+    "question": "Marca la CORRECTA sobre los planos de la metodología de investigación:",
     "options": {
-      "A": "Como un proceso determinado previamente a su inicio y organizado de forma estrictamente secuenciada.",
-      "B": "Como un proceso abierto y revisable, donde resulta difícil separar completamente la recogida y el análisis de datos.",
-      "C": "Como un procedimiento cerrado centrado exclusivamente en la falsación estadística de hipótesis previas.",
-      "D": "Como una secuencia rígida donde el análisis solo puede comenzar tras finalizar el informe preliminar."
+      "A": "Las técnicas determinan la perspectiva teórica",
+      "B": "La epistemología recoge los datos empíricos",
+      "C": "El análisis redacta la estructura del estudio",
+      "D": "El plan define objetivos, preguntas y diseño"
     },
-    "correct": "B",
-    "justification": "La perspectiva cualitativa entiende la investigación como un proceso abierto y revisable, enfatizando la dificultad de separar completamente recogida y análisis de datos, mientras que la clásica es un proceso determinado previamente y secuenciado."
+    "correct": "D",
+    "justification": "El plan de investigación es la estructura general del estudio (objetivos, preguntas, metodología y diseño). La epistemología es la perspectiva teórica, las técnicas son las herramientas de recogida y el análisis procesa e interpreta los datos."
   },
   {
     "id": "BICE-global-11",
     "num": 11,
-    "question": "¿Qué diferencia conceptual existe entre una hipótesis y una teoría según el material de estudio?",
+    "question": "¿Qué diferencia principal distingue a la perspectiva cualitativa de la perspectiva clásica en el proceso investigador?",
     "options": {
-      "A": "La hipótesis es una verdad verificada empíricamente y la teoría es una opinión preliminar sin contraste.",
-      "B": "La hipótesis se utiliza exclusivamente en diseños cualitativos y la teoría únicamente en ensayos aleatorizados.",
-      "C": "La hipótesis es una solución tentativa y contrastable a un problema, mientras que la teoría es un conjunto de soluciones tentativas sobre un ámbito de problemas.",
-      "D": "La hipótesis abarca todo un ámbito disciplinar y la teoría se limita a predecir una única variable dependiente."
+      "A": "La clásica carece de pasos secuenciados previos",
+      "B": "La cualitativa separa totalmente recogida y análisis",
+      "C": "La cualitativa es un proceso abierto y revisable",
+      "D": "La clásica rechaza el uso de literatura previa"
     },
     "correct": "C",
-    "justification": "Una hipótesis es una solución tentativa a un problema que debe formularse de forma contrastable, mientras que una teoría es un conjunto de soluciones tentativas sobre un ámbito de problemas."
+    "justification": "La perspectiva cualitativa entiende la investigación como un proceso abierto y revisable en el que resulta difícil separar completamente recogida y análisis, mientras que la clásica está predeterminada y secuenciada."
   },
   {
     "id": "BICE-global-12",
     "num": 12,
-    "question": "¿Qué distingue a las estrategias de confirmación y falsación en el contraste de hipótesis?",
+    "question": "¿Cuál es el orden correcto de los seis pasos del método hipotético-deductivo?",
     "options": {
-      "A": "La confirmación busca datos que refuten la hipótesis y la falsación busca datos que la apoyen definitivamente.",
-      "B": "La confirmación garantiza verdades absolutas y la falsación genera hipótesis nulas sin evidencia.",
-      "C": "La confirmación se aplica en ciencias sociales y la falsación solo en ciencias experimentales.",
-      "D": "La confirmación busca datos que apoyen las hipótesis y la falsación busca datos que las refuten."
+      "A": "Problema, datos, hipótesis, análisis, informe, conclusiones",
+      "B": "Problema, hipótesis, análisis, datos, conclusiones, informe",
+      "C": "Hipótesis, problema, datos, análisis, conclusiones, informe",
+      "D": "Problema, hipótesis, datos, análisis, conclusiones, informe"
     },
     "correct": "D",
-    "justification": "La confirmación consiste en la búsqueda de datos que apoyen las hipótesis, mientras que la falsación consiste en la búsqueda de datos que refuten las hipótesis."
+    "justification": "El método hipotético-deductivo sigue la secuencia: problema, preguntas/hipótesis, recogida de datos, análisis, discusión/conclusiones e informe."
   },
   {
     "id": "BICE-global-13",
     "num": 13,
-    "question": "Si se contrasta la hipótesis de que el uso de tabletas genera distracción en el aula y se observa que los estudiantes que las utilizan se concentran igual o más que quienes no las usan, ¿qué ocurre con dicha hipótesis?",
+    "question": "¿Cómo se define una hipótesis en el marco de la investigación científica?",
     "options": {
-      "A": "Queda en duda y debe replantearse o rechazarse.",
-      "B": "Queda confirmada parcialmente para asignaturas artísticas.",
-      "C": "Se convierte en una ley educativa de aplicación general.",
-      "D": "Se acepta provisionalmente a la espera de un análisis cualitativo."
+      "A": "Un conjunto de soluciones sobre un ámbito",
+      "B": "Una verdad absoluta derivada del análisis",
+      "C": "Una solución tentativa y contrastable",
+      "D": "Una técnica para procesar datos empíricos"
     },
-    "correct": "A",
-    "justification": "En la aplicación al ejemplo de las tablets, si los estudiantes que las utilizan se concentran igual o más que quienes no las usan, la hipótesis de distracción queda en duda y debe replantearse o rechazarse."
+    "correct": "C",
+    "justification": "Una hipótesis es una solución tentativa a un problema que debe formularse de forma contrastable. Un conjunto de soluciones tentativas sobre un ámbito constituye una teoría."
   },
   {
     "id": "BICE-global-14",
     "num": 14,
-    "question": "¿Desde qué año señala el material docente un interés creciente por el papel de la investigación en educación, especialmente en los colegios?",
+    "question": "¿Qué nivel de pregunta de investigación utiliza lenguaje coloquial y suele poder resolverse con documentación básica disponible?",
     "options": {
-      "A": "Desde 1995.",
-      "B": "Desde 2001.",
-      "C": "Desde 2010.",
-      "D": "Desde 2020."
+      "A": "Nivel avanzado",
+      "B": "Nivel básico",
+      "C": "Nivel experto",
+      "D": "Nivel epistemológico"
     },
-    "correct": "C",
-    "justification": "El material señala un interés creciente por el papel de la investigación en educación desde 2010, especialmente en los colegios."
+    "correct": "B",
+    "justification": "El nivel básico emplea lenguaje coloquial (pudiendo contener equívocos) y muchas de sus preguntas se resuelven con la documentación disponible."
   },
   {
     "id": "BICE-global-15",
     "num": 15,
-    "question": "¿Qué conjunto de disciplinas configura la naturaleza interdisciplinar de la investigación educativa según el material?",
+    "question": "Un docente formula: «¿La introducción de tablets en el aula mejora la experiencia de aprendizaje o produce consecuencias negativas?». ¿A qué nivel corresponde esta pregunta?",
     "options": {
-      "A": "Educación, biología, medicina, derecho, antropología, estadística, ingeniería y ética.",
-      "B": "Educación, estadística, historia, lingüística, psicología, sociología, filosofía y economía.",
-      "C": "Pedagogía, psicología, neurociencia, informática, historia, geografía y sociología.",
-      "D": "Didáctica, filosofía, economía, derecho, filología, estadística y ciencias políticas."
+      "A": "Nivel básico",
+      "B": "Nivel avanzado",
+      "C": "Nivel experto",
+      "D": "Nivel práctico"
     },
-    "correct": "B",
-    "justification": "El material representa la educación relacionada con estadística, historia, lingüística, psicología, sociología, filosofía y economía."
+    "correct": "C",
+    "justification": "El nivel experto usa conceptos y terminología propios del área de investigación y requiere consultar documentación científica especializada o abordar una cuestión todavía no resuelta."
   },
   {
     "id": "BICE-global-16",
     "num": 16,
-    "question": "¿Qué diferencia establece el estudio de Bandura (1965) sobre el aprendizaje por observación frente al condicionamiento operante?",
+    "question": "Marca la INCORRECTA respecto a los principios para una buena investigación en educación:",
     "options": {
-      "A": "Distingue entre la adquisición y la ejecución de la conducta.",
-      "B": "Demuestra que la conducta solo se adquiere mediante refuerzo material directo.",
-      "C": "Establece que la observación únicamente es válida en entornos clínicos cerrados.",
-      "D": "Equipara el aprendizaje vicario con el condicionamiento clásico en adultos."
+      "A": "Debe presentar claramente el contexto",
+      "B": "Debe prestar atención a exigencias éticas",
+      "C": "Debe analizar los datos con transparencia",
+      "D": "Debe ocultar los métodos de recogida"
     },
-    "correct": "A",
-    "justification": "La investigación de Bandura (1965) sobre aprendizaje por observación frente al condicionamiento operante distingue entre adquisición y ejecución de la conducta."
+    "correct": "D",
+    "justification": "Una buena investigación exige metodología y métodos claros, explicitando cómo se han recogido los datos y vinculándolos claramente con las preguntas iniciales."
   },
   {
     "id": "BICE-global-17",
     "num": 17,
-    "question": "¿En qué consistió el estudio de Erving Goffman (1961) titulado 'Internados' y cuándo realizó su trabajo de campo?",
+    "question": "Si una investigadora emplea un cuestionario para recoger opiniones de estudiantes, ¿a qué nivel de decisión metodológica corresponde el cuestionario?",
     "options": {
-      "A": "Un experimento controlado sobre estrés académico realizado entre 1960 y 1961.",
-      "B": "Un estudio correlacional sobre conducta juvenil realizado en centros escolares de Washington entre 1958 y 1960.",
-      "C": "Una revisión sistemática sobre instituciones educativas llevada a cabo en 1950 en la RAND Corporation.",
-      "D": "Un estudio etnográfico sobre la situación social de los enfermos mentales centrado en su experiencia subjetiva, con trabajo de campo entre 1955 y 1956 en el Hospital St. Elizabeth."
+      "A": "Instrumento",
+      "B": "Diseño",
+      "C": "Técnica",
+      "D": "Enfoque"
     },
-    "correct": "D",
-    "justification": "Erving Goffman (1961) publicó 'Internados', un estudio etnográfico de la situación social de los enfermos mentales centrado en su experiencia subjetiva, tras realizar trabajo de campo en 1955-1956 en el Hospital St. Elizabeth de Washington."
+    "correct": "A",
+    "justification": "El instrumento es el recurso concreto que registra o recoge los datos (cuestionario, guion de entrevista, rúbrica). La técnica es el procedimiento general, como la encuesta o la entrevista."
   },
   {
     "id": "BICE-global-18",
     "num": 18,
-    "question": "¿Cuál es la diferencia entre epistemología, plan de investigación y técnicas en el proceso investigador?",
+    "question": "¿Cuál es la diferencia central entre un diseño experimental y un diseño cuasi-experimental?",
     "options": {
-      "A": "La epistemología es la herramienta de recogida de datos; el plan es el análisis estadístico; y las técnicas son las teorías filosóficas.",
-      "B": "La epistemología determina la lógica con la que el investigador concibe su tarea; el plan es la estructura general (objetivos, preguntas, metodología y diseño); y las técnicas son las herramientas para recoger datos empíricos.",
-      "C": "La epistemología se refiere al marco legal del estudio; el plan al presupuesto económico; y las técnicas a las normas de citación.",
-      "D": "La epistemología es el procesamiento de los datos; el plan es la redacción del informe; y las técnicas son las hipótesis contrastables."
+      "A": "La ausencia total de variables medidas",
+      "B": "El uso exclusivo de datos cualitativos",
+      "C": "La asignación aleatoria de participantes",
+      "D": "La prohibición de usar grupos de control"
     },
-    "correct": "B",
-    "justification": "La epistemología es la perspectiva teórica que determina la lógica con la que el investigador concibe su tarea; el plan de investigación es la estructura general (objetivos, preguntas, metodología y diseño); y las técnicas son los métodos y herramientas para recoger datos empíricos."
+    "correct": "C",
+    "justification": "La diferencia central entre un experimento y un cuasi-experimento es la asignación aleatoria. El diseño no experimental observa sin manipular variables."
   },
   {
     "id": "BICE-global-19",
     "num": 19,
-    "question": "Según los principios para una buena investigación en educación, ¿qué exige el principio de 'Métodos apropiados y vinculados al problema'?",
+    "question": "Si un estudio analiza la asociación entre horas de estudio y rendimiento sin manipular ninguna variable, ¿qué tipo de diseño está utilizando?",
     "options": {
-      "A": "Que los métodos elegidos sean siempre cuantitativos para garantizar la objetividad.",
-      "B": "Que se utilicen los mismos métodos en todas las investigaciones de un mismo centro escolar.",
-      "C": "Que los métodos se diseñen después de haber recogido y analizado los datos preliminares.",
-      "D": "Que los métodos se relacionen claramente con las cuestiones, problemas y preguntas iniciales."
+      "A": "Diseño experimental",
+      "B": "Diseño cuasi-experimental",
+      "C": "Diseño no experimental",
+      "D": "Diseño secuencial explicativo"
     },
-    "correct": "D",
-    "justification": "El sexto principio para una buena investigación en educación establece que los métodos deben relacionarse claramente con las cuestiones, problemas y preguntas iniciales."
+    "correct": "C",
+    "justification": "El diseño no experimental observa los fenómenos sin manipular variables. Además, la correlación indica asociación, no causalidad."
   },
   {
     "id": "BICE-global-20",
     "num": 20,
-    "question": "¿Por qué es importante investigar en educación según el material de estudio?",
+    "question": "Marca la CORRECTA respecto al concepto de correlación y tamaño muestral:",
     "options": {
-      "A": "Porque obliga a todos los docentes a publicar artículos en revistas indexadas para mantener su puesto.",
-      "B": "Porque permite reflexionar de forma crítica y creativa sobre su papel en la mejora de la práctica docente, la equidad, la innovación y la toma de decisiones en el sistema educativo.",
-      "C": "Porque elimina por completo la incertidumbre en la evaluación del rendimiento académico del alumnado.",
-      "D": "Porque sustituye la legislación educativa por protocolos clínicos derivados de ensayos aleatorizados."
+      "A": "Una correlación alta demuestra causalidad directa",
+      "B": "La correlación indica asociación, no causalidad",
+      "C": "Una muestra grande garantiza representatividad",
+      "D": "La causalidad solo requiere encuestas amplias"
     },
     "correct": "B",
-    "justification": "La investigación educativa permite reflexionar de forma crítica y creativa sobre su papel en la mejora de la práctica docente, la equidad, la innovación y la toma de decisiones en el sistema educativo."
+    "justification": "La correlación indica únicamente asociación entre variables, no causalidad. Asimismo, una muestra grande tampoco garantiza por sí sola representatividad."
   },
   {
     "id": "BICE-global-21",
     "num": 21,
-    "question": "¿Cuál es la función principal de la revisión de la literatura científica antes de iniciar un estudio?",
+    "question": "Un investigador convive durante un curso entero en un instituto para estudiar las prácticas, valores y normas del centro mediante observación participante. ¿Qué diseño cualitativo utiliza?",
     "options": {
-      "A": "Copiar los instrumentos de evaluación sin necesidad de adaptarlos al contexto propio.",
-      "B": "Conocer qué se ha investigado ya sobre el tema para evitar repetir trabajos innecesarios, detectar vacíos o contradicciones y ayudar a diseñar la metodología.",
-      "C": "Garantizar que los resultados del nuevo estudio coincidan exactamente con los de autores anteriores.",
-      "D": "Evitar tener que plantear una pregunta de investigación propia o formular hipótesis contrastables."
+      "A": "Fenomenología",
+      "B": "Teoría fundamentada",
+      "C": "Etnografía",
+      "D": "Investigación-acción"
     },
-    "correct": "B",
-    "justification": "Revisar estudios previos permite conocer qué se ha investigado, evita repetir trabajos innecesarios, ayuda a diseñar la metodología y permite detectar vacíos o contradicciones de donde puede surgir la pregunta de investigación."
+    "correct": "C",
+    "justification": "La etnografía estudia prácticas, valores y normas de una cultura o grupo social mediante observación y participación en el entorno, a menudo durante períodos prolongados."
   },
   {
     "id": "BICE-global-22",
     "num": 22,
-    "question": "¿Cómo se define una revisión sistemática?",
+    "question": "Si se realizan entrevistas en profundidad para comprender cómo experimenta el alumnado el estrés ante los exámenes y qué sentimientos aparecen, ¿qué diseño cualitativo se aplica?",
     "options": {
-      "A": "Una recopilación informal de opiniones de expertos sobre un tema educativo emergente.",
-      "B": "Una búsqueda rápida en internet limitada a libros de texto nacionales publicados en el último año.",
-      "C": "Un ensayo clínico aleatorizado aplicado simultáneamente en varios centros educativos.",
-      "D": "Una síntesis que responde a una pregunta concreta mediante un método explícito, reproducible y previamente definido."
+      "A": "Etnografía",
+      "B": "Teoría fundamentada",
+      "C": "Fenomenología",
+      "D": "Estudio experimental"
     },
-    "correct": "D",
-    "justification": "Una revisión sistemática responde a una pregunta concreta mediante un método explícito, reproducible y previamente definido."
+    "correct": "C",
+    "justification": "La fenomenología busca comprender las experiencias subjetivas y el significado que las personas atribuyen a los acontecimientos, habitualmente mediante entrevistas profundas."
   },
   {
     "id": "BICE-global-23",
     "num": 23,
-    "question": "En el contexto de una búsqueda bibliográfica, ¿qué implica el equilibrio entre sensibilidad y precisión?",
+    "question": "¿Cuál es el objetivo principal de la teoría fundamentada (Grounded Theory)?",
     "options": {
-      "A": "Combinar fuentes primarias en inglés con fuentes terciarias en español a partes iguales.",
-      "B": "No perder estudios relevantes (sensibilidad) sin recuperar demasiados documentos irrelevantes (precisión).",
-      "C": "Aplicar filtros de fecha muy estrictos para obtener exactamente diez artículos por descriptor.",
-      "D": "Utilizar únicamente términos libres sin sinónimos para reducir el tiempo de lectura."
+      "A": "Generar una teoría a partir de los datos",
+      "B": "Aplicar una teoría previa a una muestra",
+      "C": "Comprobar la fiabilidad de un cuestionario",
+      "D": "Asignar participantes aleatoriamente"
     },
-    "correct": "B",
-    "justification": "La exhaustividad de la búsqueda implica equilibrar sensibilidad (no perder estudios) y precisión (no recuperar demasiados documentos irrelevantes)."
+    "correct": "A",
+    "justification": "La teoría fundamentada pretende generar una teoría a partir de los datos analizando patrones emergentes, en lugar de aplicar una teoría previa."
   },
   {
     "id": "BICE-global-24",
     "num": 24,
-    "question": "¿Cuál es el orden correcto de los primeros cinco pasos de una búsqueda bibliográfica en investigación?",
+    "question": "Un equipo de docentes identifica un problema en su aula, pone en marcha una solución y evalúa el proceso de forma colaborativa para mejorar su práctica. ¿Qué diseño es?",
     "options": {
-      "A": "1. Elegir tipos de documentos → 2. Definir profundidad → 3. Identificar conceptos → 4. Elegir términos → 5. Realizar búsqueda.",
-      "B": "1. Elegir fuentes de información → 2. Identificar conceptos → 3. Preparar sintaxis → 4. Elegir términos → 5. Evaluar calidad.",
-      "C": "1. Identificar conceptos → 2. Elegir términos de búsqueda → 3. Definir profundidad o exhaustividad → 4. Elegir fuentes de información → 5. Elegir tipos de documentos.",
-      "D": "1. Identificar conceptos → 2. Elegir fuentes → 3. Elegir tipos de documentos → 4. Definir profundidad → 5. Elegir términos."
+      "A": "Etnografía",
+      "B": "Investigación-acción",
+      "C": "Fenomenología",
+      "D": "Metaanálisis"
     },
-    "correct": "C",
-    "justification": "Los cinco primeros pasos de la búsqueda bibliográfica son: 1. Identificar los conceptos; 2. Elegir los términos de búsqueda; 3. Definir la profundidad o exhaustividad; 4. Elegir las fuentes de información; y 5. Elegir los tipos de documentos."
+    "correct": "B",
+    "justification": "La investigación-acción es un enfoque colaborativo donde investigadores y participantes identifican un problema, implementan una solución y evalúan el proceso para mejorar la práctica."
   },
   {
     "id": "BICE-global-25",
     "num": 25,
-    "question": "¿Cuáles son los pasos 6 al 9 de una búsqueda bibliográfica en investigación?",
+    "question": "Si un estudio recoge primero encuestas amplias de rendimiento académico y después realiza entrevistas para explicar esos resultados cuantitativos, ¿qué diseño mixto emplea?",
     "options": {
-      "A": "6. Preparar sintaxis → 7. Realizar búsqueda y depurar estrategia → 8. Evaluar calidad de los estudios → 9. Extraer y analizar datos.",
-      "B": "6. Realizar búsqueda → 7. Evaluar calidad → 8. Preparar sintaxis → 9. Interpretar resultados.",
-      "C": "6. Elegir tipos de documentos → 7. Preparar sintaxis → 8. Extraer datos → 9. Redactar informe.",
-      "D": "6. Depurar estrategia → 7. Elegir fuentes → 8. Extraer datos → 9. Evaluar sesgos."
+      "A": "Concurrente o simultáneo",
+      "B": "Secuencial explicativo",
+      "C": "Secuencial exploratorio",
+      "D": "Integrado transformativo"
     },
-    "correct": "A",
-    "justification": "Tras elegir los tipos de documentos (paso 5), los pasos 6 a 9 son: 6. Preparar la sintaxis de búsqueda; 7. Realizar la búsqueda y depurar la estrategia; 8. Evaluar la calidad de los estudios; y 9. Extraer y analizar los datos."
+    "correct": "B",
+    "justification": "El diseño mixto secuencial explicativo sigue el orden CUAN → CUAL: primero mide y analiza datos numéricos, y después entrevista para explicar dichos resultados."
   },
   {
     "id": "BICE-global-26",
     "num": 26,
-    "question": "Al elegir las fuentes de información en el Paso 4 de una búsqueda bibliográfica, ¿qué tres dimensiones deben concretarse además del nombre de la base de datos?",
+    "question": "Una investigadora entrevista a docentes para explorar temas emergentes y, a partir de ellos, construye un cuestionario que aplica a una muestra mayor. ¿Qué diseño mixto es?",
     "options": {
-      "A": "Diseño experimental del estudio, tamaño de la muestra y nivel educativo analizado.",
-      "B": "Factor de impacto de la revista, índice H de los autores y número de citas recibidas.",
-      "C": "Coste de suscripción, formato de descarga (PDF o HTML) y disponibilidad de texto completo.",
-      "D": "Tipo de fuente (primaria, secundaria o terciaria), ámbito geográfico (nacional o internacional) e idioma de los documentos."
+      "A": "Concurrente o simultáneo",
+      "B": "Secuencial explicativo",
+      "C": "Secuencial exploratorio",
+      "D": "Cuasi-experimental"
     },
-    "correct": "D",
-    "justification": "En el Paso 4 hay que concretar tres dimensiones: el tipo de fuente de información (primaria, secundaria o terciaria), el ámbito geográfico (nacional o internacional) y el idioma de los documentos."
+    "correct": "C",
+    "justification": "El diseño mixto secuencial exploratorio sigue el orden CUAL → CUAN: primero explora y genera ideas para luego construir una medida o cuestionario y aplicarlo ampliamente."
   },
   {
     "id": "BICE-global-27",
     "num": 27,
-    "question": "Según la clasificación de fuentes de información presentada en el material, ¿cuál de los siguientes ejemplos corresponde a una fuente primaria?",
+    "question": "Marca la INCORRECTA sobre los diseños mixtos de investigación:",
     "options": {
-      "A": "Medline/PubMed y Web of Science.",
-      "B": "Revistas científicas y libros de texto.",
-      "C": "Colaboración Cochrane y Epistemonikos.",
-      "D": "IBECS, IME y CUIDEN."
+      "A": "Añadir una pregunta abierta a una encuesta basta",
+      "B": "Exigen integrar los datos cuantitativos y cualitativos",
+      "C": "El diseño concurrente recoge ambos datos a la vez",
+      "D": "La orientación transformativa aborda desigualdad y justicia"
     },
-    "correct": "B",
-    "justification": "La tabla de fuentes clasifica como primarias a las revistas científicas y libros de texto; como secundarias a Medline/PubMed, EMBASE, Web of Science, CINAHL, LILACS, IBECS, IME y CUIDEN; y como terciarias a la Colaboración Cochrane, guías de práctica clínica y metabuscadores como Tripdatabase y Epistemonikos."
+    "correct": "A",
+    "justification": "Un diseño mixto exige integrar ambos tipos de datos; añadir simplemente una pregunta abierta a una encuesta no basta para considerarlo un diseño mixto."
   },
   {
     "id": "BICE-global-28",
     "num": 28,
-    "question": "¿Cuál de las siguientes bases de datos se clasifica como fuente secundaria de ámbito nacional en la tabla del tema sobre búsquedas bibliográficas?",
+    "question": "¿A qué se refiere la fiabilidad de una medida en investigación educativa?",
     "options": {
-      "A": "IBECS.",
-      "B": "CINAHL.",
-      "C": "EMBASE.",
-      "D": "LILACS."
+      "A": "A la eficacia probada del pilotaje",
+      "B": "A la solidez de las interpretaciones",
+      "C": "A la consistencia de las puntuaciones",
+      "D": "A la generalización a toda la población"
     },
-    "correct": "A",
-    "justification": "Entre las fuentes secundarias nacionales citadas en el material figuran IBECS, IME y CUIDEN, mientras que Medline/PubMed, EMBASE, Web of Science, CINAHL y LILACS son internacionales."
+    "correct": "C",
+    "justification": "La fiabilidad se refiere a la consistencia de las medidas o puntuaciones. La validez se refiere a la solidez de las interpretaciones y a la evidencia de que representan el concepto medido."
   },
   {
     "id": "BICE-global-29",
     "num": 29,
-    "question": "¿En qué categoría de fuentes de información se incluyen los metabuscadores como Tripdatabase y Epistemonikos?",
+    "question": "¿Cuál es la función del pilotaje en un estudio de investigación?",
     "options": {
-      "A": "Fuentes primarias.",
-      "B": "Fuentes secundarias internacionales.",
-      "C": "Fuentes secundarias nacionales.",
-      "D": "Fuentes terciarias."
+      "A": "Demostrar la eficacia de la intervención",
+      "B": "Comprobar la viabilidad y detectar problemas",
+      "C": "Sustituir el análisis estadístico final",
+      "D": "Garantizar la causalidad entre variables"
     },
-    "correct": "D",
-    "justification": "Los metabuscadores (Tripdatabase y Epistemonikos), junto con la Colaboración Cochrane y las guías de práctica clínica (GuíaSalud y National Guideline Clearinghouse), se clasifican como fuentes terciarias."
+    "correct": "B",
+    "justification": "El pilotaje sirve para comprobar la viabilidad del estudio y detectar problemas en el procedimiento o instrumentos, pero no demuestra la eficacia de una intervención."
   },
   {
     "id": "BICE-global-30",
     "num": 30,
-    "question": "¿Qué tres estrategias señala el material para recuperar un tipo documental concreto durante la búsqueda bibliográfica?",
+    "question": "¿Qué tipo de artículo científico combina estadísticamente los resultados de estudios previos suficientemente comparables?",
     "options": {
-      "A": "Incluir términos propios del diseño buscado, aplicar filtros metodológicos y buscar selectivamente en repertorios especializados.",
-      "B": "Limitar la búsqueda a los últimos dos años, ordenar por relevancia y leer únicamente los resúmenes.",
-      "C": "Buscar solo en Google Académico, usar comillas en todas las palabras y excluir revisiones sistemáticas.",
-      "D": "Contactar directamente con los autores, revisar tesis doctorales inéditas y descartar artículos en inglés."
+      "A": "Revisión narrativa",
+      "B": "Metaanálisis",
+      "C": "Artículo teórico",
+      "D": "Estudio de caso"
     },
-    "correct": "A",
-    "justification": "Para recuperar un tipo documental concreto se puede: 1. Incluir términos propios del diseño o documento buscado; 2. Aplicar los filtros metodológicos correspondientes; y 3. Buscar de forma selectiva en repertorios especializados (como Cochrane Plus)."
+    "correct": "B",
+    "justification": "El metaanálisis combina estadísticamente resultados de estudios comparables. Una revisión sistemática explicita búsqueda, selección y síntesis, y puede no incluir metaanálisis."
   },
   {
     "id": "BICE-global-31",
     "num": 31,
-    "question": "En el diagrama de flujo de selección de estudios (como PRISMA), ¿qué fase sigue inmediatamente al cribado inicial de títulos y resúmenes?",
+    "question": "Si un texto está preparado y maquetado para su entrega a una revista científica, antes de la revisión editorial definitiva, ¿cómo se denomina?",
     "options": {
-      "A": "Identificación de registros en bases de datos y otras fuentes.",
-      "B": "Eliminación de duplicados antes del cribado.",
-      "C": "Inclusión final en el metaanálisis cuantitativo.",
-      "D": "Recuperación y lectura del texto completo para decidir la elegibilidad."
+      "A": "Artículo publicado",
+      "B": "Revisión sistemática",
+      "C": "Manuscrito",
+      "D": "Metaanálisis"
     },
-    "correct": "D",
-    "justification": "La secuencia del flujo de selección es: 1. Identificación; 2. Eliminación de duplicados; 3. Cribado inicial de títulos/resúmenes; 4. Recuperación y lectura del texto completo para decidir elegibilidad; 5. Registro de exclusiones a texto completo y motivos; y 6. Inclusión final en la síntesis."
+    "correct": "C",
+    "justification": "El manuscrito es el texto preparado para su entrega según los requisitos del destino; el artículo publicado es la versión ya difundida por la revista tras el proceso editorial."
   },
   {
     "id": "BICE-global-32",
     "num": 32,
-    "question": "¿Qué utilidad principal tienen los diagramas de flujo en una revisión sistemática según el material?",
+    "question": "En un artículo científico, ¿qué apartado responde a la pregunta «¿qué se encontró?»?",
     "options": {
-      "A": "Permiten calcular automáticamente el tamaño del efecto combinado de los estudios.",
-      "B": "Sustituyen la necesidad de evaluar el riesgo de sesgo de los artículos seleccionados.",
-      "C": "Permiten que el lector vea de forma transparente cuántos registros pasan de una fase a la siguiente y por qué se excluyen documentos.",
-      "D": "Sirven para ordenar alfabéticamente las referencias bibliográficas según normativa APA."
+      "A": "Resultados",
+      "B": "Método",
+      "C": "Introducción",
+      "D": "Discusión"
     },
-    "correct": "C",
-    "justification": "Los diagramas de flujo permiten que el lector vea de forma transparente cuántos registros pasan de una fase a la siguiente y por qué se excluyen documentos."
+    "correct": "A",
+    "justification": "El apartado de Resultados responde a «¿qué se encontró?», mientras que Introducción explica qué se investiga y por qué, Método cómo se hizo y Discusión qué significa."
   },
   {
     "id": "BICE-global-33",
     "num": 33,
-    "question": "¿Qué diferencia a una revisión sistemática de un metaanálisis?",
+    "question": "Marca la INCORRECTA sobre el apartado de Discusión de un informe de investigación:",
     "options": {
-      "A": "La revisión sistemática no requiere criterios explícitos de inclusión y el metaanálisis sí los exige.",
-      "B": "La revisión sistemática utiliza exclusivamente datos numéricos y el metaanálisis solo sintetiza estudios etnográficos.",
-      "C": "La revisión sistemática explicita la búsqueda, selección y síntesis de estudios, mientras que el metaanálisis combina estadísticamente resultados comparables.",
-      "D": "La revisión sistemática se publica en libros de texto y el metaanálisis únicamente en guías de práctica clínica."
+      "A": "Contrasta el hallazgo con estudios previos",
+      "B": "Confunde lo observado con las hipótesis posibles",
+      "C": "Examina explicaciones alternativas plausibles",
+      "D": "Valora cómo las muestras explican discrepancias"
     },
-    "correct": "C",
-    "justification": "La revisión sistemática explicita búsqueda, selección y síntesis, mientras que el metaanálisis combina estadísticamente resultados comparables."
+    "correct": "B",
+    "justification": "La discusión debe distinguir claramente lo observado en los datos de las explicaciones posibles, además de contrastar los hallazgos con la teoría y los estudios previos."
   },
   {
     "id": "BICE-global-34",
     "num": 34,
-    "question": "¿Qué medida ayuda a reducir errores y sesgos durante la selección y extracción de datos en una revisión bibliográfica?",
+    "question": "¿Cuál es la diferencia entre el identificador ORCID iD y el DOI?",
     "options": {
-      "A": "La extracción sistemática, la codificación y la verificación entre revisores.",
-      "B": "La selección rápida basada únicamente en el prestigio de la revista.",
-      "C": "La eliminación de todos los estudios que presenten resultados estadísticamente no significativos.",
-      "D": "La lectura individual realizada por un único investigador sin protocolo previo."
+      "A": "ORCID identifica la obra y DOI al autor",
+      "B": "DOI sustituye el resumen en la revisión",
+      "C": "Ambos identifican únicamente revistas científicas",
+      "D": "ORCID identifica a la persona y DOI la obra"
     },
-    "correct": "A",
-    "justification": "La extracción sistemática, la codificación y la verificación entre revisores reducen errores y sesgos en el proceso de revisión."
+    "correct": "D",
+    "justification": "El ORCID iD identifica a la persona (autor o investigador), mientras que el DOI permite localizar y compartir la obra mediante un enlace persistente."
   },
   {
     "id": "BICE-global-35",
     "num": 35,
-    "question": "¿Qué elementos fundamentales debe contemplar un diseño de investigación sólido?",
+    "question": "En el análisis de datos, ¿qué distingue a un parámetro de un estadístico?",
     "options": {
-      "A": "Preguntas e hipótesis claras, marco metodológico, participantes y muestra, técnicas e instrumentos, y control de variables.",
-      "B": "Únicamente la selección de una muestra superior a mil sujetos y un análisis estadístico multivariante.",
-      "C": "Un presupuesto cerrado, la aprobación ministerial previa y la garantía de resultados positivos.",
-      "D": "Exclusivamente entrevistas en profundidad y observación participante sin hipótesis previas."
+      "A": "El parámetro se calcula en la muestra",
+      "B": "El estadístico describe a la población",
+      "C": "El parámetro describe a la población",
+      "D": "El estadístico no admite incertidumbre"
     },
-    "correct": "A",
-    "justification": "Un diseño sólido contempla preguntas e hipótesis claras, marco metodológico (cuantitativo, cualitativo o mixto), participantes y muestra, técnicas e instrumentos, y control de variables."
+    "correct": "C",
+    "justification": "El parámetro describe a toda la población (por ejemplo, la media poblacional μ), mientras que el estadístico describe a la muestra observada (por ejemplo, x̄)."
   },
   {
     "id": "BICE-global-36",
     "num": 36,
-    "question": "¿Cuál es la diferencia esencial entre los enfoques de investigación cuantitativo, cualitativo y mixto?",
+    "question": "¿Qué representación gráfica permite comprobar de forma visual si una relación entre dos variables cuantitativas es lineal, monótona o curva?",
     "options": {
-      "A": "El cuantitativo no requiere diseño previo; el cualitativo exige asignación aleatoria; y el mixto prescinde de instrumentos.",
-      "B": "El cuantitativo se aplica solo en primaria; el cualitativo en secundaria; y el mixto en educación superior.",
-      "C": "El cuantitativo mide y analiza datos numéricos; el cualitativo interpreta experiencias y significados; el mixto integra ambos tipos de datos.",
-      "D": "El cuantitativo estudia casos únicos; el cualitativo generaliza a poblaciones; y el mixto es meramente teórico."
+      "A": "Tabla de contingencia",
+      "B": "Estructura de embudo",
+      "C": "Lista de verificación",
+      "D": "Diagrama de dispersión"
     },
-    "correct": "C",
-    "justification": "El enfoque cuantitativo mide y analiza datos numéricos; el cualitativo interpreta experiencias y significados; y el mixto integra ambos."
+    "correct": "D",
+    "justification": "El diagrama de dispersión muestra si una relación entre cantidades es lineal, monótona o curva. La tabla de contingencia permite estudiar relaciones entre variables categóricas."
   },
   {
     "id": "BICE-global-37",
     "num": 37,
-    "question": "¿Cuál es la diferencia central entre un diseño experimental y un diseño cuasi-experimental?",
+    "question": "En una tabla y una figura dentro de un artículo científico, ¿qué función cumple principalmente la tabla?",
     "options": {
-      "A": "El diseño experimental manipula variables y el cuasi-experimental se limita a observar sin intervenir.",
-      "B": "El diseño experimental utiliza datos cualitativos y el cuasi-experimental emplea datos numéricos.",
-      "C": "La asignación aleatoria de los participantes a los grupos, presente en el experimento y ausente en el cuasi-experimento.",
-      "D": "El diseño experimental se realiza en aulas reales y el cuasi-experimental exclusivamente en laboratorios."
+      "A": "Sustituir por completo el texto narrativo",
+      "B": "Hacer visibles tendencias sin mostrar cifras",
+      "C": "Permitir consultar los valores exactos",
+      "D": "Ocultar los resultados no significativos"
     },
     "correct": "C",
-    "justification": "La diferencia central entre experimento y cuasi-experimento es la asignación aleatoria. Por su parte, el diseño no experimental observa sin manipular variables."
+    "justification": "Texto, tablas y figuras se complementan: la tabla permite consultar valores exactos, mientras que la figura hace visibles asociaciones, distribuciones, evoluciones o etapas."
   },
   {
     "id": "BICE-global-38",
     "num": 38,
-    "question": "¿Qué caracteriza a un diseño de investigación no experimental?",
+    "question": "Al redactar el apartado de Resultados de un estudio, ¿qué debe hacerse respecto a los análisis previstos que resultaron no significativos?",
     "options": {
-      "A": "Observa los fenómenos tal y como se dan sin manipular variables.",
-      "B": "Asigna aleatoriamente a los estudiantes a distintos tratamientos educativos.",
-      "C": "Utiliza grupos ya formados para aplicar una intervención pedagógica controlada.",
-      "D": "Demuestra relaciones directas de causa y efecto mediante correlación bivariada."
+      "A": "Omitirlos para acortar el manuscrito",
+      "B": "Informar de ellos igualmente",
+      "C": "Moverlos a la sección de referencias",
+      "D": "Sustituirlos por hipótesis nuevas"
     },
-    "correct": "A",
-    "justification": "El diseño no experimental observa sin manipular variables, a diferencia de los diseños experimentales y cuasi-experimentales."
+    "correct": "B",
+    "justification": "En los resultados se sigue el orden de los objetivos y se informa de los análisis previstos aunque den resultados imprecisos o no significativos."
   },
   {
     "id": "BICE-global-39",
     "num": 39,
-    "question": "En relación con el análisis de datos y el muestreo, ¿qué afirmación es correcta según el material?",
+    "question": "¿Por qué se afirma que el método científico es replicable?",
     "options": {
-      "A": "Una correlación elevada demuestra causalidad directa y una muestra grande garantiza siempre representatividad.",
-      "B": "Una muestra grande elimina cualquier sesgo de selección y convierte la correlación en causalidad.",
-      "C": "La correlación solo puede calcularse en diseños experimentales y la representatividad depende únicamente del tamaño.",
-      "D": "La correlación indica asociación, no causalidad; y una muestra grande tampoco garantiza representatividad."
+      "A": "Porque siempre obtiene el mismo valor exacto",
+      "B": "Porque otro equipo puede repetir el procedimiento",
+      "C": "Porque solo usa diseños experimentales puros",
+      "D": "Porque evita formular preguntas previas"
     },
-    "correct": "D",
-    "justification": "El material destaca explícitamente que la correlación indica asociación, no causalidad, y que una muestra grande tampoco garantiza representatividad."
+    "correct": "B",
+    "justification": "El método científico es sistemático (sigue etapas definidas) y replicable porque otra investigación puede repetir el procedimiento para comprobar los resultados."
   },
   {
     "id": "BICE-global-40",
     "num": 40,
-    "question": "¿Qué tipo de diseño emplearon Mullender-Wijnsma et al. (2016) en su estudio con 499 escolares y qué resultados obtuvieron?",
+    "question": "¿Qué componente del apartado de Método debe incluir el consentimiento informado, la protección de datos y la revisión ética?",
     "options": {
-      "A": "Un estudio de caso cualitativo; observaron mejoras en lectura pero no en matemáticas.",
-      "B": "Un ensayo controlado aleatorizado por conglomerados; el grupo de intervención mejoró más en matemáticas y ortografía, sin diferencias en lectura.",
-      "C": "Un diseño no experimental transversal; no encontraron diferencias en ninguna materia evaluada.",
-      "D": "Un estudio fenomenológico; los alumnos expresaron mayor motivación pero empeoraron en ortografía."
+      "A": "Participantes",
+      "B": "Instrumentos y medidas",
+      "C": "Procedimiento",
+      "D": "Análisis de datos"
     },
-    "correct": "B",
-    "justification": "Mullender-Wijnsma et al. (2016) realizaron un ensayo controlado aleatorizado por conglomerados asignando clases aleatoriamente a actividad física integrada o enseñanza habitual; el grupo de intervención mejoró más en matemáticas y ortografía, sin diferencias en lectura."
+    "correct": "C",
+    "justification": "El Procedimiento reconstruye la secuencia desde el reclutamiento hasta la última medida e incluye el consentimiento, la protección de datos y la revisión ética correspondiente."
   },
   {
     "id": "BICE-global-41",
     "num": 41,
-    "question": "¿Qué alcance y limitaciones presenta el estudio cualitativo de Fuchs (2022) con 27 universitarios tailandeses sobre el uso académico de redes sociales?",
+    "question": "¿Cuáles son las tres funciones principales que cumple el informe de investigación?",
     "options": {
-      "A": "Demuestra estadísticamente que las redes sociales mejoran el rendimiento académico en todas las universidades.",
-      "B": "Permite generalizar los resultados a la educación secundaria europea gracias al uso de entrevistas semiestructuradas.",
-      "C": "Establece una relación causal entre el tiempo de conexión a redes y las calificaciones finales mediante un diseño cuasi-experimental.",
-      "D": "Explica percepciones sobre comunicación, privacidad y accesibilidad del profesorado en ese contexto, pero no demuestra mejora del aprendizaje ni representa estadísticamente a todo el alumnado."
+      "A": "Comunicar, evaluar y dejar constancia",
+      "B": "Publicar, financiar y replicar",
+      "C": "Correlacionar, predecir y controlar",
+      "D": "Explorar, teorizar y legislar"
     },
-    "correct": "D",
-    "justification": "El estudio de Fuchs (2022) explica percepciones en ese contexto concreto sobre comunicación, privacidad y accesibilidad docente, pero no demuestra que las redes mejoren el aprendizaje ni representa estadísticamente a todo el alumnado."
+    "correct": "A",
+    "justification": "El informe cumple tres funciones: comunicar el estudio, permitir que se evalúe y dejar constancia para que otros puedan revisarlo, citarlo o continuarlo."
   },
   {
     "id": "BICE-global-42",
     "num": 42,
-    "question": "¿Qué diseño cualitativo procede de la antropología y estudia prácticas, valores y normas de una cultura o grupo social mediante observación y participación prolongada?",
+    "question": "Si un docente revisa la estructura de embudo de la introducción de un artículo, ¿qué elemento corresponde al primer paso?",
     "options": {
-      "A": "Fenomenología.",
-      "B": "Teoría fundamentada.",
-      "C": "Etnografía.",
-      "D": "Diseño experimental por conglomerados."
+      "A": "Tema general",
+      "B": "Justificación del estudio",
+      "C": "Relación entre variables",
+      "D": "Objetivo e hipótesis"
     },
-    "correct": "C",
-    "justification": "La etnografía procede de la antropología y estudia prácticas, valores y normas de una cultura o grupo social mediante observación y participación en el entorno, a menudo durante períodos prolongados."
+    "correct": "A",
+    "justification": "La introducción sigue una estructura de embudo cuyo primer paso es el tema general: qué problema se estudia, a qué población o contexto afecta y por qué merece atención."
   },
   {
     "id": "BICE-global-43",
     "num": 43,
-    "question": "Un investigador desea comprender en profundidad cómo experimenta el alumnado de Bachillerato el estrés durante los exámenes y qué sentimientos y estrategias de afrontamiento desarrolla. ¿Qué diseño cualitativo es el más adecuado?",
+    "question": "En la introducción de un artículo científico, ¿en qué paso se agrupan los antecedentes por ideas destacando coincidencias, discrepancias y límites de estudios previos?",
     "options": {
-      "A": "Etnografía.",
-      "B": "Fenomenología.",
-      "C": "Ensayo controlado aleatorizado.",
-      "D": "Metaanálisis."
+      "A": "Tema general",
+      "B": "Relación entre variables",
+      "C": "Variables o conceptos",
+      "D": "Objetivo e hipótesis"
     },
     "correct": "B",
-    "justification": "La fenomenología busca comprender las experiencias subjetivas y el significado que las personas atribuyen a los acontecimientos (como vivir el estrés durante los exámenes), recurriendo habitualmente a entrevistas profundas."
+    "justification": "El tercer paso de la estructura de embudo (relación entre variables) presenta la evidencia existente agrupando los antecedentes por ideas, destacando coincidencias, discrepancias y límites."
   },
   {
     "id": "BICE-global-44",
     "num": 44,
-    "question": "¿Cuál es el propósito principal de la Teoría Fundamentada (Grounded Theory)?",
+    "question": "En la introducción de un estudio, ¿cuándo debe indicarse una dirección concreta en la hipótesis?",
     "options": {
-      "A": "Generar una teoría a partir de los datos recopilados analizando patrones emergentes.",
-      "B": "Aplicar y confirmar una teoría psicológica previa mediante cuestionarios estandarizados.",
-      "C": "Evaluar la viabilidad técnica de una aplicación digital antes de su comercialización.",
-      "D": "Comparar el rendimiento académico de dos centros escolares mediante pruebas pretest-postest."
+      "A": "Siempre en todos los estudios",
+      "B": "Solo en diseños cualitativos",
+      "C": "Nunca en investigaciones educativas",
+      "D": "Solo si se justifica"
     },
-    "correct": "A",
-    "justification": "La teoría fundamentada pretende generar una teoría a partir de los datos, en lugar de aplicar una teoría previa, recopilando información y analizando patrones emergentes para construir una explicación."
+    "correct": "D",
+    "justification": "La hipótesis anticipa una respuesta comprobable y fundamentada, y solo indica una dirección concreta cuando está justificada."
   },
   {
     "id": "BICE-global-45",
     "num": 45,
-    "question": "¿Qué caracteriza a la investigación-acción en el ámbito educativo?",
+    "question": "¿Qué componente del apartado de Método explica el reclutamiento, los criterios de inclusión y exclusión y la asignación de grupos?",
     "options": {
-      "A": "Es un diseño estrictamente observacional donde investigadores externos evalúan al profesorado sin intervenir.",
-      "B": "Es un protocolo de revisión bibliográfica destinado a sintetizar guías de práctica clínica.",
-      "C": "Es una técnica estadística utilizada para corregir el error de tipo I en comparaciones múltiples.",
-      "D": "Es un enfoque colaborativo en el que investigadores y participantes identifican un problema, aplican una solución y evalúan el proceso para mejorar la práctica."
+      "A": "Diseño",
+      "B": "Instrumentos y medidas",
+      "C": "Participantes",
+      "D": "Análisis de datos"
     },
-    "correct": "D",
-    "justification": "La investigación-acción es un enfoque colaborativo en el que investigadores y participantes identifican un problema, ponen en marcha una solución y evalúan el proceso para mejorar la práctica."
+    "correct": "C",
+    "justification": "El componente de Participantes describe población, contexto, reclutamiento, criterios de inclusión y exclusión, formación o asignación de grupos y número reclutado y analizado."
   },
   {
     "id": "BICE-global-46",
     "num": 46,
-    "question": "Si un investigador aplica un cuestionario cuantitativo cerrado y añade al final una única pregunta abierta, ¿puede considerarse un diseño mixto riguroso según el material?",
+    "question": "Si en un artículo se detalla el cálculo y significado de las puntuaciones, las adaptaciones y las evidencias de fiabilidad y validez, ¿en qué apartado del Método se incluye?",
     "options": {
-      "A": "Sí, porque recoge simultáneamente información numérica y textual.",
-      "B": "No, a menos que la muestra supere los quinientos participantes.",
-      "C": "Sí, siempre que la pregunta abierta se analice mediante teoría fundamentada.",
-      "D": "No, porque un diseño mixto exige integrar ambos tipos de datos y añadir una pregunta abierta a una encuesta no basta."
+      "A": "Participantes",
+      "B": "Análisis de datos",
+      "C": "Procedimiento",
+      "D": "Instrumentos y medidas"
     },
     "correct": "D",
-    "justification": "El material especifica que un diseño mixto exige integrar los dos tipos de datos (cuantitativos y cualitativos) y que añadir una pregunta abierta a una encuesta no basta."
+    "justification": "Instrumentos y medidas identifica la variable, el instrumento, los ítems, el cálculo y significado de las puntuaciones, las traducciones o adaptaciones y las evidencias de fiabilidad y validez."
   },
   {
     "id": "BICE-global-47",
     "num": 47,
-    "question": "¿Qué diferencia establece el material entre validez, fiabilidad y pilotaje?",
+    "question": "Marca la INCORRECTA sobre el componente de Análisis de datos en el apartado de Método:",
     "options": {
-      "A": "La validez se refiere a la solidez de las interpretaciones; la fiabilidad a la consistencia de las medidas; y el pilotaje comprueba la viabilidad y detecta problemas sin demostrar eficacia.",
-      "B": "La validez es la consistencia de las medidas; la fiabilidad es la solidez de las interpretaciones; y el pilotaje demuestra la eficacia del tratamiento.",
-      "C": "La validez mide el tamaño del efecto; la fiabilidad calcula el p-valor; y el pilotaje sustituye al grupo control.",
-      "D": "La validez y la fiabilidad son sinónimos estadísticos, mientras que el pilotaje es el análisis final de datos."
+      "A": "Omite los datos ausentes y exclusiones",
+      "B": "Identifica el programa y versión usados",
+      "C": "Distingue análisis previstos y exploratorios",
+      "D": "Vincula cada objetivo con su técnica"
     },
     "correct": "A",
-    "justification": "La validez se refiere a la solidez de las interpretaciones; la fiabilidad, a la consistencia de las medidas; y el pilotaje comprueba viabilidad y detecta problemas, pero no demuestra eficacia."
+    "justification": "El análisis de datos debe describir explícitamente el cálculo de puntuaciones, los datos ausentes, las exclusiones, los supuestos, las estimaciones y los contrastes."
   },
   {
     "id": "BICE-global-48",
     "num": 48,
-    "question": "¿Qué estudio citado en el material ejemplifica un diseño cuasi-experimental de actividades de refuerzo con grupos de dos escuelas?",
+    "question": "¿Qué aspecto del estudio condiciona principalmente la posibilidad de generalizar los resultados?",
     "options": {
-      "A": "Brown et al. (2025).",
-      "B": "Mullender-Wijnsma et al. (2016).",
-      "C": "Case-Smith et al. (2012).",
-      "D": "Asio y Jimenez (2020)."
+      "A": "El idioma de difusión",
+      "B": "El número de tablas incluidas",
+      "C": "La extensión de la discusión",
+      "D": "La selección de la muestra"
     },
     "correct": "D",
-    "justification": "Asio y Jimenez (2020) ilustran en el material un diseño cuasi-experimental de actividades de refuerzo con grupos de dos escuelas."
+    "justification": "La selección de la muestra condiciona y delimita a quién se pueden generalizar los resultados, mientras que el diseño delimita qué se puede atribuir a una causa."
   },
   {
     "id": "BICE-global-49",
     "num": 49,
-    "question": "¿Qué tipo de estudio realizaron Case-Smith et al. (2012) sobre un programa de escritura y qué precisión aclara el material?",
+    "question": "¿Qué aspecto de la investigación delimita hasta qué punto se puede atribuir un cambio a una causa?",
     "options": {
-      "A": "Una etnografía educativa en dos centros de secundaria durante un curso completo.",
-      "B": "Un ensayo controlado aleatorizado doble ciego con grupo control en lista de espera.",
-      "C": "Un estudio con un grupo y pretest-postest-seguimiento, aclarando que no es un diseño de retirada.",
-      "D": "Un metaanálisis sobre dificultades de aprendizaje en la lectoescritura."
+      "A": "El diseño de investigación",
+      "B": "La selección de la muestra",
+      "C": "La difusión del informe",
+      "D": "El tamaño de la introducción"
     },
-    "correct": "C",
-    "justification": "Case-Smith et al. (2012) evaluaron un programa de escritura con un grupo y pretest-postest-seguimiento, precisando el material que no es un diseño de retirada."
+    "correct": "A",
+    "justification": "El diseño delimita qué se puede atribuir a una causa y hasta dónde llegan las conclusiones del estudio."
   },
   {
     "id": "BICE-global-50",
     "num": 50,
-    "question": "¿Qué aportación corresponde a la RAND Corporation en la década de 1950 según los apuntes?",
+    "question": "Si una investigadora difunde los resultados de su estudio en un blog para familias, ¿qué debe hacer al adaptar el lenguaje al público?",
     "options": {
-      "A": "La publicación de los Standards for Educational and Psychological Testing.",
-      "B": "La creación de la declaración PRISMA para revisiones sistemáticas.",
-      "C": "El desarrollo inicial del método Delphi.",
-      "D": "La formulación de la corrección de Bonferroni."
+      "A": "Eliminar los límites del estudio",
+      "B": "Omitir la fuente original",
+      "C": "Exagerar la generalización obtenida",
+      "D": "Conservar la fuente y los límites"
     },
-    "correct": "C",
-    "justification": "A la RAND Corporation (década de 1950) se le atribuye el desarrollo inicial del método Delphi."
+    "correct": "D",
+    "justification": "Al difundir los resultados se adapta el lenguaje al público destinatario, pero deben conservarse la fuente y los límites del estudio."
   },
   {
     "id": "BICE-global-51",
     "num": 51,
-    "question": "¿Qué organismo y año publicaron los 'Standards for Educational and Psychological Testing', citados para distinguir fiabilidad y validez?",
+    "question": "¿Qué orientación busca regularidades generales en lugar de comprender la singularidad y el contexto?",
     "options": {
-      "A": "AERA, APA y NCME (2014).",
-      "B": "OCDE (2026).",
-      "C": "Colaboración Cochrane (2024).",
-      "D": "National Library of Medicine (2026)."
+      "A": "Nomotética",
+      "B": "Idiográfica",
+      "C": "Fenomenológica",
+      "D": "Etnográfica"
     },
     "correct": "A",
-    "justification": "AERA, APA y NCME (2014) publicaron los Standards for Educational and Psychological Testing, empleados en el material para la distinción entre fiabilidad y validez."
+    "justification": "La orientación nomotética, habitual en el enfoque cuantitativo, busca regularidades; la idiográfica, habitual en el cualitativo, busca comprender la singularidad y el contexto."
   },
   {
     "id": "BICE-global-52",
     "num": 52,
-    "question": "¿Qué ejemplo de investigación comparativa internacional aparece citado en el material con fecha de 2026?",
+    "question": "Un estudio busca comprender la singularidad de un aula concreta y el significado que el alumnado otorga a sus normas. ¿Qué orientación adopta?",
     "options": {
-      "A": "Sun et al. (2022), protocolo sobre ejercicio y TDAH.",
-      "B": "OCDE (2026), PISA 2025 Results (Volume I).",
-      "C": "Asgari et al. (2021), comparación de COPUS, PORTAAL y DART.",
-      "D": "Rabgay y Kidman (2023), docentes de ciencias en Bután."
+      "A": "Idiográfica",
+      "B": "Nomotética",
+      "C": "Experimental",
+      "D": "Correlacional"
     },
-    "correct": "B",
-    "justification": "OCDE (2026), PISA 2025 Results (Volume I), es utilizado en el material como ejemplo de investigación comparativa."
+    "correct": "A",
+    "justification": "La orientación idiográfica busca comprender la singularidad y el contexto, siendo característica del enfoque cualitativo."
   },
   {
     "id": "BICE-global-53",
     "num": 53,
-    "question": "¿Qué técnica cualitativa emplearon Schilling, Hirschberger y Kauffeld (2024) para explorar expectativas ante herramientas digitales de acogida?",
+    "question": "En un diseño experimental que evalúa el efecto de una nueva metodología sobre el rendimiento académico, ¿qué papel cumple el rendimiento académico?",
     "options": {
-      "A": "Grupos focales.",
-      "B": "Observación participante encubierta.",
-      "C": "Análisis documental de diarios personales.",
-      "D": "Entrevistas estructuradas telefónicas."
+      "A": "Variable independiente",
+      "B": "Grupo de control",
+      "C": "Variable extraña",
+      "D": "Variable dependiente"
     },
-    "correct": "A",
-    "justification": "Schilling, Hirschberger y Kauffeld (2024) utilizaron grupos focales sobre expectativas ante herramientas digitales de acogida."
+    "correct": "D",
+    "justification": "La variable dependiente (VD) es el resultado cuyo cambio se mide, como el rendimiento académico. La nueva metodología manipulada es la variable independiente (VI)."
   },
   {
     "id": "BICE-global-54",
     "num": 54,
-    "question": "¿Qué ilustra el trabajo de Brown et al. (2025) sobre 'Foodbot Factory'?",
+    "question": "En un estudio experimental, ¿cómo se denomina al grupo que no recibe la intervención o continúa con el tratamiento habitual?",
     "options": {
-      "A": "Una revisión sistemática con diagrama PRISMA.",
-      "B": "Un metaanálisis de intervenciones nutricionales.",
-      "C": "Un estudio piloto de viabilidad.",
-      "D": "Un diseño cuasi-experimental de series temporales."
+      "A": "Grupo experimental",
+      "B": "Variable confusora",
+      "C": "Grupo de control",
+      "D": "Muestra aleatoria"
     },
     "correct": "C",
-    "justification": "Brown et al. (2025) es citado como ejemplo de estudio piloto de viabilidad de Foodbot Factory."
+    "justification": "El grupo de control no recibe la intervención experimental o continúa con el tratamiento habitual, sirviendo como condición de referencia frente al grupo experimental."
   },
   {
     "id": "BICE-global-55",
     "num": 55,
-    "question": "¿De qué factores depende la elección del diseño de investigación en educación?",
+    "question": "¿Cuál es la función principal de la asignación aleatoria en un experimento puro?",
     "options": {
-      "A": "Únicamente de la disponibilidad de software de análisis cualitativo en el departamento universitario.",
-      "B": "Exclusivamente de la preferencia estadística del investigador y del número de páginas permitidas por la revista.",
-      "C": "Del propósito del estudio, del control posible sobre las variables, del contexto, de los recursos y de las exigencias éticas.",
-      "D": "De la antigüedad de las referencias bibliográficas y del idioma en que se redacte el resumen."
+      "A": "Reducir el sesgo de selección",
+      "B": "Aumentar la validez externa siempre",
+      "C": "Eliminar todas las variables dependientes",
+      "D": "Evitar el uso de grupo control"
     },
-    "correct": "C",
-    "justification": "La elección del diseño de investigación depende del propósito del estudio, del control posible sobre las variables, del contexto, de los recursos y de las exigencias éticas."
+    "correct": "A",
+    "justification": "La asignación aleatoria reduce el sesgo de selección y equilibra factores previos entre los grupos en promedio."
   },
   {
     "id": "BICE-global-56",
     "num": 56,
-    "question": "¿Qué tres funciones cumple el informe de investigación científica?",
+    "question": "Un investigador evalúa un programa en dos clases ya formadas de un instituto porque no es posible aleatorizar al alumnado. ¿Qué diseño emplea?",
     "options": {
-      "A": "Sustituir la recogida de datos, ocultar las limitaciones metodológicas y asegurar financiación futura.",
-      "B": "Comunicar el estudio, permitir que se evalúe y dejar constancia para que otros puedan revisarlo, citarlo o continuarlo.",
-      "C": "Resumir opiniones docentes, evitar la revisión por pares y difundir datos personales de los participantes.",
-      "D": "Establecer leyes educativas obligatorias, evaluar al profesorado y clasificar centros escolares."
+      "A": "Experimental puro",
+      "B": "Cuasi-experimental",
+      "C": "Fenomenológico",
+      "D": "Descriptivo"
     },
     "correct": "B",
-    "justification": "El informe cumple tres funciones: comunicar el estudio, permitir que se evalúe y dejar constancia para que otros puedan revisarlo, citarlo o continuarlo."
+    "justification": "Los diseños cuasi-experimentales evalúan una intervención sin asignación aleatoria porque los grupos ya existen o se seleccionan según características previas."
   },
   {
     "id": "BICE-global-57",
     "num": 57,
-    "question": "¿A qué cuatro preguntas responden respectivamente las secciones de Introducción, Método, Resultados y Discusión de un artículo científico?",
+    "question": "Si en un diseño de retirada el tratamiento se introduce, se retira y se vuelve a introducir (A-B-A-B) para comprobar si el efecto aparece y desaparece de forma consistente, ¿qué se logra?",
     "options": {
-      "A": "Cómo se hizo; qué se investiga; qué significa; y qué se encontró.",
-      "B": "Quién financia; qué muestras se descartaron; qué programas se usaron; y dónde se publica.",
-      "C": "Qué teorías existen; qué hipótesis fallaron; qué tablas se incluyen; y qué autores se citan.",
-      "D": "Qué se investiga y por qué; cómo se hizo; qué se encontró; y qué significa."
+      "A": "Sustituir la definición operacional",
+      "B": "Asegurar la validez externa",
+      "C": "Fortalecer la inferencia causal",
+      "D": "Reducir el tiempo de medición"
     },
-    "correct": "D",
-    "justification": "Introducción, método, resultados y discusión responden a cuatro preguntas: qué se investiga y por qué (Introducción), cómo se hizo (Método), qué se encontró (Resultados) y qué significa (Discusión)."
+    "correct": "C",
+    "justification": "En el diseño de tratamiento repetido A-B-A-B, si los cambios aparecen al introducir el tratamiento y desaparecen al retirarlo de forma consistente, se fortalece la inferencia causal."
   },
   {
     "id": "BICE-global-58",
     "num": 58,
-    "question": "En un informe de investigación, ¿qué aspecto condiciona la generalización de los hallazgos y qué delimita la atribución causal?",
+    "question": "Un estudio realiza numerosas mediciones antes y después de implantar una medida escolar para examinar cambios de nivel o tendencia, sin retirarla. ¿Qué variante es?",
     "options": {
-      "A": "El número de tablas condiciona la generalización, y el título del artículo delimita la causalidad.",
-      "B": "El estilo de citación condiciona la generalización, y la extensión de la discusión delimita la causalidad.",
-      "C": "La selección de la muestra condiciona la generalización, y el diseño delimita qué se puede atribuir a una causa.",
-      "D": "El diseño condiciona la generalización estadística, y la selección de la muestra demuestra causalidad directa."
+      "A": "Series temporales interrumpidas",
+      "B": "Tratamiento repetido A-B-A-B",
+      "C": "Diseño transversal descriptivo",
+      "D": "Teoría fundamentada"
     },
-    "correct": "C",
-    "justification": "La selección de la muestra condiciona la generalización, mientras que el diseño delimita qué se puede atribuir a una causa."
+    "correct": "A",
+    "justification": "Las series temporales interrumpidas realizan numerosas mediciones antes y después de introducir una intervención para examinar cambios de nivel o tendencia, sin exigir retirar el tratamiento."
   },
   {
     "id": "BICE-global-59",
     "num": 59,
-    "question": "¿Cómo se complementan el texto, las tablas y las figuras en un informe de investigación?",
+    "question": "Marca la CORRECTA sobre los estudios descriptivos:",
     "options": {
-      "A": "El texto repite todos los números de las tablas, las tablas resumen la discusión y las figuras sustituyen la bibliografía.",
-      "B": "El texto destaca el hallazgo principal, la tabla permite consultar valores exactos y la figura hace visibles asociaciones, distribuciones, evoluciones o etapas.",
-      "C": "Las tablas solo se usan en estudios cualitativos, las figuras en revisiones narrativas y el texto en apéndices.",
-      "D": "El texto explica el método, las tablas presentan la introducción y las figuras muestran los agradecimientos."
+      "A": "Describen características sin explicar causas",
+      "B": "Explican las causas del fenómeno estudiado",
+      "C": "Manipulan deliberadamente la variable independiente",
+      "D": "Exigen asignación aleatoria de participantes"
     },
-    "correct": "B",
-    "justification": "Texto, tablas y figuras se complementan: el texto destaca el hallazgo, la tabla permite consultar valores exactos y la figura hace visibles asociaciones, distribuciones, evoluciones o etapas."
+    "correct": "A",
+    "justification": "Los estudios descriptivos detallan las características de una población o fenómeno y ofrecen una imagen detallada de la situación, sin explicar sus causas."
   },
   {
     "id": "BICE-global-60",
     "num": 60,
-    "question": "Al revisar la lista final de referencias según APA 7, ¿qué excepción existe respecto a la correspondencia bidireccional entre citas y referencias?",
+    "question": "En un diseño mixto, ¿qué es cierto respecto a la triangulación de métodos y fuentes?",
     "options": {
-      "A": "Las comunicaciones personales.",
-      "B": "Los libros de texto clásicos.",
-      "C": "Los artículos de revista con DOI.",
-      "D": "Las guías de práctica clínica."
+      "A": "Garantiza por sí sola validez y fiabilidad",
+      "B": "Solo resulta útil cuando hay coincidencia",
+      "C": "Elimina cualquier sesgo compartido entre fuentes",
+      "D": "Permite comprobar coincidencias y estudiar discrepancias"
     },
-    "correct": "A",
-    "justification": "Al revisar la lista final debe comprobarse en ambos sentidos que citas y referencias se corresponden, siendo las comunicaciones personales una excepción (se citan en el texto pero no van en la lista de referencias)."
+    "correct": "D",
+    "justification": "La triangulación permite comprobar coincidencias y estudiar discrepancias. No garantiza por sí sola validez ni fiabilidad porque varias fuentes pueden compartir sesgos."
   },
   {
     "id": "BICE-global-61",
     "num": 61,
-    "question": "¿Cómo se ordena la lista de referencias en APA 7 y cómo se diferencian dos obras distintas de la misma autoría publicadas en el mismo año?",
+    "question": "Si una investigadora recoge encuestas sobre estrés académico y, al mismo tiempo, realiza entrevistas en profundidad para integrar ambos datos al final, ¿qué diseño mixto usa?",
     "options": {
-      "A": "Por orden de aparición en el texto, diferenciándolas con números romanos (I, II).",
-      "B": "Cronológicamente de más reciente a más antigua, añadiendo un asterisco al título.",
-      "C": "Alfabéticamente, diferenciando con letras minúsculas (a, b...) tras el año las obras distintas con la misma autoría y año.",
-      "D": "Agrupadas por tipo de fuente (libros primero, artículos después) sin marcas adicionales."
+      "A": "Secuencial explicativo",
+      "B": "Concurrente o simultáneo",
+      "C": "Secuencial exploratorio",
+      "D": "Experimental puro"
     },
-    "correct": "C",
-    "justification": "La lista de referencias en APA 7 se ordena alfabéticamente y se diferencian con a, b… las obras distintas con la misma autoría y año."
+    "correct": "B",
+    "justification": "El diseño mixto concurrente o simultáneo recoge datos cuantitativos y cualitativos al mismo tiempo (CUAN + CUAL) y los integra al final."
   },
   {
     "id": "BICE-global-62",
     "num": 62,
-    "question": "¿Cuáles son las especificaciones básicas de formato general del estilo APA 7 recogidas en el material?",
+    "question": "¿Qué tipo de pregunta de investigación pretende conocer si una intervención produce un cambio?",
     "options": {
-      "A": "Márgenes de 2,54 cm, sangrías habituales y francesa de 1,27 cm, interlineado doble y cinco niveles de encabezados.",
-      "B": "Márgenes de 3 cm, sangría de primera línea de 2 cm, interlineado sencillo y tres niveles de encabezados.",
-      "C": "Márgenes de 2 cm, sin sangría en referencias, interlineado 1,5 y cuatro niveles de encabezados.",
-      "D": "Márgenes de 2,54 cm, sangría derecha de 1,27 cm, interlineado doble y seis niveles de encabezados."
+      "A": "Descriptiva",
+      "B": "Correlacional",
+      "C": "Exploratoria",
+      "D": "Causal"
     },
-    "correct": "A",
-    "justification": "El estilo APA 7 establece márgenes de 2,54 cm, sangrías habituales y francesa de 1,27 cm, interlineado doble y cinco niveles de encabezados."
+    "correct": "D",
+    "justification": "Las preguntas causales pretenden conocer si una intervención produce un cambio y requieren diseños experimentales o cuasi-experimentales según la posibilidad de aleatorizar y controlar."
   },
   {
     "id": "BICE-global-63",
     "num": 63,
-    "question": "En una referencia de artículo de revista según APA 7: 'Apellido, A. A. (Año). Título del artículo. Título de la revista, 12(3), 45–60. https://doi.org/xxxxx', ¿qué elementos va en cursiva?",
+    "question": "Si un equipo quiere responder a una pregunta exploratoria sobre cómo se vive un fenómeno poco estudiado, ¿qué diseño resulta más adecuado?",
     "options": {
-      "A": "El título del artículo y el número del ejemplar (3).",
-      "B": "El título de la revista y el volumen (12).",
-      "C": "Los apellidos del autor y el enlace DOI.",
-      "D": "Únicamente el título del artículo."
+      "A": "Experimental",
+      "B": "Correlacional",
+      "C": "Descriptivo por encuesta",
+      "D": "Cualitativo"
     },
-    "correct": "B",
-    "justification": "En la plantilla de artículo de revista de APA 7, el título de la revista y el volumen (12) se escriben en cursiva, mientras que el título del artículo, el número entre paréntesis (3) y las páginas van en redonda."
+    "correct": "D",
+    "justification": "Para preguntas exploratorias sobre cómo se vive o comprende un fenómeno complejo o poco estudiado, el diseño adecuado es el cualitativo."
   },
   {
     "id": "BICE-global-64",
     "num": 64,
-    "question": "¿En qué apartado del manuscrito deben incluirse la financiación, los conflictos de intereses y la disponibilidad de datos?",
+    "question": "Marca la INCORRECTA sobre el grado de control y manipulación según el diseño:",
     "options": {
-      "A": "En las Declaraciones.",
-      "B": "En los Agradecimientos.",
-      "C": "En el Apéndice o suplemento.",
-      "D": "En la Introducción."
+      "A": "No experimental implica manipulación alta",
+      "B": "Cuasi-experimental implica grado moderado",
+      "C": "No experimental implica grado bajo o nulo",
+      "D": "Experimental implica grado alto"
     },
     "correct": "A",
-    "justification": "En las Declaraciones se incluye la financiación, la contribución de cada firmante si se pide, los conflictos de intereses, la disponibilidad de datos y materiales y la información ética cuando corresponda."
+    "justification": "En el diseño no experimental el grado de intervención es bajo o nulo porque se observan y miden variables sin intervenir ni manipularlas."
   },
   {
     "id": "BICE-global-65",
     "num": 65,
-    "question": "¿Qué contenido corresponde ubicar en el Apéndice o suplemento de un informe de investigación?",
+    "question": "¿Qué define la validez interna de un diseño de investigación?",
     "options": {
-      "A": "Los resultados principales y las conclusiones centrales del estudio.",
-      "B": "Instrucciones extensas, instrumentos autorizados o análisis complementarios, remitiendo a ellos desde el cuerpo del texto.",
-      "C": "El reconocimiento a los apoyos y colaboraciones institucionales recibidas.",
-      "D": "La lista alfabética de referencias bibliográficas citadas en el marco teórico."
+      "A": "La confianza en que el cambio se debe a la VI",
+      "B": "La aplicación de resultados a otros centros",
+      "C": "La consistencia entre distintas mediciones",
+      "D": "La facilidad para reclutar participantes"
     },
-    "correct": "B",
-    "justification": "Al apéndice o suplemento van instrucciones extensas, instrumentos autorizados o análisis complementarios, conservando el cuerpo lo imprescindible para entender el diseño y los resultados."
+    "correct": "A",
+    "justification": "La validez interna es el grado de confianza en que el cambio observado en la VD se debe a la manipulación de la VI y no a otros factores como selección desigual, maduración, historia o pérdida de participantes."
   },
   {
     "id": "BICE-global-66",
     "num": 66,
-    "question": "¿Qué diferencia existe entre los identificadores ORCID iD y DOI?",
+    "question": "Un estudio muy controlado realizado en un único centro educativo no logra trasladar sus resultados a otros colegios distintos. ¿Qué tipo de validez se ve afectada?",
     "options": {
-      "A": "El ORCID iD identifica la revista científica, mientras que el DOI identifica la universidad que financia el proyecto.",
-      "B": "El ORCID iD identifica a la persona investigadora, mientras que el DOI permite localizar y compartir una obra mediante un enlace.",
-      "C": "El ORCID iD se asigna únicamente a libros impresos, mientras que el DOI se usa solo para bases de datos clínicas.",
-      "D": "El ORCID iD certifica la revisión ética del estudio, mientras que el DOI indica el factor de impacto."
+      "A": "Validez interna",
+      "B": "Validez de criterio",
+      "C": "Fiabilidad del instrumento",
+      "D": "Validez externa"
     },
-    "correct": "B",
-    "justification": "El ORCID iD identifica a la persona, mientras que el DOI permite localizar y compartir la obra mediante un enlace."
+    "correct": "D",
+    "justification": "La validez externa es el grado en que los resultados pueden aplicarse a otras poblaciones, centros, momentos y situaciones."
   },
   {
     "id": "BICE-global-67",
     "num": 67,
-    "question": "¿Qué diferencia establece el material entre informe, manuscrito y artículo?",
+    "question": "¿Cuál de las siguientes situaciones constituye una amenaza a la validez interna?",
     "options": {
-      "A": "El informe es la documentación del estudio; el manuscrito es el texto preparado para entregar; y el artículo es la versión publicada por la revista.",
-      "B": "El informe es el resumen en inglés; el manuscrito es el borrador de datos brutos; y el artículo es la tesis doctoral completa.",
-      "C": "El informe solo contiene tablas; el manuscrito carece de referencias; y el artículo es una comunicación oral en congreso.",
-      "D": "Son términos exactamente sinónimos que se utilizan indistintamente en cualquier fase editorial."
+      "A": "Contexto único de aplicación",
+      "B": "Maduración o pérdida de participantes",
+      "C": "Muestra similar a la población",
+      "D": "Asignación aleatoria equilibrada"
     },
-    "correct": "A",
-    "justification": "El informe es la documentación del estudio, el manuscrito es el texto para entregar y el artículo es la versión publicada por la revista."
+    "correct": "B",
+    "justification": "La selección desigual, la maduración, la historia y la pérdida de participantes son ejemplos de amenazas a la validez interna."
   },
   {
     "id": "BICE-global-68",
     "num": 68,
-    "question": "En el estudio de Galán et al. (2024) utilizado como ejemplo en el tema del informe, ¿qué relación se halló entre el psicoticismo y los rasgos de la Tríada Oscura?",
+    "question": "En el esquema PICO / PICoR para estructurar preguntas de investigación, ¿qué concreta la letra C?",
     "options": {
-      "A": "El psicoticismo se asocia más con el narcisismo y menos con la psicopatía.",
-      "B": "El psicoticismo no muestra asociación significativa con ninguno de los rasgos oscuros.",
-      "C": "El psicoticismo se asocia más con la psicopatía y menos con el narcisismo entre los tres rasgos oscuros.",
-      "D": "El psicoticismo se asocia exclusivamente con la sinceridad en muestras inferiores a 500 personas."
+      "A": "Contexto escolar",
+      "B": "Criterios éticos",
+      "C": "Causalidad",
+      "D": "Comparación"
     },
-    "correct": "C",
-    "justification": "En Galán et al. (2024), con una muestra final de 2.385 personas, se analiza la Tríada Oscura y el modelo de tres factores de Eysenck, hallándose que el psicoticismo se asocia más con psicopatía y menos con narcisismo entre los tres rasgos oscuros."
+    "correct": "D",
+    "justification": "En PICO/PICoR, la C representa Comparación: el factor frente al que se compara la intervención o exposición cuando el estudio es analítico."
   },
   {
     "id": "BICE-global-69",
     "num": 69,
-    "question": "¿Cuántos ítems contiene la lista de verificación PRISMA 2020 para resúmenes mencionada en el material?",
+    "question": "En el esquema PICO / PICoR, ¿qué elemento precisa a los sujetos a los que se quieren extrapolar los resultados y sus criterios de inclusión y exclusión?",
     "options": {
-      "A": "12 ítems.",
-      "B": "8 ítems.",
-      "C": "24 ítems.",
-      "D": "27 ítems."
+      "A": "I - Intervención o exposición",
+      "B": "P - Paciente o población",
+      "C": "C - Comparación",
+      "D": "O / R - Resultado"
     },
-    "correct": "A",
-    "justification": "El material cita la guía PRISMA 2020 para informar de revisiones sistemáticas y precisa que su lista para resúmenes contiene 12 ítems."
+    "correct": "B",
+    "justification": "La P (Paciente o población) concreta los sujetos a los que se quieren extrapolar los resultados, incluyendo criterios de inclusión y exclusión y características pertinentes."
   },
   {
     "id": "BICE-global-70",
     "num": 70,
-    "question": "¿Para qué se utiliza la corrección de Bonferroni mencionada en el glosario del informe de investigación?",
+    "question": "¿Cuál de los siguientes NO es un requisito de una pregunta experta de investigación?",
     "options": {
-      "A": "Para determinar el tamaño muestral mínimo necesario en estudios etnográficos.",
-      "B": "Para calcular la sangría francesa de las referencias bibliográficas en procesadores de texto.",
-      "C": "Para obtener un umbral ajustado al corregir por el número de comparaciones múltiples realizadas.",
-      "D": "Para transformar puntuaciones nominales en escalas de intervalo."
+      "A": "Respuesta desconocida",
+      "B": "Redacción en lenguaje coloquial",
+      "C": "Contrastable empíricamente",
+      "D": "Conocimiento sustancial"
     },
-    "correct": "C",
-    "justification": "La corrección de Bonferroni permite obtener el umbral de significación ajustado al corregir por el número de comparaciones realizadas."
+    "correct": "B",
+    "justification": "Una pregunta experta debe ser clara y precisa, con términos científicos comprensibles y sin ambigüedades, además de ética, contrastable empíricamente, con respuesta desconocida y capaz de aportar conocimiento sustancial."
   },
   {
     "id": "BICE-global-71",
     "num": 71,
-    "question": "¿Cuál es la finalidad principal del análisis de datos en investigación educativa?",
+    "question": "Si una muestra se parece a la población de estudio de la que procede y facilita generalizar las observaciones, ¿qué criterio cumple?",
     "options": {
-      "A": "Sustituir la formulación de preguntas de investigación por cálculos matemáticos automáticos.",
-      "B": "Eliminar cualquier margen de error muestral para afirmar certezas absolutas sobre todos los centros educativos.",
-      "C": "Describir lo observado en una muestra y valorar, con incertidumbre, qué diferencias o relaciones pueden darse en la población.",
-      "D": "Seleccionar únicamente los casos que confirman las expectativas previas del equipo investigador."
+      "A": "Representatividad",
+      "B": "Accesibilidad",
+      "C": "Idoneidad",
+      "D": "Fiabilidad"
     },
-    "correct": "C",
-    "justification": "El análisis de datos en educación permite describir lo observado en una muestra y valorar, con incertidumbre, qué diferencias o relaciones pueden darse en la población."
+    "correct": "A",
+    "justification": "La representatividad implica que la muestra se parece a la población de estudio, facilitando la generalización."
   },
   {
     "id": "BICE-global-72",
     "num": 72,
-    "question": "¿Por qué es fundamental identificar la escala de medida de una variable antes de analizar los datos?",
+    "question": "Un investigador elige a participantes que son adecuados para la naturaleza del fenómeno y el objetivo del estudio, más allá de si representan a toda la población. ¿Qué criterio aplica?",
     "options": {
-      "A": "Porque las variables categóricas no pueden representarse nunca mediante tablas de frecuencia.",
-      "B": "Porque determinar si la variable distingue categorías, las ordena o mide cantidades condiciona los cálculos estadísticos que tienen sentido.",
-      "C": "Porque todas las variables educativas deben transformarse en categorías nominales antes de aplicar pruebas inferenciales.",
-      "D": "Porque la escala de medida determina el número de páginas que debe tener el apartado de resultados."
+      "A": "Representatividad",
+      "B": "Accesibilidad",
+      "C": "Idoneidad",
+      "D": "Aleatorización"
     },
-    "correct": "B",
-    "justification": "Identificar si la variable distingue categorías, las ordena o mide cantidades es esencial porque esa diferencia condiciona los cálculos que tienen sentido."
+    "correct": "C",
+    "justification": "La idoneidad indica que los participantes son adecuados para la naturaleza del fenómeno y el objetivo que se desea estudiar."
   },
   {
     "id": "BICE-global-73",
     "num": 73,
-    "question": "En estadística descriptiva, ¿qué función cumplen las frecuencias frente a las medidas de centro, dispersión y forma?",
+    "question": "¿A qué criterio de selección de participantes corresponde que el acceso sea viable con las limitaciones temporales, espaciales y de recursos?",
     "options": {
-      "A": "Las frecuencias indican causalidad directa, mientras que la dispersión mide la validez de contenido.",
-      "B": "Las frecuencias calculan el p-valor poblacional, mientras que el centro y la dispersión miden el tamaño del efecto.",
-      "C": "Las frecuencias se aplican solo a variables continuas, mientras que la forma se usa únicamente en variables nominales.",
-      "D": "Las frecuencias resumen cuántos casos hay, mientras que el centro, la dispersión y la forma explican cómo se reparten las puntuaciones."
+      "A": "Exhaustividad",
+      "B": "Idoneidad",
+      "C": "Representatividad",
+      "D": "Accesibilidad"
     },
     "correct": "D",
-    "justification": "En la descripción de datos, las frecuencias resumen cuántos casos hay, mientras que el centro, la dispersión y la forma explican cómo se reparten las puntuaciones."
+    "justification": "La accesibilidad significa que la selección es viable dadas las limitaciones de tiempo, espacio y recursos del estudio."
   },
   {
     "id": "BICE-global-74",
     "num": 74,
-    "question": "En inferencia estadística, ¿qué factores condicionan la precisión de las estimaciones y cómo debe interpretarse el tamaño del efecto?",
+    "question": "¿Qué tipo de muestreo corresponde al muestreo por conveniencia, intencional y de bola de nieve?",
     "options": {
-      "A": "La precisión es independiente de la variabilidad muestral; el p-valor por sí solo indica la magnitud práctica del hallazgo.",
-      "B": "La precisión depende únicamente del p-valor; el tamaño del efecto solo se interpreta si la muestra es inferior a 30 sujetos.",
-      "C": "La precisión depende de la escala de medida; el tamaño del efecto sustituye por completo al intervalo de confianza.",
-      "D": "La precisión depende del tamaño muestral y la variabilidad; el tamaño del efecto debe interpretarse junto con su intervalo de confianza y el p-valor."
+      "A": "Muestreo no probabilístico",
+      "B": "Muestreo probabilístico",
+      "C": "Muestreo aleatorio simple",
+      "D": "Muestreo estratificado"
     },
-    "correct": "D",
-    "justification": "En inferencia, el tamaño muestral y la variabilidad condicionan la precisión, y se debe interpretar el tamaño del efecto junto con su intervalo de confianza y el p-valor."
+    "correct": "A",
+    "justification": "Los muestreos por conveniencia, intencional y de bola de nieve son no probabilísticos; no pretenden asegurar representación poblacional."
   },
   {
     "id": "BICE-global-75",
     "num": 75,
-    "question": "¿Qué herramientas permiten estudiar respectivamente la relación entre variables categóricas y la relación entre variables cuantitativas?",
+    "question": "El muestreo aleatorio simple y el muestreo estratificado son ejemplos de:",
     "options": {
-      "A": "Una tabla de contingencia permite estudiar categorías, y un diagrama de dispersión muestra si una relación entre cantidades es lineal, monótona o curva.",
-      "B": "Un diagrama de dispersión permite estudiar categorías nominales, y una tabla de contingencia mide la curvatura de variables continuas.",
-      "C": "Un histograma estudia la relación entre dos categorías, y un diagrama de sectores evalúa correlaciones lineales.",
-      "D": "La prueba t de Student analiza tablas de contingencia, y la chi-cuadrado representa diagramas de dispersión."
+      "A": "Muestreo por conveniencia",
+      "B": "Muestreo probabilístico",
+      "C": "Muestreo no probabilístico",
+      "D": "Muestreo intencional"
     },
-    "correct": "A",
-    "justification": "Una tabla de contingencia permite estudiar relaciones entre categorías, mientras que un diagrama de dispersión muestra si una relación entre cantidades es lineal, monótona o curva."
+    "correct": "B",
+    "justification": "El muestreo probabilístico mantiene un vínculo directo respecto a la población de origen; incluye ejemplos como el aleatorio simple y el estratificado."
   },
   {
     "id": "BICE-global-76",
     "num": 76,
-    "question": "¿Qué distinción previa relativa al diseño es imprescindible realizar antes de elegir una prueba estadística de contraste?",
+    "question": "Marca la INCORRECTA respecto al consentimiento informado en investigación educativa:",
     "options": {
-      "A": "Distinguir entre grupos de personas distintas (medidas independientes) y medidas repetidas de las mismas personas.",
-      "B": "Distinguir entre artículos publicados en revistas nacionales y artículos publicados en revistas internacionales.",
-      "C": "Distinguir entre estudios con financiación pública y estudios realizados sin financiación externa.",
-      "D": "Distinguir entre hipótesis formuladas en la introducción e hipótesis redactadas en la discusión."
+      "A": "Es un proceso de información y decisión",
+      "B": "Permite retirarse sin consecuencias negativas",
+      "C": "La participación debe ser voluntaria",
+      "D": "Se reduce únicamente a obtener una firma"
     },
-    "correct": "A",
-    "justification": "Antes de elegir una prueba estadística, es necesario distinguir entre grupos de personas distintas y medidas repetidas de las mismas personas."
+    "correct": "D",
+    "justification": "El consentimiento informado es un proceso de información y decisión, no solo una firma: la persona debe comprender qué se le pide, las posibles molestias, quién responde dudas y cómo retirarse."
   },
   {
     "id": "BICE-global-77",
     "num": 77,
-    "question": "¿Cómo se transforma un problema de investigación educativa en una pregunta o hipótesis contrastable?",
+    "question": "Al investigar con menores en un aula, ¿cómo se denomina la aceptación del propio menor según su nivel de comprensión?",
     "options": {
-      "A": "Mediante la recopilación de opiniones anónimas sin criterios de selección de participantes ni control de instrumentos.",
-      "B": "Mediante el consenso informal del equipo directivo del centro sin necesidad de definir variables registrables.",
-      "C": "Mediante evidencia empírica, una selección adecuada y ética de participantes, variables definidas y registrables, instrumentos apropiados y medidas de fiabilidad y validez.",
-      "D": "Mediante la deducción filosófica pura prescindiendo de la evidencia empírica y de la validez de los datos."
+      "A": "Asentimiento",
+      "B": "Consentimiento legal",
+      "C": "Autorización tácita",
+      "D": "Participación obligatoria"
     },
-    "correct": "C",
-    "justification": "Un problema de investigación se transforma en una pregunta o hipótesis contrastable mediante evidencia empírica, una selección adecuada y ética de participantes, variables definidas y registrables, instrumentos apropiados y medidas que garanticen la fiabilidad y la validez de los datos."
+    "correct": "A",
+    "justification": "El asentimiento es la aceptación del menor según su comprensión; además, ni el silencio ni la obediencia equivalen automáticamente a aceptar."
   },
   {
     "id": "BICE-global-78",
     "num": 78,
-    "question": "¿Qué ocurre con una hipótesis que ha sido sometida a contraste y no ha resultado refutada?",
+    "question": "Cuando el docente investiga en su propia clase, ¿por qué conviene separar la participación en el estudio de la evaluación de la asignatura?",
     "options": {
-      "A": "Se considera una verdad definitiva e inmutable en todas las etapas educativas.",
-      "B": "Se descarta automáticamente para formular una nueva hipótesis contraria.",
-      "C": "Queda aceptada solo de forma provisional, nunca como una verdad absoluta.",
-      "D": "Pasa a considerarse una técnica de recogida de datos empíricos."
+      "A": "Para acelerar el análisis estadístico",
+      "B": "Para aumentar la validez externa del estudio",
+      "C": "Para omitir el consentimiento informado",
+      "D": "Para evitar que teman perjudicar su nota"
     },
-    "correct": "C",
-    "justification": "Una hipótesis no refutada solo queda provisionalmente aceptada, nunca se convierte en una verdad absoluta."
+    "correct": "D",
+    "justification": "En el aula, la relación de autoridad puede hacer que el alumnado tema perjudicar su nota; por ello conviene separar participación y evaluación y ofrecer una alternativa educativa equivalente."
   },
   {
     "id": "BICE-global-79",
     "num": 79,
-    "question": "En el estudio de Rico-Bordera et al. (2024) citado como ejemplo de flujo de selección en un metaanálisis, ¿de cuántos registros iniciales se partió y cuántos estudios fueron incluidos finalmente?",
+    "question": "Cuando el tratamiento de datos se basa en el consentimiento, ¿a partir de qué edad por debajo deben consentir los padres o tutores?",
     "options": {
-      "A": "De 2.385 registros iniciales a 499 estudios incluidos.",
-      "B": "De 1.279 registros iniciales a 12 estudios incluidos.",
-      "C": "De 499 registros iniciales a 27 estudios incluidos.",
-      "D": "De 12.679 registros iniciales a 24 estudios incluidos."
+      "A": "Menores de 12 años",
+      "B": "Menores de 14 años",
+      "C": "Menores de 16 años",
+      "D": "Menores de 18 años"
     },
-    "correct": "D",
-    "justification": "Rico-Bordera et al. (2024) ejemplifica el flujo de selección que lleva de 12.679 registros iniciales a 24 estudios incluidos en el metaanálisis."
+    "correct": "B",
+    "justification": "Cuando el tratamiento se basa en el consentimiento, los datos de menores de 14 años deben ser consentidos por padres o tutores."
   },
   {
     "id": "BICE-global-80",
     "num": 80,
-    "question": "¿Qué elementos estadísticos presenta el ejemplo de tabla de Pineda et al. (2025) sobre cuatro dimensiones de la IAS?",
+    "question": "Al finalizar una investigación con participantes, ¿qué buena práctica ética de cuidado debe realizarse?",
     "options": {
-      "A": "Pruebas t de Student, medias por grupo y d de Cohen.",
-      "B": "Coeficientes alfa de Cronbach, frecuencias absolutas y porcentajes acumulados.",
-      "C": "Tablas de contingencia, pruebas chi-cuadrado y residuos tipificados.",
-      "D": "Análisis factoriales exploratorios, cargas factoriales y varianza explicada."
+      "A": "Ocultar el propósito real para evitar sesgos",
+      "B": "Eliminar cualquier vía de comunicación",
+      "C": "Mantener el anonimato solo si lo piden",
+      "D": "Explicar el propósito y ofrecer contacto"
     },
-    "correct": "A",
-    "justification": "Pineda et al. (2025) es citado como ejemplo de tabla con t de Student, medias por grupo y d de Cohen para cuatro dimensiones de la IAS."
+    "correct": "D",
+    "justification": "Al acabar, debe explicarse el propósito de la investigación, ofrecer una vía de contacto con la persona responsable y agradecer la colaboración."
   },
   {
     "id": "BICE-global-81",
     "num": 81,
-    "question": "¿Cuál es la principal diferencia entre 'diseño' y 'procedimiento' en el apartado metodológico de un informe?",
+    "question": "¿Qué diferencia a una variable enmascarada de una variable extraña general?",
     "options": {
-      "A": "El diseño es la revisión de la literatura previa, mientras que el procedimiento es la publicación en la revista.",
-      "B": "El diseño es el análisis estadístico de los datos, mientras que el procedimiento es la discusión teórica de los resultados.",
-      "C": "El diseño describe a los participantes, mientras que el procedimiento enumera las referencias bibliográficas.",
-      "D": "El diseño es la estructura general que permite responder a la pregunta, mientras que el procedimiento es la secuencia concreta de aplicación del estudio."
+      "A": "La enmascarada covaría con la VI",
+      "B": "La enmascarada nunca afecta a la VD",
+      "C": "La extraña siempre se conoce y controla",
+      "D": "La extraña forma parte de la hipótesis nula"
     },
-    "correct": "D",
-    "justification": "El diseño es la estructura que permite responder a la pregunta, mientras que el procedimiento es la secuencia concreta de aplicación."
+    "correct": "A",
+    "justification": "La variable enmascarada es un tipo particular de variable extraña que covaría con la VI y ejerce un efecto paralelo sobre la VD en el mismo sentido."
   },
   {
     "id": "BICE-global-82",
     "num": 82,
-    "question": "¿Qué diferencia existe entre 'objetivo' e 'hipótesis' en un trabajo de investigación?",
+    "question": "Un estudio halla mayor rendimiento en centros privados que públicos, pero el nivel socioeconómico familiar covaría con el tipo de centro y también influye en el rendimiento. ¿Qué tipo de variable es el nivel socioeconómico?",
     "options": {
-      "A": "El objetivo es una afirmación numérica verificada, mientras que la hipótesis es una pregunta abierta sin respuesta.",
-      "B": "El objetivo indica qué se pretende investigar, mientras que la hipótesis establece qué respuesta se espera y por qué.",
-      "C": "El objetivo se redacta en la discusión final, mientras que la hipótesis se incluye en los agradecimientos.",
-      "D": "El objetivo solo existe en estudios cuantitativos, mientras que la hipótesis es exclusiva de la etnografía."
+      "A": "Variable independiente",
+      "B": "Variable dependiente",
+      "C": "Variable enmascarada",
+      "D": "Variable nula"
     },
-    "correct": "B",
-    "justification": "El objetivo expresa qué se pretende investigar, mientras que la hipótesis formula qué respuesta se espera y por qué."
+    "correct": "C",
+    "justification": "El nivel socioeconómico actúa como variable enmascarada porque covaría con la VI (tipo de centro) y afecta a la VD (rendimiento) en el mismo sentido."
   },
   {
     "id": "BICE-global-83",
     "num": 83,
-    "question": "En el caso del I.E.S. Miguel Hernández sobre el uso de tabletas, si un estudio empírico muestra que los usuarios de tabletas rinden peor y se distraen más, ¿qué actuación recomienda el material para fortalecer esa conclusión?",
+    "question": "¿Cómo se denomina una variable extraña cuya influencia se conoce y se neutraliza mediante el procedimiento del estudio?",
     "options": {
-      "A": "Prohibir inmediatamente los dispositivos en todo el sistema educativo nacional.",
-      "B": "Descartar los datos cuantitativos y realizar únicamente entrevistas al profesor de Arte.",
-      "C": "Aceptar provisionalmente la hipótesis y replicar el estudio en otros grupos para fortalecer la conclusión.",
-      "D": "Dar por finalizada la investigación al haber alcanzado una certeza absoluta."
+      "A": "Variable controlada",
+      "B": "Variable dependiente",
+      "C": "Variable enmascarada",
+      "D": "Variable independiente"
     },
-    "correct": "C",
-    "justification": "Si los usuarios de tablets rinden peor y se distraen más, los datos apoyan provisionalmente la hipótesis, y para fortalecer la conclusión sería necesario replicar el estudio en otros grupos."
+    "correct": "A",
+    "justification": "Una variable controlada es una variable extraña (enmascarada o no) cuya influencia se conoce y se controla o neutraliza para que no altere los resultados."
   },
   {
     "id": "BICE-global-84",
     "num": 84,
-    "question": "¿Qué tres herramientas de observación en el aula compararon Asgari et al. (2021) según los estudios citados en el material?",
+    "question": "Marca la CORRECTA respecto a la relación entre variable independiente (VI) y dependiente (VD):",
     "options": {
-      "A": "AERA, APA y NCME.",
-      "B": "PRISMA, CASP y MeSH.",
-      "C": "IBECS, IME y CUIDEN.",
-      "D": "COPUS, PORTAAL y DART."
+      "A": "Siempre tienen una relación uno a uno",
+      "B": "Una VI puede emparejarse con varias VD",
+      "C": "Una VD nunca depende de varias VI",
+      "D": "La VI solo puede tener dos niveles"
     },
-    "correct": "D",
-    "justification": "Asgari et al. (2021) realizaron una comparación de las herramientas de observación COPUS, PORTAAL y DART."
+    "correct": "B",
+    "justification": "La VI y la VD no tienen por qué mantener una relación uno a uno: una VI puede emparejarse con varias VD y viceversa."
   },
   {
     "id": "BICE-global-85",
     "num": 85,
-    "question": "¿Qué describe el trabajo de Sun et al. (2022) citado en el bloque de diseños y métodos de investigación?",
+    "question": "¿En qué consiste la definición operacional de una variable?",
     "options": {
-      "A": "Un metaanálisis finalizado sobre el rendimiento matemático en educación primaria.",
-      "B": "Un protocolo de ensayo controlado aleatorizado (RCT) sobre ejercicio y función ejecutiva en niños con TDAH, sin resultados.",
-      "C": "Una investigación-acción participativa con docentes de ciencias en Bután.",
-      "D": "Un estudio correlacional sobre uso de redes sociales en estudiantes universitarios."
+      "A": "En redactar su historia teórica",
+      "B": "En traducirla a indicadores observables",
+      "C": "En asignarla al grupo de control",
+      "D": "En compararla con una hipótesis nula"
     },
     "correct": "B",
-    "justification": "Sun et al. (2022) ilustra un protocolo de RCT sobre ejercicio y función ejecutiva en niños con TDAH, sin resultados."
+    "justification": "La definición operacional traduce una variable a operaciones e indicadores observables y registrables con instrumentos adecuados."
   },
   {
     "id": "BICE-global-86",
     "num": 86,
-    "question": "¿Qué enfoque metodológico ilustra el estudio de Rabgay y Kidman (2023) con docentes de ciencias en Bután?",
+    "question": "En contraste de hipótesis, ¿qué plantea la hipótesis nula (H0)?",
     "options": {
-      "A": "Un ensayo controlado aleatorizado por conglomerados.",
-      "B": "Un estudio de caso sobre investigación-acción.",
-      "C": "Un estudio piloto de viabilidad de software educativo.",
-      "D": "Una revisión sistemática de ensayos clínicos."
+      "A": "Que existe una relación significativa",
+      "B": "Que el estudio carece de validez interna",
+      "C": "Que no existe efecto, relación ni diferencias",
+      "D": "Que la muestra es probabilística"
     },
-    "correct": "B",
-    "justification": "Rabgay y Kidman (2023) es citado como ejemplo de estudio de caso sobre investigación-acción de docentes de ciencias en Bután."
+    "correct": "C",
+    "justification": "La hipótesis nula (H0) niega el efecto, la relación o las diferencias; por el contrario, la hipótesis alternativa (H1) plantea que sí existen."
   },
   {
     "id": "BICE-global-87",
     "num": 87,
-    "question": "Según los principios para una buena investigación en educación, ¿qué implica el principio de 'Uso de literatura de investigación'?",
+    "question": "¿Qué escala de medida únicamente clasifica en categorías sin orden ni distancia entre ellas?",
     "options": {
-      "A": "Que la literatura sustituye la recogida de datos empíricos en los centros educativos.",
-      "B": "Que la literatura debe limitarse a citar manuales publicados por el propio departamento.",
-      "C": "Que la literatura previa sustenta y fundamenta el propio diseño de investigación.",
-      "D": "Que la literatura solo se consulta tras haber redactado las conclusiones del informe."
+      "A": "Intervalo",
+      "B": "Ordinal",
+      "C": "Nominal",
+      "D": "Razón"
     },
     "correct": "C",
-    "justification": "El cuarto principio para una buena investigación en educación establece que la literatura sustenta y fundamenta el propio diseño de investigación."
+    "justification": "La escala nominal clasifica; la ordinal ordena; la de intervalo tiene unidades y diferencias iguales; y la de razón añade un cero absoluto."
   },
   {
     "id": "BICE-global-88",
     "num": 88,
-    "question": "¿Qué diferencia establece el tema del informe entre el apartado de 'Resultados' y el apartado de 'Discusión'?",
+    "question": "Si una escala de medida dispone de unidades y diferencias iguales, pero carece de cero absoluto, ¿de qué escala se trata?",
     "options": {
-      "A": "Los resultados presentan las hipótesis previas, mientras que la discusión incluye las tablas estadísticas sin comentar.",
-      "B": "Los resultados exponen los hallazgos y su precisión, mientras que la discusión aporta la interpretación, explicaciones alternativas y límites del estudio.",
-      "C": "Los resultados describen el procedimiento de muestreo, mientras que la discusión enumera los agradecimientos.",
-      "D": "Los resultados interpretan las implicaciones políticas, mientras que la discusión expone los valores brutos."
+      "A": "Intervalo",
+      "B": "Ordinal",
+      "C": "Nominal",
+      "D": "Razón"
     },
-    "correct": "B",
-    "justification": "En el informe, los resultados recogen los hallazgos y su precisión, mientras que la discusión aborda la interpretación, las explicaciones alternativas y los límites."
+    "correct": "A",
+    "justification": "La escala de intervalo presenta unidades y diferencias iguales entre valores, mientras que la de razón incorpora el cero absoluto."
   },
   {
     "id": "BICE-global-89",
     "num": 89,
-    "question": "Al difundir los resultados de una investigación a públicos diversos fuera de la revista científica, ¿qué criterios deben respetarse?",
+    "question": "Una escala que ordena los resultados de menor a mayor sin garantizar que la distancia entre posiciones sea idéntica es una escala:",
     "options": {
-      "A": "Presentar los resultados provisionales como verdades definitivas para facilitar su aplicación.",
-      "B": "Eliminar las limitaciones metodológicas para que el mensaje sea más persuasivo y directo.",
-      "C": "Utilizar exclusivamente terminología estadística técnica sin traducirla al lenguaje cotidiano.",
-      "D": "Adaptar el lenguaje al público destinatario y conservar siempre la fuente y los límites del estudio."
+      "A": "Nominal",
+      "B": "Razón",
+      "C": "Intervalo",
+      "D": "Ordinal"
     },
     "correct": "D",
-    "justification": "Al difundir los resultados se adapta el lenguaje al público y se conservan la fuente y los límites del estudio."
+    "justification": "La escala ordinal ordena las observaciones en rangos o posiciones, a diferencia de la nominal que solo clasifica."
   },
   {
     "id": "BICE-global-90",
     "num": 90,
-    "question": "¿Qué información se registra en la fase 5 del diagrama de flujo de selección de estudios tras la lectura del texto completo?",
+    "question": "¿Qué característica define exclusivamente a la escala de razón frente al resto de escalas de medida?",
     "options": {
-      "A": "La eliminación automática de registros duplicados entre bases de datos.",
-      "B": "El registro de las exclusiones a texto completo y de sus motivos.",
-      "C": "La identificación inicial de descriptores y términos MeSH.",
-      "D": "La combinación estadística mediante metaanálisis de todos los registros hallados."
+      "A": "Clasifica en categorías",
+      "B": "Posee un cero absoluto",
+      "C": "Ordena los valores",
+      "D": "No admite números negativos"
     },
     "correct": "B",
-    "justification": "En el flujo de selección, tras la recuperación y lectura del texto completo (fase 4), la fase 5 consiste en el registro de exclusiones a texto completo y de sus motivos, antes de la inclusión final (fase 6)."
+    "justification": "La escala de razón se caracteriza por poseer un cero absoluto, además de mantener unidades y diferencias iguales."
   },
   {
     "id": "BICE-global-91",
     "num": 91,
-    "question": "¿Por qué resulta insuficiente recurrir únicamente al 'sentido común' o a la experiencia cotidiana para tomar decisiones educativas fundamentadas?",
+    "question": "Marca la INCORRECTA respecto a la relación entre fiabilidad y validez:",
     "options": {
-      "A": "Porque puede resultar engañoso al estar sujeto a generalizaciones apresuradas y sesgos como el de confirmación o la ilusión de causalidad.",
-      "B": "Porque el sentido común solo es aplicable en etapas de educación superior y carece de utilidad en secundaria.",
-      "C": "Porque la legislación educativa prohíbe explícitamente utilizar la experiencia docente en el diseño de programaciones.",
-      "D": "Porque el conocimiento cotidiano requiere siempre análisis estadísticos complejos que el profesorado desconoce."
+      "A": "La consistencia garantiza por sí sola validez",
+      "B": "Validez es medir lo que se pretende",
+      "C": "Fiabilidad es consistencia de la medida",
+      "D": "Ambas se revisan sobre los registros"
     },
     "correct": "A",
-    "justification": "El sentido común y la experiencia cotidiana pueden engañar porque están sujetos a generalizaciones apresuradas y sesgos cognitivos como el sesgo de confirmación y la ilusión de causalidad."
+    "justification": "La consistencia (fiabilidad) por sí sola no garantiza que se esté midiendo el fenómeno correcto (validez)."
   },
   {
     "id": "BICE-global-92",
     "num": 92,
-    "question": "¿Cuál es la diferencia fundamental entre conocimiento científico y conocimiento cotidiano?",
+    "question": "¿En qué momento histórico se reivindica la Psicología como disciplina científica separada de la Filosofía?",
     "options": {
-      "A": "El conocimiento científico no admite revisión crítica, mientras que el cotidiano se somete constantemente a falsación.",
-      "B": "El conocimiento científico proporciona verdades absolutas e inmutables, mientras que el cotidiano es siempre provisional.",
-      "C": "El conocimiento científico prescinde de la observación empírica, mientras que el cotidiano se basa exclusivamente en experimentos.",
-      "D": "El conocimiento científico es sistemático, metódico, contrastable y provisional, mientras que el cotidiano es asistemático y basado en la experiencia inmediata."
+      "A": "A mediados del siglo XVIII",
+      "B": "Desde el año 2010",
+      "C": "A mediados del siglo XX",
+      "D": "A finales del siglo XIX"
     },
     "correct": "D",
-    "justification": "A diferencia del conocimiento cotidiano, el conocimiento científico es sistemático, metódico, contrastable, replicable y provisional."
+    "justification": "La Psicología se reivindica como disciplina científica a finales del siglo XIX, separándose de la Filosofía."
   },
   {
     "id": "BICE-global-93",
     "num": 93,
-    "question": "¿En qué consiste la característica de 'replicabilidad' de la investigación científica?",
+    "question": "En el estudio sobre aprendizaje por observación frente al condicionamiento operante, ¿qué distinción clave se estableció?",
     "options": {
-      "A": "En que otros investigadores puedan repetir el estudio siguiendo los mismos procedimientos para comprobar si se obtienen resultados consistentes.",
-      "B": "En que los resultados de un único aula deben aplicarse automáticamente a todos los centros escolares del país.",
-      "C": "En que las hipótesis planteadas deben coincidir exactamente con las conclusiones de estudios publicados anteriormente.",
-      "D": "En que el mismo investigador debe aplicar idéntico cuestionario tres veces consecutivas al mismo grupo en una semana."
+      "A": "Entre validez interna y externa",
+      "B": "Entre escala nominal y ordinal",
+      "C": "Entre hipótesis nula y alternativa",
+      "D": "Entre adquisición y ejecución de conducta"
     },
-    "correct": "A",
-    "justification": "La replicabilidad implica describir el proceso de forma transparente y sistemática para que otros investigadores puedan repetir el estudio y verificar la consistencia de los hallazgos."
+    "correct": "D",
+    "justification": "La investigación de Bandura sobre aprendizaje por observación frente al condicionamiento operante distingue entre adquisición y ejecución de la conducta."
   },
   {
     "id": "BICE-global-94",
     "num": 94,
-    "question": "En el caso práctico del claustro sobre el uso de tabletas en el aula, ¿qué postura defiende el profesor de Arte frente a la profesora de Biología?",
+    "question": "¿Cómo se define el concepto de «teoría» en el marco del método hipotético-deductivo?",
     "options": {
-      "A": "Apoya el uso de tabletas porque observa que ayudan al alumnado a elaborar mejor sus trabajos.",
-      "B": "Rechaza las tabletas porque considera que reducen la participación oral en el aula.",
-      "C": "Propone sustituir los libros de texto por teléfonos móviles personales en todas las asignaturas.",
-      "D": "Sostiene que la investigación educativa no puede aportar datos útiles sobre recursos tecnológicos."
+      "A": "Única hipótesis comprobada de forma definitiva",
+      "B": "Conjunto de soluciones tentativas sobre un ámbito",
+      "C": "Técnica estadística para procesar encuestas",
+      "D": "Documento previo enviado a una revista"
     },
-    "correct": "A",
-    "justification": "En el debate del claustro del I.E.S. Miguel Hernández, el profesor de Arte defiende las tabletas porque ayudan a elaborar mejor los trabajos, frente a la profesora de Biología que observa más distracciones."
+    "correct": "B",
+    "justification": "Una teoría es un conjunto de soluciones tentativas sobre un ámbito de problemas, mientras que una hipótesis es una solución tentativa concreta a un problema."
   },
   {
     "id": "BICE-global-95",
     "num": 95,
-    "question": "¿Cuál es la diferencia entre 'operacionalizar' una variable y formular una 'hipótesis'?",
+    "question": "¿Qué significa el término «aceptación provisional» respecto a una hipótesis?",
     "options": {
-      "A": "Operacionalizar determina el tamaño de la muestra, mientras que la hipótesis calcula el intervalo de confianza.",
-      "B": "Operacionalizar consiste en elegir la base de datos bibliográfica, mientras que la hipótesis es el resumen final del informe.",
-      "C": "Operacionalizar se aplica solo en estudios etnográficos, mientras que la hipótesis es exclusiva de revisiones narrativas.",
-      "D": "Operacionalizar define cómo se medirá u observará concretamente una variable, mientras que la hipótesis establece una respuesta tentativa y contrastable entre variables."
+      "A": "Que es una verdad absoluta temporal",
+      "B": "Que no ha sido refutada hasta ahora",
+      "C": "Que no necesita datos empíricos",
+      "D": "Que pertenece al enfoque cualitativo"
     },
-    "correct": "D",
-    "justification": "Operacionalizar traduce conceptos abstractos (como 'distracción' o 'rendimiento') en indicadores concretos y registrables, mientras que la hipótesis formula una solución tentativa contrastable."
+    "correct": "B",
+    "justification": "Una hipótesis no refutada se considera provisionalmente aceptada, nunca una verdad absoluta."
   },
   {
     "id": "BICE-global-96",
     "num": 96,
-    "question": "¿Qué representan los operadores booleanos AND, OR y NOT en una estrategia de búsqueda bibliográfica?",
+    "question": "¿Qué disciplina NO figura como parte de la naturaleza interdisciplinar de la investigación educativa mencionada en el material?",
     "options": {
-      "A": "AND equivale a comillas de frase exacta; OR sustituye a los truncamientos; y NOT traduce descriptores al inglés.",
-      "B": "AND amplía la búsqueda con sinónimos; OR la restringe a textos completos; y NOT ordena los resultados por año.",
-      "C": "AND busca únicamente en el título; OR busca en el resumen; y NOT selecciona artículos revisados por pares.",
-      "D": "AND intersecta términos restringiendo la búsqueda; OR los une ampliándola con sinónimos; y NOT excluye conceptos no deseados."
+      "A": "Estadística",
+      "B": "Lingüística",
+      "C": "Biología molecular",
+      "D": "Economía"
     },
-    "correct": "D",
-    "justification": "En la sintaxis de búsqueda, AND recupera documentos que contienen ambos términos (restringe), OR recupera documentos con cualquiera de ellos (amplía con sinónimos) y NOT excluye términos."
+    "correct": "C",
+    "justification": "La investigación educativa tiene una naturaleza interdisciplinar que integra educación, estadística, historia, lingüística, psicología, sociología, filosofía y economía."
   },
   {
     "id": "BICE-global-97",
     "num": 97,
-    "question": "¿Qué función cumplen el uso de comillas (\"\") y el truncamiento (*) al preparar la sintaxis de una búsqueda documental?",
+    "question": "¿Qué plano de la metodología corresponde a la perspectiva teórica que determina la lógica con la que el investigador concibe su tarea?",
     "options": {
-      "A": "Las comillas excluyen términos irrelevantes, y el truncamiento limita la búsqueda a revistas de acceso abierto.",
-      "B": "Las comillas buscan la frase exacta tal como está escrita, y el truncamiento recupera variantes morfológicas a partir de una raíz.",
-      "C": "Las comillas buscan sinónimos en tesauros, y el truncamiento elimina estudios duplicados automáticamente.",
-      "D": "Las comillas indican el idioma del documento, y el truncamiento filtra por diseño experimental."
+      "A": "Epistemología",
+      "B": "Plan de investigación",
+      "C": "Técnicas",
+      "D": "Análisis de datos"
     },
-    "correct": "B",
-    "justification": "Las comillas permiten buscar frases exactas y el truncamiento recupera todas las palabras que comparten una misma raíz (por ejemplo, educ* para educación, educativo, educar)."
+    "correct": "A",
+    "justification": "La epistemología es la perspectiva teórica que determina la lógica con la que el investigador concibe su tarea."
   },
   {
     "id": "BICE-global-98",
     "num": 98,
-    "question": "¿Qué diferencia existe entre el lenguaje controlado (descriptores o tesauros) y el lenguaje libre en una búsqueda bibliográfica?",
+    "question": "Si una investigadora busca datos que apoyen su hipótesis de partida, ¿qué estrategia de contraste está empleando?",
     "options": {
-      "A": "El lenguaje controlado garantiza recuperar el 100 % de los artículos sin sesgos, mientras que el lenguaje libre siempre produce errores de sintaxis.",
-      "B": "El lenguaje controlado solo se usa en buscadores generales como Google, mientras que el lenguaje libre es exclusivo de PubMed.",
-      "C": "El lenguaje controlado utiliza términos estandarizados asignados por la base de datos, mientras que el lenguaje libre busca palabras tal como aparecen en título o resumen.",
-      "D": "El lenguaje controlado se emplea únicamente para buscar libros impresos, mientras que el lenguaje libre se aplica solo a tesis doctorales."
+      "A": "Falsación",
+      "B": "Confirmación",
+      "C": "Triangulación",
+      "D": "Aleatorización"
     },
-    "correct": "C",
-    "justification": "El lenguaje controlado (tesauros o descriptores como MeSH) emplea términos normalizados para indexar documentos, mientras que el lenguaje libre rastrea palabras naturales en campos como título o resumen."
+    "correct": "B",
+    "justification": "La confirmación consiste en la búsqueda de datos que apoyen las hipótesis, mientras que la falsación busca datos que las refuten."
   },
   {
     "id": "BICE-global-99",
     "num": 99,
-    "question": "Si una búsqueda bibliográfica inicial devuelve 15.000 resultados mayoritariamente ajenos al tema de estudio, ¿qué problema presenta y cómo debe depurarse?",
+    "question": "El estudio etnográfico sobre la situación social de los enfermos mentales centrado en su experiencia subjetiva en un hospital ilustra principalmente:",
     "options": {
-      "A": "Presenta sesgo de publicación; debe depurarse descartando los artículos redactados en inglés.",
-      "B": "Presenta baja sensibilidad; debe depurarse añadiendo más sinónimos con el operador OR y eliminando filtros.",
-      "C": "Presenta exceso de validez interna; debe depurarse sustituyendo todas las bases secundarias por libros de texto.",
-      "D": "Presenta baja precisión; debe depurarse combinando conceptos con AND, acotando campos de búsqueda o aplicando filtros metodológicos."
+      "A": "Un experimento puro con asignación aleatoria",
+      "B": "Una encuesta transversal correlacional",
+      "C": "Un metaanálisis de revisiones previas",
+      "D": "Un trabajo de campo cualitativo etnográfico"
     },
     "correct": "D",
-    "justification": "Recuperar demasiados documentos irrelevantes indica baja precisión, lo cual se corrige especificando mejor la estrategia mediante operadores AND, delimitación de campos o filtros."
+    "justification": "El estudio de Erving Goffman (Internados) es un estudio etnográfico de la situación social de los enfermos mentales centrado en su experiencia subjetiva."
   },
   {
     "id": "BICE-global-100",
     "num": 100,
-    "question": "¿Qué diferencia existe entre una revisión narrativa y una revisión sistemática?",
+    "question": "Marca la CORRECTA respecto al proceso clásico frente al proceso cualitativo de investigación:",
     "options": {
-      "A": "La revisión narrativa exige un diagrama de flujo PRISMA obligatorio, mientras que la sistemática prescinde de criterios de elegibilidad.",
-      "B": "La revisión narrativa emplea siempre técnicas estadísticas de metaanálisis, mientras que la sistemática es puramente subjetiva.",
-      "C": "La revisión narrativa ofrece una visión general sin protocolo reproducible de búsqueda y selección, mientras que la sistemática sigue un método explícito y reproducible.",
-      "D": "La revisión narrativa solo incluye ensayos aleatorizados, mientras que la sistemática únicamente sintetiza opiniones docentes."
-    },
-    "correct": "C",
-    "justification": "A diferencia de la revisión narrativa, la revisión sistemática responde a una pregunta concreta mediante criterios explícitos de búsqueda, selección y síntesis que permiten su reproducción."
-  },
-  {
-    "id": "BICE-global-101",
-    "num": 101,
-    "question": "¿Cuál es la diferencia entre variable independiente (VI) y variable dependiente (VD) en un diseño de investigación?",
-    "options": {
-      "A": "La variable independiente es el factor que se manipula o cuyo efecto se analiza, y la variable dependiente es el resultado que se mide para observar dicho efecto.",
-      "B": "La variable independiente es el resultado académico final, y la variable dependiente es la intervención aplicada por el docente.",
-      "C": "La variable independiente solo aparece en diseños cualitativos, y la variable dependiente exclusivamente en encuestas descriptivas.",
-      "D": "La variable independiente es aquella que el investigador intenta eliminar, y la variable dependiente es siempre constante."
+      "A": "El clásico se organiza previamente de forma secuenciada",
+      "B": "El cualitativo impide revisar el diseño iniciado",
+      "C": "El clásico mezcla siempre recogida y análisis",
+      "D": "El cualitativo carece de rigor metodológico"
     },
     "correct": "A",
-    "justification": "La variable independiente actúa como causa o factor explicativo analizado o manipulado, mientras que la variable dependiente representa el efecto o resultado observado."
-  },
-  {
-    "id": "BICE-global-102",
-    "num": 102,
-    "question": "¿Qué son las variables extrañas o contaminadoras y por qué deben controlarse en un experimento?",
-    "options": {
-      "A": "Son los participantes que abandonan el estudio antes de completar el seguimiento longitudinal.",
-      "B": "Son las preguntas abiertas de un cuestionario que se añaden al final para enriquecer la discusión.",
-      "C": "Son variables ajenas a la hipótesis que pueden influir en la variable dependiente y distorsionar la atribución causal si no se controlan.",
-      "D": "Son los indicadores estadísticos que confirman la fiabilidad interna de un instrumento estandarizado."
-    },
-    "correct": "C",
-    "justification": "Las variables extrañas son factores distintos de la variable independiente que pueden afectar a los resultados, amenazando la validez interna si no se controlan."
-  },
-  {
-    "id": "BICE-global-103",
-    "num": 103,
-    "question": "¿Qué diferencia existe entre validez interna y validez externa en un diseño de investigación?",
-    "options": {
-      "A": "La validez interna garantiza la ausencia de errores tipográficos, y la externa asegura la aprobación del comité ético.",
-      "B": "La validez interna mide la consistencia de los ítems de un test, y la externa evalúa el formato APA del manuscrito.",
-      "C": "La validez interna se aplica a muestras grandes, y la externa solo a estudios de caso único.",
-      "D": "La validez interna indica hasta qué punto los cambios observados se deben realmente a la intervención, y la externa se refiere a la posibilidad de generalizar los resultados."
-    },
-    "correct": "D",
-    "justification": "La validez interna atañe al rigor causal dentro del estudio (descartar explicaciones alternativas), mientras que la validez externa concierne a la generalización a otros contextos, sujetos o momentos."
-  },
-  {
-    "id": "BICE-global-104",
-    "num": 104,
-    "question": "¿Qué diferencia a un muestreo probabilístico de un muestreo no probabilístico?",
-    "options": {
-      "A": "En el probabilístico se seleccionan grupos naturales ya formados; en el no probabilístico se asigna aleatoriamente mediante sorteo.",
-      "B": "En el probabilístico todos los individuos de la población tienen una probabilidad conocida y distinta de cero de ser elegidos; en el no probabilístico la selección depende de criterios de conveniencia o intencionales.",
-      "C": "En el probabilístico la muestra siempre es inferior a 50 sujetos; en el no probabilístico supera los 1.000 participantes.",
-      "D": "El probabilístico es exclusivo de la investigación-acción, mientras que el no probabilístico solo se usa en ensayos clínicos."
-    },
-    "correct": "B",
-    "justification": "El muestreo probabilístico se basa en el azar con probabilidad conocida de selección (favoreciendo la representatividad estadística), mientras que el no probabilístico responde a accesibilidad o criterios intencionales."
-  },
-  {
-    "id": "BICE-global-105",
-    "num": 105,
-    "question": "En los diseños de investigación según su dimensión temporal, ¿qué distingue a un estudio transversal de un estudio longitudinal?",
-    "options": {
-      "A": "El transversal estudia a un único sujeto, mientras que el longitudinal compara siempre dos países distintos.",
-      "B": "El transversal manipula variables en el aula, mientras que el longitudinal se limita a revisar bibliografía.",
-      "C": "El transversal utiliza entrevistas en profundidad, mientras que el longitudinal solo emplea pruebas estandarizadas.",
-      "D": "El transversal recoge datos en un único momento temporal, mientras que el longitudinal realiza mediciones repetidas a lo largo del tiempo."
-    },
-    "correct": "D",
-    "justification": "Los estudios transversales evalúan a los participantes en un solo momento puntual, mientras que los longitudinales realizan seguimiento en varios momentos para observar evolución o cambios."
-  },
-  {
-    "id": "BICE-global-106",
-    "num": 106,
-    "question": "¿En qué consiste la triangulación en investigación cualitativa y mixta?",
-    "options": {
-      "A": "En contrastar diferentes fuentes de datos, técnicas, investigadores o teorías para aumentar la credibilidad y rigor de las interpretaciones.",
-      "B": "En dividir la muestra en exactamente tres grupos experimentales con distintos niveles de refuerzo.",
-      "C": "En aplicar tres pruebas estadísticas sucesivas hasta obtener un p-valor inferior a 0,05.",
-      "D": "En redactar el informe científico en tres idiomas distintos antes de enviarlo a revisión."
-    },
-    "correct": "A",
-    "justification": "La triangulación combina múltiples fuentes, métodos, investigadores o perspectivas para fortalecer la validez y credibilidad de los hallazgos."
-  },
-  {
-    "id": "BICE-global-107",
-    "num": 107,
-    "question": "¿Qué diferencia existe entre una entrevista estructurada, una semiestructurada y una abierta o en profundidad?",
-    "options": {
-      "A": "La estructurada se realiza en grupo; la semiestructurada por correo electrónico; y la abierta únicamente mediante observación.",
-      "B": "La estructurada sigue un guion rígido de preguntas fijas; la semiestructurada combina un guion flexible con preguntas emergentes; y la abierta parte de temas amplios sin preguntas cerradas.",
-      "C": "La estructurada no requiere consentimiento informado; la semiestructurada exige grabación en vídeo; y la abierta prohíbe tomar notas.",
-      "D": "La estructurada se usa en fenomenología; la semiestructurada en ensayos aleatorizados; y la abierta en metaanálisis."
-    },
-    "correct": "B",
-    "justification": "Las entrevistas varían según su grado de estandarización: desde preguntas idénticas y ordenadas (estructurada), pasando por un guion flexible (semiestructurada), hasta una conversación exploratoria abierta."
-  },
-  {
-    "id": "BICE-global-108",
-    "num": 108,
-    "question": "¿Qué distingue a la observación participante de la observación no participante?",
-    "options": {
-      "A": "En la participante los sujetos desconocen el estudio, mientras que en la no participante firman consentimiento informado.",
-      "B": "En la participante se graban las sesiones en audio, mientras que en la no participante se utilizan cuestionarios cerrados.",
-      "C": "En la participante se manipula la variable independiente, mientras que en la no participante se asignan grupos al azar.",
-      "D": "En la participante el investigador se integra en la dinámica del grupo estudiado, mientras que en la no participante registra los hechos desde fuera sin intervenir."
-    },
-    "correct": "D",
-    "justification": "La observación participante implica inmersión e interacción dentro del contexto estudiado, mientras que la no participante mantiene al observador externo a la actividad."
-  },
-  {
-    "id": "BICE-global-109",
-    "num": 109,
-    "question": "¿Qué caracteriza a la técnica Delphi como método de recogida de información?",
-    "options": {
-      "A": "Es una dinámica de discusión presencial abierta donde los participantes debaten cara a cara durante una única sesión.",
-      "B": "Es un proceso iterativo y anónimo de consulta a un panel de expertos mediante rondas sucesivas con retroalimentación controlada para buscar consenso.",
-      "C": "Es una escala de observación sistemática diseñada para medir el tiempo de habla del docente en clases universitarias.",
-      "D": "Es un procedimiento estadístico para calcular el tamaño muestral necesario en estudios correlacionales."
-    },
-    "correct": "B",
-    "justification": "El método Delphi consulta de forma anónima e iterativa a expertos en varias rondas con retroalimentación controlada, evitando sesgos de liderazgo o presión grupal."
-  },
-  {
-    "id": "BICE-global-110",
-    "num": 110,
-    "question": "¿Qué aspectos éticos fundamentales deben garantizarse al investigar con participantes en educación?",
-    "options": {
-      "A": "La entrega de incentivos económicos directos condicionados a obtener resultados favorables a la hipótesis.",
-      "B": "La obligatoriedad de participación para todo el alumnado matriculado y la publicación nominal de sus calificaciones.",
-      "C": "La ocultación permanente de los objetivos del estudio incluso después de haber finalizado la recogida de datos.",
-      "D": "El consentimiento informado, la participación voluntaria, la confidencialidad o anonimato de los datos y la ausencia de perjuicio para el alumnado."
-    },
-    "correct": "D",
-    "justification": "La ética en investigación educativa exige consentimiento informado (y autorización familiar en menores), voluntariedad, protección de datos mediante anonimato o confidencialidad y no maleficencia."
-  },
-  {
-    "id": "BICE-global-111",
-    "num": 111,
-    "question": "¿Qué diferencia existe entre las escalas de medida nominal, ordinal, de intervalo y de razón?",
-    "options": {
-      "A": "La nominal posee cero absoluto; la ordinal carece de categorías; la de intervalo no admite sumas; y la de razón es exclusivamente cualitativa.",
-      "B": "La nominal mide cantidades continuas; la ordinal agrupa porcentajes; la de intervalo clasifica nombres; y la de razón ordena rangos.",
-      "C": "La nominal clasifica categorías sin orden; la ordinal establece jerarquía; la de intervalo tiene unidades iguales sin cero absoluto; y la de razón posee cero absoluto.",
-      "D": "La nominal y la ordinal son escalas métricas continuas, mientras que las de intervalo y razón son escalas categóricas."
-    },
-    "correct": "C",
-    "justification": "Las cuatro escalas aumentan su nivel informativo: nominal (identidad/categoría), ordinal (orden), intervalo (distancias iguales con cero arbitrario) y razón (cero absoluto que indica ausencia de magnitud)."
-  },
-  {
-    "id": "BICE-global-112",
-    "num": 112,
-    "question": "¿Cuándo resulta preferible utilizar la mediana y el rango intercuartílico frente a la media y la desviación típica?",
-    "options": {
-      "A": "Cuando los datos siguen una distribución perfectamente normal y simétrica sin valores extremos.",
-      "B": "Cuando la distribución de los datos es fuertemente asimétrica o presenta valores atípicos extremos.",
-      "C": "Cuando se analizan variables nominales dicotómicas como el sexo o el turno escolar.",
-      "D": "Cuando la muestra supera los mil participantes en un ensayo controlado aleatorizado."
-    },
-    "correct": "B",
-    "justification": "La media y la desviación típica son muy sensibles a valores atípicos y asimetrías, por lo que en distribuciones sesgadas la mediana y el rango intercuartílico representan mejor el centro y la dispersión."
-  },
-  {
-    "id": "BICE-global-113",
-    "num": 113,
-    "question": "¿Qué significado tiene un p-valor inferior al nivel de significación alfa (por ejemplo, p < 0,05) en un contraste de hipótesis?",
-    "options": {
-      "A": "Garantiza que el tamaño del efecto es grande y tiene una enorme relevancia práctica en el aula.",
-      "B": "Demuestra que existe más de un 95 % de probabilidad de que la hipótesis alternativa sea una verdad absoluta.",
-      "C": "Indica que es muy poco probable observar datos así de extremos si la hipótesis nula fuera cierta, llevando a rechazarla.",
-      "D": "Prueba que no ha existido ningún error muestral ni sesgo de selección en la recogida de datos."
-    },
-    "correct": "C",
-    "justification": "El p-valor expresa la probabilidad de obtener los resultados observados (o más extremos) asumiendo que la hipótesis nula es verdadera; no mide la probabilidad de que la hipótesis sea cierta ni la magnitud del efecto."
-  },
-  {
-    "id": "BICE-global-114",
-    "num": 114,
-    "question": "¿Qué diferencia existe entre el error de tipo I (alfa) y el error de tipo II (beta) en el contraste estadístico?",
-    "options": {
-      "A": "El error de tipo I ocurre al transcribir mal los datos, y el error de tipo II al aplicar una prueba no paramétrica.",
-      "B": "El error de tipo I consiste en aceptar una hipótesis falsa, y el error de tipo II en rechazar una hipótesis verdadera.",
-      "C": "El error de tipo I consiste en rechazar una hipótesis nula verdadera (falso positivo), y el error de tipo II consiste en no rechazar una hipótesis nula falsa (falso negativo).",
-      "D": "El error de tipo I afecta solo a muestras grandes, y el error de tipo II es exclusivo de diseños cualitativos."
-    },
-    "correct": "C",
-    "justification": "El error de tipo I (α) es concluir que existe efecto o diferencia cuando en realidad no la hay, mientras que el error de tipo II (β) es no detectar un efecto o diferencia existente."
-  },
-  {
-    "id": "BICE-global-115",
-    "num": 115,
-    "question": "¿Por qué una diferencia estadísticamente significativa obtenida con una muestra muy grande puede tener escasa relevancia educativa?",
-    "options": {
-      "A": "Porque las muestras grandes invalidan automáticamente el cálculo de la media y la desviación típica.",
-      "B": "Porque con muestras muy grandes incluso diferencias minúsculas (tamaño del efecto muy pequeño) pueden resultar estadísticamente significativas sin tener impacto práctico relevante.",
-      "C": "Porque la significación estadística en muestras grandes indica siempre un error de tipo I.",
-      "D": "Porque los estudios con muestras grandes carecen de validez interna al no poder utilizar grupos control."
-    },
-    "correct": "B",
-    "justification": "El p-valor depende del tamaño muestral; por ello, una muestra muy amplia puede detectar diferencias mínimas como significativas, haciendo imprescindible valorar el tamaño del efecto."
-  },
-  {
-    "id": "BICE-global-116",
-    "num": 116,
-    "question": "¿Qué diferencia distingue a una cita narrativa de una cita parentética según la normativa APA 7?",
-    "options": {
-      "A": "La cita narrativa incluye el nombre de pila completo del autor y la parentética incluye la dirección web completa.",
-      "B": "La cita narrativa se utiliza únicamente para libros impresos y la parentética exclusivamente para artículos con DOI.",
-      "C": "En la cita narrativa la autoría forma parte sintáctica de la oración y el año va entre paréntesis; en la parentética ambos van entre paréntesis al final o dentro de la frase.",
-      "D": "La cita narrativa se emplea solo en citas textuales de más de 40 palabras y la parentética en paráfrasis."
-    },
-    "correct": "C",
-    "justification": "En APA 7, la cita narrativa integra el apellido en el texto seguido del año entre paréntesis —ej. Bandura (1965)—, mientras que la parentética encierra autoría y año entre paréntesis —ej. (Bandura, 1965)—."
-  },
-  {
-    "id": "BICE-global-117",
-    "num": 117,
-    "question": "Según APA 7, ¿cómo se cita en el texto una obra firmada por tres o más autores desde la primera mención?",
-    "options": {
-      "A": "Escribiendo los apellidos de todos los autores en la primera cita y abreviando a partir de la segunda.",
-      "B": "Indicando el apellido del primer autor seguido de 'et al.' y el año.",
-      "C": "Citando únicamente el título abreviado de la obra en cursiva seguido del año.",
-      "D": "Incluyendo los dos primeros apellidos seguidos de la expresión 'y colaboradores'."
-    },
-    "correct": "B",
-    "justification": "En APA 7, las obras con tres o más autores se abrevian desde la primera cita en el texto poniendo el apellido del primer autor seguido de 'et al.' y el año."
-  },
-  {
-    "id": "BICE-global-118",
-    "num": 118,
-    "question": "¿Cómo deben presentarse las citas textuales de 40 palabras o más según las normas APA 7?",
-    "options": {
-      "A": "En un bloque independiente con sangría izquierda de 1,27 cm, sin comillas y a doble espacio.",
-      "B": "Integradas dentro del párrafo entre comillas dobles y en letra cursiva.",
-      "C": "Al pie de página con tamaño de fuente reducido e interlineado sencillo.",
-      "D": "En un apéndice final separado del cuerpo principal del manuscrito."
-    },
-    "correct": "A",
-    "justification": "Las citas textuales de 40 palabras o más en APA 7 se presentan en bloque aparte sin comillas, con sangría izquierda de 1,27 cm y manteniendo el doble espacio."
-  },
-  {
-    "id": "BICE-global-119",
-    "num": 119,
-    "question": "¿En qué consiste el proceso de revisión por pares (peer review) en la publicación de artículos científicos?",
-    "options": {
-      "A": "En la evaluación crítica del manuscrito por especialistas independientes en el área antes de decidir su aceptación, revisión o rechazo.",
-      "B": "En la corrección ortográfica realizada por los propios coautores del estudio antes de recoger los datos.",
-      "C": "En la encuesta de satisfacción que responden los lectores tras descargar el artículo publicado.",
-      "D": "En la traducción simultánea del resumen por parte de dos estudiantes del mismo programa de máster."
-    },
-    "correct": "A",
-    "justification": "La revisión por pares es el filtro de calidad científica mediante el cual expertos independientes evalúan el rigor metodológico, la claridad y la relevancia de un manuscrito antes de su publicación."
-  },
-  {
-    "id": "BICE-global-120",
-    "num": 120,
-    "question": "¿Qué función cumple el Resumen (Abstract) y las palabras clave al inicio de un artículo científico?",
-    "options": {
-      "A": "Presentar los agradecimientos institucionales, conflictos de intereses y presupuesto detallado del proyecto.",
-      "B": "Sustituir la lectura del apartado de método y exponer todas las tablas estadísticas en formato reducido.",
-      "C": "Sintetizar brevemente el objetivo, método, resultados y conclusiones principales, facilitando la indexación y localización del estudio en bases de datos.",
-      "D": "Enumerar las referencias bibliográficas más antiguas en las que se basa el marco teórico."
-    },
-    "correct": "C",
-    "justification": "El resumen condensa de forma estructurada y breve los elementos esenciales del estudio, y las palabras clave facilitan su recuperación e indexación en bases de datos científicas."
+    "justification": "La perspectiva clásica se entiende como un proceso determinado previamente a su inicio y organizado de forma secuenciada, mientras que la cualitativa es abierta y revisable."
   }
 ]

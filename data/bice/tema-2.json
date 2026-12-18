@@ -2,261 +2,391 @@
     {
         "id": "BICE-T2-01",
         "num": 1,
-        "question": "¿En qué momento histórico se reivindica la Psicología como una disciplina científica independiente y se separa de la Filosofía?",
+        "question": "¿Cuál es la secuencia correcta de los seis pasos del método hipotético-deductivo?",
         "options": {
-            "A": "A mediados del siglo XVIII",
-            "B": "A principios del siglo XX",
-            "C": "A finales del siglo XIX",
-            "D": "A partir del año 2010"
+            "A": "Recogida de datos, problema, hipótesis, conclusiones, análisis e informe.",
+            "B": "Hipótesis, problema, análisis, recogida de datos, informe y conclusiones.",
+            "C": "Problema, análisis, hipótesis, recogida de datos, informe y conclusiones.",
+            "D": "Problema, hipótesis, recogida de datos, análisis, conclusiones e informe."
         },
-        "correct": "C",
-        "justification": "La Psicología se reivindica como disciplina científica a finales del siglo XIX, separándose en ese momento de la Filosofía."
+        "correct": "D",
+        "justification": "El método hipotético-deductivo sigue un orden secuenciado de seis pasos: definición del problema, elaboración de preguntas o hipótesis contrastables, recogida de datos, análisis de resultados, discusión y conclusiones, y elaboración del informe de investigación."
     },
     {
         "id": "BICE-T2-02",
         "num": 2,
-        "question": "¿Cuál es la secuencia correcta de los seis pasos que componen el método hipotético-deductivo?",
+        "question": "Un investigador decide buscar activamente evidencias empíricas que puedan contradecir o refutar su propia hipótesis de trabajo. ¿Qué estrategia de contrastación está aplicando?",
         "options": {
-            "A": "Problema → recogida de datos → preguntas/hipótesis → análisis → discusión/conclusiones → informe",
-            "B": "Problema → preguntas/hipótesis → análisis → recogida de datos → discusión/conclusiones → informe",
-            "C": "Preguntas/hipótesis → problema → análisis → recogida de datos → informe → discusión/conclusiones",
-            "D": "Problema → preguntas/hipótesis → recogida de datos → análisis → discusión/conclusiones → informe"
+            "A": "Falsación.",
+            "B": "Confirmación.",
+            "C": "Replicación.",
+            "D": "Triangulación."
         },
-        "correct": "D",
-        "justification": "El método hipotético-deductivo comprende exactamente seis pasos ordenados: problema, preguntas/hipótesis, recogida de datos, análisis, discusión/conclusiones e informe."
+        "correct": "A",
+        "justification": "La falsación consiste en buscar datos que refuten la hipótesis planteada. Por el contrario, la confirmación busca únicamente datos que la apoyen."
     },
     {
         "id": "BICE-T2-03",
         "num": 3,
-        "question": "¿Qué diferencia fundamental caracteriza a la perspectiva cualitativa frente a la perspectiva clásica en el proceso de investigación?",
+        "question": "Si en un estudio educativo se plantea una cuestión cuya respuesta exige cuestionar los paradigmas dominantes y cómo se define el fenómeno estudiado, ¿qué tipo de vacío origina el problema?",
         "options": {
-            "A": "La perspectiva cualitativa está determinada previamente a su inicio y sigue una secuencia estricta",
-            "B": "La perspectiva cualitativa concibe la investigación como un proceso abierto y revisable donde cuesta separar recogida y análisis",
-            "C": "La perspectiva cualitativa busca únicamente datos empíricos que refuten de manera definitiva las hipótesis iniciales",
-            "D": "La perspectiva cualitativa prescinde del análisis de datos para centrarse exclusivamente en la elaboración del informe"
+            "A": "Vacío empírico.",
+            "B": "Vacío metodológico.",
+            "C": "Vacío epistemológico.",
+            "D": "Vacío teórico."
         },
-        "correct": "B",
-        "justification": "Mientras que la perspectiva clásica es un proceso determinado previamente y secuenciado, la perspectiva cualitativa entiende la investigación como un proceso abierto y revisable en el que resulta difícil separar completamente la recogida y el análisis de datos."
+        "correct": "C",
+        "justification": "El vacío epistemológico se produce cuando se cuestionan los supuestos del campo, como la forma de definir el fenómeno, los paradigmas dominantes o la lógica adecuada para abordarlo."
     },
     {
         "id": "BICE-T2-04",
         "num": 4,
-        "question": "¿Cómo se define el concepto de hipótesis en el proceso de investigación educativa?",
+        "question": "¿Cómo se denomina al conjunto de soluciones tentativas sobre un determinado ámbito de problemas que permite obtener predicciones?",
         "options": {
-            "A": "Un conjunto de soluciones tentativas sobre un ámbito amplio de problemas educativos",
-            "B": "Una verdad absoluta demostrada tras superar diversas pruebas de confirmación",
-            "C": "Una solución tentativa a un problema que debe formularse de forma contrastable",
-            "D": "La perspectiva teórica que determina la lógica con la que el investigador concibe su tarea"
+            "A": "Hipótesis.",
+            "B": "Técnica.",
+            "C": "Teoría.",
+            "D": "Epistemología."
         },
         "correct": "C",
-        "justification": "Una hipótesis es una solución tentativa a un problema y su requisito esencial es formularse de manera que pueda ser contrastable."
+        "justification": "La teoría se define como el conjunto de soluciones tentativas sobre un ámbito de problemas, ayudando a proponer nuevas hipótesis y derivar predicciones. Una hipótesis, en cambio, es una solución tentativa concreta para un problema específico."
     },
     {
         "id": "BICE-T2-05",
         "num": 5,
-        "question": "Si en una investigación se recogen datos empíricos y estos no refutan la hipótesis planteada, ¿qué estatus adquiere dicha hipótesis?",
+        "question": "En una investigación se diseña un estudio de forma abierta y revisable, asumiendo que resulta difícil separar por completo la recogida y el análisis de datos. ¿A qué perspectiva corresponde?",
         "options": {
-            "A": "Queda verificada como una verdad absoluta e irreversible",
-            "B": "Se convierte automáticamente en una teoría científica definitiva",
-            "C": "Se considera provisionalmente aceptada, nunca como una verdad absoluta",
-            "D": "Requiere abandonar la estrategia de falsación para pasar a la de confirmación"
+            "A": "Perspectiva clásica.",
+            "B": "Perspectiva cualitativa.",
+            "C": "Método hipotético-deductivo.",
+            "D": "Estrategia de confirmación."
         },
-        "correct": "C",
-        "justification": "Mientras los datos recogidos no refuten la hipótesis, esta se considera provisionalmente aceptada, pero nunca como una verdad absoluta."
+        "correct": "B",
+        "justification": "La perspectiva cualitativa concibe la investigación como un proceso abierto y revisable, destacando la dificultad de separar completamente la recogida de datos de su análisis. La perspectiva clásica, en cambio, es un proceso determinado previamente y secuenciado."
     },
     {
         "id": "BICE-T2-06",
         "num": 6,
-        "question": "¿En qué se diferencian las estrategias de confirmación y de falsación durante el contraste de hipótesis?",
+        "question": "Cuando los datos empíricos recogidos en un estudio no logran refutar la hipótesis formulada por el investigador, ¿qué estado adquiere dicha hipótesis?",
         "options": {
-            "A": "La confirmación busca datos que refuten la hipótesis y la falsación busca datos que la apoyen",
-            "B": "La confirmación conduce a una aceptación provisional y la falsación garantiza una verdad absoluta",
-            "C": "La confirmación se aplica solo en investigación educativa y la falsación exclusivamente en filosofía",
-            "D": "La confirmación busca datos que apoyen la hipótesis y la falsación busca datos que la refuten"
+            "A": "Queda demostrada como verdad absoluta.",
+            "B": "Queda convertida en ley científica.",
+            "C": "Queda rechazada por falta de datos.",
+            "D": "Queda provisionalmente aceptada."
         },
         "correct": "D",
-        "justification": "El contraste puede orientarse a la confirmación (búsqueda de datos que apoyen las hipótesis) o a la falsación (búsqueda de datos que refuten las hipótesis)."
+        "justification": "Mientras los datos empíricos no refuten la hipótesis, esta se considera únicamente provisionalmente aceptada, nunca como una verdad absoluta e irrefutable."
     },
     {
         "id": "BICE-T2-07",
         "num": 7,
-        "question": "Un docente formula la hipótesis «Escuchar música clásica durante los estudios mejora el rendimiento académico durante los exámenes». Según el ejemplo del material, ¿cómo puede hacerla contrastable?",
+        "question": "Marca la afirmación INCORRECTA respecto a las características generales de la investigación en educación:",
         "options": {
-            "A": "Recopilando únicamente opiniones favorables del alumnado sobre sus hábitos de estudio",
-            "B": "Comparando el rendimiento de un grupo que estudia con música clásica frente a otro que estudia en silencio",
-            "C": "Revisando exclusivamente hallazgos previos sobre concentración sin recoger nuevos datos",
-            "D": "Aplicando música clásica a todo el alumnado sin establecer ningún grupo de referencia"
+            "A": "Toda investigación debe ser, en cierto modo, sistemática.",
+            "B": "Las actividades concretas varían según el enfoque adoptado.",
+            "C": "Investigar consiste en explorar y comprender problemas.",
+            "D": "Solo son válidos los resultados que confirman la hipótesis inicial."
         },
-        "correct": "B",
-        "justification": "Para que la hipótesis sobre la música clásica sea contrastable, el material indica que puede compararse el rendimiento de dos grupos: uno que estudia con música clásica y otro que estudia en silencio."
+        "correct": "D",
+        "justification": "La investigación educativa puede conducir a resultados inesperados, incluidos aquellos considerados inicialmente «negativos», y estos siguen siendo parte válida del proceso investigador."
     },
     {
         "id": "BICE-T2-08",
         "num": 8,
-        "question": "En el contexto del ejemplo sobre música clásica y rendimiento académico, ¿qué constituiría la teoría?",
+        "question": "Una docente detecta que los instrumentos de evaluación empleados en su centro están obsoletos y no captan la complejidad del aprendizaje actual. ¿Qué vacío origina su problema de investigación?",
         "options": {
-            "A": "La comparación directa de las calificaciones entre el grupo con música y el grupo en silencio",
-            "B": "La afirmación concreta de que escuchar música clásica mejora la nota de un examen específico",
-            "C": "El conjunto de soluciones tentativas sobre cómo la música afecta al rendimiento, incluyendo opiniones y hallazgos previos",
-            "D": "El instrumento concreto utilizado para medir la concentración del alumnado durante el estudio"
+            "A": "Vacío teórico.",
+            "B": "Vacío metodológico.",
+            "C": "Vacío empírico.",
+            "D": "Vacío epistemológico."
         },
-        "correct": "C",
-        "justification": "La teoría se define como el conjunto de soluciones tentativas sobre un ámbito de problemas; en el ejemplo, engloba las soluciones tentativas sobre cómo la música afecta al rendimiento académico, incluyendo opiniones y hallazgos previos sobre concentración y rendimiento cognitivo."
+        "correct": "B",
+        "justification": "El vacío metodológico aparece cuando se utilizan métodos inadecuados, instrumentos obsoletos o mal adaptados, o técnicas de análisis que no logran captar la complejidad del fenómeno."
     },
     {
         "id": "BICE-T2-09",
         "num": 9,
-        "question": "¿Desde qué año señala el material un interés creciente por el papel de la investigación en educación, especialmente en los colegios?",
+        "question": "¿Qué característica fundamental debe cumplir una hipótesis para resultar útil dentro del método científico?",
         "options": {
-            "A": "Desde 1961",
-            "B": "Desde 1965",
-            "C": "Desde 2000",
-            "D": "Desde 2010"
+            "A": "Ser contrastable.",
+            "B": "Ser irrefutable.",
+            "C": "Ser definitiva.",
+            "D": "Ser subjetiva."
         },
-        "correct": "D",
-        "justification": "El material señala de forma explícita un interés creciente por el papel de la investigación en educación desde 2010, especialmente en los colegios."
+        "correct": "A",
+        "justification": "Una hipótesis es una solución tentativa a un problema que debe formularse de manera contrastable, es decir, de modo que pueda someterse a pruebas y evaluaciones empíricas."
     },
     {
         "id": "BICE-T2-10",
         "num": 10,
-        "question": "Respecto a los resultados que puede arrojar una investigación educativa, ¿qué afirma el material de estudio?",
+        "question": "¿En qué paso del método hipotético-deductivo se transforma la información bruta para hacerla interpretable respecto a la pregunta planteada, siendo el análisis estadístico una técnica habitual?",
         "options": {
-            "A": "Siempre deben confirmar las expectativas iniciales para que el estudio sea válido",
-            "B": "Pueden conducir a resultados inesperados, incluidos aquellos considerados inicialmente «negativos»",
-            "C": "Si son inesperados o «negativos», demuestran que la investigación careció de carácter sistemático",
-            "D": "No varían en función del enfoque adoptado si el problema está bien definido"
+            "A": "Elaboración de hipótesis.",
+            "B": "Recogida de datos.",
+            "C": "Elaboración del informe.",
+            "D": "Análisis de los resultados."
         },
-        "correct": "B",
-        "justification": "Entre las características generales de la investigación se establece que esta puede conducir a resultados inesperados, incluso resultados considerados inicialmente «negativos»."
+        "correct": "D",
+        "justification": "El análisis de los resultados obtenidos consiste en transformar los datos recogidos para poder interpretarlos en relación con la pregunta o hipótesis, destacando el análisis estadístico como técnica por excelencia."
     },
     {
         "id": "BICE-T2-11",
         "num": 11,
-        "question": "Según los principios para una buena investigación en educación, ¿qué función cumple el uso de la literatura de investigación?",
+        "question": "En un instituto hay un conflicto sobre el uso de tabletas: una profesora cree que distraen y otro afirma que mejoran los diseños. Para abordarlo científicamente, ¿cuál es el primer paso adecuado?",
         "options": {
-            "A": "Sustituir la recogida de datos empíricos cuando el contexto no está claro",
-            "B": "Sustentar y fundamentar el propio diseño de investigación",
-            "C": "Garantizar que las conclusiones obtenidas sean verdades absolutas",
-            "D": "Evitar la necesidad de explicitar las exigencias éticas del estudio"
+            "A": "Prohibir las tabletas hasta consensuar opiniones.",
+            "B": "Publicar un informe con la opinión mayoritaria.",
+            "C": "Convertir las opiniones en un problema investigable.",
+            "D": "Asumir que ambas posturas son falsas por defecto."
         },
-        "correct": "B",
-        "justification": "El cuarto principio para una buena investigación en educación establece que el uso de literatura de investigación sustenta y fundamenta el propio diseño de investigación."
+        "correct": "C",
+        "justification": "Ante posturas enfrentadas, el enfoque científico propone convertir esas opiniones en un problema investigable: formular hipótesis, recoger datos y contrastarlos empíricamente antes de tomar decisiones."
     },
     {
         "id": "BICE-T2-12",
         "num": 12,
-        "question": "De acuerdo con los principios de una buena investigación educativa, ¿qué exige el principio de «Metodología y métodos claros»?",
+        "question": "Marca la afirmación CORRECTA sobre los tipos de vacíos que originan un problema de investigación:",
         "options": {
-            "A": "Desarrollar las explicaciones y debates que se desprenden de los datos analizados",
-            "B": "Centrar el estudio en una cuestión o problema que pueda definirse con precisión",
-            "C": "Explicitar cómo se han recogido los datos y qué metodología y métodos se han empleado",
-            "D": "Presentar de manera detallada el entorno institucional donde se realiza el estudio"
+            "A": "El vacío empírico ocurre cuando falta una teoría para explicar el fenómeno.",
+            "B": "El vacío empírico surge cuando existe evidencia insuficiente o desactualizada.",
+            "C": "El vacío teórico se da cuando no hay datos que respalden una hipótesis.",
+            "D": "El vacío metodológico cuestiona qué paradigmas dominan en el campo."
         },
-        "correct": "C",
-        "justification": "El quinto principio indica que la investigación debe explicitar cómo se han recogido los datos y qué metodología y métodos se han empleado."
+        "correct": "B",
+        "justification": "El vacío empírico se refiere a la falta de datos, evidencia insuficiente o desactualizada, o falta de réplicas. La falta de teoría es un vacío teórico, y cuestionar los paradigmas es un vacío epistemológico."
     },
     {
         "id": "BICE-T2-13",
         "num": 13,
-        "question": "Un investigador recoge datos mediante encuestas en un centro escolar, pero en su artículo no detalla cómo procesó las respuestas para llegar a sus conclusiones. ¿Qué principio de una buena investigación educativa está incumpliendo directamente?",
+        "question": "¿Cuál es la finalidad principal del sexto paso del método hipotético-deductivo, denominado elaboración del informe de investigación?",
         "options": {
-            "A": "Análisis transparente",
-            "B": "Contexto claro",
-            "C": "Planteamiento ético",
-            "D": "Cuestión o problema definible"
+            "A": "Diseñar los instrumentos de medida que se aplicarán.",
+            "B": "Comunicar el proceso y los resultados detallando los pasos.",
+            "C": "Transformar los datos en tablas y gráficos estadísticos.",
+            "D": "Reflexionar inicialmente sobre las inquietudes del docente."
         },
-        "correct": "A",
-        "justification": "El principio de análisis transparente establece que los datos recogidos deben analizarse de un modo transparente."
+        "correct": "B",
+        "justification": "El informe de investigación tiene como objetivo comunicar el proceso seguido y los resultados obtenidos a otros investigadores interesados, detallando cuidadosamente cada paso."
     },
     {
         "id": "BICE-T2-14",
         "num": 14,
-        "question": "¿Cuál de las siguientes opciones recoge exclusivamente disciplinas que el material vincula con la EDUCACIÓN para ilustrar su naturaleza interdisciplinar?",
+        "question": "Marca la afirmación INCORRECTA en relación con los principios para una buena investigación en educación:",
         "options": {
-            "A": "Estadística, historia, lingüística, psicología, sociología, filosofía y economía",
-            "B": "Biología, estadística, antropología, psicología, derecho, filosofía y economía",
-            "C": "Historia, lingüística, medicina, sociología, arquitectura, economía y psicología",
-            "D": "Filosofía, geografía, estadística, psicología, informática, historia y lingüística"
+            "A": "Debe prestar atención a las exigencias éticas.",
+            "B": "Debe presentar claramente el contexto del estudio.",
+            "C": "Debe ocultar los métodos empleados para proteger la autoría.",
+            "D": "Debe analizar los datos recogidos de modo transparente."
         },
-        "correct": "A",
-        "justification": "El material representa la naturaleza interdisciplinar de la investigación educativa vinculando la educación con estadística, historia, lingüística, psicología, sociología, filosofía y economía."
+        "correct": "C",
+        "justification": "Uno de los principios básicos es la claridad metodológica: es necesario explicitar cómo se han recogido los datos y qué metodología y métodos se han empleado, nunca ocultarlos."
     },
     {
         "id": "BICE-T2-15",
         "num": 15,
-        "question": "¿Por qué es importante investigar en educación según el material del curso?",
+        "question": "¿Cómo se define el concepto de «epistemología» en el ámbito de la investigación educativa?",
         "options": {
-            "A": "Porque permite eliminar la influencia de otras disciplinas como la sociología o la economía",
-            "B": "Porque permite reflexionar de forma crítica y creativa sobre la mejora de la práctica docente, la equidad, la innovación y la toma de decisiones",
-            "C": "Porque garantiza que toda intervención educativa produzca únicamente resultados positivos previstos de antemano",
-            "D": "Porque sustituye la perspectiva cualitativa por procedimientos exclusivamente secuenciados"
+            "A": "Herramienta concreta para recoger datos empíricos.",
+            "B": "Estructura general de objetivos y diseño del estudio.",
+            "C": "Procesamiento estadístico de la información recopilada.",
+            "D": "Perspectiva teórica que determina la lógica del investigador."
         },
-        "correct": "B",
-        "justification": "La investigación educativa es importante porque permite reflexionar de forma crítica y creativa sobre su papel en la mejora de la práctica docente, la equidad, la innovación y la toma de decisiones en el sistema educativo."
+        "correct": "D",
+        "justification": "La epistemología es la perspectiva teórica que determina la lógica con la que el investigador concibe su tarea. Las herramientas son técnicas, y la estructura general es el plan de investigación."
     },
     {
         "id": "BICE-T2-16",
         "num": 16,
-        "question": "¿Qué nivel o elemento metodológico se define como la perspectiva teórica que determina la lógica con la que el investigador concibe su tarea?",
+        "question": "Un investigador comprueba que existen contradicciones entre dos marcos teóricos distintos que intentan explicar el mismo fenómeno educativo. ¿Qué tipo de vacío está identificando?",
         "options": {
-            "A": "Las técnicas",
-            "B": "El plan de investigación",
-            "C": "La epistemología",
-            "D": "El análisis de datos"
+            "A": "Vacío metodológico.",
+            "B": "Vacío empírico.",
+            "C": "Vacío teórico.",
+            "D": "Falta de conocimiento práctico."
         },
         "correct": "C",
-        "justification": "La epistemología se define como la perspectiva teórica que determina la lógica con la que el investigador concibe su tarea."
+        "justification": "El vacío teórico se presenta cuando falta una teoría que explique un fenómeno, existen contradicciones entre marcos teóricos o la teoría actual no explica nuevos hallazgos."
     },
     {
         "id": "BICE-T2-17",
         "num": 17,
-        "question": "¿Qué diferencia existe entre el «plan de investigación» y las «técnicas»?",
+        "question": "¿En qué consiste la diferencia entre el plan de investigación y las técnicas de investigación?",
         "options": {
-            "A": "El plan de investigación es el procesamiento de los datos y las técnicas son las conclusiones finales",
-            "B": "El plan de investigación es la estructura general (objetivos, preguntas, metodología y diseño) y las técnicas son los métodos y herramientas para recoger datos empíricos",
-            "C": "El plan de investigación se utiliza solo en la perspectiva cualitativa y las técnicas solo en el método hipotético-deductivo",
-            "D": "El plan de investigación determina la lógica filosófica del estudio y las técnicas definen las hipótesis tentativas"
+            "A": "El plan analiza datos y las técnicas comunican resultados.",
+            "B": "El plan es la estructura general y las técnicas son herramientas de recogida.",
+            "C": "El plan es siempre cualitativo y las técnicas son cuantitativas.",
+            "D": "El plan formula la teoría y las técnicas definen la epistemología."
         },
         "correct": "B",
-        "justification": "El plan de investigación constituye la estructura general (objetivos, preguntas, metodología y diseño), mientras que las técnicas son los métodos y herramientas empleados para recoger datos empíricos."
+        "justification": "El plan de investigación engloba la estructura general (objetivos, preguntas, metodología y diseño), mientras que las técnicas son los métodos y herramientas concretos para recoger datos empíricos."
     },
     {
         "id": "BICE-T2-18",
         "num": 18,
-        "question": "¿Qué aportación fundamental se atribuye a Bandura (1965) en el material del tema?",
+        "question": "Si se plantea una hipótesis sobre el uso de tabletas en el aula y se observa que el alumnado que las usa rinde peor y se distrae más, ¿qué se debe hacer para fortalecer esa conclusión?",
         "options": {
-            "A": "Un estudio etnográfico sobre la situación social de los enfermos mentales en un hospital",
-            "B": "La reivindicación de la Psicología como disciplina científica separada de la Filosofía",
-            "C": "La investigación sobre el aprendizaje por observación frente al condicionamiento operante, distinguiendo adquisición y ejecución de la conducta",
-            "D": "La formulación de los nueve principios para una buena investigación en educación"
+            "A": "Replicar el estudio en otros grupos.",
+            "B": "Aceptar la hipótesis como verdad definitiva.",
+            "C": "Descartar los datos por ser previsibles.",
+            "D": "Omitir el análisis de resultados."
         },
-        "correct": "C",
-        "justification": "Bandura (1965) investigó el aprendizaje por observación frente al condicionamiento operante, estableciendo la distinción entre adquisición y ejecución de la conducta."
+        "correct": "A",
+        "justification": "Aunque los datos apoyen provisionalmente la hipótesis, para fortalecer la conclusión obtenida en un contexto concreto es necesario replicar el estudio en otros grupos."
     },
     {
         "id": "BICE-T2-19",
         "num": 19,
-        "question": "¿Cuál fue el objeto de la obra «Internados» de Erving Goffman (1961) mencionada en el material?",
+        "question": "¿Por qué se afirma que la investigación educativa tiene una naturaleza interdisciplinar?",
         "options": {
-            "A": "Analizar mediante grupos de control el efecto de la música clásica en el rendimiento cognitivo",
-            "B": "Realizar un estudio etnográfico de la situación social de los enfermos mentales centrado en su experiencia subjetiva",
-            "C": "Comparar la adquisición y ejecución de la conducta en niños sometidos a condicionamiento operante",
-            "D": "Evaluar el interés creciente por la investigación educativa en los colegios desde 2010"
+            "A": "Porque estudia únicamente el rendimiento en varias asignaturas.",
+            "B": "Porque se relaciona con disciplinas como psicología, sociología y estadística.",
+            "C": "Porque solo puede realizarse en equipos de docentes de secundaria.",
+            "D": "Porque sustituye a la filosofía y a la historia en los currículos."
         },
         "correct": "B",
-        "justification": "Erving Goffman (1961) publicó «Internados», un estudio etnográfico de la situación social de los enfermos mentales centrado en su experiencia subjetiva (con trabajo de campo en 1955-1956 en el Hospital St. Elizabeth, Washington)."
+        "justification": "La investigación educativa no pertenece exclusivamente a una sola disciplina, sino que integra aportaciones de estadística, historia, lingüística, psicología, sociología, filosofía y economía."
     },
     {
         "id": "BICE-T2-20",
         "num": 20,
-        "question": "Un investigador educativo diseña un estudio buscando activamente evidencias que puedan contradecir su propia hipótesis inicial en lugar de limitarse a acumular casos favorables. ¿Qué principio metodológico está aplicando?",
+        "question": "Un docente se limita a buscar únicamente casos de estudiantes que confirmen que su nueva metodología funciona, ignorando los casos donde falla. ¿Qué principio metodológico vulnera?",
         "options": {
-            "A": "La estrategia de falsación para poner a prueba la hipótesis",
-            "B": "La estrategia de confirmación para convertir la hipótesis en verdad absoluta",
-            "C": "La separación estricta entre recogida y análisis propia de la perspectiva cualitativa",
-            "D": "La sustitución de los datos empíricos por la literatura de investigación previa"
+            "A": "Debería evitar formular cualquier tipo de hipótesis previa.",
+            "B": "No se limita a confirmar, sino que debería buscar refutaciones.",
+            "C": "Debería omitir la recogida de datos en situaciones naturales.",
+            "D": "Debería redactar el informe antes de recoger los datos."
+        },
+        "correct": "B",
+        "justification": "El investigador no debe limitarse a buscar datos que confirmen su hipótesis; debe buscar activamente datos empíricos que puedan contradecirla o ponerla a prueba (falsación)."
+    },
+    {
+        "id": "BICE-T2-21",
+        "num": 21,
+        "question": "Marca la afirmación CORRECTA respecto al proceso de investigación desde la perspectiva clásica frente a la cualitativa:",
+        "options": {
+            "A": "La perspectiva clásica se organiza de forma secuenciada antes de iniciar.",
+            "B": "La perspectiva cualitativa se determina previamente y de forma rígida.",
+            "C": "La perspectiva clásica entiende el proceso como abierto y revisable.",
+            "D": "La perspectiva cualitativa separa estrictamente recogida y análisis."
         },
         "correct": "A",
-        "justification": "El material destaca como idea fundamental que el investigador no debe limitarse a buscar datos que confirmen su hipótesis, sino buscar activamente datos empíricos que puedan contradecirla o ponerla a prueba (estrategia de falsación)."
+        "justification": "La perspectiva clásica concibe la investigación como un proceso determinado previamente a su inicio y organizado de forma secuenciada. Las demás opciones invierten las características de ambos enfoques."
+    },
+    {
+        "id": "BICE-T2-22",
+        "num": 22,
+        "question": "En el paso de discusión de resultados y búsqueda de conclusiones del método hipotético-deductivo, ¿cuál es la tarea central del investigador?",
+        "options": {
+            "A": "Definir los instrumentos de medida que se emplearán.",
+            "B": "Detectar un vacío teórico en la literatura existente.",
+            "C": "Interpretar los datos según sus implicaciones para la hipótesis.",
+            "D": "Realizar el cálculo estadístico de la muestra obtenida."
+        },
+        "correct": "C",
+        "justification": "La discusión de resultados implica interpretar los datos obtenidos en relación con la pregunta o hipótesis inicial, reflexionar sobre su significado y extraer conclusiones sobre la utilidad del estudio."
+    },
+    {
+        "id": "BICE-T2-23",
+        "num": 23,
+        "question": "Si una investigación educativa busca resolver un problema concreto no solucionado en un aula específica de un centro, ¿qué origen tiene el problema?",
+        "options": {
+            "A": "Falta de conocimiento práctico o contextual.",
+            "B": "Vacío epistemológico.",
+            "C": "Vacío metodológico.",
+            "D": "Vacío teórico."
+        },
+        "correct": "A",
+        "justification": "La falta de conocimiento práctico o contextual se da cuando existe un problema no resuelto en una práctica educativa, falta información sobre un entorno concreto o hay una necesidad profesional real."
+    },
+    {
+        "id": "BICE-T2-24",
+        "num": 24,
+        "question": "¿Cuál de las siguientes opciones describe mejor la función de la literatura de investigación como principio de una buena investigación educativa?",
+        "options": {
+            "A": "Sustenta y fundamenta el propio diseño de investigación.",
+            "B": "Reemplaza la necesidad de recoger datos empíricos propios.",
+            "C": "Garantiza que los resultados sean siempre positivos.",
+            "D": "Impide que el estudio deba adaptarse a un contexto claro."
+        },
+        "correct": "A",
+        "justification": "Entre los principios para una buena investigación educativa, el uso de la literatura de investigación tiene la función de sustentar y fundamentar el diseño del estudio."
+    },
+    {
+        "id": "BICE-T2-25",
+        "num": 25,
+        "question": "Marca la afirmación INCORRECTA sobre el contraste de hipótesis:",
+        "options": {
+            "A": "La confirmación busca datos que apoyen la hipótesis.",
+            "B": "La falsación busca datos que refuten la hipótesis.",
+            "C": "Para ser útil, la hipótesis debe ser contrastable.",
+            "D": "Una hipótesis no refutada es una verdad absoluta."
+        },
+        "correct": "D",
+        "justification": "Una hipótesis no refutada por los datos se considera provisionalmente aceptada, pero nunca una verdad absoluta."
+    },
+    {
+        "id": "BICE-T2-26",
+        "num": 26,
+        "question": "Para comprobar la hipótesis «escuchar música clásica durante el estudio mejora el rendimiento en exámenes», ¿qué diseño básico permitiría contrastarla?",
+        "options": {
+            "A": "Preguntar al alumnado si le gusta la música clásica.",
+            "B": "Leer opiniones de expertos sobre música y cognición.",
+            "C": "Comparar un grupo con música clásica y otro en silencio.",
+            "D": "Poner música clásica a toda la clase y ver el promedio."
+        },
+        "correct": "C",
+        "justification": "Para que la hipótesis sea contrastable empíricamente, es necesario comparar el rendimiento entre un grupo que estudia con música clásica y otro grupo de referencia que estudia en silencio."
+    },
+    {
+        "id": "BICE-T2-27",
+        "num": 27,
+        "question": "¿En qué ámbito de la práctica educativa impacta principalmente la investigación según los fines destacados para su importancia?",
+        "options": {
+            "A": "Únicamente en la elaboración de rankings entre colegios.",
+            "B": "Exclusivamente en la reducción de costes económicos del centro.",
+            "C": "En la mejora de la práctica, equidad, innovación y decisiones.",
+            "D": "En la sustitución total de la intuición del profesorado."
+        },
+        "correct": "C",
+        "justification": "La investigación educativa permite reflexionar de forma crítica y creativa sobre su papel en la mejora de la práctica docente, la equidad, la innovación y la toma de decisiones en el sistema educativo."
+    },
+    {
+        "id": "BICE-T2-28",
+        "num": 28,
+        "question": "En el paso de recogida de datos del método hipotético-deductivo, ¿qué debe decidir y especificar con claridad el investigador?",
+        "options": {
+            "A": "Las conclusiones finales sobre el fenómeno estudiado.",
+            "B": "Los marcos teóricos contradictorios en la literatura.",
+            "C": "La revista científica donde se publicará el informe.",
+            "D": "El plan de recogida y los instrumentos que se utilizarán."
+        },
+        "correct": "D",
+        "justification": "El establecimiento de un procedimiento de recogida de datos implica diseñar un plan (en situaciones naturales o artificiales) y especificar con claridad qué instrumentos se utilizarán."
+    },
+    {
+        "id": "BICE-T2-29",
+        "num": 29,
+        "question": "Marca la afirmación CORRECTA sobre el papel histórico de la Psicología y la investigación educativa:",
+        "options": {
+            "A": "El método hipotético-deductivo surgió únicamente en sociología.",
+            "B": "La Psicología nació como ciencia a mediados del siglo XX.",
+            "C": "El interés escolar por la investigación decayó desde el 2010.",
+            "D": "La Psicología se separó de la Filosofía a finales del siglo XIX."
+        },
+        "correct": "D",
+        "justification": "A finales del siglo XIX, la Psicología se reivindica como disciplina científica separándose de la Filosofía, cobrando relevancia el método hipotético-deductivo. Además, desde 2010 hay un interés creciente por la investigación en educación."
+    },
+    {
+        "id": "BICE-T2-30",
+        "num": 30,
+        "question": "Según los principios de una buena investigación en educación, ¿con qué elemento deben estar claramente vinculados los métodos elegidos?",
+        "options": {
+            "A": "Con las cuestiones, problemas y preguntas iniciales.",
+            "B": "Con las preferencias personales del investigador.",
+            "C": "Con los resultados que se esperan obtener de antemano.",
+            "D": "Con la duración exacta del calendario escolar."
+        },
+        "correct": "A",
+        "justification": "El principio de métodos apropiados establece que estos deben ser coherentes y relacionarse claramente con las cuestiones, problemas y preguntas iniciales de la investigación."
     }
 ]
