@@ -2,261 +2,391 @@
     {
         "id": "ADA-T5-01",
         "num": 1,
-        "question": "¿Cuál de las siguientes afirmaciones refleja correctamente la diferencia entre el ritmo de aprendizaje y la preferencia de aprendizaje?",
+        "question": "Si un adolescente estudia Medicina únicamente porque sus padres decidieron que le convenía, sin explorar otras opciones, ¿en qué estatus de identidad se encuentra?",
         "options": {
-            "A": "El ritmo se refiere a la motivación intrínseca ante una tarea, mientras que la preferencia describe la influencia de los refuerzos del entorno.",
-            "B": "El ritmo determina exclusivamente el uso de recursos visuales o auditivos, mientras que la preferencia marca la velocidad de consolidación sináptica.",
-            "C": "El ritmo indica a qué velocidad y de qué manera se aprende, mientras que la preferencia indica qué recursos se eligen para estudiar.",
-            "D": "El ritmo es un rasgo fijo vinculado al constructivismo, mientras que la preferencia depende de la contingencia de tres términos."
+            "A": "Difusa",
+            "B": "Lograda",
+            "C": "Moratoria",
+            "D": "Hipotecada"
         },
-        "correct": "C",
-        "justification": "El documento establece que el ritmo y la preferencia responden a preguntas distintas: el ritmo indica a qué velocidad y de qué manera se aprende, mientras que la preferencia señala qué recursos se eligen para estudiar."
+        "correct": "D",
+        "justification": "La identidad hipotecada se caracteriza por asumir un compromiso firme sin haber realizado una exploración previa, adoptando generalmente una elección ajena. En cambio, en la moratoria hay exploración activa sin compromiso y en la lograda el compromiso surge tras una búsqueda personal."
     },
     {
         "id": "ADA-T5-02",
         "num": 2,
-        "question": "Un estudiante afirma que comprende mejor los contenidos cuando los organiza utilizando colores, imágenes, gráficos y diagramas. ¿A qué estilo o preferencia de aprendizaje corresponde?",
+        "question": "Una alumna afirma que la política no le interesa en absoluto ni se ha planteado nunca qué opina al respecto. ¿Qué estatus de identidad refleja?",
         "options": {
-            "A": "Auditivo",
-            "B": "Lecto-escritor",
-            "C": "Kinestésico",
-            "D": "Visual"
+            "A": "Difusa",
+            "B": "Moratoria",
+            "C": "Lograda",
+            "D": "Hipotecada"
         },
-        "correct": "D",
-        "justification": "La preferencia visual se caracteriza por el uso de recursos como colores, imágenes, gráficos y diagramas para organizar los conceptos."
+        "correct": "A",
+        "justification": "El estatus de identidad difusa se define por la ausencia tanto de exploración propia como de compromiso o intención clara de tomar una decisión. Se diferencia de la identidad hipotecada en que en esta última sí existe un compromiso, aunque sea asumido de otros."
     },
     {
         "id": "ADA-T5-03",
         "num": 3,
-        "question": "¿Qué actividades caracterizan específicamente al estilo o preferencia de aprendizaje lecto-escritor?",
+        "question": "Un joven sigue informándose, debatiendo y reflexionando sobre qué ideología política encaja mejor con él, aunque todavía no ha tomado una decisión firme. ¿En qué estatus de identidad está?",
         "options": {
-            "A": "Leer textos, tomar notas y redactar ensayos.",
-            "B": "Escuchar el ritmo y la entonación del lenguaje al leer en voz alta o emplear grabaciones.",
-            "C": "Manipular objetos, experimentar y realizar actividades prácticas en el aula.",
-            "D": "Elaborar mapas conceptuales con colores e imágenes sin recurrir al texto."
+            "A": "Difusa",
+            "B": "Moratoria",
+            "C": "Lograda",
+            "D": "Hipotecada"
         },
-        "correct": "A",
-        "justification": "El documento define la preferencia lecto-escritora mediante actividades como leer textos, tomar notas y redactar ensayos."
+        "correct": "B",
+        "justification": "La moratoria implica una exploración activa y en curso de las alternativas, pero sin haber asumido aún un compromiso firme. Cuando tras esa búsqueda la persona toma una decisión propia y duradera, pasa al estatus de identidad lograda."
     },
     {
         "id": "ADA-T5-04",
         "num": 4,
-        "question": "Según el conductismo de Watson y Skinner, ¿qué secuencia conforma la contingencia de tres términos en el aprendizaje operante?",
+        "question": "En relación con los estatus y la construcción de la identidad en la adolescencia, marca la INCORRECTA:",
         "options": {
-            "A": "Atención, retención y producción.",
-            "B": "Estímulo discriminativo, respuesta y estímulo reforzador.",
-            "C": "Estímulo incondicionado, memoria a corto plazo y consolidación.",
-            "D": "Percepción, descubrimiento y verificación."
+            "A": "Todos los adolescentes recorren los cuatro estatus en un orden fijo.",
+            "B": "La identidad es multidimensional y varía según el ámbito evaluado.",
+            "C": "La identidad lograda requiere una exploración previa y un compromiso propio.",
+            "D": "La crisis de identidad forma parte de un desarrollo adolescente sano."
         },
-        "correct": "B",
-        "justification": "En el aprendizaje operante propuesto por Watson y Skinner, la contingencia de tres términos se expresa mediante la secuencia: estímulo discriminativo (E) → respuesta (R) → estímulo reforzador (E)."
+        "correct": "A",
+        "justification": "El estatus de identidad lograda puede seguir a la moratoria, pero no todos los individuos recorren los cuatro pasos de manera fija ni secuencial. Además, como la identidad es multidimensional, alguien puede tener un estatus distinto en ámbitos como la política o los estudios."
     },
     {
         "id": "ADA-T5-05",
         "num": 5,
-        "question": "¿Qué rasgo fundamental define la explicación del aprendizaje desde el conductismo?",
+        "question": "¿Cuál de los siguientes ámbitos de la identidad suele consolidarse habitualmente durante la adolescencia, influido por los cambios físicos y hormonales?",
         "options": {
-            "A": "Prioriza el descubrimiento y la construcción personal del significado a través de factores internos y sociales.",
-            "B": "Prescinde de los procesos mentales para explicar cómo una conducta se adquiere, se mantiene y se generaliza.",
-            "C": "Se centra en el almacenamiento de la información desde la memoria a corto plazo hasta la de largo plazo.",
-            "D": "Sostiene que el aprendizaje ocurre principalmente por la observación de modelos sin necesidad de refuerzos."
+            "A": "Identidad sexual",
+            "B": "Identidad étnica",
+            "C": "Identidad laboral",
+            "D": "Identidad vocacional"
         },
-        "correct": "B",
-        "justification": "El conductismo explica que los acontecimientos del entorno determinan cómo una conducta se adquiere, se mantiene y se generaliza, prescindiendo de los procesos mentales para explicar dichos cambios."
+        "correct": "A",
+        "justification": "La identidad sexual suele consolidarse en la adolescencia debido a la influencia de los cambios físicos y hormonales. Por el contrario, tanto la identidad étnica como la vocacional pueden continuar formándose y reajustándose durante la adultez."
     },
     {
         "id": "ADA-T5-06",
         "num": 6,
-        "question": "¿Qué cuatro procesos componen la teoría cognoscitiva social de Bandura?",
+        "question": "¿Qué ocurre con la identidad étnica cuando un adolescente migrante valora e integra tanto las raíces de su cultura de origen como su vida actual?",
         "options": {
-            "A": "Descubrimiento, verificación, empatía y resolución de conflictos.",
-            "B": "Atención, memoria a corto plazo, consolidación y refuerzo.",
-            "C": "Atención, retención, producción y motivación.",
-            "D": "Estrategia, capacidad, control e involucramiento."
+            "A": "Impide el desarrollo de una identidad lograda.",
+            "B": "Genera confusión permanente en su identidad vocacional.",
+            "C": "Favorece su adaptación, autoestima y bienestar general.",
+            "D": "Aumenta el rechazo hacia su grupo de iguales."
         },
         "correct": "C",
-        "justification": "En el glosario y resumen del material, la teoría cognoscitiva social de Bandura se sintetiza en los procesos de atención, retención, producción y motivación."
+        "justification": "En contextos de migración y cruce cultural, integrar y valorar tanto las raíces propias como la vida actual resulta fundamental y favorece la adaptación, la autoestima y el bienestar del adolescente."
     },
     {
         "id": "ADA-T5-07",
         "num": 7,
-        "question": "Según la teoría de Atkinson y Shiffrin sobre el procesamiento de la información, ¿cuál es el orden correcto de los elementos recogidos en el material?",
+        "question": "¿Cómo influye en la identidad del adolescente la retroalimentación o feedback que recibe de la familia y los iguales?",
         "options": {
-            "A": "Memoria a largo plazo (MLP), producción y retención.",
-            "B": "Estímulo discriminativo, atención y respuesta reforzada.",
-            "C": "Atención, memoria a corto plazo (MCP) y almacenamiento en memoria a largo plazo (MLP).",
-            "D": "Consolidación sináptica, atención y descubrimiento."
+            "A": "Ayuda a reconocer características propias y revisar su imagen.",
+            "B": "Sustituye la reflexión personal por la obediencia ciega.",
+            "C": "Impone una identidad hipotecada en todos los ámbitos.",
+            "D": "Bloquea la aparición de la crisis de identidad."
         },
-        "correct": "C",
-        "justification": "El modelo de procesamiento de la información de Atkinson y Shiffrin recogido en el material abarca la atención, la memoria a corto plazo (MCP) y el almacenamiento en la memoria a largo plazo (MLP)."
+        "correct": "A",
+        "justification": "Las opiniones de la familia y los iguales, junto con la comparación social, aportan retroalimentación que permite al adolescente reconocer sus cualidades y revisar la imagen que tiene de sí mismo durante la construcción de su identidad."
     },
     {
         "id": "ADA-T5-08",
         "num": 8,
-        "question": "Desde el constructivismo de Vygotski, ¿cómo construye cada estudiante su comprensión de los conocimientos y habilidades?",
+        "question": "¿En qué consiste el proceso de individuación o desatelización en la adolescencia?",
         "options": {
-            "A": "Mediante factores internos, sociales y ambientales, afrontando retos que obligan a revisar lo que se piensa, descubrir y verificar.",
-            "B": "Exclusivamente a través del refuerzo positivo de respuestas emitidas ante estímulos discriminativos.",
-            "C": "Por la repetición mecánica de contenidos sin implicación emocional ni social.",
-            "D": "Mediante la transferencia pasiva de información desde el docente hacia el alumnado."
+            "A": "En romper por completo los lazos afectivos familiares.",
+            "B": "En ganar autonomía mientras se conserva el vínculo afectivo.",
+            "C": "En evitar cualquier discrepancia o discusión con los padres.",
+            "D": "En delegar todas las decisiones personales en la familia."
         },
-        "correct": "A",
-        "justification": "El constructivismo de Vygotski plantea que el estudiante construye su comprensión mediante factores internos, sociales y ambientales, frente a retos que exigen revisar el pensamiento, descubrir y verificar."
+        "correct": "B",
+        "justification": "La desatelización o individuación transforma la relación familiar asimétrica hacia una mayor igualdad y reciprocidad. El adolescente reclama mayor control y autonomía de forma gradual, lo cual es compatible con mantener un vínculo afectivo intenso."
     },
     {
         "id": "ADA-T5-09",
         "num": 9,
-        "question": "¿Qué se entiende por consolidación del aprendizaje en el material?",
+        "question": "Si la individuación de un adolescente se centra en desarrollar un criterio propio frente a los padres, ¿a qué tipo de individuación corresponde?",
         "options": {
-            "A": "La selección de un estilo de aprendizaje visual o kinestésico por parte del estudiante.",
-            "B": "La aplicación de la contingencia de tres términos en el aula.",
-            "C": "La percepción de que la propia respuesta no influye en el resultado obtenido.",
-            "D": "El fortalecimiento y estabilización de las conexiones sinápticas."
+            "A": "Individuación externa",
+            "B": "Individuación social",
+            "C": "Individuación interna",
+            "D": "Individuación normativa"
         },
-        "correct": "D",
-        "justification": "La consolidación se define como el fortalecimiento y estabilización de las conexiones sinápticas, proceso al que ayudan el repaso, la organización, la elaboración y la implicación emocional."
+        "correct": "C",
+        "justification": "La individuación interna hace referencia al desarrollo de un criterio propio. En cambio, la individuación externa afecta a la vida fuera de casa y a la autonomía en contextos externos."
     },
     {
         "id": "ADA-T5-10",
         "num": 10,
-        "question": "¿En qué consiste el modelado como estrategia educativa en la adolescencia?",
+        "question": "¿Cómo evolucionan los conflictos familiares entre la adolescencia temprana, media y tardía?",
         "options": {
-            "A": "En hacer visibles los pasos y el razonamiento al resolver una tarea.",
-            "B": "En dejar que el alumnado resuelva los problemas en solitario sin consignas previas.",
-            "C": "En votar de forma anónima las prioridades de un proyecto grupal.",
-            "D": "En sustituir las explicaciones verbales únicamente por grabaciones de audio."
+            "A": "En la temprana son más intensos y en la media más frecuentes.",
+            "B": "En la tardía son más frecuentes debido al reajuste de normas.",
+            "C": "En la media disminuyen y en la tardía alcanzan su máxima intensidad.",
+            "D": "En la temprana son más frecuentes y en la media más intensos."
         },
-        "correct": "A",
-        "justification": "El material define el modelado como el proceso de hacer visibles los pasos y el razonamiento al resolver una tarea, algo especialmente útil en la adolescencia."
+        "correct": "D",
+        "justification": "En la adolescencia temprana se discute más veces (mayor frecuencia) al iniciarse las demandas de independencia. En la media se discute con más intensidad al crecer la necesidad de reafirmarse, y en la tardía las disputas disminuyen tras reajustar las responsabilidades."
     },
     {
         "id": "ADA-T5-11",
         "num": 11,
-        "question": "Entre las prácticas educativas basadas en la neurociencia, ¿por qué resultan beneficiosas las simulaciones y los juegos de roles?",
+        "question": "Si unos progenitores discuten con su hija por el uso del móvil, las tareas domésticas y el cuidado de su ropa, ¿qué ámbito habitual de conflicto es?",
         "options": {
-            "A": "Porque permiten que el alumnado estudie de forma aislada y reduzca la interacción social.",
-            "B": "Porque exigen atención e implicación activa y emocional, permitiendo en el juego de roles que los compañeros actúen como modelos.",
-            "C": "Porque eliminan la necesidad de utilizar organizadores gráficos o mapas conceptuales.",
-            "D": "Porque garantizan el aprendizaje únicamente a través del refuerzo externo del profesorado."
+            "A": "Opciones y costumbres sociales",
+            "B": "Valores morales",
+            "C": "Relaciones familiares",
+            "D": "Responsabilidad"
         },
-        "correct": "B",
-        "justification": "Las simulaciones recrean experiencias poco accesibles y, en el juego de roles, los compañeros se observan y actúan como modelos; ambos exigen atención e implicación activa y emocional."
+        "correct": "D",
+        "justification": "El ámbito de la responsabilidad incluye las tareas domésticas, el cuidado de objetos, el dinero y el móvil. Por su parte, las amistades, la pareja, el ocio, la hora de regreso, la ropa y el peinado pertenecen a opciones y costumbres sociales."
     },
     {
         "id": "ADA-T5-12",
         "num": 12,
-        "question": "¿Qué efecto produce una atmósfera negativa caracterizada por el estrés, la ansiedad o el miedo a la reacción del docente ante el error?",
+        "question": "Cuando los padres discuten con su hijo por sus amistades, la hora de regreso a casa o su peinado, ¿a qué tema habitual de discusión corresponde?",
         "options": {
-            "A": "Incrementa el control percibido y la motivación intrínseca.",
-            "B": "Fomenta la participación y reduce los problemas de conducta.",
-            "C": "Facilita la consolidación de nuevas conexiones sinápticas.",
-            "D": "Dificulta el aprendizaje."
+            "A": "Responsabilidad cotidiana",
+            "B": "Estudios y hábitos",
+            "C": "Opciones y costumbres sociales",
+            "D": "Valores morales"
         },
-        "correct": "D",
-        "justification": "Según las prácticas basadas en la neurociencia, la seguridad emocional facilita la participación, mientras que el estrés, la ansiedad o el miedo a la reacción docente ante el error dificultan aprender."
+        "correct": "C",
+        "justification": "Las amistades, la pareja, el ocio, la hora de regreso, la ropa y el peinado forman parte del ámbito de opciones y costumbres sociales, que el adolescente suele considerar elecciones personales."
     },
     {
         "id": "ADA-T5-13",
         "num": 13,
-        "question": "En el ámbito del control percibido, ¿qué dos elementos aporta el docente según el material?",
+        "question": "Unos padres deciden por su hijo al que siguen viendo dependiente y, si se opone, recurren a amenazas o castigos. ¿Qué grado de autonomía y estrategia aplican?",
         "options": {
-            "A": "Contingencia e involucramiento.",
-            "B": "Estrategia y capacidad.",
-            "C": "Atención y retención.",
-            "D": "Cohesión y diálogo."
+            "A": "Grado bajo mediante imposición",
+            "B": "Grado alto mediante libertad",
+            "C": "Grado medio mediante negociación",
+            "D": "Grado medio mediante coerción"
         },
         "correct": "A",
-        "justification": "El glosario del documento indica que el control percibido abarca estrategia, capacidad y control, y que el docente aporta contingencia e involucramiento."
+        "justification": "La estrategia de imposición corresponde a un grado bajo de autonomía concedida: los progenitores deciden por el hijo y pueden recurrir a amenazas o castigos si este se opone, pudiendo volverse la discusión agresiva."
     },
     {
         "id": "ADA-T5-14",
         "num": 14,
-        "question": "Un estudiante deja de esforzarse porque está convencido de que, haga lo que haga, sus acciones no cambiarán su nota final. ¿Qué fenómeno describe el material y a qué dimensiones afecta?",
+        "question": "En una familia conservan la supervisión en algunas áreas, pero delegan otras buscando un compromiso que dé más participación al adolescente. ¿Qué estrategia utilizan?",
         "options": {
-            "A": "Control percibido; afecta a la atención, la retención y la producción.",
-            "B": "Impotencia aprendida; afecta a la motivación, la cognición y la emoción.",
-            "C": "Consolidación deficiente; afecta únicamente al estilo kinestésico.",
-            "D": "Discusión activa; afecta al razonamiento y al descubrimiento."
+            "A": "Imposición",
+            "B": "Desentendimiento",
+            "C": "Libertad",
+            "D": "Negociación"
         },
-        "correct": "B",
-        "justification": "La impotencia aprendida ocurre cuando se percibe que la propia respuesta no influye en el resultado, y el material señala que afecta a la motivación, la cognición y la emoción."
+        "correct": "D",
+        "justification": "La negociación se corresponde con un grado medio de autonomía concedida. Permite revisar normas, mantener supervisión en áreas clave y delegar otras buscando compromisos que den mayor participación al hijo."
     },
     {
         "id": "ADA-T5-15",
         "num": 15,
-        "question": "En una clase de secundaria, el docente pide al alumnado que anote ideas, aclare dudas y vote prioridades para tomar una decisión conjunta. ¿Qué técnica colaborativa de cohesión está utilizando?",
+        "question": "Respecto a cómo cambian las decisiones familiares según la edad del adolescente, marca la CORRECTA:",
         "options": {
-            "A": "Dos columnas.",
-            "B": "Rueda de ideas.",
-            "C": "Grupo nominal.",
-            "D": "Parada de tres minutos."
+            "A": "Entre los 12 y 14 años predomina la simetría total en las decisiones.",
+            "B": "Entre los 15 y 16 años disminuye la oposición a las normas adultas.",
+            "C": "Desde los 17 años se recomienda dejar de explicar las decisiones.",
+            "D": "A partir de los 17 años aumenta la simetría y la libertad aceptada."
         },
-        "correct": "C",
-        "justification": "En la clasificación de las 16 técnicas colaborativas, anotar ideas, aclarar dudas y votar prioridades corresponde a la técnica de cohesión denominada «Grupo nominal»."
+        "correct": "D",
+        "justification": "Desde los 17 años aumentan la simetría y la aceptación del margen de libertad, aunque conviene seguir explicando las decisiones. Entre los 12-14 años es más común la decisión unilateral y entre los 15-16 años aumenta la oposición."
     },
     {
         "id": "ADA-T5-16",
         "num": 16,
-        "question": "¿Cuál de las siguientes técnicas colaborativas tiene como finalidad el diálogo y consiste en interrumpir la explicación para preparar dudas?",
+        "question": "En relación con la comunicación familiar durante la adolescencia, marca la INCORRECTA:",
         "options": {
-            "A": "Grupos de conversación.",
-            "B": "Rueda de ideas.",
-            "C": "Parada de tres minutos.",
-            "D": "Celdas de aprendizaje."
+            "A": "El silencio puede interpretarse como desinterés y alimentar conflictos.",
+            "B": "Los adolescentes tienden a confiar más en los adultos que en sus iguales.",
+            "C": "El temor adulto al rechazo y la vergüenza adolescente cierran el diálogo.",
+            "D": "La coordinación entre progenitores evita desautorizarse ante los hijos."
         },
-        "correct": "C",
-        "justification": "La «Parada de tres minutos» es una técnica de diálogo cuya acción característica consiste en interrumpir la explicación para que el alumnado prepare dudas."
+        "correct": "B",
+        "justification": "Durante la adolescencia los hijos tienden a confiar más en sus iguales y reclaman escucha, comprensión y respeto a su autonomía por parte de los adultos, mientras que estos suelen pedir información sobre estudios, planes y amistades."
     },
     {
         "id": "ADA-T5-17",
         "num": 17,
-        "question": "Un profesor organiza a sus alumnos en grupos base, luego reúne a miembros de distintos equipos para que se especialicen en una parte del temario y finalmente los devuelve a su grupo original para compartirlo. ¿Qué técnica de enseñanza recíproca aplica?",
+        "question": "¿Qué significa que el proceso de socialización familiar sea bidireccional?",
         "options": {
-            "A": "Celdas de aprendizaje.",
-            "B": "Rompecabezas.",
-            "C": "El número.",
-            "D": "Pasa el problema."
+            "A": "Que la familia y la escuela transmiten exactamente las mismas normas.",
+            "B": "Que hijos y progenitores influyen mutuamente en conductas y valores.",
+            "C": "Que los hijos interiorizan las normas únicamente mediante castigos.",
+            "D": "Que los progenitores deciden las normas sin atender a las demandas."
         },
         "correct": "B",
-        "justification": "Reunir expertos y volver al equipo base es el rasgo distintivo de la técnica de enseñanza recíproca denominada «Rompecabezas»."
+        "justification": "En el ámbito familiar la socialización es bidireccional porque tanto los hijos como los progenitores se influyen mutuamente en sus conductas, actitudes, sentimientos y valores."
     },
     {
         "id": "ADA-T5-18",
         "num": 18,
-        "question": "¿Qué diferencia a la técnica «Pasa el problema» de la técnica «Equipos de análisis» dentro de la finalidad de resolución de problemas?",
+        "question": "Dentro de la socialización familiar, ¿qué diferencia existe entre el contenido y la disciplina?",
         "options": {
-            "A": "«Pasa el problema» evalúa un borrador con formulario, mientras que «Equipos de análisis» compara una respuesta con un modelo.",
-            "B": "«Pasa el problema» propone una intervención con antecedentes, mientras que «Equipos de análisis» alterna turnos para preguntar y responder.",
-            "C": "«Pasa el problema» se centra en conversar sin llegar a consenso, mientras que «Equipos de análisis» exige votar prioridades.",
-            "D": "«Pasa el problema» consiste en revisar la solución de otro grupo, mientras que «Equipos de análisis» reparte perspectivas de análisis por roles."
+            "A": "El contenido es el castigo físico y la disciplina es el diálogo.",
+            "B": "El contenido es la exigencia y la disciplina es la responsividad.",
+            "C": "El contenido es qué se enseña y la disciplina es cómo se transmite.",
+            "D": "El contenido depende del colegio y la disciplina de la familia."
         },
-        "correct": "D",
-        "justification": "Según la tabla comparativa de las 16 técnicas colaborativas, «Pasa el problema» consiste en revisar la solución de otro grupo, mientras que «Equipos de análisis» reparte perspectivas de análisis por roles."
+        "correct": "C",
+        "justification": "La cultura influye en el contenido de la socialización (qué valores y normas se transmiten), en la disciplina familiar (cómo se transmiten) y en cómo los hijos interpretan ambos aspectos."
     },
     {
         "id": "ADA-T5-19",
         "num": 19,
-        "question": "En la técnica colaborativa de escritura «Corrección por el compañero/a», ¿qué documentos debe incluir la entrega individual del estudiante?",
+        "question": "Una alumna es optimista, tiene alta autoestima y autocontrol, pero en casa le escuchan, razonan los límites y los mantienen con firmeza. ¿Qué estilo de crianza tiene?",
         "options": {
-            "A": "Un diario para el diálogo y una lista de preguntas frecuentes.",
-            "B": "La ficha de roles asignados y el acta de votación de prioridades.",
-            "C": "El ensayo modelo proporcionado por el docente y un resumen de conclusiones.",
-            "D": "El borrador inicial, el formulario de corrección recibido y la versión definitiva."
+            "A": "Autorizativo",
+            "B": "Autoritario",
+            "C": "Permisivo",
+            "D": "Negligente"
         },
-        "correct": "D",
-        "justification": "El documento especifica explícitamente que la entrega individual de la corrección por pares consta del borrador inicial, el formulario de corrección recibido y la versión definitiva."
+        "correct": "A",
+        "justification": "El estilo autorizativo, democrático o asertivo combina alta responsividad (cariño, respeto y escucha) con alta exigencia (límites claros y firmes que se explican), asociándose a mayor autoestima, autocontrol y ajuste psicológico."
     },
     {
         "id": "ADA-T5-20",
         "num": 20,
-        "question": "¿En qué consiste la técnica colaborativa de escritura denominada «Ensayos diádicos»?",
+        "question": "Un joven muestra impulsividad, baja tolerancia a la frustración y escasa interiorización de normas porque en casa atienden sus demandas pero evitan ponerle límites. ¿Qué estilo predomina?",
         "options": {
-            "A": "En contrastar la propia respuesta con un modelo.",
-            "B": "En revisar un borrador ajeno utilizando un formulario de evaluación.",
-            "C": "En comentar por escrito una reflexión personal sobre el aprendizaje.",
-            "D": "En alternarse por parejas para formular y responder preguntas oralmente."
+            "A": "Autoritario",
+            "B": "Negligente",
+            "C": "Permisivo",
+            "D": "Autorizativo"
+        },
+        "correct": "C",
+        "justification": "El estilo permisivo (sobreprotector) combina alta responsividad con baja exigencia. Los padres atienden las demandas pero ponen pocas normas para ahorrar frustración al hijo, lo que favorece impulsividad y escasa interiorización de normas."
+    },
+    {
+        "id": "ADA-T5-21",
+        "num": 21,
+        "question": "Si unos progenitores imponen normas rígidas, exigen obediencia por miedo al castigo y ofrecen pocas explicaciones o apoyo, ¿qué estilo de crianza ejercen?",
+        "options": {
+            "A": "Autorizativo",
+            "B": "Negligente",
+            "C": "Permisivo",
+            "D": "Autoritario"
+        },
+        "correct": "D",
+        "justification": "El estilo autoritario se caracteriza por baja responsividad y alta exigencia. A diferencia del autorizativo, que razona los límites y brinda apoyo, el autoritario los impone con rigidez y recurre con más probabilidad al castigo físico."
+    },
+    {
+        "id": "ADA-T5-22",
+        "num": 22,
+        "question": "¿Qué dimensión permite distinguir entre el estilo autorizativo y el autoritario cuando ambos presentan una exigencia alta?",
+        "options": {
+            "A": "El nivel de control",
+            "B": "El grado de apoyo o responsividad",
+            "C": "La cultura familiar",
+            "D": "La edad del adolescente"
+        },
+        "correct": "B",
+        "justification": "Para distinguir estilos con igual exigencia se debe observar el apoyo (responsividad). El autorizativo tiene alta responsividad y razona los límites, mientras que el autoritario tiene baja responsividad y los impone."
+    },
+    {
+        "id": "ADA-T5-23",
+        "num": 23,
+        "question": "Un adolescente sufre aislamiento emocional, presenta muy baja competencia social y sus padres priorizan sus propios asuntos sin ofrecer afecto ni supervisión. ¿Qué estilo de crianza es?",
+        "options": {
+            "A": "Negligente o evitativo",
+            "B": "Permisivo o sobreprotector",
+            "C": "Autoritario o rígido",
+            "D": "Autorizativo o asertivo"
         },
         "correct": "A",
-        "justification": "Dentro de las técnicas colaborativas de escritura, los «Ensayos diádicos» se caracterizan por contrastar la respuesta con un modelo, a diferencia de los «Diarios para el diálogo» (comentar por escrito una reflexión) y la «Corrección por el compañero/a» (revisar un borrador con formulario)."
+        "justification": "El estilo negligente o evitativo combina baja responsividad y baja exigencia. Es el más próximo al abandono y se asocia a aislamiento emocional, inseguridad, baja competencia social y poca interiorización de normas."
+    },
+    {
+        "id": "ADA-T5-24",
+        "num": 24,
+        "question": "En relación con los estilos de crianza y el ajuste adolescente, marca la INCORRECTA:",
+        "options": {
+            "A": "Los estilos pueden cambiar según las circunstancias y la edad.",
+            "B": "El autoritarismo y la permisividad extremos dificultan el ajuste.",
+            "C": "El estilo autoritario predice inexorablemente conductas delictivas.",
+            "D": "Los estilos indican riesgo o protección, sin predecir cada caso."
+        },
+        "correct": "C",
+        "justification": "Los estilos de crianza indican riesgo o protección, pero no predicen inexorablemente cada caso individual. Además, es el estilo negligente (junto al maltrato) el que se vincula en mayor medida con conductas antisociales o delictivas."
+    },
+    {
+        "id": "ADA-T5-25",
+        "num": 25,
+        "question": "Respecto a la amistad y el grupo de iguales en la adolescencia, marca la CORRECTA:",
+        "options": {
+            "A": "La simple integración en una pandilla garantiza un buen ajuste.",
+            "B": "Importa tener amigos, quiénes son y la calidad del vínculo.",
+            "C": "Una mala relación familiar favorece amistades de mayor calidad.",
+            "D": "El grupo de iguales solo influye en el ocio y no en los estudios."
+        },
+        "correct": "B",
+        "justification": "La integración en una pandilla por sí sola no garantiza un buen ajuste; lo relevante es tener amigos, quiénes son y la calidad del vínculo. Además, una buena relación familiar favorece amistades de calidad."
+    },
+    {
+        "id": "ADA-T5-26",
+        "num": 26,
+        "question": "Cuando un grupo de amigos desaprueba la violencia y ayuda a sus miembros a regular la ira y la agresión, ¿qué área de influencia de los iguales está actuando?",
+        "options": {
+            "A": "Rol sexual",
+            "B": "Toma de perspectiva",
+            "C": "Control de impulsos",
+            "D": "Apoyo emocional"
+        },
+        "correct": "C",
+        "justification": "Entre las diez áreas de influencia de los iguales, el control de impulsos consiste en aprender a regular la ira y la agresión cuando las normas del grupo desaprueban la violencia."
+    },
+    {
+        "id": "ADA-T5-27",
+        "num": 27,
+        "question": "¿Cuál de las siguientes afirmaciones sobre la evolución de las amistades y la pareja en la adolescencia es INCORRECTA?",
+        "options": {
+            "A": "En la etapa temprana predominan las actividades escolares y amigos afines.",
+            "B": "En la etapa tardía disminuye la autonomía frente al grupo de iguales.",
+            "C": "En la etapa media surgen los primeros vínculos románticos.",
+            "D": "En la etapa media aumentan la intimidad y la vida en pandilla."
+        },
+        "correct": "B",
+        "justification": "En la adolescencia tardía aumenta la autonomía frente al grupo de iguales y las relaciones de pareja se vuelven más estables. Es en la adolescencia media cuando la vida en pandilla y los primeros vínculos románticos cobran mayor fuerza."
+    },
+    {
+        "id": "ADA-T5-28",
+        "num": 28,
+        "question": "¿Qué función cumplen las relaciones románticas a medida que evolucionan durante la adolescencia?",
+        "options": {
+            "A": "Evitan que el adolescente necesite refugio emocional.",
+            "B": "Sustituyen por completo el rol educativo del profesorado.",
+            "C": "Impiden la exploración del propio atractivo personal.",
+            "D": "Pueden convertirse con el tiempo en una figura de apego."
+        },
+        "correct": "D",
+        "justification": "Las primeras citas permiten explorar el propio atractivo y la relación con los demás. Con el tiempo, el vínculo romántico puede evolucionar hacia el refugio emocional, el cuidado mutuo y convertirse en figura de apego."
+    },
+    {
+        "id": "ADA-T5-29",
+        "num": 29,
+        "question": "Si una pareja adolescente mantiene contactos iniciales a través de redes sociales y aplicaciones digitales, ¿qué término describe esta práctica?",
+        "options": {
+            "A": "Sexting",
+            "B": "Grooming",
+            "C": "Ciberbullying",
+            "D": "Cibercitas"
+        },
+        "correct": "D",
+        "justification": "Las cibercitas son contactos o relaciones iniciadas a través de internet, redes sociales y aplicaciones. En cambio, el ciberbullying implica daño intencionado y repetido por medios digitales."
+    },
+    {
+        "id": "ADA-T5-30",
+        "num": 30,
+        "question": "¿Qué caracteriza a la educación afectivo-sexual con enfoque holístico durante la adolescencia?",
+        "options": {
+            "A": "Integra dimensiones físicas, afectivas, sociales y culturales.",
+            "B": "Se imparte únicamente en centros educativos de forma obligatoria.",
+            "C": "Se limita exclusivamente a los aspectos biológicos y reproductivos.",
+            "D": "Descarta abordar la prevención de infecciones o embarazos."
+        },
+        "correct": "A",
+        "justification": "La educación afectivo-sexual holística combina dimensiones físicas, afectivas, sociales y culturales, e incluye explícitamente la prevención de infecciones de transmisión sexual y embarazos no deseados."
     }
 ]

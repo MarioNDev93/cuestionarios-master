@@ -2,261 +2,391 @@
     {
         "id": "ADA-T1-01",
         "num": 1,
-        "question": "¿Cuál es la diferencia fundamental entre pubertad y adolescencia?",
+        "question": "¿Cuál es la diferencia fundamental entre la pubertad y la adolescencia?",
         "options": {
-            "A": "La pubertad es un período psico-sociológico de transición cultural, mientras que la adolescencia es un proceso exclusivamente biológico y universal.",
-            "B": "La pubertad es el conjunto de cambios físicos universales que llevan a la madurez sexual, mientras que la adolescencia es un período psico-sociológico y cultural.",
-            "C": "La pubertad acontece aproximadamente entre los 20 y los 30 años, mientras que la adolescencia abarca únicamente la segunda década de la vida.",
-            "D": "La pubertad implica cambios cognitivos y emocionales propios de cada época, mientras que la adolescencia se limita al desarrollo de los órganos reproductores."
+            "A": "La pubertad es cultural y la adolescencia es un proceso biológico",
+            "B": "La pubertad dura veinte años y la adolescencia solo cinco años",
+            "C": "La pubertad abarca lo emocional y la adolescencia solo lo físico",
+            "D": "La pubertad es un fenómeno universal y la adolescencia es cultural"
         },
-        "correct": "B",
-        "justification": "La pubertad se define como el conjunto de cambios físicos universales en la segunda década de vida que transforman el cuerpo infantil en adulto capacitado para la reproducción, mientras que la adolescencia es un fenómeno cultural y período psico-sociológico de transición (aprox. 11-20 años) que integra cambios físicos, cognitivos, emocionales y sociales."
+        "correct": "D",
+        "justification": "La pubertad es el conjunto de cambios físicos que llevan a la madurez sexual y constituye un fenómeno universal en la especie. En cambio, la adolescencia es un período psico-sociológico y cultural de transición entre la infancia y la adultez (aproximadamente de los 11 a los 20 años)."
     },
     {
         "id": "ADA-T1-02",
         "num": 2,
-        "question": "¿Qué rasgo caracteriza a la adolescencia actual de los siglos XX y XXI frente a etapas históricas anteriores?",
+        "question": "Si una persona tiene 24 años y se encuentra en una etapa de transición hacia la vida independiente, ¿en qué etapa del ciclo vital se sitúa?",
         "options": {
-            "A": "La permanencia en la enseñanza obligatoria, la dependencia prolongada de los progenitores y una cultura adolescente propia.",
-            "B": "La incorporación temprana al estatus adulto y el abandono prematuro del sistema educativo.",
-            "C": "La desaparición del grupo de iguales como referente principal de apego en favor exclusivo de la familia.",
-            "D": "La ausencia de preocupaciones diferenciadas respecto a la infancia y la plena autonomía económica desde los 14 años."
+            "A": "Adultez emergente",
+            "B": "Adultez temprana",
+            "C": "Adolescencia",
+            "D": "Adultez media"
         },
         "correct": "A",
-        "justification": "La adolescencia actual se caracteriza por la escolarización obligatoria, la dependencia de los padres durante toda la etapa, el desplazamiento del apego hacia amistades o pareja, el desarrollo de una cultura adolescente propia y la incorporación tardía al estatus adulto."
+        "justification": "En la división del ciclo vital presentada, la adultez emergente o juventud comprende aproximadamente desde los 20 hasta los 30 años. La adolescencia abarca de los 11 a los 20 años y la adultez temprana de los 30 a los 40."
     },
     {
         "id": "ADA-T1-03",
         "num": 3,
-        "question": "¿Qué conclusión ofrecen la Antropología y la Psicología sobre el carácter conflictivo de la adolescencia?",
+        "question": "Marca la afirmación INCORRECTA sobre la adolescencia como etapa del desarrollo:",
         "options": {
-            "A": "Es una etapa inevitablemente tortuosa en la que la mayoría de los jóvenes sufre crisis de identidad graves y rupturas familiares.",
-            "B": "Los conflictos intergeneracionales suelen ser dramáticos y todas las dificultades aparecen simultáneamente al inicio de la etapa.",
-            "C": "Aunque los cambios pueden asociarse al estrés, la mayoría alcanza un ajuste psicosocial adecuado y las dificultades aparecen secuencialmente.",
-            "D": "Las crisis de identidad son exclusivas de este período evolutivo y nunca se manifiestan en etapas posteriores del ciclo vital."
+            "A": "Es un período de cambios asociados habitualmente al estrés",
+            "B": "Se caracteriza necesariamente por una crisis generalizada y dramática",
+            "C": "La mayoría alcanza un ajuste psicosocial adecuado al finalizarla",
+            "D": "Las dificultades propias de esta etapa suelen aparecer secuencialmente"
         },
-        "correct": "C",
-        "justification": "Desde la Antropología y la Psicología se concluye que la adolescencia implica cambios que pueden generar estrés, pero cambios no equivalen a crisis generalizada: la mayoría logra un ajuste psicosocial adecuado, los conflictos intergeneracionales no suelen ser dramáticos, las dificultades surgen de forma secuencial y las crisis de identidad también ocurren en otros momentos de la vida."
+        "correct": "B",
+        "justification": "Aunque la adolescencia conlleva cambios que pueden generar estrés, no debe entenderse como una etapa necesariamente problemática ni de crisis generalizada; la mayoría de las personas la resuelve con un ajuste psicosocial adecuado y los conflictos intergeneracionales no suelen ser dramáticos."
     },
     {
         "id": "ADA-T1-04",
         "num": 4,
-        "question": "Según la clasificación del ciclo vital recogida en el material, ¿qué etapa sucede inmediatamente a la adolescencia (11-20 años)?",
+        "question": "¿Qué factor explica principalmente la configuración actual de la adolescencia en nuestra sociedad?",
         "options": {
-            "A": "La niñez media (7-11 años).",
-            "B": "La adultez temprana (30-40 años).",
-            "C": "La adultez media (40-65 años).",
-            "D": "La adultez emergente o juventud (20-30 años)."
+            "A": "La escolarización obligatoria y la dependencia prolongada de los padres",
+            "B": "El adelanto biológico universal en la edad de maduración sexual",
+            "C": "La ausencia total de una cultura propia entre los jóvenes",
+            "D": "La entrada temprana en el estatus adulto y el trabajo"
         },
-        "correct": "D",
-        "justification": "En la división del ciclo vital del temario, tras la adolescencia (11-20 años) se sitúa la adultez emergente o juventud (20-30 años), seguida de la adultez temprana (30-40 años)."
+        "correct": "A",
+        "justification": "La adolescencia actual está estrechamente vinculada a la escolarización obligatoria, la dependencia prolongada de los progenitores, la aparición de una cultura adolescente propia y la entrada tardía en el estatus adulto."
     },
     {
         "id": "ADA-T1-05",
         "num": 5,
-        "question": "Un estudiante de Secundaria sufre secuelas físicas y emocionales tras verse involucrado de forma imprevista en un grave accidente de tráfico. ¿Cómo se clasifica esta influencia en el desarrollo?",
+        "question": "Una generación entera sufre malnutrición debido a una guerra civil durante su infancia. ¿Qué tipo de influencia en el desarrollo ejemplifica esta situación?",
         "options": {
-            "A": "Influencia normativa de la edad.",
-            "B": "Influencia normativa de la historia.",
-            "C": "Influencia no normativa.",
-            "D": "Influencia genética hereditaria."
+            "A": "Influencia normativa de la edad",
+            "B": "Influencia no normativa atípica",
+            "C": "Influencia hereditaria biológica",
+            "D": "Influencia normativa de la historia"
         },
-        "correct": "C",
-        "justification": "Las influencias no normativas son acontecimientos inusuales y atípicos que no experimenta la mayoría de un grupo o generación, como sufrir las consecuencias personales de un grave accidente de tráfico."
+        "correct": "D",
+        "justification": "Las influencias normativas de la historia son aquellas que se experimentan de manera similar por las personas de una misma generación, como un período de guerra o un desastre natural. En cambio, las de la edad afectan a un grupo etario (como la pubertad) y las no normativas son acontecimientos inusuales y atípicos."
     },
     {
         "id": "ADA-T1-06",
         "num": 6,
-        "question": "¿Cómo se clasifican la aparición de la primera menstruación entre los 11 y los 14 años y la malnutrición sufrida por una generación de entreguerras, respectivamente?",
+        "question": "Un adolescente sufre un grave accidente de tráfico que condiciona su movilidad y desarrollo posterior. ¿Qué tipo de influencia es?",
         "options": {
-            "A": "Influencia normativa de la historia e influencia no normativa.",
-            "B": "Influencia normativa de la edad e influencia normativa de la historia.",
-            "C": "Influencia no normativa e influencia normativa de la edad.",
-            "D": "Ambas constituyen influencias normativas de la edad por afectar al desarrollo biológico."
+            "A": "Influencia no normativa",
+            "B": "Influencia normativa de la edad",
+            "C": "Influencia normativa de la historia",
+            "D": "Influencia exclusivamente ambiental"
         },
-        "correct": "B",
-        "justification": "La primera menstruación entre los 11 y 14 años es una influencia normativa de la edad (similar para personas del mismo grupo etario), mientras que la malnutrición de una generación de entreguerras es una influencia normativa de la historia (compartida por una misma generación ante sucesos históricos)."
+        "correct": "A",
+        "justification": "Las influencias no normativas consisten en acontecimientos inusuales y atípicos que no ocurren a la mayoría de la población ni a una generación completa, como sufrir un accidente grave, un embarazo adolescente o ganar la lotería."
     },
     {
         "id": "ADA-T1-07",
         "num": 7,
-        "question": "¿Qué autor formuló el Modelo Ecológico del Desarrollo Humano (MEDH) y cuál es su premisa central?",
+        "question": "Si una chica tiene su primera menstruación entre los 11 y los 14 años, ¿qué tipo de influencia sobre el desarrollo está experimentando?",
         "options": {
-            "A": "Kurt Lewin; la conducta depende exclusivamente de la dotación genética heredada de los padres biológicos.",
-            "B": "Urie Bronfenbrenner; ninguna persona puede comprenderse de manera aislada de los contextos en los que se integra.",
-            "C": "Urie Bronfenbrenner; el desarrollo adolescente está determinado únicamente por las estructuras familiares inmediatas sin influencia cultural.",
-            "D": "Luis de la Herrán Gascón; el ser humano se desarrolla al margen de las redes de relaciones sociales e históricas."
+            "A": "Influencia no normativa",
+            "B": "Influencia sociocultural específica",
+            "C": "Influencia normativa de la historia",
+            "D": "Influencia normativa de la edad"
         },
-        "correct": "B",
-        "justification": "Urie Bronfenbrenner es el autor del Modelo Ecológico del Desarrollo Humano (MEDH), cuya idea central sostiene que ninguna persona puede comprenderse aislada de la red de contextos concéntricos en los que se integra (microsistema, mesosistema, exosistema, macrosistema y cronosistema)."
+        "correct": "D",
+        "justification": "Las influencias normativas de la edad son acontecimientos similares que experimenta la mayoría de las personas del mismo grupo de edad, como la pubertad o la menopausia."
     },
     {
         "id": "ADA-T1-08",
         "num": 8,
-        "question": "En el marco de los contextos de desarrollo, ¿qué expresa la fórmula de Lewin $C = f(PA)$?",
+        "question": "Según la distinción entre herencia y ambiente en el desarrollo humano, marca la afirmación CORRECTA:",
         "options": {
-            "A": "Que la conducta está en función de la interacción entre la Persona y el Ambiente.",
-            "B": "Que el crecimiento físico es función de la pubertad y la alimentación.",
-            "C": "Que el cronosistema depende de la personalidad y el aprendizaje formal.",
-            "D": "Que la cultura adolescente es fruto de la presión grupal y la autonomía."
+            "A": "La herencia es la dotación genética recibida de los padres biológicos",
+            "B": "El ambiente consiste únicamente en la dotación genética de los padres",
+            "C": "La herencia engloba el aprendizaje obtenido desde la experiencia personal",
+            "D": "El ambiente excluye cualquier influencia procedente fuera del yo"
         },
         "correct": "A",
-        "justification": "La fórmula de Lewin $C = f(PA)$ indica que la conducta ($C$) está en función de la Persona ($P$) y el Ambiente ($A$), entendido este último como el mundo fuera del yo y el aprendizaje desde la experiencia."
+        "justification": "La herencia se define como la dotación genética heredada de los padres biológicos, mientras que el ambiente comprende el mundo fuera del yo y el aprendizaje que surge desde la experiencia."
     },
     {
         "id": "ADA-T1-09",
         "num": 9,
-        "question": "¿Cuál es la tesis central planteada en el temario respecto al impacto de las TICOs en la infancia y la adolescencia?",
+        "question": "¿Cuál es la idea central del Modelo Ecológico del Desarrollo Humano de Bronfenbrenner?",
         "options": {
-            "A": "Las tecnologías digitales son intrínsecamente perjudiciales y deben erradicarse del entorno adolescente.",
-            "B": "El problema no radica en el uso de las nuevas tecnologías, sino en su mal uso o uso excesivo.",
-            "C": "Los adolescentes hacen un uso exclusivamente recreativo de Internet y rechazan sus funciones educativas.",
-            "D": "La exposición temprana a dispositivos garantiza por sí sola el desarrollo de competencias digitales críticas."
+            "A": "La conducta depende exclusivamente de la dotación genética individual",
+            "B": "Ninguna persona puede comprenderse aislada de los contextos donde participa",
+            "C": "El desarrollo humano sigue únicamente etapas biológicas fijas e invariables",
+            "D": "Los contextos sociales solo influyen durante la etapa de la infancia"
         },
         "correct": "B",
-        "justification": "El material destaca que las Tecnologías de la Información, la Comunicación y el Ocio (TICOs) ofrecen importantes oportunidades bajo un uso responsable, situando el origen de los problemas en el mal uso o el uso excesivo."
+        "justification": "El Modelo Ecológico del Desarrollo Humano (MEDH) sostiene que ninguna persona puede comprenderse de forma aislada de los contextos en los que se integra, formando una red de relaciones mediante estructuras concéntricas e interdependientes."
     },
     {
         "id": "ADA-T1-10",
         "num": 10,
-        "question": "De acuerdo con los datos recogidos sobre el uso normalizado de dispositivos, ¿cuál es la edad media de acceso al primer dispositivo (INE) y el tiempo diario aproximado de uso en adolescentes?",
+        "question": "¿Qué expresa la fórmula C = f(PA) en relación con los contextos de desarrollo?",
         "options": {
-            "A": "14 años de edad media y 3 horas diarias de uso.",
-            "B": "12 años de edad media y 2 horas diarias de uso.",
-            "C": "9 años de edad media y 5 horas y 45 minutos diarios de uso.",
-            "D": "11 años de edad media y 7 horas diarias de uso."
+            "A": "La conducta está en función de la persona y del ambiente",
+            "B": "El crecimiento depende del factor físico y del aprendizaje",
+            "C": "La cultura es función de la pubertad y de la adolescencia",
+            "D": "La capacidad depende de la personalidad y del afecto"
         },
-        "correct": "D",
-        "justification": "Según los datos del INE y del temario, la edad media del primer dispositivo es de 11 años (9 de cada 10 adolescentes tiene móvil) y el uso diario aproximado en adolescentes y Generación Z (18-24 años) alcanza las 7 horas, frente a las 5 h y 45 min en adultos."
+        "correct": "A",
+        "justification": "La fórmula de Lewin C = f(PA) resume que la conducta (C) está en función de la interacción entre la Persona (P) y el Ambiente (A)."
     },
     {
         "id": "ADA-T1-11",
         "num": 11,
-        "question": "Según los datos de la OCU (2023) sobre las redes sociales más usadas por adolescentes, ¿en qué red existe la mayor discrepancia entre el porcentaje de uso declarado por adolescentes y el percibido por sus padres?",
+        "question": "¿Cuál de las siguientes NO es una de las cinco estructuras anidadas del Modelo Ecológico del Desarrollo Humano?",
         "options": {
-            "A": "Instagram (85 % según adolescentes frente a 85 % según padres).",
-            "B": "Facebook (16 % según adolescentes frente a 16 % según padres).",
-            "C": "Twitter y Discord (39 % y 38 % según adolescentes frente a 15 % y 14 % según padres).",
-            "D": "Ninguna red social (6 % según adolescentes frente a 12 % según padres)."
+            "A": "Microsistema",
+            "B": "Endosistema",
+            "C": "Mesosistema",
+            "D": "Cronosistema"
         },
-        "correct": "C",
-        "justification": "En la tabla de datos OCU 2023, mientras en Instagram (85 % vs. 85 %) y Facebook (16 % vs. 16 %) las cifras coinciden, en Twitter (39 % frente a 15 %), Discord (38 % frente a 14 %) y BeReal (21 % frente a 0 %) los padres subestiman notablemente el uso real declarado por sus hijos."
+        "correct": "B",
+        "justification": "Las cinco estructuras concéntricas descritas por Bronfenbrenner son el microsistema, el mesosistema, el exosistema, el macrosistema y el cronosistema. El término «endosistema» no forma parte de este modelo."
     },
     {
         "id": "ADA-T1-12",
         "num": 12,
-        "question": "Respecto al tiempo diario dedicado a pantallas y redes sociales, ¿qué umbral diario se asocia con una mayor probabilidad de problemas físicos, sociales y emocionales, y cuál es el máximo recomendado por la mayoría de expertos para mayores de 12 años?",
+        "question": "Respecto al impacto de las TICOs en la adolescencia, marca la afirmación CORRECTA:",
         "options": {
-            "A": "Más de 1 hora diaria supone riesgo elevado y el máximo recomendado es de 1 hora y 30 minutos.",
-            "B": "Más de 3 horas diarias aumenta el riesgo de problemas y la mayoría de expertos coincide en un máximo de 2-3 horas.",
-            "C": "Más de 5 horas diarias supone riesgo elevado y el máximo recomendado es de 4 horas diarias.",
-            "D": "Más de 2 horas diarias supone riesgo elevado y los expertos prohíben el uso diario entre semana."
+            "A": "El problema principal radica en el propio uso de dispositivos",
+            "B": "Las tecnologías carecen de oportunidades reales para el aprendizaje interactivo",
+            "C": "El problema aparece cuando existe mal uso o uso excesivo",
+            "D": "La exposición a la tecnología solo comienza en la edad adulta"
         },
-        "correct": "B",
-        "justification": "Para mayores de 12 años, la mayoría de expertos coincide en un máximo de 2-3 horas diarias (frente al máximo de 1 hora supervisada en menores de 12 años), señalando que superar las 3 horas diarias puede afectar al sueño, la alimentación, la salud ocular, la interacción real y aumentar el riesgo de ansiedad y depresión."
+        "correct": "C",
+        "justification": "La idea central planteada es que las Tecnologías de la Información, la Comunicación y el Ocio (TICOs) ofrecen oportunidades bajo un uso responsable; el problema no está en la tecnología ni en su uso en sí, sino en el mal uso o el uso excesivo."
     },
     {
         "id": "ADA-T1-13",
         "num": 13,
-        "question": "Según los efectos percibidos y declarados por los propios adolescentes ante el uso excesivo de Internet (OCU 2023), ¿cuál es la consecuencia más frecuente?",
+        "question": "¿Cuál de las siguientes funciones de las TICOs se destaca específicamente en el grupo de los jóvenes frente a los adultos?",
         "options": {
-            "A": "El descenso en las calificaciones académicas (22 %).",
-            "B": "El ciberbullying o acoso en línea (13 %).",
-            "C": "Los problemas para conciliar el sueño (64 %).",
-            "D": "Los ataques de ira y episodios de ansiedad (48 %)."
+            "A": "La gestión financiera personal",
+            "B": "El trabajo y la productividad laboral",
+            "C": "La creatividad y expresión artística",
+            "D": "La realización de compras en línea"
         },
         "correct": "C",
-        "justification": "El 64 % de los adolescentes encuestados declara tener o haber tenido problemas para conciliar el sueño por pasar tanto tiempo en Internet, situándose por encima de los cambios de humor (58 %), ataques de ira y ansiedad (48 %), bullying (31 %), descenso de notas (22 %) y ciberbullying (13 %)."
+        "justification": "En jóvenes se destacan funciones como el acceso a la información, comunicación, aprendizaje interactivo, creatividad y expresión artística, desarrollo de habilidades técnicas y entretenimiento. La gestión financiera, la productividad laboral y las compras en línea se enumeran en las funciones de los adultos."
     },
     {
         "id": "ADA-T1-14",
         "num": 14,
-        "question": "¿Por qué factores neurobiológicos resulta especialmente vulnerable el cerebro adolescente ante el uso de las TICOs y las conductas de riesgo?",
+        "question": "Según los datos sobre uso de TICOs en adolescentes (OCU 2023), ¿qué consecuencia presenta una mayor incidencia porcentual?",
         "options": {
-            "A": "Porque la corteza prefrontal es la última área en desarrollarse (hasta los 20 años aprox.) y existe una sensibilidad máxima a la dopamina y a la oxitocina.",
-            "B": "Porque la corteza prefrontal ya ha completado su maduración a los 12 años, pero disminuye la sensibilidad a la dopamina.",
-            "C": "Porque se reduce la velocidad de conexión entre áreas cerebrales y desaparece la búsqueda de gratificación social.",
-            "D": "Porque la menor inteligencia lógica del adolescente le impide comprender las normas básicas de seguridad digital."
+            "A": "Los problemas para conciliar el sueño",
+            "B": "El descenso en las notas académicas",
+            "C": "El acoso online o ciberbullying",
+            "D": "Los ataques de ira y enfado"
         },
         "correct": "A",
-        "justification": "La corteza prefrontal (encargada del autocontrol, planificación, atención, toma de decisiones y regulación emocional) tarda en desarrollarse hasta los 20 años aproximadamente, coincidiendo con una máxima sensibilidad a la dopamina (placer) y la oxitocina (gratificación social), lo que hace valorar la recompensa del riesgo de forma distinta al adulto."
+        "justification": "Un 64% de los adolescentes afirma tener o haber tenido problemas para conciliar el sueño por pasar tanto tiempo en Internet, situándose por encima de los cambios de humor (58%), los ataques de ira o la ansiedad (48%), el descenso de notas (22%) o el ciberbullying (13%)."
     },
     {
         "id": "ADA-T1-15",
         "num": 15,
-        "question": "Un alumno de 3.º de ESO manifiesta un miedo irracional e intenso a salir de casa sin su teléfono móvil o quedarse sin batería, llegando a sufrir pensamientos obsesivos y malestar generalizado. ¿Con qué término se identifica este cuadro?",
+        "question": "Un alumno revisa compulsivamente el móvil en clase porque teme perderse cualquier evento, publicación o novedad de sus amigos. ¿Qué fenómeno experimenta?",
         "options": {
-            "A": "FOMO (Fear of Missing Out).",
-            "B": "Nomofobia.",
-            "C": "Desregulación serotoninérgica.",
-            "D": "Tolerancia algorítmica."
+            "A": "Nomofobia",
+            "B": "Ciberbullying",
+            "C": "FOMO",
+            "D": "Tolerancia"
         },
-        "correct": "B",
-        "justification": "La nomofobia (de 'no-mobile phone fobia') es el miedo irracional e intenso a estar alejado del teléfono móvil o incomunicado, provocando estrés elevado, malestar generalizado, pensamientos obsesivos, dificultad para dormir o ataques de pánico, a diferencia del FOMO, que es el miedo a perderse novedades o eventos interesantes."
+        "correct": "C",
+        "justification": "El FOMO (Fear of Missing Out) es el miedo irracional a perderse algo importante o interesante, lo que genera la necesidad de estar conectado continuamente. Se diferencia de la nomofobia, que es el miedo o ansiedad intensa por no poder usar el móvil o quedarse incomunicado."
     },
     {
         "id": "ADA-T1-16",
         "num": 16,
-        "question": "¿Cómo explica el material el funcionamiento adictivo de los algoritmos en las redes sociales?",
+        "question": "Una estudiante sufre estrés elevado, pensamientos obsesivos y pánico al darse cuenta de que se ha dejado el teléfono olvidado en casa. ¿Qué concepto describe este cuadro?",
         "options": {
-            "A": "Muestran todas las publicaciones en estricto orden cronológico para obligar al usuario a revisar la aplicación constantemente.",
-            "B": "Eliminan las notificaciones sociales para que el adolescente dependa exclusivamente de la oxitocina generada fuera de la red.",
-            "C": "Bloquean el acceso a contenidos afines al usuario tras dos horas de conexión para fomentar la búsqueda de estímulos novedosos.",
-            "D": "Recopilan preferencias y comportamientos para mostrar contenido estimado como relevante, reforzando el enganche al ofrecer publicaciones similares a las que generan interacción."
+            "A": "FOMO",
+            "B": "Desregulación emocional",
+            "C": "Aislamiento social",
+            "D": "Nomofobia"
         },
         "correct": "D",
-        "justification": "Los algoritmos sustituyen el orden cronológico por una personalización basada en preferencias y comportamientos: cuando el usuario interactúa con determinados contenidos, el sistema le ofrece más publicaciones similares para mantener el enganche, generando un funcionamiento altamente adictivo."
+        "justification": "La nomofobia («no-mobile phone fobia») es la ansiedad o miedo intenso a estar alejado del móvil o incomunicado, manifestándose con síntomas como estrés elevado, malestar, pensamientos obsesivos, dificultad para dormir o ataques de pánico cuando no se tiene acceso al dispositivo."
     },
     {
         "id": "ADA-T1-17",
         "num": 17,
-        "question": "En el ámbito de la educación formal, ¿cuál de los siguientes elementos constituye un beneficio del uso académico y pedagógico de las TICOs frente a su mal uso en el aula?",
+        "question": "¿Cuál de las siguientes funciones corresponde a la corteza prefrontal, última área cerebral en desarrollarse durante la adolescencia?",
         "options": {
-            "A": "La sustitución de la interacción cara a cara por el uso libre del teléfono durante los recreos y descansos.",
-            "B": "La reducción de las horas de estudio domiciliario gracias al acceso continuo a aplicaciones de mensajería.",
-            "C": "La estimulación cognitiva (memoria, concentración y planificación) y la personalización para avanzar a ritmo propio.",
-            "D": "La homogeneización del ritmo de aprendizaje de todo el grupo mediante el consumo pasivo de redes sociales."
+            "A": "El inicio de la maduración sexual en la pubertad",
+            "B": "La producción exclusiva de dopamina ante el placer",
+            "C": "La regulación automática del apetito y la digestión",
+            "D": "El autocontrol, la planificación y la toma de decisiones"
         },
-        "correct": "C",
-        "justification": "Entre los beneficios del uso académico y pedagógico de las TICOs destacan la flexibilidad y personalización para avanzar a ritmo propio, el acceso a información global, la interactividad, la comunicación familia-centro, la estimulación cognitiva (memoria, concentración, planificación) y la preparación digital."
+        "correct": "D",
+        "justification": "La corteza prefrontal es la última área del cerebro en madurar (aproximadamente hasta los 20 años) y se encarga de funciones ejecutivas y de regulación como el autocontrol, la planificación, la atención, la resolución de problemas, la toma de decisiones y la regulación emocional."
     },
     {
         "id": "ADA-T1-18",
         "num": 18,
-        "question": "Según la Resolución de 17 de abril de 2024 sobre el uso de dispositivos móviles en centros educativos no universitarios sostenidos con fondos públicos de la Comunitat Valenciana, ¿cuándo está permitido utilizar el móvil en el centro?",
+        "question": "¿Por qué los adolescentes presentan una tendencia importante a correr riesgos según la neurobiología de la etapa?",
         "options": {
-            "A": "Durante los períodos de recreo y actividades extraescolares, siempre que no se realicen grabaciones audiovisuales.",
-            "B": "Únicamente en actividades didácticas contempladas en el proyecto educativo y programación de aula bajo supervisión docente, o por razones individuales de salud u otras debidamente justificadas y autorizadas por la dirección.",
-            "C": "En cualquier momento de la jornada escolar siempre que el dispositivo permanezca en silencio y el alumnado cuente con autorización familiar.",
-            "D": "Exclusivamente en las etapas postobligatorias durante los cambios de clase y actividades complementarias."
+            "A": "Porque carecen de inteligencia para detectar el peligro",
+            "B": "Porque no experimentan sensibilidad alguna hacia la dopamina",
+            "C": "Porque valoran la recompensa asociada de forma distinta",
+            "D": "Porque su corteza prefrontal ya maduró antes de tiempo"
         },
-        "correct": "B",
-        "justification": "La Resolución de 17 de abril de 2024 limita el uso de móviles durante toda la jornada escolar (clases, recreo y actividades complementarias/extraescolares), admitiendo únicamente excepciones didácticas previstas en el proyecto educativo y programación de aula bajo supervisión docente, así como razones individuales de salud u otras justificadas autorizadas por la dirección."
+        "correct": "C",
+        "justification": "La tendencia a asumir riesgos en la adolescencia no se debe a falta de inteligencia, sino a que valoran la recompensa asociada al riesgo de manera diferente a los adultos, sumado a una sensibilidad máxima a la dopamina y a una corteza prefrontal aún en desarrollo."
     },
     {
         "id": "ADA-T1-19",
         "num": 19,
-        "question": "Un docente sorprende a un estudiante utilizando su teléfono móvil en el patio sin autorización. Conforme a las pautas de aplicación práctica de la normativa autonómica valenciana recogidas en el tema, ¿qué debe hacer el docente antes de retirar el dispositivo?",
+        "question": "Marca la afirmación INCORRECTA sobre el papel de los neurotransmisores en el cerebro adolescente:",
         "options": {
-            "A": "Revisar el historial de mensajería para comprobar si existe ciberacoso y entregarlo encendido en jefatura de estudios.",
-            "B": "Asegurarse de que el alumno apague el dispositivo como garantía de confidencialidad antes de proceder a su retirada y custodia temporal.",
-            "C": "Permitir que el alumno lo guarde encendido en su mochila, ya que mantenerlo operativo sin manipularlo no se considera uso.",
-            "D": "Retirar la tarjeta SIM delante del grupo para evitar que el estudiante reciba notificaciones durante la custodia."
+            "A": "La oxitocina reduce el valor social de los grupos de iguales",
+            "B": "La oxitocina hace más gratificantes las relaciones sociales",
+            "C": "La desregulación de serotonina altera el ánimo y el sueño",
+            "D": "La dopamina aumenta el interés por actividades placenteras"
         },
-        "correct": "B",
-        "justification": "De acuerdo con la aplicación práctica de la resolución autonómica, mantener el dispositivo operativo se considera uso y, ante un incumplimiento, antes de retirarlo conforme al procedimiento del centro, el docente debe asegurarse de que el alumno lo apague como garantía de confidencialidad."
+        "correct": "A",
+        "justification": "La oxitocina hace precisamente más gratificantes las relaciones sociales durante la adolescencia, no las reduce. Las otras tres afirmaciones reflejan fielmente el papel de la dopamina y la serotonina en el cerebro adolescente."
     },
     {
         "id": "ADA-T1-20",
         "num": 20,
-        "question": "En la prevención de los riesgos de la Red desde el entorno familiar y educativo, ¿qué pauta de actuación se recomienda si se sospecha que un adolescente está sufriendo acoso digital?",
+        "question": "Un adolescente cumple con sus tareas escolares, practica deporte en equipo, usa cuentas privadas y avisa a sus padres si recibe un mensaje incómodo. ¿Qué factores protectores muestra?",
         "options": {
-            "A": "Eliminar inmediatamente todos los mensajes, capturas y pruebas digitales para evitar que el menor vuelva a leerlos.",
-            "B": "Prohibir de forma indefinida cualquier acceso a dispositivos electrónicos y evitar hablar de temas sensibles como la pornografía o las apuestas.",
-            "C": "Bloquear la relación con las personas que molestan y no borrar las pruebas para poder denunciar ante las fuerzas y cuerpos de seguridad.",
-            "D": "Compartir las contraseñas del menor con sus mejores amigos para que supervisen sus cuentas de forma colectiva."
+            "A": "Aislamiento social y evitación del contacto familiar",
+            "B": "Alta impulsividad y sensibilidad a la dopamina",
+            "C": "Nivel madurativo y relación de confianza con adultos",
+            "D": "Uso indiscriminado del ocio digital sin supervisión"
         },
         "correct": "C",
-        "justification": "Entre las medidas preventivas y de protección ante peligros en la Red se indica bloquear a quienes acosan y conservar las pruebas sin borrarlas para poder denunciar ante las fuerzas y cuerpos de seguridad, además de mantener una comunicación abierta sin tabúes y no compartir nunca las contraseñas."
+        "justification": "Realizar deberes y deporte refleja un nivel madurativo adecuado, mientras que usar cuentas privadas, compartir su vida digital y advertir a los adultos de referencia ante peligros muestra una relación de confianza protectora frente a la adicción tecnológica."
+    },
+    {
+        "id": "ADA-T1-21",
+        "num": 21,
+        "question": "¿Cuál de los siguientes rasgos de personalidad aumenta el riesgo de hacer un mal uso diario del teléfono móvil?",
+        "options": {
+            "A": "Seguridad en sí mismo y elevada autoestima",
+            "B": "Ansiedad e impulsividad por responder al instante",
+            "C": "Amistades sólidas fuera de la red digital",
+            "D": "Capacidad para escuchar consejos de los adultos"
+        },
+        "correct": "B",
+        "justification": "La ansiedad y la impulsividad en el uso diario, expresadas como la necesidad de ver mensajes de inmediato, responder rápido o mantener las redes al día, son factores de personalidad que incrementan el riesgo de mal uso y adicción."
+    },
+    {
+        "id": "ADA-T1-22",
+        "num": 22,
+        "question": "¿Qué beneficio pedagógico del uso académico de las TICOs permite que cada estudiante avance según sus necesidades individuales?",
+        "options": {
+            "A": "Estimulación cognitiva visual",
+            "B": "Regulación emocional digital",
+            "C": "Prevención del ciberacoso",
+            "D": "Flexibilidad y personalización"
+        },
+        "correct": "D",
+        "justification": "La flexibilidad y personalización consiste en adaptar las herramientas y contenidos a las necesidades individuales de cada alumno, permitiéndole avanzar a su propio ritmo."
+    },
+    {
+        "id": "ADA-T1-23",
+        "num": 23,
+        "question": "Marca la afirmación INCORRECTA sobre el mal uso de las nuevas tecnologías en el entorno escolar:",
+        "options": {
+            "A": "Dificulta la atención y la concentración durante las clases",
+            "B": "Mejora notablemente las interacciones sociales cara a cara",
+            "C": "Resta horas de estudio y perjudica el rendimiento académico",
+            "D": "Aumenta el riesgo de ciberacoso y conflictos relacionales"
+        },
+        "correct": "B",
+        "justification": "El uso excesivo de las nuevas tecnologías no mejora las interacciones cara a cara; al contrario, puede reducirlas y dificultar el desarrollo de relaciones sociales sólidas."
+    },
+    {
+        "id": "ADA-T1-24",
+        "num": 24,
+        "question": "Un docente desea realizar una actividad didáctica con teléfonos móviles en el aula en un centro sostenido con fondos públicos de la Comunitat Valenciana. ¿Qué requisito es obligatorio?",
+        "options": {
+            "A": "Que se realice sin supervisión directa del profesorado",
+            "B": "Que el alumnado financie dispositivos nuevos cada trimestre",
+            "C": "Que esté en el proyecto educativo y la programación de aula",
+            "D": "Que los dispositivos permanezcan encendidos todo el recreo"
+        },
+        "correct": "C",
+        "justification": "La excepción didáctica exige que las actividades con dispositivos móviles estén contempladas en el proyecto educativo de centro y en la programación de aula, se realicen bajo supervisión docente, consideren las características del alumnado y no discriminen por motivos socioeconómicos."
+    },
+    {
+        "id": "ADA-T1-25",
+        "num": 25,
+        "question": "¿En qué caso adicional a la excepción didáctica puede la dirección de un centro autorizar el uso del dispositivo móvil durante la jornada escolar?",
+        "options": {
+            "A": "Durante el tiempo libre del recreo escolar",
+            "B": "Por razones individuales específicas de salud justificadas",
+            "C": "Para consultar redes sociales entre clase y clase",
+            "D": "Cuando el alumno finalice pronto un examen escrito"
+        },
+        "correct": "B",
+        "justification": "Además de las actividades didácticas programadas y supervisadas, la dirección del centro únicamente puede autorizar el uso del dispositivo móvil por razones individuales específicas de salud u otras debidamente justificadas."
+    },
+    {
+        "id": "ADA-T1-26",
+        "num": 26,
+        "question": "Un profesor debe retirar el teléfono móvil a un estudiante que lo estaba usando indebidamente en el patio. ¿Qué actuación previa garantiza la confidencialidad del alumno?",
+        "options": {
+            "A": "Revisar los últimos mensajes recibidos en el chat",
+            "B": "Dejar el terminal encendido en la sala de profesores",
+            "C": "Asegurarse de que el alumno apague el dispositivo",
+            "D": "Entregar el móvil a otro compañero como custodio"
+        },
+        "correct": "C",
+        "justification": "Según el procedimiento previsto en las normas de organización y funcionamiento, antes de retirar un dispositivo el personal docente debe asegurarse de que el alumno lo apague, como garantía de confidencialidad."
+    },
+    {
+        "id": "ADA-T1-27",
+        "num": 27,
+        "question": "Respecto a la limitación del uso de móviles en la jornada escolar, marca la afirmación CORRECTA:",
+        "options": {
+            "A": "Se aplica únicamente durante las explicaciones en el aula",
+            "B": "Mantener el dispositivo operativo en el centro se considera uso",
+            "C": "Excluye los recreos y las actividades extraescolares del centro",
+            "D": "Solo afecta a los dispositivos propiedad del propio centro"
+        },
+        "correct": "B",
+        "justification": "La prohibición se aplica durante toda la jornada escolar (clases lectivas, recreo y actividades complementarias y extraescolares), y mantener el dispositivo operativo se considera uso."
+    },
+    {
+        "id": "ADA-T1-28",
+        "num": 28,
+        "question": "¿Cuál es una estrategia preventiva adecuada por parte de los adultos frente al uso inadecuado de las tecnologías?",
+        "options": {
+            "A": "Limitarse a prohibir el móvil sin ofrecer alternativas",
+            "B": "Aplicar las mismas normas estrictas a todas las edades",
+            "C": "Evitar conocer las aplicaciones que usan los jóvenes",
+            "D": "Ser un modelo coherente y establecer límites pactados"
+        },
+        "correct": "D",
+        "justification": "La prevención eficaz no se limita a prohibir, sino que requiere que los adultos sean un modelo coherente de comportamiento y gestión emocional, establezcan límites claros y pactados, fomenten la desconexión y promuevan alternativas de ocio y deporte."
+    },
+    {
+        "id": "ADA-T1-29",
+        "num": 29,
+        "question": "Si una familia sospecha que su hijo adolescente está sufriendo acoso a través de una red social, ¿qué recomendación preventiva debe seguir?",
+        "options": {
+            "A": "Bloquear al acosador y conservar todas las pruebas",
+            "B": "Borrar de inmediato los mensajes para evitar malestar",
+            "C": "Compartir las contraseñas con sus mejores amigos",
+            "D": "Tratar el tema como un tabú dentro del hogar"
+        },
+        "correct": "A",
+        "justification": "Ante una sospecha de acoso en redes, se debe bloquear la relación con la persona que molesta y no borrar las pruebas para poder denunciar ante las fuerzas y cuerpos de seguridad."
+    },
+    {
+        "id": "ADA-T1-30",
+        "num": 30,
+        "question": "Marca la afirmación INCORRECTA sobre la prevención de peligros en la Red para adolescentes:",
+        "options": {
+            "A": "Se recomienda cambiar las contraseñas de forma periódica",
+            "B": "Deben abandonar grupos donde haya contenido ofensivo",
+            "C": "Es seguro compartir la contraseña solo con mejores amigos",
+            "D": "Conviene no tratar como tabú las apuestas ni los TCA"
+        },
+        "correct": "C",
+        "justification": "La pauta de seguridad digital indica expresamente que no se debe compartir la contraseña con nadie, ni siquiera con los mejores amigos o amigas."
     }
 ]

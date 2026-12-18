@@ -2,261 +2,391 @@
     {
         "id": "ADA-T8-01",
         "num": 1,
-        "question": "¿Cuál es la diferencia fundamental entre el ritmo de aprendizaje y la preferencia de aprendizaje?",
+        "question": "¿Cuál es la diferencia fundamental entre el ritmo y la preferencia de aprendizaje?",
         "options": {
-            "A": "El ritmo indica qué recursos se eligen para estudiar y la preferencia indica la velocidad a la que se asimila la información.",
-            "B": "El ritmo depende únicamente de factores biológicos, mientras que la preferencia depende exclusivamente de factores pedagógicos.",
-            "C": "El ritmo indica la velocidad y la forma en que se aprende, mientras que la preferencia indica qué recursos se eligen para estudiar.",
-            "D": "El ritmo se refiere a las estrategias de consolidación sináptica y la preferencia se refiere al grado de control percibido."
+            "A": "El ritmo indica la velocidad y la preferencia los recursos.",
+            "B": "El ritmo mide la memoria y la preferencia la atención.",
+            "C": "El ritmo depende del docente y la preferencia del alumno.",
+            "D": "El ritmo es siempre biológico y la preferencia es social."
         },
-        "correct": "C",
-        "justification": "El documento establece que el ritmo de aprendizaje es la velocidad y la forma en que cada persona asimila información y desarrolla habilidades (influido por factores biológicos, emocionales, sociales y pedagógicos), mientras que la preferencia indica qué recursos se eligen para estudiar."
+        "correct": "A",
+        "justification": "El ritmo de aprendizaje indica a qué velocidad y de qué manera se asimila la información y se desarrollan habilidades, mientras que la preferencia o estilo indica qué recursos se eligen para estudiar."
     },
     {
         "id": "ADA-T8-02",
         "num": 2,
-        "question": "Un estudiante afirma que comprende mejor los contenidos cuando escucha el ritmo y la entonación del lenguaje leyendo en voz alta o utilizando grabaciones. ¿Qué estilo o preferencia de aprendizaje caracteriza a este estudiante?",
+        "question": "Si una estudiante comprende mejor el temario cuando elabora mapas conceptuales con colores e imágenes, ¿qué preferencia de aprendizaje muestra?",
         "options": {
-            "A": "Visual.",
-            "B": "Kinestésico.",
-            "C": "Auditivo.",
-            "D": "Lecto-escritor."
+            "A": "Auditiva",
+            "B": "Kinestésica",
+            "C": "Visual",
+            "D": "Lecto-escritora"
         },
         "correct": "C",
-        "justification": "La preferencia auditiva se caracteriza por escuchar el ritmo y la entonación del lenguaje al leer en voz alta o usar grabaciones, a diferencia de la visual (colores, imágenes, gráficos), la kinestésica (manipular y experimentar) o la lecto-escritora (leer textos y redactar ensayos)."
+        "justification": "La preferencia visual se caracteriza por organizar conceptos utilizando colores, imágenes, gráficos y diagramas."
     },
     {
         "id": "ADA-T8-03",
         "num": 3,
-        "question": "En la teoría conductista de Watson y Skinner, ¿qué secuencia conforma la contingencia de tres términos en el aprendizaje operante?",
+        "question": "Un alumno prefiere aprender manipulando objetos en el laboratorio y realizando experimentos prácticos. ¿A qué estilo de aprendizaje corresponde?",
         "options": {
-            "A": "Estímulo sensorial → Memoria a corto plazo → Memoria a largo plazo.",
-            "B": "Estímulo discriminativo → Respuesta → Estímulo reforzador.",
-            "C": "Atención → Retención → Producción.",
-            "D": "Estímulo reforzador → Respuesta → Estímulo discriminativo."
+            "A": "Kinestésico",
+            "B": "Visual",
+            "C": "Auditivo",
+            "D": "Lecto-escritor"
         },
-        "correct": "B",
-        "justification": "Según el material, el conductismo explica el aprendizaje operante mediante la contingencia de tres términos: Estímulo discriminativo (E) → Respuesta (R) → Estímulo reforzador (E)."
+        "correct": "A",
+        "justification": "El estilo kinestésico se caracteriza por manipular objetos, experimentar y realizar actividades prácticas."
     },
     {
         "id": "ADA-T8-04",
         "num": 4,
-        "question": "En la teoría cognoscitiva social de Bandura, ¿cuáles son los cuatro procesos implicados en el aprendizaje por observación?",
+        "question": "Según el modelo de procesamiento de la información, ¿dónde se sitúa el aprendizaje o la codificación?",
         "options": {
-            "A": "Estímulo, respuesta, refuerzo y generalización.",
-            "B": "Atención, memoria a corto plazo, elaboración y memoria a largo plazo.",
-            "C": "Descubrimiento, verificación, organización y consolidación.",
-            "D": "Atención, retención, producción y motivación."
+            "A": "En la repetición mecánica sin relación con esquemas.",
+            "B": "En la selección inicial de estímulos sensoriales.",
+            "C": "En el mantenimiento pasivo en memoria a corto plazo.",
+            "D": "En el almacenamiento en la memoria a largo plazo."
         },
         "correct": "D",
-        "justification": "Bandura plantea que se aprende por práctica directa y de forma vicaria (al observar, leer o escuchar), y que el aprendizaje por observación implica cuatro procesos: atención, retención, producción y motivación."
+        "justification": "El procesamiento de la información sitúa el aprendizaje o codificación en el almacenamiento en la memoria a largo plazo (MLP), lo cual se facilita dándole significado, elaborándola y relacionándola con esquemas previos."
     },
     {
         "id": "ADA-T8-05",
         "num": 5,
-        "question": "¿En qué consiste el aprendizaje o codificación dentro de la teoría del procesamiento de la información de Atkinson y Shiffrin?",
+        "question": "En el ámbito de la neurociencia del aprendizaje, ¿qué es la consolidación?",
         "options": {
-            "A": "En la selección inicial de estímulos sensoriales mediante la atención.",
-            "B": "En el mantenimiento temporal y pasivo de los datos en la memoria a corto plazo.",
-            "C": "En el almacenamiento de la información en la memoria a largo plazo.",
-            "D": "En la modificación directa de la conducta mediante la repetición de estímulos."
+            "A": "La captación rápida de estímulos a través de la vista.",
+            "B": "La pérdida temporal de información en memoria de trabajo.",
+            "C": "La estabilización y el fortalecimiento de las conexiones sinápticas.",
+            "D": "La sustitución de estructuras cognitivas por aprendizaje social."
         },
         "correct": "C",
-        "justification": "En el modelo de Atkinson y Shiffrin, el tema sitúa el aprendizaje o codificación en el almacenamiento de la información en la memoria a largo plazo (MLP), para lo cual ayuda darle significado, elaborarla mediante la organización y relacionarla con esquemas previos."
+        "justification": "Aprender implica construir y modificar conexiones nerviosas o sinapsis; la consolidación es el proceso que estabiliza y fortalece esas conexiones para lograr aprendizajes duraderos y eficientes."
     },
     {
         "id": "ADA-T8-06",
         "num": 6,
-        "question": "Desde la neurociencia del aprendizaje, ¿qué proceso estabiliza y fortalece las conexiones sinápticas para lograr aprendizajes más duraderos y eficientes?",
+        "question": "Marca la afirmación INCORRECTA sobre el aprendizaje en la adolescencia y la neurociencia:",
         "options": {
-            "A": "La atención selectiva.",
-            "B": "La contingencia.",
-            "C": "La interferencia.",
-            "D": "La consolidación."
+            "A": "La corteza prefrontal del adolescente todavía está madurando.",
+            "B": "Las indicaciones largas o ambiguas dificultan organizar la tarea.",
+            "C": "La repetición agiliza la activación neuronal y la transmisión.",
+            "D": "La implicación emocional obstaculiza siempre la consolidación sináptica."
         },
         "correct": "D",
-        "justification": "La consolidación estabiliza y fortalece las redes de conexiones nerviosas o sinapsis, permitiendo aprendizajes más duraderos y eficientes. A ella contribuyen la repetición, la organización, el repaso, la elaboración y la implicación emocional."
+        "justification": "Es incorrecta porque la implicación emocional, junto con la organización, el repaso y la elaboración, contribuye positivamente a la consolidación sináptica."
     },
     {
         "id": "ADA-T8-07",
         "num": 7,
-        "question": "¿Por qué las indicaciones largas o ambiguas pueden dificultar la organización de una tarea en la adolescencia?",
+        "question": "Un docente plantea en clase un problema abierto con varias soluciones posibles para resolver en grupo. ¿Qué práctica educativa basada en la neurociencia aplica?",
         "options": {
-            "A": "Porque la memoria a corto plazo alcanza su límite definitivo antes de la adolescencia.",
-            "B": "Porque la corteza prefrontal, implicada en la planificación, el razonamiento y el control de impulsos, aún está madurando.",
-            "C": "Porque el alumnado adolescente rechaza de forma sistemática cualquier instrucción verbal.",
-            "D": "Porque en la adolescencia predominan exclusivamente las preferencias de aprendizaje kinestésicas."
+            "A": "Aprendizaje basado en problemas",
+            "B": "Simulación y juego de roles",
+            "C": "Elaboración de gráficas",
+            "D": "Estudio de casos individuales"
         },
-        "correct": "B",
-        "justification": "El cerebro adolescente atraviesa cambios rápidos y la corteza prefrontal —implicada en la planificación, el razonamiento y el control de impulsos— aún está madurando, por lo que conviene dar instrucciones sencillas y directas."
+        "correct": "A",
+        "justification": "El aprendizaje basado en problemas consiste en abordar un problema abierto con varias soluciones posibles en grupo, lo que motiva, ejercita la cooperación y genera nuevas conexiones sinápticas."
     },
     {
         "id": "ADA-T8-08",
         "num": 8,
-        "question": "Una docente resuelve un problema paso a paso en la pizarra mientras explica en voz alta qué hace, cómo lo hace y por qué elige cada estrategia. ¿Qué pauta de enseñanza en la adolescencia está aplicando?",
+        "question": "En clase de historia, el alumnado representa un juicio histórico observando e imitando a sus compañeros. ¿Qué práctica educativa basada en la neurociencia se está utilizando?",
         "options": {
-            "A": "Desarrollar competencias.",
-            "B": "Usar modelados.",
-            "C": "Instrucciones sencillas y directas.",
-            "D": "Incorporar la toma de decisiones."
+            "A": "Discusiones activas",
+            "B": "Organizadores gráficos",
+            "C": "Simulaciones y juegos de roles",
+            "D": "Atmósfera positiva"
         },
-        "correct": "B",
-        "justification": "La tercera pauta para enseñar en la adolescencia consiste en usar modelados: el docente resuelve una tarea paso a paso explicando qué hace, cómo y por qué, lo que da confianza al alumnado y favorece su autonomía y autorregulación."
+        "correct": "C",
+        "justification": "En el juego de roles y las simulaciones se recrean experiencias poco accesibles donde los compañeros se observan y actúan como modelos, exigiendo atención e implicación activa y emocional."
     },
     {
         "id": "ADA-T8-09",
         "num": 9,
-        "question": "Entre las prácticas educativas basadas en la neurociencia, ¿por qué resultan beneficiosas las discusiones activas en el aula?",
+        "question": "Marca la afirmación CORRECTA sobre las prácticas educativas basadas en la neurociencia:",
         "options": {
-            "A": "Porque explicar y contrastar ideas exige participar cognitiva y emocionalmente, integrando aportaciones ajenas para reutilizar la información.",
-            "B": "Porque permiten que el docente controle de forma vertical todas las intervenciones del grupo.",
-            "C": "Porque eliminan la implicación emocional del alumnado para centrar el esfuerzo únicamente en la memoria.",
-            "D": "Porque sustituyen el uso de organizadores gráficos y reducen el tiempo necesario para la consolidación."
+            "A": "El miedo a la reacción docente ante el error mejora la atención.",
+            "B": "Las simulaciones impiden la implicación emocional del alumnado.",
+            "C": "Los mapas conceptuales reducen el peso de la captación visual.",
+            "D": "Las discusiones activas reutilizan información al contrastar ideas."
         },
-        "correct": "A",
-        "justification": "Las discusiones activas exigen explicar y contrastar ideas, implicando al alumnado cognitiva y emocionalmente; integrar las aportaciones de otros con las propias permite reutilizar la información y favorece nuevas conexiones sinápticas."
+        "correct": "D",
+        "justification": "Las discusiones activas exigen explicar y contrastar ideas; al integrar las aportaciones de otros con las propias se reutiliza la información y se favorecen nuevas conexiones."
     },
     {
         "id": "ADA-T8-10",
         "num": 10,
-        "question": "¿Cuál es la pregunta clave que se formula un estudiante respecto a la creencia de estrategia dentro del control percibido?",
+        "question": "Un estudiante afirma: «Al hacer resúmenes y esquemas entiendo mucho mejor el temario». ¿Qué creencia relacionada con el esfuerzo expresa?",
         "options": {
-            "A": "¿Tengo las habilidades necesarias?",
-            "B": "¿Qué conseguiré si hago la tarea?",
-            "C": "¿Depende de mí?",
-            "D": "¿Qué método funciona?"
+            "A": "Autoeficacia",
+            "B": "Capacidad",
+            "C": "Control",
+            "D": "Estrategia"
         },
         "correct": "D",
-        "justification": "Dentro de las tres creencias que influyen en el esfuerzo, la creencia de estrategia responde a la pregunta «¿Qué método funciona?» (por ejemplo, «Al resumir, entiendo mejor») e influye en la elección de técnicas, planificación, autorregulación y calidad del aprendizaje."
+        "justification": "La creencia de estrategia responde a la pregunta «¿qué método funciona?» (por ejemplo, «al resumir, entiendo mejor») e influye en la elección de técnicas y la autorregulación."
     },
     {
         "id": "ADA-T8-11",
         "num": 11,
-        "question": "¿Qué tres ámbitos se ven alterados en la impotencia o indefensión aprendida cuando la persona percibe que sus respuestas y sus resultados son independientes?",
+        "question": "¿A qué hace referencia la creencia de capacidad dentro del control percibido?",
         "options": {
-            "A": "Atención, retención y producción.",
-            "B": "Estrategia, capacidad y control.",
-            "C": "Motivación, cognición y emociones.",
-            "D": "Autonomía, responsabilidad y resiliencia."
+            "A": "A si el resultado depende de la suerte o del docente.",
+            "B": "A si se poseen las habilidades necesarias para la tarea.",
+            "C": "A qué método de estudio resulta más eficaz para aprobar.",
+            "D": "A si se recibirá un premio al finalizar el ejercicio."
         },
-        "correct": "C",
-        "justification": "Cuando tras vivir situaciones incontrolables la persona percibe que nada de lo que haga cambiará el resultado, se alteran tres ámbitos: motivación (pasividad, menor esfuerzo y abandono), cognición (aprendizaje más lento o nulo de respuestas adaptativas) y emociones (frustración, reacciones agresivas o escasa asertividad)."
+        "correct": "B",
+        "justification": "La creencia de capacidad responde a «¿tengo las habilidades necesarias?» (por ejemplo, «se me dan bien las matemáticas») e influye en la confianza y la persistencia."
     },
     {
         "id": "ADA-T8-12",
         "num": 12,
-        "question": "Un estudiante que suspende un examen afirma: «Me va mal porque no soy inteligente». Según el análisis de las atribuciones del documento, ¿cómo se clasifica esta causa y qué riesgo implica?",
+        "question": "¿Qué diferencia existe entre las expectativas de autoeficacia y las expectativas de resultado?",
         "options": {
-            "A": "Interna, estable y global; implica mayor riesgo de impotencia aprendida.",
-            "B": "Externa, inestable y específica; implica menor riesgo de impotencia aprendida.",
-            "C": "Interna, inestable y específica; implica mayor resiliencia académica.",
-            "D": "Externa, estable y global; implica mayor autoeficacia ante futuros retos."
+            "A": "La autoeficacia valora el esfuerzo y el resultado la suerte.",
+            "B": "La autoeficacia pregunta si puedo hacerlo y el resultado qué conseguiré.",
+            "C": "La autoeficacia evalúa el método y el resultado la capacidad.",
+            "D": "La autoeficacia es externa y el resultado es siempre interno."
         },
-        "correct": "A",
-        "justification": "El material clasifica la afirmación «Me va mal porque no soy inteligente» como una atribución interna (se sitúa en la persona), estable (se considera duradera) y global (se extiende a muchas situaciones), lo cual se asocia con un mayor riesgo de impotencia aprendida."
+        "correct": "B",
+        "justification": "El control percibido afecta a las expectativas de autoeficacia («¿puedo realizar la tarea?») y a las expectativas de resultado («¿qué conseguiré si la hago?»)."
     },
     {
         "id": "ADA-T8-13",
         "num": 13,
-        "question": "Para romper el círculo de la impotencia aprendida desde el aula, ¿en qué consiste la intervención docente denominada «contingencia»?",
+        "question": "Si un alumno piensa «si estudio mejoraré, no depende de la suerte», ¿qué tipo de creencia de control presenta?",
         "options": {
-            "A": "En dar instrucciones y retroalimentación claras que vinculen la mejora con la acción que la produjo.",
-            "B": "En mostrar interés genuino por el aprendizaje y el bienestar de cada alumno.",
-            "C": "En ajustar el reto al nivel actual del estudiante para garantizar sus primeros logros.",
-            "D": "En valorar los avances individuales, la participación y la perseverancia además del resultado."
+            "A": "Control externo",
+            "B": "Indefensión aprendida",
+            "C": "Atribución estable",
+            "D": "Control interno"
         },
-        "correct": "A",
-        "justification": "La contingencia consiste en dar instrucciones y retroalimentación claras que vinculen la mejora con la acción concreta que la produjo. Ajustar el reto corresponde a «tareas alcanzables», mostrar interés a «involucramiento» y valorar avances individuales a «clima de progreso»."
+        "correct": "D",
+        "justification": "La creencia de control interno implica percibir que el resultado depende de las propias acciones («si estudio, mejoraré»), a diferencia del control externo (suerte o profesor)."
     },
     {
         "id": "ADA-T8-14",
         "num": 14,
-        "question": "Según la tabla comparativa del tema, ¿qué rasgo diferencia al aprendizaje colaborativo frente al cooperativo?",
+        "question": "¿Qué caracteriza principalmente a la impotencia o indefensión aprendida?",
         "options": {
-            "A": "En el colaborativo el responsable principal es el docente y en el cooperativo lo es el estudiante.",
-            "B": "En el colaborativo el papel del docente es coordinador y en el cooperativo es orientador.",
-            "C": "En el colaborativo se prioriza la división rígida de tareas y en el cooperativo se evita la responsabilidad compartida.",
-            "D": "En el colaborativo la comunicación es dialógica y el liderazgo es compartido, mientras que en el cooperativo predominan el control, la verticalidad y el liderazgo del docente."
+            "A": "Atribuir los éxitos al esfuerzo y los fracasos al método.",
+            "B": "Percibir que las respuestas y resultados son independientes.",
+            "C": "Mostrar resiliencia académica tras un fracaso escolar.",
+            "D": "Elegir estrategias variadas para mejorar el rendimiento."
         },
-        "correct": "D",
-        "justification": "En el aprendizaje colaborativo la organización se basa en la responsabilidad compartida, el responsable principal es el estudiante, la comunicación es dialógica, el liderazgo es compartido y el docente orienta; en el cooperativo hay división de tareas, el responsable y líder es el docente, predominan el control y la verticalidad y el docente coordina."
+        "correct": "B",
+        "justification": "Tras vivir situaciones incontrolables, la persona con indefensión aprendida percibe que sus respuestas y sus resultados son independientes, creyendo que nada de lo que haga cambiará lo que ocurra."
     },
     {
         "id": "ADA-T8-15",
         "num": 15,
-        "question": "En la técnica de cohesión grupal denominada «Grupo nominal», ¿qué ocurre durante la fase de exposición?",
+        "question": "En la impotencia aprendida, la pasividad, el menor esfuerzo y el abandono de los intentos corresponden a una alteración en el ámbito:",
         "options": {
-            "A": "Cada participante escribe sus ideas en silencio durante cinco minutos.",
-            "B": "Se aporta una idea por persona y ronda, y el docente las anota sin nombres en la pizarra virtual para que nadie acapare el turno.",
-            "C": "Se asigna el número 1 a la idea más importante y el 2 a la siguiente para votar prioridades.",
-            "D": "Los grupos de cuatro o cinco estudiantes recuerdan experiencias previas de colaboración y separan ventajas e inconvenientes."
+            "A": "Motivacional",
+            "B": "Cognitivo",
+            "C": "Emocional",
+            "D": "Conductual"
         },
-        "correct": "B",
-        "justification": "El procedimiento del grupo nominal consta de cinco fases: presentación, reflexión individual (5 minutos), exposición (una idea por persona y ronda, anotadas sin nombres para evitar que alguien acapare el turno), clarificación y priorización (asignando 1 a la más importante)."
+        "correct": "A",
+        "justification": "La indefensión aprendida altera tres ámbitos: motivación (pasividad, menor esfuerzo y abandono), cognición (aprendizaje más lento de respuestas adaptativas) y emociones (frustración o agresividad)."
     },
     {
         "id": "ADA-T8-16",
         "num": 16,
-        "question": "¿Cuál es la regla distintiva de la técnica de diálogo llamada «Parada de tres minutos»?",
+        "question": "Un alumno con dificultades atribuye sus aprobados a la facilidad del examen y sus suspensos a que «no sirve para estudiar». ¿Qué patrón atribucional muestra?",
         "options": {
-            "A": "Ante una pregunta guía, cada persona propone una idea breve y nueva sin comentarios, juicios ni debate en la primera ronda.",
-            "B": "Grupos de 4 a 5 miembros conversan sobre una pregunta sin necesidad de llegar a un consenso.",
-            "C": "En parejas, una persona formula preguntas sobre un contenido ya trabajado y la otra responde, intercambiando después los papeles.",
-            "D": "Durante la explicación, parejas o grupos pequeños dedican 3 minutos a reflexionar y elaborar 2-3 preguntas, y el portavoz plantea una por ronda omitiendo las repetidas."
+            "A": "Éxitos internos y fracasos externos e inestables.",
+            "B": "Éxitos estables y fracasos externos y controlables.",
+            "C": "Éxitos externos y fracasos internos, globales y estables.",
+            "D": "Éxitos globales y fracasos internos y modificables."
         },
-        "correct": "D",
-        "justification": "La parada de tres minutos consiste en interrumpir la explicación durante 3 minutos para que parejas o pequeños grupos preparen 2-3 preguntas; luego un portavoz plantea una por ronda, omitiendo las repetidas y rotando los roles. Las otras opciones describen la rueda de ideas, los grupos de conversación y las celdas de aprendizaje."
+        "correct": "C",
+        "justification": "El alumnado con indefensión aprendida suele atribuir sus éxitos a factores externos (suerte, facilidad o ayuda) y sus fracasos a una incapacidad interna, global y estable."
     },
     {
         "id": "ADA-T8-17",
         "num": 17,
-        "question": "Un docente organiza una actividad en la que cada estudiante prepara una sección independiente del temario, la contrasta con quienes tienen la misma parte y después regresa a su equipo base para enseñarla al resto. ¿Qué técnica de enseñanza recíproca está utilizando?",
+        "question": "Un docente ofrece retroalimentación clara que vincula la mejora de la nota con los pasos concretos que realizó el estudiante. ¿Qué intervención aplica?",
         "options": {
-            "A": "Rompecabezas.",
-            "B": "Celdas de aprendizaje.",
-            "C": "El número.",
-            "D": "Pasa el problema."
+            "A": "Contingencia",
+            "B": "Clima de progreso",
+            "C": "Tareas alcanzables",
+            "D": "Involucramiento"
         },
         "correct": "A",
-        "justification": "La técnica del rompecabezas genera interdependencia positiva porque cada miembro responde de su aprendizaje y de enseñar su parte al resto del equipo base, tras preparar secciones independientes y contrastarlas en grupos de expertos."
+        "justification": "La contingencia consiste en dar instrucciones y retroalimentación claras que vinculen la mejora con la acción que la produjo, rompiendo el ciclo de la indefensión."
     },
     {
         "id": "ADA-T8-18",
         "num": 18,
-        "question": "En la técnica para la resolución de problemas «Pasa el problema», ¿qué hacen los equipos estables de 4-5 estudiantes una vez que entregan por escrito la alternativa elegida?",
+        "question": "Marca la afirmación INCORRECTA sobre cómo romper el ciclo de la indefensión aprendida en el aula:",
         "options": {
-            "A": "Revisan la solución elaborada por otro grupo, argumentando sus aciertos, carencias y mejoras.",
-            "B": "Presentan un informe oral tras buscar información durante varias sesiones sobre antecedentes reales.",
-            "C": "Se reparten roles fijos de defensor, crítico, ejemplificador, sintético y periodista.",
-            "D": "Contrastan su respuesta escrita con un modelo de ensayo elaborado por el profesorado."
+            "A": "El involucramiento muestra interés genuino por el bienestar del alumno.",
+            "B": "Conviene asignar tareas inalcanzables para exigir el máximo esfuerzo.",
+            "C": "Ante el fracaso hay que revisar la estrategia en vez de asumir incapacidad.",
+            "D": "El clima de progreso valora los avances individuales y la perseverancia."
         },
-        "correct": "A",
-        "justification": "En «Pasa el problema», tras proponer alternativas en 20-30 minutos y entregar por escrito la solución elegida, cada grupo revisa una solución ajena y argumenta aciertos, carencias y mejoras, pudiendo rotar de nuevo o debatir la valoración recibida."
+        "correct": "B",
+        "justification": "Es incorrecta porque se deben proponer tareas alcanzables ajustadas al nivel actual para que los primeros logros devuelvan al alumno la sensación de control."
     },
     {
         "id": "ADA-T8-19",
         "num": 19,
-        "question": "Dentro de la técnica de «Equipos de análisis», ¿qué función desempeña el miembro que asume el rol de «Defensor»?",
+        "question": "Marca la afirmación CORRECTA sobre la distinción entre colaborar y cooperar en el aula:",
         "options": {
-            "A": "Identifica desacuerdos y sus motivos.",
-            "B": "Registra los acuerdos y explica por qué se alcanzaron.",
-            "C": "Formula preguntas clave para profundizar o debatir.",
-            "D": "Aporta ejemplos prácticos de los conceptos."
+            "A": "Al cooperar el liderazgo es compartido y el docente orienta.",
+            "B": "Al cooperar la comunicación es fundamentalmente dialógica.",
+            "C": "Al colaborar el responsable principal es el estudiante.",
+            "D": "Al colaborar predomina el control vertical del docente."
         },
-        "correct": "B",
-        "justification": "En los equipos de análisis, el defensor registra los acuerdos y explica por qué se alcanzaron; el crítico identifica desacuerdos y sus motivos; el ejemplificador aporta ejemplos prácticos; el sintético resume y organiza las ideas esenciales; y el periodista formula preguntas clave."
+        "correct": "C",
+        "justification": "En la colaboración el responsable principal es el estudiante, el liderazgo es compartido, la comunicación es dialógica y el docente actúa como orientador. En la cooperación, el docente es el responsable principal, líder y coordinador."
     },
     {
         "id": "ADA-T8-20",
         "num": 20,
-        "question": "En la técnica de escritura en parejas «Corrección por el compañero/a», ¿qué tres elementos componen la entrega individual final?",
+        "question": "En un trabajo en equipo, el docente divide las tareas, ejerce el liderazgo y mantiene una comunicación vertical como coordinador. ¿De qué modalidad se trata?",
         "options": {
-            "A": "Hoja dividida con una línea vertical, anotaciones del lector y conclusiones finales.",
-            "B": "Pregunta guía, resumen de ideas esenciales y valoración de la experiencia grupal.",
-            "C": "Borrador inicial, formulario de corrección recibido y versión definitiva.",
-            "D": "Reflexión individual de 5 minutos, registro de acuerdos y exposición visual."
+            "A": "Aprendizaje colaborativo",
+            "B": "Enseñanza recíproca",
+            "C": "Aprendizaje cooperativo",
+            "D": "Grupo nominal"
         },
         "correct": "C",
-        "justification": "El documento especifica expresamente que la entrega individual en la corrección por pares consta del borrador inicial, el formulario de corrección recibido y la versión definitiva."
+        "justification": "Cooperar implica división de tareas, habilidades socioafectivas, responsabilidad principal del docente, liderazgo docente, papel coordinador y comunicación vertical."
+    },
+    {
+        "id": "ADA-T8-21",
+        "num": 21,
+        "question": "Marca la afirmación INCORRECTA sobre la inclusión y el trabajo grupal:",
+        "options": {
+            "A": "La inclusión persigue que todo el alumnado participe y aprenda.",
+            "B": "Culpar a quien tiene dificultades aumenta su motivación y autoeficacia.",
+            "C": "Quien avanza rápido profundiza en el contenido al explicarlo a otros.",
+            "D": "Observar a compañeros mejora la autoevaluación de quienes rinden menos."
+        },
+        "correct": "B",
+        "justification": "Es incorrecta porque culpar a quien tiene dificultades genera tensión y reduce su motivación y su autoeficacia."
+    },
+    {
+        "id": "ADA-T8-22",
+        "num": 22,
+        "question": "Una docente pide al alumnado escribir ideas individualmente durante 5 minutos, las anota sin nombres por rondas, se aclaran dudas y se vota priorizando con números. ¿Qué técnica aplica?",
+        "options": {
+            "A": "Parada de tres minutos",
+            "B": "Rueda de ideas",
+            "C": "Dos columnas",
+            "D": "Grupo nominal"
+        },
+        "correct": "D",
+        "justification": "El grupo nominal sigue las fases de presentación, reflexión individual (5 minutos), exposición anónima por rondas, clarificación y priorización numérica (1 a la más importante, etc.)."
+    },
+    {
+        "id": "ADA-T8-23",
+        "num": 23,
+        "question": "Si una profesora interrumpe su explicación magistral para que el alumnado prepare dudas en equipo antes de continuar, ¿qué técnica de diálogo utiliza?",
+        "options": {
+            "A": "Grupos de conversación",
+            "B": "Celdas de aprendizaje",
+            "C": "Rueda de ideas",
+            "D": "Parada de tres minutos"
+        },
+        "correct": "D",
+        "justification": "La parada de tres minutos es una técnica de diálogo que consiste en interrumpir la explicación para preparar dudas."
+    },
+    {
+        "id": "ADA-T8-24",
+        "num": 24,
+        "question": "En una actividad de cohesión, el alumnado debe proponer aportaciones por turnos sin juzgar ni repetir las anteriores. ¿Qué técnica es?",
+        "options": {
+            "A": "Rueda de ideas",
+            "B": "Grupos de conversación",
+            "C": "Grupo nominal",
+            "D": "El número"
+        },
+        "correct": "A",
+        "justification": "La rueda de ideas es una técnica de diálogo que consiste en proponer ideas por turnos sin juzgar ni repetir."
+    },
+    {
+        "id": "ADA-T8-25",
+        "num": 25,
+        "question": "En parejas, un estudiante formula preguntas sobre un contenido ya trabajado y el otro responde; después intercambian los papeles. ¿Qué técnica de enseñanza recíproca se emplea?",
+        "options": {
+            "A": "Rompecabezas",
+            "B": "El número",
+            "C": "Celdas de aprendizaje",
+            "D": "Ensayos diádicos"
+        },
+        "correct": "C",
+        "justification": "En las celdas de aprendizaje, en parejas, una persona formula preguntas sobre un contenido trabajado y la otra responde, intercambiando luego los papeles."
+    },
+    {
+        "id": "ADA-T8-26",
+        "num": 26,
+        "question": "Un profesor divide un tema en secciones independientes; cada estudiante prepara una parte, se reúne con expertos de otros grupos y vuelve a su equipo base para enseñarla. ¿Qué técnica aplica?",
+        "options": {
+            "A": "Pasa el problema",
+            "B": "Celdas de aprendizaje",
+            "C": "Equipos de análisis",
+            "D": "Rompecabezas"
+        },
+        "correct": "D",
+        "justification": "La técnica del rompecabezas genera interdependencia positiva al reunir a expertos de cada sección independiente y devolverlos a su equipo base para enseñar su parte al resto."
+    },
+    {
+        "id": "ADA-T8-27",
+        "num": 27,
+        "question": "Cada grupo de 4 o 5 estudiantes resuelve un problema distinto en 20-30 minutos y luego entrega su solución por escrito para que otro grupo la revise y argumente mejoras. ¿Qué técnica es?",
+        "options": {
+            "A": "Pasa el problema",
+            "B": "Estudio de casos",
+            "C": "Equipos de análisis",
+            "D": "Dos columnas"
+        },
+        "correct": "A",
+        "justification": "En «pasa el problema», cada grupo estable de 4-5 resuelve un problema distinto y entrega su solución para que otro equipo la revise y argumente aciertos, carencias y mejoras."
+    },
+    {
+        "id": "ADA-T8-28",
+        "num": 28,
+        "question": "Grupos heterogéneos de 4 a 6 alumnos reciben unos antecedentes reales, analizan un problema con preguntas guía y justifican una intervención en un informe. ¿Qué técnica se describe?",
+        "options": {
+            "A": "Pasa el problema",
+            "B": "Equipos de análisis",
+            "C": "Estudio de casos",
+            "D": "Grupo nominal"
+        },
+        "correct": "C",
+        "justification": "El estudio de casos reúne a grupos de 4-6 para analizar casos hipotéticos o reales a partir de antecedentes y preguntas guía, justificando una solución en un informe o exposición."
+    },
+    {
+        "id": "ADA-T8-29",
+        "num": 29,
+        "question": "En una actividad de escritura en parejas, el alumnado divide una hoja con una línea vertical para reflexionar sobre un vídeo y que el compañero comente o asesore por escrito. ¿Qué técnica es?",
+        "options": {
+            "A": "Ensayos diádicos",
+            "B": "Diarios para el diálogo",
+            "C": "Dos columnas",
+            "D": "Corrección por el compañero/a"
+        },
+        "correct": "B",
+        "justification": "Los diarios para el diálogo consisten en dividir una hoja horizontal con una línea vertical para reflexionar sobre lecturas, actividades o vídeos y recibir comentarios por escrito de otra persona."
+    },
+    {
+        "id": "ADA-T8-30",
+        "num": 30,
+        "question": "En una entrega individual se pide incluir el borrador inicial, el formulario de revisión recibido de un par y la versión definitiva del texto. ¿Qué técnica de escritura colaborativa se ha empleado?",
+        "options": {
+            "A": "Diarios para el diálogo",
+            "B": "Corrección por el compañero/a",
+            "C": "Ensayos diádicos",
+            "D": "Celdas de aprendizaje"
+        },
+        "correct": "B",
+        "justification": "La corrección por el compañero/a implica revisar un borrador mediante un formulario; la entrega individual incluye el borrador inicial, el formulario recibido y la versión definitiva."
     }
 ]
