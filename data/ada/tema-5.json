@@ -1,0 +1,262 @@
+[
+    {
+        "id": "ADA-T5-01",
+        "num": 1,
+        "question": "¿Cuál de las siguientes afirmaciones refleja correctamente la diferencia entre el ritmo de aprendizaje y la preferencia de aprendizaje?",
+        "options": {
+            "A": "El ritmo se refiere a la motivación intrínseca ante una tarea, mientras que la preferencia describe la influencia de los refuerzos del entorno.",
+            "B": "El ritmo determina exclusivamente el uso de recursos visuales o auditivos, mientras que la preferencia marca la velocidad de consolidación sináptica.",
+            "C": "El ritmo indica a qué velocidad y de qué manera se aprende, mientras que la preferencia indica qué recursos se eligen para estudiar.",
+            "D": "El ritmo es un rasgo fijo vinculado al constructivismo, mientras que la preferencia depende de la contingencia de tres términos."
+        },
+        "correct": "C",
+        "justification": "El documento establece que el ritmo y la preferencia responden a preguntas distintas: el ritmo indica a qué velocidad y de qué manera se aprende, mientras que la preferencia señala qué recursos se eligen para estudiar."
+    },
+    {
+        "id": "ADA-T5-02",
+        "num": 2,
+        "question": "Un estudiante afirma que comprende mejor los contenidos cuando los organiza utilizando colores, imágenes, gráficos y diagramas. ¿A qué estilo o preferencia de aprendizaje corresponde?",
+        "options": {
+            "A": "Auditivo",
+            "B": "Lecto-escritor",
+            "C": "Kinestésico",
+            "D": "Visual"
+        },
+        "correct": "D",
+        "justification": "La preferencia visual se caracteriza por el uso de recursos como colores, imágenes, gráficos y diagramas para organizar los conceptos."
+    },
+    {
+        "id": "ADA-T5-03",
+        "num": 3,
+        "question": "¿Qué actividades caracterizan específicamente al estilo o preferencia de aprendizaje lecto-escritor?",
+        "options": {
+            "A": "Leer textos, tomar notas y redactar ensayos.",
+            "B": "Escuchar el ritmo y la entonación del lenguaje al leer en voz alta o emplear grabaciones.",
+            "C": "Manipular objetos, experimentar y realizar actividades prácticas en el aula.",
+            "D": "Elaborar mapas conceptuales con colores e imágenes sin recurrir al texto."
+        },
+        "correct": "A",
+        "justification": "El documento define la preferencia lecto-escritora mediante actividades como leer textos, tomar notas y redactar ensayos."
+    },
+    {
+        "id": "ADA-T5-04",
+        "num": 4,
+        "question": "Según el conductismo de Watson y Skinner, ¿qué secuencia conforma la contingencia de tres términos en el aprendizaje operante?",
+        "options": {
+            "A": "Atención, retención y producción.",
+            "B": "Estímulo discriminativo, respuesta y estímulo reforzador.",
+            "C": "Estímulo incondicionado, memoria a corto plazo y consolidación.",
+            "D": "Percepción, descubrimiento y verificación."
+        },
+        "correct": "B",
+        "justification": "En el aprendizaje operante propuesto por Watson y Skinner, la contingencia de tres términos se expresa mediante la secuencia: estímulo discriminativo (E) → respuesta (R) → estímulo reforzador (E)."
+    },
+    {
+        "id": "ADA-T5-05",
+        "num": 5,
+        "question": "¿Qué rasgo fundamental define la explicación del aprendizaje desde el conductismo?",
+        "options": {
+            "A": "Prioriza el descubrimiento y la construcción personal del significado a través de factores internos y sociales.",
+            "B": "Prescinde de los procesos mentales para explicar cómo una conducta se adquiere, se mantiene y se generaliza.",
+            "C": "Se centra en el almacenamiento de la información desde la memoria a corto plazo hasta la de largo plazo.",
+            "D": "Sostiene que el aprendizaje ocurre principalmente por la observación de modelos sin necesidad de refuerzos."
+        },
+        "correct": "B",
+        "justification": "El conductismo explica que los acontecimientos del entorno determinan cómo una conducta se adquiere, se mantiene y se generaliza, prescindiendo de los procesos mentales para explicar dichos cambios."
+    },
+    {
+        "id": "ADA-T5-06",
+        "num": 6,
+        "question": "¿Qué cuatro procesos componen la teoría cognoscitiva social de Bandura?",
+        "options": {
+            "A": "Descubrimiento, verificación, empatía y resolución de conflictos.",
+            "B": "Atención, memoria a corto plazo, consolidación y refuerzo.",
+            "C": "Atención, retención, producción y motivación.",
+            "D": "Estrategia, capacidad, control e involucramiento."
+        },
+        "correct": "C",
+        "justification": "En el glosario y resumen del material, la teoría cognoscitiva social de Bandura se sintetiza en los procesos de atención, retención, producción y motivación."
+    },
+    {
+        "id": "ADA-T5-07",
+        "num": 7,
+        "question": "Según la teoría de Atkinson y Shiffrin sobre el procesamiento de la información, ¿cuál es el orden correcto de los elementos recogidos en el material?",
+        "options": {
+            "A": "Memoria a largo plazo (MLP), producción y retención.",
+            "B": "Estímulo discriminativo, atención y respuesta reforzada.",
+            "C": "Atención, memoria a corto plazo (MCP) y almacenamiento en memoria a largo plazo (MLP).",
+            "D": "Consolidación sináptica, atención y descubrimiento."
+        },
+        "correct": "C",
+        "justification": "El modelo de procesamiento de la información de Atkinson y Shiffrin recogido en el material abarca la atención, la memoria a corto plazo (MCP) y el almacenamiento en la memoria a largo plazo (MLP)."
+    },
+    {
+        "id": "ADA-T5-08",
+        "num": 8,
+        "question": "Desde el constructivismo de Vygotski, ¿cómo construye cada estudiante su comprensión de los conocimientos y habilidades?",
+        "options": {
+            "A": "Mediante factores internos, sociales y ambientales, afrontando retos que obligan a revisar lo que se piensa, descubrir y verificar.",
+            "B": "Exclusivamente a través del refuerzo positivo de respuestas emitidas ante estímulos discriminativos.",
+            "C": "Por la repetición mecánica de contenidos sin implicación emocional ni social.",
+            "D": "Mediante la transferencia pasiva de información desde el docente hacia el alumnado."
+        },
+        "correct": "A",
+        "justification": "El constructivismo de Vygotski plantea que el estudiante construye su comprensión mediante factores internos, sociales y ambientales, frente a retos que exigen revisar el pensamiento, descubrir y verificar."
+    },
+    {
+        "id": "ADA-T5-09",
+        "num": 9,
+        "question": "¿Qué se entiende por consolidación del aprendizaje en el material?",
+        "options": {
+            "A": "La selección de un estilo de aprendizaje visual o kinestésico por parte del estudiante.",
+            "B": "La aplicación de la contingencia de tres términos en el aula.",
+            "C": "La percepción de que la propia respuesta no influye en el resultado obtenido.",
+            "D": "El fortalecimiento y estabilización de las conexiones sinápticas."
+        },
+        "correct": "D",
+        "justification": "La consolidación se define como el fortalecimiento y estabilización de las conexiones sinápticas, proceso al que ayudan el repaso, la organización, la elaboración y la implicación emocional."
+    },
+    {
+        "id": "ADA-T5-10",
+        "num": 10,
+        "question": "¿En qué consiste el modelado como estrategia educativa en la adolescencia?",
+        "options": {
+            "A": "En hacer visibles los pasos y el razonamiento al resolver una tarea.",
+            "B": "En dejar que el alumnado resuelva los problemas en solitario sin consignas previas.",
+            "C": "En votar de forma anónima las prioridades de un proyecto grupal.",
+            "D": "En sustituir las explicaciones verbales únicamente por grabaciones de audio."
+        },
+        "correct": "A",
+        "justification": "El material define el modelado como el proceso de hacer visibles los pasos y el razonamiento al resolver una tarea, algo especialmente útil en la adolescencia."
+    },
+    {
+        "id": "ADA-T5-11",
+        "num": 11,
+        "question": "Entre las prácticas educativas basadas en la neurociencia, ¿por qué resultan beneficiosas las simulaciones y los juegos de roles?",
+        "options": {
+            "A": "Porque permiten que el alumnado estudie de forma aislada y reduzca la interacción social.",
+            "B": "Porque exigen atención e implicación activa y emocional, permitiendo en el juego de roles que los compañeros actúen como modelos.",
+            "C": "Porque eliminan la necesidad de utilizar organizadores gráficos o mapas conceptuales.",
+            "D": "Porque garantizan el aprendizaje únicamente a través del refuerzo externo del profesorado."
+        },
+        "correct": "B",
+        "justification": "Las simulaciones recrean experiencias poco accesibles y, en el juego de roles, los compañeros se observan y actúan como modelos; ambos exigen atención e implicación activa y emocional."
+    },
+    {
+        "id": "ADA-T5-12",
+        "num": 12,
+        "question": "¿Qué efecto produce una atmósfera negativa caracterizada por el estrés, la ansiedad o el miedo a la reacción del docente ante el error?",
+        "options": {
+            "A": "Incrementa el control percibido y la motivación intrínseca.",
+            "B": "Fomenta la participación y reduce los problemas de conducta.",
+            "C": "Facilita la consolidación de nuevas conexiones sinápticas.",
+            "D": "Dificulta el aprendizaje."
+        },
+        "correct": "D",
+        "justification": "Según las prácticas basadas en la neurociencia, la seguridad emocional facilita la participación, mientras que el estrés, la ansiedad o el miedo a la reacción docente ante el error dificultan aprender."
+    },
+    {
+        "id": "ADA-T5-13",
+        "num": 13,
+        "question": "En el ámbito del control percibido, ¿qué dos elementos aporta el docente según el material?",
+        "options": {
+            "A": "Contingencia e involucramiento.",
+            "B": "Estrategia y capacidad.",
+            "C": "Atención y retención.",
+            "D": "Cohesión y diálogo."
+        },
+        "correct": "A",
+        "justification": "El glosario del documento indica que el control percibido abarca estrategia, capacidad y control, y que el docente aporta contingencia e involucramiento."
+    },
+    {
+        "id": "ADA-T5-14",
+        "num": 14,
+        "question": "Un estudiante deja de esforzarse porque está convencido de que, haga lo que haga, sus acciones no cambiarán su nota final. ¿Qué fenómeno describe el material y a qué dimensiones afecta?",
+        "options": {
+            "A": "Control percibido; afecta a la atención, la retención y la producción.",
+            "B": "Impotencia aprendida; afecta a la motivación, la cognición y la emoción.",
+            "C": "Consolidación deficiente; afecta únicamente al estilo kinestésico.",
+            "D": "Discusión activa; afecta al razonamiento y al descubrimiento."
+        },
+        "correct": "B",
+        "justification": "La impotencia aprendida ocurre cuando se percibe que la propia respuesta no influye en el resultado, y el material señala que afecta a la motivación, la cognición y la emoción."
+    },
+    {
+        "id": "ADA-T5-15",
+        "num": 15,
+        "question": "En una clase de secundaria, el docente pide al alumnado que anote ideas, aclare dudas y vote prioridades para tomar una decisión conjunta. ¿Qué técnica colaborativa de cohesión está utilizando?",
+        "options": {
+            "A": "Dos columnas.",
+            "B": "Rueda de ideas.",
+            "C": "Grupo nominal.",
+            "D": "Parada de tres minutos."
+        },
+        "correct": "C",
+        "justification": "En la clasificación de las 16 técnicas colaborativas, anotar ideas, aclarar dudas y votar prioridades corresponde a la técnica de cohesión denominada «Grupo nominal»."
+    },
+    {
+        "id": "ADA-T5-16",
+        "num": 16,
+        "question": "¿Cuál de las siguientes técnicas colaborativas tiene como finalidad el diálogo y consiste en interrumpir la explicación para preparar dudas?",
+        "options": {
+            "A": "Grupos de conversación.",
+            "B": "Rueda de ideas.",
+            "C": "Parada de tres minutos.",
+            "D": "Celdas de aprendizaje."
+        },
+        "correct": "C",
+        "justification": "La «Parada de tres minutos» es una técnica de diálogo cuya acción característica consiste en interrumpir la explicación para que el alumnado prepare dudas."
+    },
+    {
+        "id": "ADA-T5-17",
+        "num": 17,
+        "question": "Un profesor organiza a sus alumnos en grupos base, luego reúne a miembros de distintos equipos para que se especialicen en una parte del temario y finalmente los devuelve a su grupo original para compartirlo. ¿Qué técnica de enseñanza recíproca aplica?",
+        "options": {
+            "A": "Celdas de aprendizaje.",
+            "B": "Rompecabezas.",
+            "C": "El número.",
+            "D": "Pasa el problema."
+        },
+        "correct": "B",
+        "justification": "Reunir expertos y volver al equipo base es el rasgo distintivo de la técnica de enseñanza recíproca denominada «Rompecabezas»."
+    },
+    {
+        "id": "ADA-T5-18",
+        "num": 18,
+        "question": "¿Qué diferencia a la técnica «Pasa el problema» de la técnica «Equipos de análisis» dentro de la finalidad de resolución de problemas?",
+        "options": {
+            "A": "«Pasa el problema» evalúa un borrador con formulario, mientras que «Equipos de análisis» compara una respuesta con un modelo.",
+            "B": "«Pasa el problema» propone una intervención con antecedentes, mientras que «Equipos de análisis» alterna turnos para preguntar y responder.",
+            "C": "«Pasa el problema» se centra en conversar sin llegar a consenso, mientras que «Equipos de análisis» exige votar prioridades.",
+            "D": "«Pasa el problema» consiste en revisar la solución de otro grupo, mientras que «Equipos de análisis» reparte perspectivas de análisis por roles."
+        },
+        "correct": "D",
+        "justification": "Según la tabla comparativa de las 16 técnicas colaborativas, «Pasa el problema» consiste en revisar la solución de otro grupo, mientras que «Equipos de análisis» reparte perspectivas de análisis por roles."
+    },
+    {
+        "id": "ADA-T5-19",
+        "num": 19,
+        "question": "En la técnica colaborativa de escritura «Corrección por el compañero/a», ¿qué documentos debe incluir la entrega individual del estudiante?",
+        "options": {
+            "A": "Un diario para el diálogo y una lista de preguntas frecuentes.",
+            "B": "La ficha de roles asignados y el acta de votación de prioridades.",
+            "C": "El ensayo modelo proporcionado por el docente y un resumen de conclusiones.",
+            "D": "El borrador inicial, el formulario de corrección recibido y la versión definitiva."
+        },
+        "correct": "D",
+        "justification": "El documento especifica explícitamente que la entrega individual de la corrección por pares consta del borrador inicial, el formulario de corrección recibido y la versión definitiva."
+    },
+    {
+        "id": "ADA-T5-20",
+        "num": 20,
+        "question": "¿En qué consiste la técnica colaborativa de escritura denominada «Ensayos diádicos»?",
+        "options": {
+            "A": "En contrastar la propia respuesta con un modelo.",
+            "B": "En revisar un borrador ajeno utilizando un formulario de evaluación.",
+            "C": "En comentar por escrito una reflexión personal sobre el aprendizaje.",
+            "D": "En alternarse por parejas para formular y responder preguntas oralmente."
+        },
+        "correct": "A",
+        "justification": "Dentro de las técnicas colaborativas de escritura, los «Ensayos diádicos» se caracterizan por contrastar la respuesta con un modelo, a diferencia de los «Diarios para el diálogo» (comentar por escrito una reflexión) y la «Corrección por el compañero/a» (revisar un borrador con formulario)."
+    }
+]

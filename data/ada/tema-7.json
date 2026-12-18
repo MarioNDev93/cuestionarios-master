@@ -1,0 +1,262 @@
+[
+    {
+        "id": "ADA-T7-01",
+        "num": 1,
+        "question": "¿Cuáles son las tres habilidades fundamentales que debe reunir el profesorado en la gestión del aula?",
+        "options": {
+            "A": "Explicar la tarea, supervisar los equipos pequeños y fomentar la autoevaluación grupal del alumnado.",
+            "B": "Transmitir entusiasmo, coordinar las medidas con las familias y despejar las zonas de paso del aula.",
+            "C": "Establecer la línea base, analizar qué mantiene la conducta y evaluar la frecuencia tras la intervención.",
+            "D": "Reconducir el desorden, crear un buen ambiente de aprendizaje y mantener la cooperación en las actividades."
+        },
+        "correct": "D",
+        "justification": "La gestión del aula engloba tres habilidades docentes esenciales: reconducir el desorden, crear un buen ambiente de aprendizaje y mantener la cooperación en las actividades para que el grupo pueda aprender."
+    },
+    {
+        "id": "ADA-T7-02",
+        "num": 2,
+        "question": "Respecto a la organización del espacio físico del aula, ¿qué principio favorece la prevención del desorden?",
+        "options": {
+            "A": "Situar al alumnado con dificultades de conducta junto a la puerta para facilitar su salida en caso de interrupción.",
+            "B": "Colocar una zona de tiempo fuera en el exterior del aula con materiales de lectura para que el alumno se calme.",
+            "C": "Distribuir los pupitres en equipos homogéneos de forma permanente para evitar el ruido al mover las mesas.",
+            "D": "Despejar las zonas de paso, asegurar la visibilidad mutua entre docente, grupo y pizarra, y mantener los materiales accesibles."
+        },
+        "correct": "D",
+        "justification": "Los tres principios para organizar el espacio son despejar las zonas de paso, asegurar que el docente vea al grupo y que todos vean al docente y la pizarra, y dejar los materiales ordenados y accesibles."
+    },
+    {
+        "id": "ADA-T7-03",
+        "num": 3,
+        "question": "Un profesor advierte que un mismo grupo se comporta de forma respetuosa con otros docentes, pero con él acumula irritación y no sabe cómo reaccionar ante las interrupciones. ¿Qué actuación resulta coherente para afrontar esta situación?",
+        "options": {
+            "A": "Acordar normas y actuaciones mínimas comunes en equipo docente y cumplir lo pactado con constancia, calma y autodominio.",
+            "B": "Evitar comentar la situación con el claustro para no perder autoridad frente al resto del equipo docente.",
+            "C": "Mostrar enfado con firmeza desde el primer momento para lograr silencio inmediato y modificar la conducta a largo plazo.",
+            "D": "Enviar una queja a las familias sin pautas concretas para que sean ellas quienes decidan cómo intervenir en casa."
+        },
+        "correct": "A",
+        "justification": "Cuando aparece la señal de alarma (no saber cómo reaccionar y acumular irritación), conviene trabajar en equipo acordando normas comunes, mantener la constancia dando tiempo al cambio y actuar con coherencia y autodominio, ya que el enfado no modifica la conducta a largo plazo."
+    },
+    {
+        "id": "ADA-T7-04",
+        "num": 4,
+        "question": "En el registro y actuación de la modificación del comportamiento, ¿cuál de los siguientes ejemplos corresponde a una correcta definición de la línea base?",
+        "options": {
+            "A": "«Es un alumno nervioso que carece de autocontrol durante las explicaciones».",
+            "B": "«Se levanta sin permiso de su asiento cinco veces durante una sesión».",
+            "C": "«Tiene mala actitud hacia el estudio y busca provocar al profesorado».",
+            "D": "«Es disruptivo porque en casa no recibe suficientes límites claros»."
+        },
+        "correct": "B",
+        "justification": "Establecer la línea base exige definir una conducta observable y registrar su frecuencia durante un periodo. «Se levanta sin permiso» se puede contar, mientras que «es nervioso» es una etiqueta."
+    },
+    {
+        "id": "ADA-T7-05",
+        "num": 5,
+        "question": "¿Cuál es la secuencia correcta de pasos en el proceso de registro y actuación de la modificación del comportamiento?",
+        "options": {
+            "A": "Analizar qué mantiene la conducta, establecer la línea base, evaluar y ajustar, e intervenir con la técnica elegida.",
+            "B": "Intervenir con firmeza, establecer la línea base, analizar qué mantiene la conducta y comparar los resultados finales.",
+            "C": "Establecer la línea base, intervenir inmediatamente, observar el empeoramiento inicial y analizar qué mantiene la conducta.",
+            "D": "Establecer la línea base, analizar qué mantiene la conducta, intervenir y, por último, evaluar y ajustar."
+        },
+        "correct": "D",
+        "justification": "El procedimiento consta de cuatro fases en orden: 1) establecer la línea base, 2) analizar qué mantiene la conducta, 3) intervenir aplicando la técnica adecuada y 4) evaluar y ajustar comparando la frecuencia posterior con la línea base."
+    },
+    {
+        "id": "ADA-T7-06",
+        "num": 6,
+        "question": "Según las pautas para la aplicación del castigo en el condicionamiento operante, ¿por qué se recomienda utilizarlo con moderación?",
+        "options": {
+            "A": "Porque por sí solo enseña al alumno la conducta alternativa adecuada.",
+            "B": "Porque la inconsistencia en su uso reduce de inmediato la conducta.",
+            "C": "Porque su aplicación excesiva genera habituación en el alumnado.",
+            "D": "Porque retrasar su aplicación aumenta su eficacia a largo plazo."
+        },
+        "correct": "C",
+        "justification": "Entre las siete pautas para el castigo se establece usarlo con moderación, reservándolo para ocasiones concretas, dado que su uso excesivo genera habituación."
+    },
+    {
+        "id": "ADA-T7-07",
+        "num": 7,
+        "question": "Un docente decide sacar al pasillo a un alumno cada vez que interrumpe la clase, pero allí el estudiante aprovecha para jugar con el móvil y las interrupciones aumentan. Según las pautas del castigo, ¿qué criterio se está incumpliendo?",
+        "options": {
+            "A": "No retrasarlo, ya que lo aplica demasiado tarde respecto a la conducta.",
+            "B": "Usarlo con moderación, porque el alumno se ha habituado al silencio.",
+            "C": "Ser predecibles, dado que solo lo aplica algunas veces por semana.",
+            "D": "Elegir por su efecto, puesto que la medida debe reducir la conducta y no reforzarla."
+        },
+        "correct": "D",
+        "justification": "El criterio «elegir por su efecto» indica que el castigo debe reducir la conducta; si salir al pasillo permite jugar con el móvil, puede hacer que el alumno quiera repetir lo que provocó la salida."
+    },
+    {
+        "id": "ADA-T7-08",
+        "num": 8,
+        "question": "Un estudiante interrumpe continuamente las explicaciones. Aunque la meta final es que guarde silencio, el docente decide elogiarlo en cuanto empieza a levantar la mano, aunque todavía hable fuera de turno. ¿Qué técnica está aplicando?",
+        "options": {
+            "A": "Sobrecorrección.",
+            "B": "Moldeamiento.",
+            "C": "Tiempo fuera.",
+            "D": "Disco rayado."
+        },
+        "correct": "B",
+        "justification": "El moldeamiento consiste en elogiar los avances concretos sin esperar al resultado perfecto; el ejemplo explícito de la técnica es elogiar que un alumno que interrumpe empiece a levantar la mano aunque aún hable fuera de turno."
+    },
+    {
+        "id": "ADA-T7-09",
+        "num": 9,
+        "question": "¿En qué dos acciones simultáneas consiste la técnica de ignorar?",
+        "options": {
+            "A": "Separar al alumno del grupo en silencio y pedirle que repita varias veces la conducta correcta al regresar.",
+            "B": "Mostrar frialdad deliberada ante la conducta leve y advertir al alumno verbalmente sobre las consecuencias futuras.",
+            "C": "Retirar sistemáticamente la atención que mantiene una conducta concreta y atender de forma positiva la conducta adecuada.",
+            "D": "Explicar el límite una sola vez y repetirlo con calma si el estudiante insiste en hacer una gracia."
+        },
+        "correct": "C",
+        "justification": "Ignorar consiste en retirar sistemáticamente la atención que mantiene una conducta concreta y, al mismo tiempo, atender de forma positiva la conducta adecuada; ambas acciones van juntas."
+    },
+    {
+        "id": "ADA-T7-10",
+        "num": 10,
+        "question": "¿Ante cuál de las siguientes situaciones está estrictamente contraindicado aplicar la técnica de ignorar?",
+        "options": {
+            "A": "Un estudiante profiere un insulto grave o realiza una acción peligrosa hacia un compañero.",
+            "B": "Un alumno hace una gracia puntual durante la explicación para captar la atención del docente.",
+            "C": "Un alumno produce un leve empeoramiento inicial en el volumen de sus llamadas de atención.",
+            "D": "Un estudiante se levanta del sitio buscando la mirada del profesor tras un día de cambio."
+        },
+        "correct": "A",
+        "justification": "Al valorar el riesgo y la constancia de la técnica de ignorar, se establece explícitamente que nunca se ignoran los insultos, las agresiones ni las acciones peligrosas."
+    },
+    {
+        "id": "ADA-T7-11",
+        "num": 11,
+        "question": "Durante los primeros días de aplicación de la técnica de ignorar, el docente observa que la conducta leve del alumno aumenta en frecuencia e intensidad. ¿Cómo debe interpretarse y gestionarse este hecho?",
+        "options": {
+            "A": "Como una señal definitiva de fracaso que obliga a aplicar un castigo severo inmediatamente.",
+            "B": "Como una prueba de que el alumno tiene una rabieta y necesita ser acompañado por el profesor de guardia.",
+            "C": "Como un indicador de que conviene sermonear al alumno una sola vez para aclarar el límite.",
+            "D": "Como un empeoramiento inicial previsible, ante el cual se debe observar la evolución unos días y mantener la pauta mientras sea seguro."
+        },
+        "correct": "D",
+        "justification": "Al aplicar la técnica de ignorar hay que prever un empeoramiento inicial en volumen, intensidad o frecuencia, por lo que conviene observar la evolución durante unos días y mantener la pauta mientras sea seguro."
+    },
+    {
+        "id": "ADA-T7-12",
+        "num": 12,
+        "question": "¿Qué orientación temporal se sugiere para la duración del tiempo fuera?",
+        "options": {
+            "A": "Cinco minutos fijos para cualquier curso o etapa educativa.",
+            "B": "Un minuto por cada año de edad del estudiante como orientación.",
+            "C": "Hasta que el alumno pida disculpas por escrito al resto del grupo.",
+            "D": "La duración completa de la sesión lectiva en la que ocurrió el incidente."
+        },
+        "correct": "B",
+        "justification": "Durante la separación en el tiempo fuera, se sugiere como orientación una duración de un minuto por cada año de edad del alumno."
+    },
+    {
+        "id": "ADA-T7-13",
+        "num": 13,
+        "question": "Cuando un alumno regresa al grupo tras un tiempo fuera, ¿qué actuación docente es la correcta respecto a la actividad que dejó sin hacer?",
+        "options": {
+            "A": "Eximirlo de realizarla para evitar reprocharle el incidente y facilitar su reincorporación cordial.",
+            "B": "Sustituir la tarea por una reflexión en voz alta ante el grupo sobre lo sucedido.",
+            "C": "Pedirle que termine la tarea pendiente para evitar que la separación le permita eludirla.",
+            "D": "Dejarlo sin tarea durante el resto de la clase para comprobar si mantiene la calma."
+        },
+        "correct": "C",
+        "justification": "Al regresar del tiempo fuera, hay que reincorporar al alumno con cordialidad y sin reproches, pero la tarea pendiente se termina para evitar que la separación permita eludirla."
+    },
+    {
+        "id": "ADA-T7-14",
+        "num": 14,
+        "question": "Un alumno se niega a acudir a la zona neutra tras iniciarse la conducta que activa el tiempo fuera. ¿Cómo debe proceder el profesorado?",
+        "options": {
+            "A": "Pedir a otro docente, como el de guardia, que lo acompañe y vigile sin conversar ni entretener.",
+            "B": "Discutir con él en voz alta hasta que comprenda el motivo de la medida.",
+            "C": "Permitir que salga solo del aula sin supervisión hacia el patio hasta que se tranquilice.",
+            "D": "Sermonearlo en silencio en la puerta de la clase durante diez minutos."
+        },
+        "correct": "A",
+        "justification": "Si el alumno se niega a ir al tiempo fuera, se evita discutir y se pide a otro docente (por ejemplo, el de guardia) que lo acompañe; si sale del aula sin poder ser supervisado por el responsable, debe acompañarlo otro profesor que vigile e indique cuándo volver sin conversar ni entretener."
+    },
+    {
+        "id": "ADA-T7-15",
+        "num": 15,
+        "question": "¿En qué consiste la técnica de sobrecorrección para eliminar hábitos persistentes?",
+        "options": {
+            "A": "Reparar el perjuicio físico o social causado y practicar repetidamente la conducta correcta.",
+            "B": "Aislar brevemente al estudiante en una zona neutra y aburrida que no provoque miedo.",
+            "C": "Retirar la atención ante la conducta molesta y elogiar en silencio cualquier avance del compañero más cercano.",
+            "D": "Explicar la norma una sola vez y repetirla de forma idéntica cada vez que el estudiante proteste."
+        },
+        "correct": "A",
+        "justification": "La sobrecorrección busca eliminar hábitos persistentes mediante consecuencias naturales que comprenden dos acciones: reparar el perjuicio físico o social (aportando los medios y supervisando) y practicar repetidamente la conducta correcta."
+    },
+    {
+        "id": "ADA-T7-16",
+        "num": 16,
+        "question": "En el aprendizaje cooperativo, ¿a qué se refiere el concepto de «interacción simultánea» según la ampliación de Spencer Kagan?",
+        "options": {
+            "A": "A la obligación de que todos los equipos trabajen de forma homogénea en el mismo nivel de competencia curricular.",
+            "B": "Al porcentaje del equipo que está implicado activamente en la tarea en un momento dado.",
+            "C": "A la rotación semanal del rol de liderazgo entre los miembros del equipo.",
+            "D": "A la capacidad del profesorado para explicar la tarea a todo el grupo antes de formar las parejas."
+        },
+        "correct": "B",
+        "justification": "Para Spencer Kagan, la interacción simultánea indica qué porcentaje del equipo está implicado en la tarea en un momento dado; por ejemplo, en un grupo de cuatro, dos parejas pueden comparar sus respuestas a la vez."
+    },
+    {
+        "id": "ADA-T7-17",
+        "num": 17,
+        "question": "¿Qué diferencia conceptual se establece entre autoeficacia (Bandura) y autoestima?",
+        "options": {
+            "A": "La autoeficacia es la valoración global que una persona hace de sí misma, y la autoestima es la creencia de poder realizar una tarea concreta.",
+            "B": "La autoeficacia solo se desarrolla mediante la mediación escolar, mientras que la autoestima surge únicamente del trabajo individual.",
+            "C": "La autoeficacia es la creencia de ser capaz de realizar una tarea concreta, y la autoestima es la valoración que una persona hace de sí misma.",
+            "D": "La autoeficacia se aplica únicamente al alumnado con necesidades educativas especiales, y la autoestima al resto del grupo."
+        },
+        "correct": "C",
+        "justification": "La autoeficacia (Albert Bandura) es la creencia de ser capaz de realizar una tarea concreta («puedo explicar este ejercicio»), mientras que la autoestima es la valoración que una persona hace de sí misma («valoro mis cualidades y mis logros»)."
+    },
+    {
+        "id": "ADA-T7-18",
+        "num": 18,
+        "question": "¿Cuál de las siguientes opciones recoge las seis funciones del profesorado en el aprendizaje cooperativo?",
+        "options": {
+            "A": "Formar grupos homogéneos, asignar un líder fijo, evitar el error, corregir individualmente, calificar en secreto y premiar al equipo más rápido.",
+            "B": "Explicar la tarea, enseñar a cooperar, supervisar los equipos, evaluar el aprendizaje, fomentar la autoevaluación grupal y asegurar los elementos básicos de la cooperación.",
+            "C": "Despejar el aula, establecer la línea base, aplicar el disco rayado, mediar en conflictos graves, reparar el daño y evaluar a las familias.",
+            "D": "Explicar la tarea, ignorar los conflictos leves, supervisar el silencio, evaluar solo el resultado final, evitar la autoevaluación y mantener la competencia."
+        },
+        "correct": "B",
+        "justification": "En el aprendizaje cooperativo, las seis funciones docentes son explicar la tarea, enseñar a cooperar, supervisar los equipos, evaluar el aprendizaje, fomentar la autoevaluación grupal y asegurar los elementos básicos de la cooperación."
+    },
+    {
+        "id": "ADA-T7-19",
+        "num": 19,
+        "question": "¿Cuál de los siguientes conflictos es adecuado para ser abordado mediante la mediación escolar entre iguales?",
+        "options": {
+            "A": "Un conflicto de menor gravedad, como la difusión de rumores o una pequeña disputa.",
+            "B": "Una disputa vinculada a una situación ilegal dentro del centro.",
+            "C": "Un caso continuado de acoso escolar grave con intimidación.",
+            "D": "Una pelea grave con agresión física que requiere atención médica."
+        },
+        "correct": "A",
+        "justification": "La mediación entre iguales se recomienda para conflictos de menor gravedad (como la difusión de rumores, pequeñas peleas o disputas) y se desaconseja en peleas graves, acoso escolar y disputas vinculadas a situaciones ilegales."
+    },
+    {
+        "id": "ADA-T7-20",
+        "num": 20,
+        "question": "Respecto a la mediación escolar, ¿qué diferencia los principios del proceso de las cuatro reglas del equipo?",
+        "options": {
+            "A": "Los principios se aplican únicamente a los mediadores adultos, mientras que las reglas son exclusivas de las partes en conflicto.",
+            "B": "Los principios son no interrumpir, no despreciar, ser sincero y llegar a un acuerdo; las reglas son voluntariedad, obligatoriedad de firma, sanción y confidencialidad.",
+            "C": "Los principios incluyen voluntariedad, implicación activa, escucha con respeto y confidencialidad; las reglas son no interrumpir, no despreciar, ser sincero y llegar a un acuerdo.",
+            "D": "Los principios obligan a imponer una solución externa a las partes, mientras que las reglas permiten abandonar la mediación si hay rumores."
+        },
+        "correct": "C",
+        "justification": "Los principios del proceso son participar voluntariamente, implicarse activamente en las sesiones, escuchar con respeto y mantener la confidencialidad; por su parte, las cuatro reglas del equipo son no interrumpir, no despreciar, ser sincero y llegar a un acuerdo para resolver el problema."
+    }
+]

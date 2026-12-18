@@ -1,0 +1,977 @@
+[
+    {
+        "id": "TICS-global-01",
+        "num": 1,
+        "question": "¿Cuál de las siguientes opciones define correctamente las Tecnologías de la Información y la Comunicación (TIC)?",
+        "options": {
+            "A": "Conjunto de herramientas y recursos tecnológicos utilizados para procesar, almacenar, transmitir y compartir información.",
+            "B": "Dispositivos electrónicos diseñados exclusivamente para el entretenimiento y la comunicación en redes sociales.",
+            "C": "Programas informáticos de código abierto destinados únicamente a la gestión administrativa de los centros educativos.",
+            "D": "Plataformas en línea que sustituyen la orientación docente mediante sistemas automatizados de aprendizaje."
+        },
+        "correct": "A",
+        "justification": "Las TIC se definen como el conjunto de herramientas y recursos tecnológicos utilizados para procesar, almacenar, transmitir y compartir información, habiendo transformado la comunicación, el trabajo, el aprendizaje y el entretenimiento."
+    },
+    {
+        "id": "TICS-global-02",
+        "num": 2,
+        "question": "¿En qué década comenzó a producirse la incorporación gradual de las TIC en la educación española?",
+        "options": {
+            "A": "En la década de 1980.",
+            "B": "En la década de 2010.",
+            "C": "En la década de 2000.",
+            "D": "En la década de 1990."
+        },
+        "correct": "D",
+        "justification": "La incorporación de las TIC a la educación española fue gradual y continua: empezó a producirse en la década de 1990, se aceleró durante los años 2000 y aumentó con la educación en línea durante la pandemia de COVID-19."
+    },
+    {
+        "id": "TICS-global-03",
+        "num": 3,
+        "question": "Según los principios de integración tecnológica, ¿por qué cambiar un libro de texto por una tableta manteniendo exactamente los mismos ejercicios no constituye innovación educativa?",
+        "options": {
+            "A": "Porque las tabletas impiden la personalización del aprendizaje y la colaboración entre estudiantes.",
+            "B": "Porque la innovación educativa exige obligatoriamente el uso de software de código abierto.",
+            "C": "Porque los ejercicios tradicionales no pueden almacenarse ni transmitirse en formato digital.",
+            "D": "Porque se produce únicamente una sustitución tecnológica del soporte sin cambiar de forma pertinente la actividad o la metodología."
+        },
+        "correct": "D",
+        "justification": "La sustitución tecnológica no equivale a innovación educativa; cambiar el soporte manteniendo los mismos ejercicios no aporta una mejora real a menos que cambien la actividad, la metodología o la experiencia de aprendizaje alineadas con objetivos pedagógicos."
+    },
+    {
+        "id": "TICS-global-04",
+        "num": 4,
+        "question": "¿Qué autor está asociado a la distinción entre nativos digitales e inmigrantes digitales?",
+        "options": {
+            "A": "Csíkszentmihályi.",
+            "B": "Prensky.",
+            "C": "Anderson.",
+            "D": "Krathwohl."
+        },
+        "correct": "B",
+        "justification": "Prensky es el autor asociado a la distinción entre nativos digitales (expuestos desde edades tempranas a la tecnología) e inmigrantes digitales (quienes tuvieron que aprender su uso más tarde)."
+    },
+    {
+        "id": "TICS-global-05",
+        "num": 5,
+        "question": "Un estudiante utiliza habitualmente TikTok, Instagram y ChatGPT con gran soltura. ¿Qué conclusión es coherente respecto a su competencia digital?",
+        "options": {
+            "A": "Demuestra automáticamente un dominio amplio, crítico y seguro de las TIC en contextos académicos.",
+            "B": "El manejo fluido de herramientas de entretenimiento o conversación no demuestra por sí solo saber buscar, valorar y usar información de forma crítica.",
+            "C": "Es un nativo digital con total garantía de integridad académica y privacidad en la red.",
+            "D": "Su experiencia equivale a la de un docente formado en el nivel Crear de las competencias digitales."
+        },
+        "correct": "B",
+        "justification": "Ser nativo digital o utilizar aplicaciones de entretenimiento o conversación no equivale necesariamente a saber buscar, valorar, crear y usar información de forma crítica, segura y responsable."
+    },
+    {
+        "id": "TICS-global-06",
+        "num": 6,
+        "question": "En la secuencia de pasos para aplicar las TIC en la docencia, ¿cuál es el primer paso que debe realizar el docente?",
+        "options": {
+            "A": "Realizar cursos o consultar tutoriales sobre herramientas digitales.",
+            "B": "Diseñar presentaciones interactivas y cuestionarios en línea.",
+            "C": "Comprobar que todo el alumnado dispone de dispositivos en el aula.",
+            "D": "Establecer los objetivos para definir para qué se utilizarán las TIC."
+        },
+        "correct": "D",
+        "justification": "El primer paso para aplicar las TIC en la docencia consiste en establecer objetivos claros, definiendo para qué se usarán (mejorar la participación, hacer contenidos interactivos o facilitar recursos adicionales)."
+    },
+    {
+        "id": "TICS-global-07",
+        "num": 7,
+        "question": "Durante el diseño de una actividad digital, un docente comprueba si todo su alumnado dispone de los dispositivos necesarios y prepara alternativas para quienes no los tienen. ¿Qué paso está ejecutando?",
+        "options": {
+            "A": "Garantizar el acceso.",
+            "B": "Integrar en la planificación.",
+            "C": "Fomentar la interacción.",
+            "D": "Evaluar y retroalimentar."
+        },
+        "correct": "A",
+        "justification": "Garantizar el acceso implica comprobar que el alumnado dispone de las herramientas tecnológicas necesarias y buscar alternativas cuando no sea así, evitando la brecha digital."
+    },
+    {
+        "id": "TICS-global-08",
+        "num": 8,
+        "question": "¿Cuál de las siguientes leyes regula las citas, reseñas e ilustraciones con fines educativos en su artículo 32?",
+        "options": {
+            "A": "Decreto 193/2025.",
+            "B": "Resolución de 17/04/2024.",
+            "C": "Reglamento europeo de IA.",
+            "D": "Ley 21/2014, de 4 de noviembre."
+        },
+        "correct": "D",
+        "justification": "La Ley 21/2014, de 4 de noviembre, aborda en su artículo 32 las citas, reseñas e ilustraciones con fines educativos y su relación con los derechos de autor."
+    },
+    {
+        "id": "TICS-global-09",
+        "num": 9,
+        "question": "¿Qué aspecto regulan conjuntamente la Resolución de 17/04/2024 y el Decreto 193/2025 en la Comunitat Valenciana?",
+        "options": {
+            "A": "La financiación de los campus virtuales de código abierto.",
+            "B": "El uso de dispositivos móviles en las aulas y las normas internas de convivencia y autoridad docente.",
+            "C": "La obligación de utilizar licencias Creative Commons en los materiales didácticos.",
+            "D": "Los niveles de progresión en competencia digital para la FP."
+        },
+        "correct": "B",
+        "justification": "La Resolución de 17/04/2024 aborda el uso de dispositivos móviles en las aulas de la Comunitat Valenciana, y el Decreto 193/2025 de convivencia se vincula a la autoridad docente y normas internas sobre el uso indebido del móvil."
+    },
+    {
+        "id": "TICS-global-10",
+        "num": 10,
+        "question": "¿Qué tres licencias específicas de software se destacan en relación con los tipos de licencias?",
+        "options": {
+            "A": "Creative Commons, Copyright y Dominio Público.",
+            "B": "GPL, MIT y Apache.",
+            "C": "WCAG, RGPD y LOPDGDD.",
+            "D": "Moodle, Chamilo y Aules."
+        },
+        "correct": "B",
+        "justification": "GPL, MIT y Apache son las licencias de software citadas en el bloque de tipos de licencias, mientras que Creative Commons se aplica a las condiciones de uso, distribución y modificación de obras."
+    },
+    {
+        "id": "TICS-global-11",
+        "num": 11,
+        "question": "¿Qué diferencia esencial existe entre la integración y la inclusión en el ámbito educativo?",
+        "options": {
+            "A": "La integración exige el uso obligatorio de tecnologías de apoyo, mientras que la inclusión prescinde de ellas.",
+            "B": "La integración elimina la brecha digital, mientras que la inclusión únicamente atiende a la diversidad cultural.",
+            "C": "La inclusión se aplica únicamente a la educación a lo largo de toda la vida y la integración a la enseñanza obligatoria.",
+            "D": "La integración sitúa al alumno dentro del grupo aunque pueda mantenerlo aislado, mientras que la inclusión busca la participación y relación con los demás desde el diseño de las actividades."
+        },
+        "correct": "D",
+        "justification": "La integración sitúa al alumno dentro del grupo, pero puede mantenerlo aislado; en cambio, la inclusión busca la participación real y la relación con los demás desde el propio diseño de las actividades."
+    },
+    {
+        "id": "TICS-global-12",
+        "num": 12,
+        "question": "¿Cuáles son los cuatro principios en los que se organizan las pautas de accesibilidad WCAG?",
+        "options": {
+            "A": "Perceptible, operable, comprensible y robusto.",
+            "B": "Efectivo, eficiente, satisfactorio y accesible.",
+            "C": "Visual, auditivo, cognitivo y digital.",
+            "D": "Físico, tecnológico, ambiental y ético."
+        },
+        "correct": "A",
+        "justification": "Las pautas WCAG se organizan en cuatro principios fundamentales: perceptible, operable, comprensible y robusto."
+    },
+    {
+        "id": "TICS-global-13",
+        "num": 13,
+        "question": "¿Mediante qué tres criterios se valora la usabilidad de un recurso digital en un contexto de uso concreto?",
+        "options": {
+            "A": "Velocidad, gratuidad y compatibilidad.",
+            "B": "Efectividad, eficiencia y satisfacción.",
+            "C": "Diseño visual, contraste y tamaño de fuente.",
+            "D": "Autonomía, competencia y relación."
+        },
+        "correct": "B",
+        "justification": "La usabilidad de un recurso se valora mediante la efectividad, la eficiencia y la satisfacción en un contexto de uso concreto."
+    },
+    {
+        "id": "TICS-global-14",
+        "num": 14,
+        "question": "¿Qué característica define a un documento digital verdaderamente accesible?",
+        "options": {
+            "A": "Ser visualmente muy atractivo mediante el uso abundante de colores llamativos y animaciones.",
+            "B": "Contar con estructura, orden de lectura, texto alternativo pertinente, enlaces descriptivos y contraste suficiente.",
+            "C": "Estar guardado exclusivamente en formato de imagen para evitar modificaciones accidentales.",
+            "D": "Limitar el texto escrito y sustituirlo completamente por enlaces externos."
+        },
+        "correct": "B",
+        "justification": "Un documento accesible no se limita a ser visualmente atractivo; necesita estructura, orden de lectura, texto alternativo pertinente, enlaces descriptivos y contraste suficiente."
+    },
+    {
+        "id": "TICS-global-15",
+        "num": 15,
+        "question": "¿Qué plantean el diseño universal y el DUA frente a las adaptaciones individuales posteriores?",
+        "options": {
+            "A": "Anticipan la diversidad desde el diseño inicial en lugar de depender únicamente de adaptaciones individuales posteriores.",
+            "B": "Sustituyen por completo la intervención del docente mediante programas automatizados.",
+            "C": "Exigen crear un currículo diferente e independiente para cada estudiante del aula.",
+            "D": "Se centran exclusivamente en la eliminación de barreras arquitectónicas físicas."
+        },
+        "correct": "A",
+        "justification": "El diseño universal y el DUA anticipan la diversidad del alumnado en el diseño original de los recursos y actividades, en lugar de depender únicamente de adaptaciones posteriores."
+    },
+    {
+        "id": "TICS-global-16",
+        "num": 16,
+        "question": "Un centro educativo situado en una zona rural utiliza la educación en línea para evitar que el alumnado con movilidad reducida pierda clases durante un temporal. ¿Qué aportación de las TIC a la inclusión refleja esta situación?",
+        "options": {
+            "A": "Acceso universal.",
+            "B": "Diversidad cultural.",
+            "C": "Colaboración global.",
+            "D": "Educación a lo largo de toda la vida."
+        },
+        "correct": "A",
+        "justification": "El acceso universal implica que la educación en línea reduce barreras geográficas y resulta especialmente útil para zonas rurales, personas con movilidad reducida y situaciones sobrevenidas como meteorología adversa o pandemias."
+    },
+    {
+        "id": "TICS-global-17",
+        "num": 17,
+        "question": "¿Qué tipo de herramientas se incluyen en la categoría de recursos y herramientas de apoyo para la inclusión?",
+        "options": {
+            "A": "Editores de imagen destructivos y plataformas de alojamiento de vídeos.",
+            "B": "Detectores de texto generado por IA y plataformas de mensajería instantánea.",
+            "C": "Lectores de pantalla, programas de traducción y aplicaciones de Comunicación Aumentativa y Alternativa (CAA).",
+            "D": "Hojas de cálculo y tableros Kanban."
+        },
+        "correct": "C",
+        "justification": "Los recursos y herramientas de apoyo permiten utilizar lectores de pantalla, programas de traducción y aplicaciones de Comunicación Aumentativa y Alternativa (CAA), entre otros apoyos."
+    },
+    {
+        "id": "TICS-global-18",
+        "num": 18,
+        "question": "¿Qué tres dimensiones abarca la accesibilidad al considerar la diversidad humana, tecnológica y ambiental?",
+        "options": {
+            "A": "Económica, social y cultural.",
+            "B": "Presencial, semipresencial y en línea.",
+            "C": "Técnica, legal y ética.",
+            "D": "Física, cognitiva y digital."
+        },
+        "correct": "D",
+        "justification": "La accesibilidad debe contemplar la diversidad humana, tecnológica y ambiental, además de atender a las dimensiones física, cognitiva y digital."
+    },
+    {
+        "id": "TICS-global-19",
+        "num": 19,
+        "question": "¿Qué dos desafíos éticos deben abordarse para que la inclusión mediante TIC sea real y sostenible?",
+        "options": {
+            "A": "La brecha digital y la privacidad de los datos.",
+            "B": "La falta de pódcast educativos y el coste de las licencias freemium.",
+            "C": "La excesiva interactividad y la sobrecarga de tareas colaborativas.",
+            "D": "La sustitución de los libros en papel y la velocidad de las redes sociales."
+        },
+        "correct": "A",
+        "justification": "La brecha digital y la privacidad de los datos pueden generar nuevas barreras y deben abordarse para garantizar que los datos del alumnado no queden expuestos de forma inadecuada y que la inclusión sea real."
+    },
+    {
+        "id": "TICS-global-20",
+        "num": 20,
+        "question": "Según los datos presentados en el estudio FAD (2018), ¿a quién recurrió mayoritariamente el porcentaje de personas que necesitó ayuda con la tecnología?",
+        "options": {
+            "A": "Al profesorado (78,1 %).",
+            "B": "A la familia (78,1 %).",
+            "C": "A servicios técnicos profesionales (78,1 %).",
+            "D": "A las amistades (78,1 %)."
+        },
+        "correct": "D",
+        "justification": "En el estudio FAD (2018), el 43 % necesitó ayuda, recurriendo principalmente a amistades (78,1 %), seguido de la familia (29,6 %) y del profesorado (10,1 %)."
+    },
+    {
+        "id": "TICS-global-21",
+        "num": 21,
+        "question": "¿Cuál es la relación jerárquica y conceptual correcta entre Inteligencia Artificial, Machine Learning y Deep Learning?",
+        "options": {
+            "A": "IA > Machine Learning > Deep Learning.",
+            "B": "Deep Learning > IA > Machine Learning.",
+            "C": "Machine Learning > Deep Learning > IA.",
+            "D": "IA > Deep Learning > Machine Learning."
+        },
+        "correct": "A",
+        "justification": "La relación conceptual establecida es IA > Machine Learning > Deep Learning, donde las redes neuronales profundas sostienen muchos de los sistemas actuales."
+    },
+    {
+        "id": "TICS-global-22",
+        "num": 22,
+        "question": "¿Cómo generan texto los Grandes Modelos de Lenguaje (LLM) y qué implicación crítica tiene este mecanismo?",
+        "options": {
+            "A": "Consultan bases de datos verificadas en tiempo real, por lo que sus respuestas son siempre ciertas.",
+            "B": "Operan mediante reglas lógicas fijas que impiden la aparición de sesgos o alucinaciones.",
+            "C": "Copian fragmentos literales de documentos académicos para evitar errores conceptuales.",
+            "D": "Predicen tokens sucesivos, de modo que una respuesta fluida no garantiza que sea verdadera."
+        },
+        "correct": "D",
+        "justification": "Los LLM generan texto prediciendo tokens sucesivos; por tanto, que una respuesta resulte fluida y coherente en su forma no garantiza que su contenido sea verdadero."
+    },
+    {
+        "id": "TICS-global-23",
+        "num": 23,
+        "question": "¿Cómo aprenden las redes neuronales y qué riesgos técnicos pueden presentar?",
+        "options": {
+            "A": "Aprenden ajustando pesos con datos y pueden memorizar, reproducir sesgos y producir alucinaciones.",
+            "B": "Aprenden mediante la intervención manual constante del usuario y carecen de capacidad de generalización.",
+            "C": "Aprenden exclusivamente con reglas gramaticales y no pueden cometer errores factuales.",
+            "D": "Aprenden borrando datos previos y sustituyéndolos por opiniones de los usuarios."
+        },
+        "correct": "A",
+        "justification": "Las redes neuronales aprenden ajustando pesos con datos; aunque pueden generalizar, también pueden memorizar información, reproducir sesgos existentes en los datos y producir alucinaciones."
+    },
+    {
+        "id": "TICS-global-24",
+        "num": 24,
+        "question": "¿Qué representan los conceptos ANI, AGI y ASI en el ámbito de la inteligencia artificial?",
+        "options": {
+            "A": "Tres normativas europeas sobre protección de datos en el entorno escolar.",
+            "B": "Niveles hipotéticos de capacidad de la inteligencia artificial.",
+            "C": "Modelos de licencias de software abierto para educación.",
+            "D": "Fases de la metodología de aula invertida."
+        },
+        "correct": "B",
+        "justification": "ANI, AGI y ASI describen niveles hipotéticos de capacidad de la IA, siendo la singularidad y la auto-mejora recursiva escenarios posibles y no hechos consumados."
+    },
+    {
+        "id": "TICS-global-25",
+        "num": 25,
+        "question": "¿Cuántas dimensiones y competencias docentes propone la UNESCO en su marco de IA para docentes?",
+        "options": {
+            "A": "3 dimensiones y 9 competencias.",
+            "B": "4 dimensiones y 12 competencias.",
+            "C": "6 dimensiones y 18 competencias.",
+            "D": "5 dimensiones y 15 competencias."
+        },
+        "correct": "D",
+        "justification": "La UNESCO propone 5 dimensiones y 15 competencias docentes en torno a la IA, organizadas en tres niveles de progresión: Adquirir, Profundizar y Crear."
+    },
+    {
+        "id": "TICS-global-26",
+        "num": 26,
+        "question": "¿Cuál es la progresión de niveles que establece el marco de competencias docentes en IA de la UNESCO?",
+        "options": {
+            "A": "Conocer, Aplicar y Evaluar.",
+            "B": "Adquirir, Profundizar y Crear.",
+            "C": "Básico, Intermedio y Avanzado.",
+            "D": "Observar, Replicar e Innovar."
+        },
+        "correct": "B",
+        "justification": "El marco de la UNESCO estructura la progresión de las competencias docentes en IA en tres niveles sucesivos: Adquirir, Profundizar y Crear."
+    },
+    {
+        "id": "TICS-global-27",
+        "num": 27,
+        "question": "En el marco de la UNESCO, ¿a qué dimensión y nivel corresponde que un docente participe en protocolos, estándares y políticas éticas del centro o del sistema educativo?",
+        "options": {
+            "A": "Dimensión Ética de la IA, nivel Crear.",
+            "B": "Dimensión Ética de la IA, nivel Adquirir.",
+            "C": "Dimensión Pedagogía de la IA, nivel Profundizar.",
+            "D": "Dimensión Fundamentos y aplicaciones, nivel Crear."
+        },
+        "correct": "A",
+        "justification": "En la dimensión 2 (Ética de la IA), el nivel Crear implica participar en la elaboración de protocolos, estándares y políticas éticas del centro o del sistema educativo."
+    },
+    {
+        "id": "TICS-global-28",
+        "num": 28,
+        "question": "Un profesor diseña actividades con IA, verifica los resultados obtenidos por la herramienta y desarrolla evaluaciones adecuadas para su alumnado. ¿En qué dimensión y nivel de la UNESCO se sitúa esta práctica?",
+        "options": {
+            "A": "Mentalidad centrada en la persona, nivel Adquirir.",
+            "B": "Pedagogía de la IA, nivel Profundizar.",
+            "C": "Fundamentos y aplicaciones, nivel Adquirir.",
+            "D": "IA para el desarrollo profesional, nivel Crear."
+        },
+        "correct": "B",
+        "justification": "Dentro de la dimensión 4 (Pedagogía de la IA), el nivel Profundizar corresponde a diseñar actividades con IA, verificar resultados y desarrollar evaluaciones adecuadas."
+    },
+    {
+        "id": "TICS-global-29",
+        "num": 29,
+        "question": "Según la dimensión 'Mentalidad centrada en la persona' de la UNESCO, ¿qué caracteriza al nivel Crear?",
+        "options": {
+            "A": "Comprender que la IA tiene ventajas y riesgos básicos.",
+            "B": "Desarrollar código fuente para entrenar redes neuronales profundas en el aula.",
+            "C": "Utilizar la IA para detectar las propias necesidades formativas.",
+            "D": "Promover una cultura de centro que mantenga a las personas en el control de las decisiones e involucre a la comunidad educativa."
+        },
+        "correct": "D",
+        "justification": "En la dimensión 1 (Mentalidad centrada en la persona), el nivel Crear consiste en promover una cultura de centro que mantenga a las personas en el control de las decisiones y haga participar a la comunidad educativa."
+    },
+    {
+        "id": "TICS-global-30",
+        "num": 30,
+        "question": "¿Qué obligan a valorar el Reglamento europeo de IA, el RGPD y la LOPDGDD en el entorno educativo?",
+        "options": {
+            "A": "La rentabilidad económica, la popularidad de las aplicaciones y la velocidad de procesamiento.",
+            "B": "El número de licencias pagadas y la compatibilidad con sistemas operativos antiguos.",
+            "C": "Los riesgos, la transparencia, la supervisión humana y la protección de datos.",
+            "D": "La exclusividad de uso en niveles universitarios."
+        },
+        "correct": "C",
+        "justification": "El Reglamento europeo de IA, el RGPD y la LOPDGDD obligan a valorar riesgos, garantizar la transparencia, mantener la supervisión humana y proteger los datos personales."
+    },
+    {
+        "id": "TICS-global-31",
+        "num": 31,
+        "question": "¿Qué función cumplen GIMP y Audacity en la creación de recursos digitales?",
+        "options": {
+            "A": "Son herramientas de pago por suscripción para animar vídeos educativos.",
+            "B": "Son detectores de plagio basados en inteligencia artificial.",
+            "C": "Son plataformas en la nube para gestionar la matrícula y evaluación de cursos.",
+            "D": "Son aplicaciones gratuitas y de código abierto destinadas a la edición de imagen (GIMP) y sonido (Audacity)."
+        },
+        "correct": "D",
+        "justification": "GIMP (imagen) y Audacity (sonido) se destacan como herramientas gratuitas y de código abierto para la creación y edición de contenidos multimedia."
+    },
+    {
+        "id": "TICS-global-32",
+        "num": 32,
+        "question": "¿Qué caracteriza a la edición no destructiva en programas como Photoshop?",
+        "options": {
+            "A": "La eliminación permanente de los píxeles originales al aplicar un filtro.",
+            "B": "La publicación directa del contenido sin necesidad de guardarlo.",
+            "C": "La conversión automática de cualquier imagen en un archivo de audio.",
+            "D": "La combinación de capas y máscaras, donde la máscara de capa oculta píxeles que se pueden volver a mostrar."
+        },
+        "correct": "D",
+        "justification": "La edición no destructiva en Photoshop combina capas y máscaras; una máscara de capa oculta píxeles que posteriormente pueden volver a mostrarse sin perder la información original."
+    },
+    {
+        "id": "TICS-global-33",
+        "num": 33,
+        "question": "¿Qué modelo de negocio describe la plataforma Canva, que ofrece una base gratuita y funcionalidades extra de pago?",
+        "options": {
+            "A": "Código abierto.",
+            "B": "Freemium.",
+            "C": "Dominio público.",
+            "D": "Licencia GPL."
+        },
+        "correct": "B",
+        "justification": "Canva opera bajo un modelo freemium, ofreciendo una base de uso gratuita y extras o funcionalidades avanzadas de pago."
+    },
+    {
+        "id": "TICS-global-34",
+        "num": 34,
+        "question": "¿Qué cambio anunció Spotify el 13 de noviembre de 2024 respecto a su herramienta para creadores de pódcast?",
+        "options": {
+            "A": "La eliminación definitiva de los pódcast educativos de su catálogo.",
+            "B": "La integración obligatoria de pagos para escuchar episodios en abierto.",
+            "C": "El cambio de nombre de Spotify for Podcasters a Spotify for Creators.",
+            "D": "La sustitución de los archivos de audio por infografías interactivas."
+        },
+        "correct": "C",
+        "justification": "El 13 de noviembre de 2024, Spotify anunció el cambio de denominación de Podcasters a Creators."
+    },
+    {
+        "id": "TICS-global-35",
+        "num": 35,
+        "question": "¿Qué diferencia principal existe entre Prezi y Genially como herramientas de presentación?",
+        "options": {
+            "A": "Genially es una herramienta de código abierto y Prezi es un sistema de gestión de aprendizaje.",
+            "B": "Prezi se utiliza únicamente para editar audio y Genially para crear cómics.",
+            "C": "Prezi permite realizar presentaciones no lineales cambiando el recorrido entre ideas, mientras que Genially destaca por la interacción con el contenido.",
+            "D": "Prezi no permite incluir imágenes y Genially solo funciona sin conexión a internet."
+        },
+        "correct": "C",
+        "justification": "Prezi permite crear presentaciones no lineales en las que se puede cambiar el recorrido entre las ideas, mientras que Genially destaca especialmente por la interacción con el contenido."
+    },
+    {
+        "id": "TICS-global-36",
+        "num": 36,
+        "question": "Un docente necesita grabar un tutorial mostrando lo que ocurre en la pantalla de su ordenador para que el alumnado lo vea en casa. ¿Qué herramienta es la más adecuada?",
+        "options": {
+            "A": "Animoto.",
+            "B": "Loom.",
+            "C": "Pixton.",
+            "D": "Inklewriter."
+        },
+        "correct": "B",
+        "justification": "Loom está orientada a grabar la pantalla del ordenador, mientras que Animoto sirve para montar fotos, clips y música."
+    },
+    {
+        "id": "TICS-global-37",
+        "num": 37,
+        "question": "¿Qué tres herramientas permiten respectivamente animar presentaciones, crear cómics y redactar relatos donde se elige el curso de la historia?",
+        "options": {
+            "A": "GIMP, Audacity y Canva.",
+            "B": "Prezi, Genially y ThingLink.",
+            "C": "Powtoon, Pixton e Inklewriter.",
+            "D": "Slack, Trello e Issuu."
+        },
+        "correct": "C",
+        "justification": "Powtoon se utiliza para animar, Pixton para crear cómics e Inklewriter permite al usuario elegir el curso del relato en narraciones interactivas."
+    },
+    {
+        "id": "TICS-global-38",
+        "num": 38,
+        "question": "¿Qué funcionalidad ofrece la etiqueta interactiva en un entorno inmersivo creado con ThingLink?",
+        "options": {
+            "A": "Convierte automáticamente una imagen en un documento de texto plano.",
+            "B": "Bloquea la visualización de la imagen para proteger los derechos de autor.",
+            "C": "Abre contenido multimedia directamente desde una imagen, integrando imagen, vídeo y apoyo a la lectura.",
+            "D": "Permite enviar un correo electrónico masivo a todo el centro educativo."
+        },
+        "correct": "C",
+        "justification": "En ThingLink, la etiqueta interactiva permite abrir contenido multimedia desde una imagen, creando entornos inmersivos que integran imagen, vídeo y apoyo a la lectura."
+    },
+    {
+        "id": "TICS-global-39",
+        "num": 39,
+        "question": "Antes de llevar un recurso digital nuevo a todo el grupo clase, un docente realiza un ensayo opcional con un grupo reducido de alumnos. ¿Cómo se denomina esta fase?",
+        "options": {
+            "A": "Evaluación de resultados.",
+            "B": "Aprendizaje combinado.",
+            "C": "Curación de contenidos.",
+            "D": "Prueba piloto."
+        },
+        "correct": "D",
+        "justification": "La prueba piloto consiste en un ensayo opcional con un grupo reducido antes de implementar el recurso con toda la clase."
+    },
+    {
+        "id": "TICS-global-40",
+        "num": 40,
+        "question": "En la creación de un pódcast educativo, ¿qué diferencia al programa del episodio?",
+        "options": {
+            "A": "El programa es el archivo de audio y el episodio es la portada cuadrada.",
+            "B": "El episodio requiere una licencia de pago y el programa siempre es gratuito.",
+            "C": "El programa tiene categoría y portada cuadrada, mientras que cada episodio tiene su propio archivo, título y descripción.",
+            "D": "No existe diferencia, ambos términos se usan como sinónimos exactos."
+        },
+        "correct": "C",
+        "justification": "En la estructura de un pódcast, el programa cuenta con categoría y portada cuadrada, mientras que cada episodio dispone de su archivo de audio, título y descripción."
+    },
+    {
+        "id": "TICS-global-41",
+        "num": 41,
+        "question": "¿Qué diferencia conceptual existe entre la dinámica, la mecánica y el componente en ludificación?",
+        "options": {
+            "A": "La dinámica es el premio final, la mecánica es el avatar y el componente es el currículo.",
+            "B": "La dinámica es exclusiva de los juegos serios, la mecánica del aprendizaje móvil y el componente de la comunidad virtual.",
+            "C": "La dinámica es la experiencia que se vive, la mecánica es la acción o regla que la organiza y el componente es el elemento que la hace visible.",
+            "D": "La mecánica es la experiencia subjetiva, el componente es la regla y la dinámica es el punto o insignia."
+        },
+        "correct": "C",
+        "justification": "En ludificación, la dinámica se refiere a la experiencia que se vive, la mecánica a la acción o regla que la organiza y el componente al elemento concreto que la hace visible (como puntos o niveles)."
+    },
+    {
+        "id": "TICS-global-42",
+        "num": 42,
+        "question": "¿Qué tres necesidades psicológicas básicas plantea la Teoría de la Autodeterminación (SDT) de Deci y Ryan (1980)?",
+        "options": {
+            "A": "Autonomía, competencia y relación.",
+            "B": "Puntos, logros y niveles.",
+            "C": "Efectividad, eficiencia y satisfacción.",
+            "D": "Motivación, flujo y recompensa."
+        },
+        "correct": "A",
+        "justification": "La Teoría de la Autodeterminación (SDT) de Deci y Ryan (1980) establece tres necesidades fundamentales: autonomía, competencia y relación."
+    },
+    {
+        "id": "TICS-global-43",
+        "num": 43,
+        "question": "¿En qué consiste el estado de flujo propuesto por Csíkszentmihályi (1975)?",
+        "options": {
+            "A": "En obtener la máxima puntuación posible en un ranking competitivo.",
+            "B": "En una inmersión que se favorece cuando el desafío planteado se ajusta a las habilidades de la persona.",
+            "C": "En aprender únicamente mediante recompensas extrínsecas como notas o premios.",
+            "D": "En la transición de la enseñanza presencial a la enseñanza en línea."
+        },
+        "correct": "B",
+        "justification": "Según Csíkszentmihályi (1975), el estado de flujo se favorece cuando el nivel de desafío de la tarea se ajusta adecuadamente a las habilidades del participante."
+    },
+    {
+        "id": "TICS-global-44",
+        "num": 44,
+        "question": "Cuando un estudiante realiza una actividad educativa porque siente interés genuino por la propia tarea, sin esperar un premio ni una nota a cambio, ¿qué tipo de motivación predomina?",
+        "options": {
+            "A": "Motivación extrínseca.",
+            "B": "Motivación intrínseca.",
+            "C": "Motivación competitiva.",
+            "D": "Motivación de ranking."
+        },
+        "correct": "B",
+        "justification": "La motivación es intrínseca cuando interesa la actividad en sí misma, y extrínseca cuando depende de un premio, una nota o puntos."
+    },
+    {
+        "id": "TICS-global-45",
+        "num": 45,
+        "question": "¿Para qué se utiliza la revisión de la taxonomía de Bloom realizada por Anderson y Krathwohl (2001) en el diseño de retos?",
+        "options": {
+            "A": "Para calcular el porcentaje de aprobados en un examen tipo test.",
+            "B": "Para ordenar alfabéticamente a los estudiantes en un ranking.",
+            "C": "Para graduar la complejidad de los procesos cognitivos.",
+            "D": "Para seleccionar licencias Creative Commons."
+        },
+        "correct": "C",
+        "justification": "La revisión de la taxonomía de Bloom de Anderson y Krathwohl (2001) se emplea para graduar la complejidad de los procesos cognitivos implicados en las metas y retos."
+    },
+    {
+        "id": "TICS-global-46",
+        "num": 46,
+        "question": "¿Qué diferencia el aprendizaje móvil (m-learning) del aprendizaje combinado (blended learning)?",
+        "options": {
+            "A": "«Móvil» identifica el dispositivo empleado (smartphones y tabletas) y «combinado» indica la articulación de actividades presenciales y en línea en un mismo curso.",
+            "B": "El móvil prohíbe el uso de ordenadores y el combinado prohíbe los teléfonos inteligentes.",
+            "C": "El móvil se realiza únicamente fuera del horario escolar y el combinado solo en laboratorios de informática.",
+            "D": "No existe ninguna diferencia conceptual entre ambos términos."
+        },
+        "correct": "A",
+        "justification": "El aprendizaje móvil integra teléfonos inteligentes y tabletas para aprender en cualquier lugar y momento, mientras que el aprendizaje combinado articula actividades presenciales y en línea en un mismo curso."
+    },
+    {
+        "id": "TICS-global-47",
+        "num": 47,
+        "question": "Un equipo de estudiantes necesita redactar un documento de forma conjunta, organizar las tareas en tarjetas y publicar el resultado final como una revista digital. ¿Qué combinación de herramientas se ajusta mejor a estas tres tareas?",
+        "options": {
+            "A": "Una wiki, Trello e Issuu.",
+            "B": "Telegram, Discord y Poll Everywhere.",
+            "C": "Slack, Trello y Telegram.",
+            "D": "Poll Everywhere, Issuu y Discord."
+        },
+        "correct": "A",
+        "justification": "Una wiki sirve para redactar y editar en común, Trello permite organizar proyectos y tareas con tableros y tarjetas, e Issuu facilita publicar y compartir revistas o libros digitales."
+    },
+    {
+        "id": "TICS-global-48",
+        "num": 48,
+        "question": "¿Qué herramienta permite recoger respuestas del alumnado a una pregunta de forma anónima y sin necesidad de crear una cuenta desde el móvil, tableta u ordenador?",
+        "options": {
+            "A": "Slack.",
+            "B": "Trello.",
+            "C": "Poll Everywhere.",
+            "D": "MediaWiki."
+        },
+        "correct": "C",
+        "justification": "Poll Everywhere permite responder a una pregunta de forma anónima y sin cuenta desde cualquier dispositivo para consultar al grupo."
+    },
+    {
+        "id": "TICS-global-49",
+        "num": 49,
+        "question": "¿Qué función específica cumple Slack en el trabajo en equipo?",
+        "options": {
+            "A": "Organizar la comunicación de equipo en canales específicos para temas y proyectos.",
+            "B": "Publicar revistas y catálogos en formato interactivo.",
+            "C": "Realizar encuestas anónimas sin registro previo.",
+            "D": "Editar fotografías mediante máscaras de capa."
+        },
+        "correct": "A",
+        "justification": "Slack procede del ámbito laboral y se usa en educación para organizar la comunicación y el debate del equipo en canales específicos por temas o proyectos."
+    },
+    {
+        "id": "TICS-global-50",
+        "num": 50,
+        "question": "¿Qué caracteriza a un juego serio frente a un juego puramente recreativo?",
+        "options": {
+            "A": "Carece de reglas o mecánicas de juego.",
+            "B": "Obliga a utilizar un ranking público para todos los jugadores.",
+            "C": "Tiene una finalidad formativa y permite aprender practicando decisiones y habilidades.",
+            "D": "Solo puede jugarse de forma individual y sin conexión a internet."
+        },
+        "correct": "C",
+        "justification": "Un juego serio es aquel que posee una finalidad formativa, permitiendo al alumnado aprender mediante la práctica de decisiones y habilidades."
+    },
+    {
+        "id": "TICS-global-51",
+        "num": 51,
+        "question": "¿Cuáles son las cuatro fases de la curación de contenidos?",
+        "options": {
+            "A": "Planificación, ejecución, revisión y cierre.",
+            "B": "Adquisición, profundización, creación y difusión.",
+            "C": "Búsqueda, selección, transformación y compartición.",
+            "D": "Lectura, subrayado, memorización y evaluación."
+        },
+        "correct": "C",
+        "justification": "La curación de contenidos responde a la abundancia de información en internet y consta de cuatro fases: búsqueda, selección, transformación y compartición."
+    },
+    {
+        "id": "TICS-global-52",
+        "num": 52,
+        "question": "¿En qué consiste la visualización de la información?",
+        "options": {
+            "A": "En convertir datos organizados en formas gráficas para ayudar al alumnado a interpretar la información.",
+            "B": "En proyectar un documento de texto plano en la pizarra digital.",
+            "C": "En guardar enlaces favoritos en el navegador web.",
+            "D": "En suscribirse a publicaciones periódicas de expertos."
+        },
+        "correct": "A",
+        "justification": "La visualización de la información transforma datos organizados en representaciones gráficas, y cuando es interactiva permite al alumnado explorar los resultados."
+    },
+    {
+        "id": "TICS-global-53",
+        "num": 53,
+        "question": "En la práctica de visualización de información con datos del INE, ¿qué dos herramientas se utilizan para representar el mismo conjunto de datos?",
+        "options": {
+            "A": "Canva y Genially.",
+            "B": "Google Sheets e Infogram.",
+            "C": "Audacity y GIMP.",
+            "D": "Prezi y Loom."
+        },
+        "correct": "B",
+        "justification": "En la práctica se toma el INE como fuente de datos y se representa ese mismo conjunto de datos mediante dos herramientas distintas: Google Sheets e Infogram."
+    },
+    {
+        "id": "TICS-global-54",
+        "num": 54,
+        "question": "¿Qué principio guía la selección de fuentes al iniciar una búsqueda de información educativa?",
+        "options": {
+            "A": "La pregunta determina la fuente: una biografía, un catálogo de biblioteca y una base estadística resuelven necesidades distintas.",
+            "B": "Utilizar siempre el primer resultado que aparezca en el buscador.",
+            "C": "Las bases estadísticas sirven para responder cualquier tipo de pregunta biográfica o histórica.",
+            "D": "Solo deben emplearse fuentes audiovisuales en lugar de catálogos o bases de datos."
+        },
+        "correct": "A",
+        "justification": "La elección de la fuente depende de la pregunta planteada, ya que una biografía, un catálogo de biblioteca y una base estadística responden a necesidades informativas diferentes."
+    },
+    {
+        "id": "TICS-global-55",
+        "num": 55,
+        "question": "¿Qué limitación presentan los detectores de texto generado por inteligencia artificial?",
+        "options": {
+            "A": "Solo funcionan si el texto está escrito en inglés.",
+            "B": "Únicamente detectan imágenes generadas por IA, no textos.",
+            "C": "No pueden analizar textos de más de cien palabras.",
+            "D": "Clasifican los textos por patrones y pueden equivocarse al atribuir su autoría."
+        },
+        "correct": "D",
+        "justification": "Los detectores clasifican los textos basándose en patrones estadísticos, por lo que pueden equivocarse al atribuir la autoría real de un trabajo."
+    },
+    {
+        "id": "TICS-global-56",
+        "num": 56,
+        "question": "¿Qué ventaja fundamental ofrece Gemini Notebook en el trabajo docente con inteligencia artificial?",
+        "options": {
+            "A": "Genera automáticamente la nota final de cada estudiante sin intervención humana.",
+            "B": "El docente selecciona las fuentes específicas que sustentan las respuestas y los materiales de estudio.",
+            "C": "Elimina la necesidad de revisar los contenidos creados antes de compartirlos.",
+            "D": "Sustituye al campus virtual del centro educativo."
+        },
+        "correct": "B",
+        "justification": "En Gemini Notebook, el propio docente selecciona las fuentes que sustentan las respuestas y los materiales de estudio que se generan."
+    },
+    {
+        "id": "TICS-global-57",
+        "num": 57,
+        "question": "¿Qué tareas docentes permiten agilizar o apoyar las herramientas de IA para la docencia?",
+        "options": {
+            "A": "Personalizar tareas, elaborar materiales, organizar cursos y agilizar la corrección.",
+            "B": "Sustituir el juicio profesional del profesorado en las juntas de evaluación.",
+            "C": "Garantizar la ausencia total de sesgos en cualquier respuesta generada.",
+            "D": "Suprimir la interacción social en el aula."
+        },
+        "correct": "A",
+        "justification": "Las IA orientadas a la docencia permiten personalizar tareas, elaborar materiales didácticos, organizar cursos y agilizar la corrección, siempre bajo supervisión humana."
+    },
+    {
+        "id": "TICS-global-58",
+        "num": 58,
+        "question": "¿Qué diferencia técnica existe entre la Realidad Virtual (RV) y la Realidad Aumentada (RA)?",
+        "options": {
+            "A": "La RV superpone elementos digitales al entorno físico, mientras que la RA crea un entorno digital completo.",
+            "B": "Ambas tecnologías consisten exclusivamente en la grabación de vídeos de 360 grados.",
+            "C": "La RV solo funciona en ordenadores de sobremesa y la RA únicamente en gafas cerradas.",
+            "D": "La RV crea un entorno digital completo, mientras que la RA superpone elementos digitales al entorno físico."
+        },
+        "correct": "D",
+        "justification": "La Realidad Virtual (RV) sumerge al usuario en un entorno digital completo, mientras que la Realidad Aumentada (RA) superpone elementos digitales sobre el entorno físico real."
+    },
+    {
+        "id": "TICS-global-59",
+        "num": 59,
+        "question": "¿Qué caracteriza a la exploración de un vídeo de 360°?",
+        "options": {
+            "A": "El usuario elige la dirección de la mirada al explorar la grabación.",
+            "B": "El vídeo se reproduce únicamente en bucle durante trescientos sesenta segundos.",
+            "C": "Requiere obligatoriamente programar un entorno 3D desde cero.",
+            "D": "Impide cualquier tipo de interacción visual durante la reproducción."
+        },
+        "correct": "A",
+        "justification": "En un vídeo de 360°, la persona usuaria puede elegir y cambiar la dirección de la mirada mientras explora la grabación."
+    },
+    {
+        "id": "TICS-global-60",
+        "num": 60,
+        "question": "¿Qué principio organizativo define el modelo de aula invertida o flipped classroom?",
+        "options": {
+            "A": "Durante la clase se explica la teoría de forma magistral y en casa se realizan únicamente exámenes.",
+            "B": "El alumnado diseña el currículo completo y el docente solo califica al final del curso.",
+            "C": "El primer contacto con el contenido ocurre antes de clase, y el encuentro presencial con el grupo se dedica a practicar y consolidar.",
+            "D": "Las clases presenciales se sustituyen en su totalidad por videoconferencias grabadas."
+        },
+        "correct": "C",
+        "justification": "En el flipped classroom, el primer contacto con el contenido se prepara antes de clase para que el tiempo de encuentro con el grupo se dedique a compartir, practicar y consolidar."
+    },
+    {
+        "id": "TICS-global-61",
+        "num": 61,
+        "question": "¿Qué roles principales interactúan en Google Classroom (lanzado en agosto de 2014)?",
+        "options": {
+            "A": "El docente organiza y evalúa, el alumnado entrega y la familia invitada recibe información.",
+            "B": "El alumnado gestiona las matrículas, la familia califica y el docente solo sube vídeos.",
+            "C": "Únicamente interactúan docentes y alumnado, sin posibilidad de informar a las familias.",
+            "D": "Los administradores externos corrigen automáticamente las tareas."
+        },
+        "correct": "A",
+        "justification": "En Google Classroom, el docente organiza y evalúa las actividades, el alumnado realiza las entregas y la familia invitada puede recibir información sobre el seguimiento."
+    },
+    {
+        "id": "TICS-global-62",
+        "num": 62,
+        "question": "¿Qué diferencia a un LMS (campus virtual) de un MOOC?",
+        "options": {
+            "A": "El LMS es un tipo de curso abierto y el MOOC es una aplicación de edición de imágenes.",
+            "B": "Los LMS solo existen en software propietario y los MOOC únicamente en código abierto.",
+            "C": "El LMS es la plataforma de gestión que organiza cursos, matrícula y evaluación, mientras que el MOOC es un tipo de curso en línea, abierto y masivo.",
+            "D": "Un MOOC no permite seguir el progreso de los estudiantes."
+        },
+        "correct": "C",
+        "justification": "El LMS es la aplicación o plataforma que organiza cursos, matrícula, seguimiento, evaluación y comunicación, mientras que el MOOC es un tipo de curso masivo, abierto y en línea."
+    },
+    {
+        "id": "TICS-global-63",
+        "num": 63,
+        "question": "¿En qué plataforma de código abierto se basa el campus virtual Aules?",
+        "options": {
+            "A": "LearnPress.",
+            "B": "Chamilo.",
+            "C": "WordPress.",
+            "D": "Moodle."
+        },
+        "correct": "D",
+        "justification": "Aules se basa en Moodle, mientras que LearnPress es un complemento que incorpora funciones de teleformación a un sitio WordPress."
+    },
+    {
+        "id": "TICS-global-64",
+        "num": 64,
+        "question": "¿Qué instituciones fundaron la plataforma de cursos MOOC edX?",
+        "options": {
+            "A": "Harvard y MIT.",
+            "B": "Stanford y Google.",
+            "C": "Oxford y Cambridge.",
+            "D": "La Universitat de València y el INTEF."
+        },
+        "correct": "A",
+        "justification": "Harvard y MIT figuran como fundadores de edX, mientras que Stanford y otras 140 instituciones se citan como ejemplo en Coursera."
+    },
+    {
+        "id": "TICS-global-65",
+        "num": 65,
+        "question": "¿Qué tres decisiones distintas deben tomarse al trabajar con servicios en la nube en el ámbito educativo?",
+        "options": {
+            "A": "El color de la interfaz, la tipografía y el tamaño de pantalla.",
+            "B": "Qué servicio se contrata, quién gestiona la infraestructura y qué permiso recibe cada persona.",
+            "C": "La contraseña del profesor, el precio del dispositivo y la duración de la batería.",
+            "D": "El idioma del sistema, el nombre del curso y la fecha de finalización."
+        },
+        "correct": "B",
+        "justification": "En la gestión de la nube educativa se toman tres decisiones diferenciadas: qué servicio se contrata, quién gestiona la infraestructura y qué permisos de acceso recibe cada persona."
+    },
+    {
+        "id": "TICS-global-66",
+        "num": 66,
+        "question": "¿Cuándo conviene utilizar el correo corporativo en lugar de otras vías informales, y cómo deben gestionarse las comunicaciones?",
+        "options": {
+            "A": "Para todo tipo de debates en tiempo real, enviando en un mismo correo tanto convocatorias colectivas como incidencias individuales.",
+            "B": "Para sustituir completamente los foros del campus virtual.",
+            "C": "Únicamente para enviar archivos multimedia de gran tamaño sin asunto.",
+            "D": "Para dejar constancia de quién comunicó qué y cuándo, realizando envíos distintos para las convocatorias colectivas y las incidencias individuales."
+        },
+        "correct": "D",
+        "justification": "El correo corporativo deja constancia de quién comunicó qué y cuándo; por privacidad y claridad, las convocatorias colectivas y las incidencias individuales requieren envíos distintos."
+    },
+    {
+        "id": "TICS-global-67",
+        "num": 67,
+        "question": "¿Para qué tipo de situaciones conviene reservar las sesiones de videoconferencia en directo?",
+        "options": {
+            "A": "Para la lectura en silencio de documentos extensos.",
+            "B": "Para aquello que gana valor con la interacción inmediata, acompañándola de preparación previa y una actividad posterior.",
+            "C": "Para sustituir la entrega de borradores escritos.",
+            "D": "Para actividades que impidan la participación asíncrona de quien no pueda conectarse."
+        },
+        "correct": "B",
+        "justification": "El directo se reserva para actividades que se benefician de la interacción inmediata; la preparación previa y la actividad posterior dan continuidad, y la alternativa asíncrona debe permitir alcanzar el mismo objetivo."
+    },
+    {
+        "id": "TICS-global-68",
+        "num": 68,
+        "question": "En un blog educativo, ¿qué diferencia funcional existe entre las entradas y las páginas?",
+        "options": {
+            "A": "Las entradas son privadas y las páginas son siempre públicas.",
+            "B": "Las páginas no admiten texto y las entradas solo admiten enlaces externos.",
+            "C": "Las entradas recogen novedades y las páginas conservan información estable como normas y criterios.",
+            "D": "No existe ninguna diferencia entre entradas y páginas."
+        },
+        "correct": "C",
+        "justification": "Un blog combina publicación, reflexión y diálogo: las entradas recogen novedades periódicas y las páginas conservan información estable como normas y criterios."
+    },
+    {
+        "id": "TICS-global-69",
+        "num": 69,
+        "question": "¿Qué diferencia principal existe entre Kanban y eduScrum como métodos de trabajo para proyectos?",
+        "options": {
+            "A": "Kanban se aplica únicamente a matemáticas y eduScrum únicamente a idiomas.",
+            "B": "eduScrum prohíbe las revisiones periódicas y Kanban las exige cada diez minutos.",
+            "C": "Kanban limita cuántas tareas se hacen a la vez, mientras que eduScrum organiza el proyecto en ciclos que terminan con una revisión.",
+            "D": "Ambos métodos consisten en trabajar sin planificar el orden de las tareas."
+        },
+        "correct": "C",
+        "justification": "En la gestión de proyectos, Kanban limita cuántas tareas se realizan simultáneamente, mientras que eduScrum organiza el proyecto en ciclos que concluyen con una revisión."
+    },
+    {
+        "id": "TICS-global-70",
+        "num": 70,
+        "question": "¿Qué diferencia conceptual existe entre seguimiento, evaluación y calificación en el proceso educativo con TIC?",
+        "options": {
+            "A": "El seguimiento califica, la evaluación recoge datos y la calificación diseña actividades.",
+            "B": "El seguimiento recoge evidencias del progreso, la evaluación las interpreta y la calificación expresa formalmente el juicio en una escala.",
+            "C": "Seguimiento y calificación son sinónimos, mientras que evaluación es opcional.",
+            "D": "La calificación siempre ocurre antes del seguimiento para motivar al alumnado."
+        },
+        "correct": "B",
+        "justification": "El seguimiento recoge evidencias del progreso, la evaluación las interpreta para orientar o mejorar y la calificación expresa formalmente ese juicio en una escala."
+    },
+    {
+        "id": "TICS-global-71",
+        "num": 71,
+        "question": "¿Cuándo se considera que una evaluación es formativa?",
+        "options": {
+            "A": "Cuando se realiza únicamente al final del curso para certificar el título.",
+            "B": "Cuando solo utiliza preguntas cerradas de memorización.",
+            "C": "Cuando el docente no comparte los criterios con el alumnado hasta después de corregir.",
+            "D": "Cuando la información obtenida sirve para adaptar la enseñanza y mejorar el aprendizaje."
+        },
+        "correct": "D",
+        "justification": "La evaluación es formativa cuando la información recogida se emplea para adaptar la enseñanza, y se convierte en evaluación como aprendizaje cuando el alumnado regula su propio progreso."
+    },
+    {
+        "id": "TICS-global-72",
+        "num": 72,
+        "question": "¿A qué referente curricular se vinculan los criterios de evaluación en ESO/Bachillerato y en Formación Profesional (FP)?",
+        "options": {
+            "A": "En ESO y Bachillerato a los resultados de aprendizaje; en FP a las competencias específicas.",
+            "B": "En ambas etapas a las calificaciones medias del centro.",
+            "C": "En ambas etapas únicamente a los objetivos generales de la etapa.",
+            "D": "En ESO y Bachillerato a las competencias específicas; en FP a los resultados de aprendizaje de cada módulo."
+        },
+        "correct": "D",
+        "justification": "En ESO y Bachillerato los criterios de evaluación se vinculan a las competencias específicas, mientras que en FP se vinculan a los resultados de aprendizaje de cada módulo."
+    },
+    {
+        "id": "TICS-global-73",
+        "num": 73,
+        "question": "¿Qué tres elementos debe incluir una retroalimentación (feedback) eficaz y qué condición requiere para ser útil?",
+        "options": {
+            "A": "Una nota numérica, una comparación con el resto de la clase y un plazo de reclamación.",
+            "B": "Aclarar la meta, situar el progreso e indicar el siguiente paso, asegurando que el alumnado tenga ocasión de aplicarlo.",
+            "C": "Señalar únicamente los errores ortográficos y devolver el trabajo sin comentarios.",
+            "D": "Elogiar al estudiante sin indicar qué aspectos debe mejorar."
+        },
+        "correct": "B",
+        "justification": "Un feedback eficaz aclara la meta, sitúa el progreso e indica el siguiente paso, y requiere que el alumnado disponga de una ocasión real para aplicarlo."
+    },
+    {
+        "id": "TICS-global-74",
+        "num": 74,
+        "question": "¿Qué papel debe desempeñar el docente si utiliza inteligencia artificial para elaborar una rúbrica de evaluación?",
+        "options": {
+            "A": "Publicarla directamente sin leerla para ahorrar tiempo de preparación.",
+            "B": "Utilizarla en secreto para que los estudiantes no conozcan los criterios hasta el final.",
+            "C": "Tomarla como un borrador que debe revisar, probar y compartir con el alumnado antes de la tarea.",
+            "D": "Permitir que la IA decida la calificación definitiva sin supervisión."
+        },
+        "correct": "C",
+        "justification": "La rúbrica hace explícito el juicio profesional; la IA puede proponer un borrador inicial, pero el docente debe revisarlo, probarlo y compartirlo antes de iniciar la tarea."
+    },
+    {
+        "id": "TICS-global-75",
+        "num": 75,
+        "question": "¿Qué tres condiciones previas son necesarias para llevar a cabo una coevaluación rigurosa en el aula?",
+        "options": {
+            "A": "Realizarla de forma anónima, sin rúbrica y con peso del 100 % en la nota final.",
+            "B": "Dejar que cada grupo invente sus propios criterios después de entregar el trabajo.",
+            "C": "Practicar previamente con ejemplos, proteger los datos y explicar de antemano cómo se calculará la nota.",
+            "D": "Sustituir la intervención docente por un sorteo aleatorio de calificaciones."
+        },
+        "correct": "C",
+        "justification": "Para coevaluar de forma adecuada es necesario practicar antes con ejemplos, proteger los datos del alumnado y explicar de antemano cómo se calculará la calificación."
+    }
+]

@@ -1,0 +1,262 @@
+[
+    {
+        "id": "ADA-T6-01",
+        "num": 1,
+        "question": "¿Cuál es el objetivo principal del componente cognitivo en las habilidades sociales?",
+        "options": {
+            "A": "Expresar de forma observable palabras, gestos y la mirada.",
+            "B": "Regular las reacciones corporales como la ansiedad o el ritmo cardiaco.",
+            "C": "Abarcar la percepción, la interpretación de la situación y el diálogo interior.",
+            "D": "Garantizar la defensa exclusiva de los propios derechos sin ceder."
+        },
+        "correct": "C",
+        "justification": "El componente cognitivo abarca la percepción, la interpretación de la situación y el diálogo interior, es decir, lo que la persona piensa que significa una respuesta. Las opciones A y B corresponden a los componentes conductual y fisiológico-emocional, respectivamente."
+    },
+    {
+        "id": "ADA-T6-02",
+        "num": 2,
+        "question": "¿Cuál de las siguientes afirmaciones define correctamente la naturaleza de las habilidades sociales (HHSS)?",
+        "options": {
+            "A": "Son rasgos innatos de la personalidad que no requieren entrenamiento.",
+            "B": "Buscan resolver conflictos imponiendo el criterio propio sin causar daño físico.",
+            "C": "Su enseñanza corresponde únicamente al departamento de orientación.",
+            "D": "Se adquieren con la práctica y su eficacia se valora en la conducta concreta."
+        },
+        "correct": "D",
+        "justification": "Las HHSS se adquieren con la práctica, no constituyen un rasgo innato de personalidad y su eficacia se valora en la conducta concreta. Además, su enseñanza es transversal y preventiva, por lo que conviene formar a todo el profesorado."
+    },
+    {
+        "id": "ADA-T6-03",
+        "num": 3,
+        "question": "¿Qué criterio permite distinguir fundamentalmente entre los estilos de comunicación pasivo, agresivo y asertivo?",
+        "options": {
+            "A": "El volumen de la voz y la velocidad del habla.",
+            "B": "Qué derechos se defienden en la interacción.",
+            "C": "El grado de empatía innata que posee el emisor.",
+            "D": "La capacidad de evitar por completo cualquier tipo de conflicto."
+        },
+        "correct": "B",
+        "justification": "El criterio para distinguir los tres estilos de comunicación es qué derechos se defienden: el pasivo prioriza los ajenos, el agresivo impone los propios a costa de los demás y el asertivo defiende los derechos legítimos de ambas partes."
+    },
+    {
+        "id": "ADA-T6-04",
+        "num": 4,
+        "question": "Un estudiante evita la mirada, utiliza un tono de voz bajo, se disculpa con frecuencia y cede ante las peticiones de sus compañeros para agradar y evitar discusiones. ¿Qué consecuencia a largo plazo suele asociarse a este estilo comunicativo?",
+        "options": {
+            "A": "Aumento de los conflictos abiertos y respuestas defensivas de los demás.",
+            "B": "Inseguridad, sensación de manipulación, desamparo y aislamiento.",
+            "C": "Mejora de la autoestima, la autoeficacia y la sensación de control.",
+            "D": "Sensación de poder momentáneo y humillación hacia el entorno."
+        },
+        "correct": "B",
+        "justification": "El alumno muestra un estilo pasivo. Aunque a corto plazo evita el choque y alivia la ansiedad, a largo plazo provoca inseguridad, sensación de manipulación e incomprensión, desamparo y aislamiento, pudiendo derivar en ansiedad, depresión o problemas psicosomáticos."
+    },
+    {
+        "id": "ADA-T6-05",
+        "num": 5,
+        "question": "¿Cuál es la secuencia correcta de pasos para practicar una respuesta asertiva?",
+        "options": {
+            "A": "Expresar el enfado, proponer una solución única y exigir una disculpa.",
+            "B": "Pedir perdón por molestar, explicar el problema y aceptar la decisión de la otra persona.",
+            "C": "Describir el hecho con objetividad, expresar cómo te sientes sin miedo ni vergüenza, y proponer alternativas escuchando al otro.",
+            "D": "Analizar las creencias irracionales, ignorar el hecho y cambiar de conversación."
+        },
+        "correct": "C",
+        "justification": "Para practicar una respuesta asertiva se deben seguir tres pasos: primero describir el hecho con objetividad, segundo expresar cómo te sientes sin miedo ni vergüenza y tercero proponer alternativas y escuchar las sugerencias de la otra persona."
+    },
+    {
+        "id": "ADA-T6-06",
+        "num": 6,
+        "question": "En el caso de Miguel, que sabe conversar con Laura pero no lo hace por miedo a que ella vuelva a rechazarlo, ¿qué explica el fallo en su respuesta asertiva?",
+        "options": {
+            "A": "Un modelo de déficit, porque nunca aprendió la conducta necesaria.",
+            "B": "Un refuerzo positivo insuficiente en etapas anteriores.",
+            "C": "Un modelo de interferencia, porque la habilidad existe pero el miedo bloquea su ejecución.",
+            "D": "Una falta de reconocimiento sobre en qué momento se debe iniciar una conversación."
+        },
+        "correct": "C",
+        "justification": "El dato decisivo en el caso de Miguel es que la habilidad ya existe («sabe conversar»). Por tanto, se trata de un problema de interferencia en el que un factor emocional (el miedo) bloquea la ejecución de una conducta que ya posee."
+    },
+    {
+        "id": "ADA-T6-07",
+        "num": 7,
+        "question": "¿Cuál de las siguientes situaciones corresponde a una explicación del modelo de déficit en la conducta asertiva?",
+        "options": {
+            "A": "Tener expectativas negativas sobre el resultado de la interacción.",
+            "B": "Experimentar pensamientos depresivos que frenan la actuación.",
+            "C": "Sostener creencias irracionales sobre cómo deben ser las cosas.",
+            "D": "Haber sufrido un castigo sistemático de la asertividad que impidió aprenderla."
+        },
+        "correct": "D",
+        "justification": "El modelo de déficit («no sé cómo hacerlo») se explica por el castigo sistemático de la asertividad, el refuerzo positivo insuficiente, premiar más la pasividad o la agresividad, o no reconocer cuándo usar la respuesta. Las demás opciones pertenecen al modelo de interferencia."
+    },
+    {
+        "id": "ADA-T6-08",
+        "num": 8,
+        "question": "Según el esquema A-B-C aplicado al diálogo interior, si un docente piensa «No voy a saber controlar la clase» ante un grupo difícil de ESO y siente ansiedad, ¿qué elemento representa dicho pensamiento?",
+        "options": {
+            "A": "El elemento B (Diálogo interior).",
+            "B": "El elemento A (Acontecimiento).",
+            "C": "El elemento C (Emoción).",
+            "D": "La consecuencia externa conductual."
+        },
+        "correct": "A",
+        "justification": "En el esquema A-B-C, A es el acontecimiento (tener que dar clase en un grupo difícil), B es el diálogo interior o interpretación que me digo sobre ello («No voy a saber controlar la clase») y C es la emoción resultante (miedo o ansiedad)."
+    },
+    {
+        "id": "ADA-T6-09",
+        "num": 9,
+        "question": "En el entrenamiento en habilidades sociales (EHS), ¿en qué consiste la técnica del modelado?",
+        "options": {
+            "A": "Observar cómo ejecuta la conducta otra persona competente, en directo o en vídeo.",
+            "B": "Representar escenas cotidianas breves en grupos pequeños manteniendo el papel.",
+            "C": "Dividir una habilidad compleja en pasos observables y explicarlos en orden.",
+            "D": "Practicar la habilidad fuera del aula con amistades y familiares."
+        },
+        "correct": "A",
+        "justification": "El modelado consiste en observar cómo realiza la conducta otra persona (en directo o en vídeo), eligiendo un modelo competente, de estatus reconocido, amable y capaz de administrar recompensas. Las demás opciones describen las instrucciones, el role-playing y las tareas para casa."
+    },
+    {
+        "id": "ADA-T6-10",
+        "num": 10,
+        "question": "¿Qué diferencia principal existe entre el reforzamiento positivo y la retroalimentación (feedback) en el EHS?",
+        "options": {
+            "A": "El reforzamiento solo puede ser material, mientras que la retroalimentación es siempre social.",
+            "B": "El reforzamiento busca aumentar la probabilidad de que se repita la conducta; la retroalimentación informa sobre qué se hizo bien y cómo mejorarlo.",
+            "C": "La retroalimentación se aplica únicamente al finalizar las tareas para casa y el reforzamiento durante el role-playing.",
+            "D": "El reforzamiento evita etiquetar a la persona, mientras que la retroalimentación evalúa la personalidad del alumno."
+        },
+        "correct": "B",
+        "justification": "Ambas técnicas cumplen funciones distintas: el reforzamiento positivo ofrece una consecuencia favorable inmediata para que la conducta se repita, mientras que la retroalimentación describe la conducta concreta y explica por qué se valora así para permitir corregirla."
+    },
+    {
+        "id": "ADA-T6-11",
+        "num": 11,
+        "question": "Durante una sesión de role-playing o dramatización en el aula, ¿qué pauta de aplicación se debe respetar?",
+        "options": {
+            "A": "Explicar cada papel, mantenerlo hasta el final y evitar alusiones a la historia personal.",
+            "B": "Interrumpir la escena continuamente para corregir la postura del alumnado.",
+            "C": "Incluir alusiones a la historia personal de los participantes para hacer la escena más realista.",
+            "D": "Realizar siempre las dramatizaciones de forma individual frente a todo el grupo."
+        },
+        "correct": "A",
+        "justification": "En el role-playing se representan escenas cotidianas breves en grupos pequeños, acordando la participación, explicando cada papel, manteniéndolo hasta el final y evitando alusiones a la historia personal de los participantes."
+    },
+    {
+        "id": "ADA-T6-12",
+        "num": 12,
+        "question": "¿Cuál es la finalidad principal de las tareas para casa dentro del entrenamiento en habilidades sociales?",
+        "options": {
+            "A": "Evaluar de forma sumativa el rendimiento académico del estudiante.",
+            "B": "Generalizar la habilidad fuera del aula y detectar dificultades reales.",
+            "C": "Sustituir la práctica guiada del role-playing en la tutoría.",
+            "D": "Evitar que el grupo tenga que elegir nuevas habilidades para entrenar."
+        },
+        "correct": "B",
+        "justification": "Las tareas para casa permiten generalizar la habilidad fuera del aula practicando con amistades y familiares, con el objetivo de detectar dificultades reales y comentar los resultados en la siguiente tutoría."
+    },
+    {
+        "id": "ADA-T6-13",
+        "num": 13,
+        "question": "Según la definición etimológica y conceptual abordada, ¿qué abarca el concepto de motivación?",
+        "options": {
+            "A": "La estabilidad emocional del estudiante ante el fracaso escolar.",
+            "B": "La capacidad exclusiva de obtener calificaciones altas sin esfuerzo.",
+            "C": "El conjunto de refuerzos materiales que ofrece el docente en clase.",
+            "D": "Los procesos que dan energía, dirigen y mantienen la conducta."
+        },
+        "correct": "D",
+        "justification": "La palabra motivación procede del latín motivus («causa del movimiento») y abarca los procesos que dan energía, dirigen y mantienen la conducta, favoreciendo la participación, la persistencia y el aprendizaje."
+    },
+    {
+        "id": "ADA-T6-14",
+        "num": 14,
+        "question": "¿Qué rasgo distingue a la motivación internalizada frente a la motivación intrínseca?",
+        "options": {
+            "A": "La internalizada requiere vigilancia constante del profesorado, mientras que la intrínseca no.",
+            "B": "La internalizada depende exclusivamente de premios y calificaciones externas.",
+            "C": "La intrínseca suele ganar peso en cursos superiores debido a la comparación social.",
+            "D": "La internalizada se basa en valorar la importancia de aprender (responsabilidad asumida), mientras que la intrínseca se basa en disfrutar aprendiendo."
+        },
+        "correct": "D",
+        "justification": "Tanto la motivación internalizada como la intrínseca permiten actuar sin vigilancia, pero la diferencia radica en que valorar la importancia de aprender (responsabilidad asumida) y disfrutar aprendiendo son motivos distintos."
+    },
+    {
+        "id": "ADA-T6-15",
+        "num": 15,
+        "question": "Según la teoría de la atribución, ¿cómo se clasifica la «suerte» cuando un estudiante explica con ella el resultado de un examen?",
+        "options": {
+            "A": "Interna, estable y controlable.",
+            "B": "Externa, estable e incontrolable.",
+            "C": "Externa, inestable e incontrolable.",
+            "D": "Interna, inestable y controlable."
+        },
+        "correct": "C",
+        "justification": "La suerte es una causa externa (no está en la persona), inestable (puede variar de un examen a otro) e incontrolable (el estudiante no puede decidir tenerla)."
+    },
+    {
+        "id": "ADA-T6-16",
+        "num": 16,
+        "question": "Al analizar los casos de María y Elena tras suspender matemáticas, ambas comparten un locus interno. ¿En qué se diferencian sus atribuciones?",
+        "options": {
+            "A": "María atribuye el suspenso a una causa externa y Elena a una causa interna.",
+            "B": "María culpa a la dificultad del examen y Elena culpa a la mala suerte.",
+            "C": "Elena anticipa éxitos futuros gracias a su esfuerzo y María abandona la tarea.",
+            "D": "María lo atribuye a haber estudiado poco (inestable y controlable) y Elena a un juicio fijo sobre su capacidad (estable e incontrolable)."
+        },
+        "correct": "D",
+        "justification": "Ambas tienen locus interno, pero difieren en estabilidad y control percibido: María piensa «esta vez estudié poco» (llegó mal preparada), mientras que Elena convierte el suspenso en un juicio fijo sobre su capacidad, anticipando nuevos fracasos."
+    },
+    {
+        "id": "ADA-T6-17",
+        "num": 17,
+        "question": "¿Cuál de las siguientes afirmaciones describe el efecto del estilo democrático del profesorado en el aula?",
+        "options": {
+            "A": "Aumenta la competitividad individual para estimular el rendimiento.",
+            "B": "Prescinde de la autoridad formal para evitar cualquier frustración.",
+            "C": "Favorece la individualización, la madurez psicológica y la cooperación.",
+            "D": "Se centra exclusivamente en la transmisión teórica de la materia sin socializar."
+        },
+        "correct": "C",
+        "justification": "El estilo democrático favorece la individualización y la madurez psicológica. Se asocia con un ambiente positivo, mayor cooperación, menor competitividad y menos frustración."
+    },
+    {
+        "id": "ADA-T6-18",
+        "num": 18,
+        "question": "Entre los ejemplos de Fran (que obtuvo un notable con media hora de estudio) y Marcos (que practicó a diario hasta superar la dificultad), ¿por qué es preferible mostrar el modelo de Marcos para motivar al alumnado?",
+        "options": {
+            "A": "Porque enseña a afrontar la frustración, persistir y responder al fracaso de forma constructiva.",
+            "B": "Porque demuestra que la inteligencia innata es el factor decisivo del éxito.",
+            "C": "Porque fomenta la comparación social entre los alumnos más rápidos y los más lentos.",
+            "D": "Porque permite orientar la motivación hacia las calificaciones y premios externos."
+        },
+        "correct": "A",
+        "justification": "Mostrar modelos de persistencia como el de Marcos enseña al alumnado a afrontar la frustración, persistir en la tarea y responder al fracaso de forma constructiva, en contraste con el éxito obtenido sin apenas esfuerzo."
+    },
+    {
+        "id": "ADA-T6-19",
+        "num": 19,
+        "question": "En el marco de los seis apoyos para el alumnado con bajo rendimiento, ¿qué decisión docente en el ámbito de la evaluación ayuda a orientar la motivación extrínseca hacia la internalizada?",
+        "options": {
+            "A": "Basar la calificación exclusivamente en el resultado del examen final.",
+            "B": "Complementar la nota y el examen con el trabajo diario, el progreso y las correcciones.",
+            "C": "Establecer rankings públicos para incentivar la competencia en el grupo.",
+            "D": "Aumentar la dificultad de las pruebas para elevar la autoexigencia."
+        },
+        "correct": "B",
+        "justification": "En el ámbito de la evaluación, complementar la nota y el examen con el trabajo diario, el progreso y las correcciones pone el foco en el proceso, lo que orienta la motivación extrínseca hacia la internalizada."
+    },
+    {
+        "id": "ADA-T6-20",
+        "num": 20,
+        "question": "¿Qué plantea Juan Vaello en su obra «Cómo dar clase a los que no quieren» respecto a la gestión del aula?",
+        "options": {
+            "A": "Que la gestión del aula también debe planificarse y trabajarse en la formación inicial y permanente.",
+            "B": "Que la capacidad de motivar y controlar el aula depende únicamente del carácter innato del docente.",
+            "C": "Que el profesorado debe limitarse a dominar los contenidos curriculares de su especialidad.",
+            "D": "Que las habilidades como negociar o decir «no» son responsabilidad exclusiva de la dirección del centro."
+        },
+        "correct": "A",
+        "justification": "Juan Vaello propone planificar también la gestión del aula y señala que habilidades como controlar, motivar, conectar, escuchar, corregir, decir «no», respetar, negociar o exigir deben trabajarse tanto en la formación inicial como en la permanente."
+    }
+]
