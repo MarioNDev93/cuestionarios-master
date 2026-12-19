@@ -2,196 +2,391 @@
     {
         "id": "TICS-T6-01",
         "num": 1,
-        "question": "¿Cuál es la finalidad principal de seleccionar fuentes fiables en un proceso de investigación educativa?",
+        "question": "¿Cuál es la finalidad principal de la curación de contenidos educativos?",
         "options": {
-            "A": "Reducir el número de plataformas digitales que debe consultar el docente en el aula",
-            "B": "Evitar la desinformación al responder a una necesidad informativa",
-            "C": "Sustituir las bases de datos institucionales por recursos de acceso abierto",
-            "D": "Garantizar que todos los materiales seleccionados estén escritos en un mismo idioma"
+            "A": "Crear materiales inéditos desde cero",
+            "B": "Almacenar archivos en una nube privada",
+            "C": "Evaluar automáticamente las tareas del aula",
+            "D": "Localizar, seleccionar, contextualizar y compartir"
         },
-        "correct": "B",
-        "justification": "Una fuente de información es cualquier recurso que permite responder a una necesidad informativa y, en investigación, seleccionar fuentes fiables ayuda a evitar la desinformación."
+        "correct": "D",
+        "justification": "La curación de contenidos consiste en localizar materiales que ya existen en internet, escoger los útiles para una audiencia, darles contexto y volver a difundirlos. No implica crear todo desde cero ni limitarse a almacenar archivos."
     },
     {
         "id": "TICS-T6-02",
         "num": 2,
-        "question": "Si un docente necesita consultar estadísticas oficiales sobre el nivel educativo alcanzado por la población joven y el Boletín Oficial del Estado, ¿a qué categoría de fuente de información debe acudir?",
+        "question": "Un docente revisa varios artículos sobre historia y descarta los poco fiables para quedarse solo con los útiles para su grupo. ¿En qué fase de la curación se encuentra?",
         "options": {
-            "A": "Bibliotecas y catálogos",
-            "B": "Enciclopedias",
-            "C": "Bases de datos institucionales",
-            "D": "Fuentes biográficas"
+            "A": "Búsqueda",
+            "B": "Compartición",
+            "C": "Transformación",
+            "D": "Selección"
         },
-        "correct": "C",
-        "justification": "Las bases de datos institucionales dan acceso a estadísticas, registros y documentos públicos, incluyendo entre sus ejemplos el INE, estadísticas educativas ministeriales o autonómicas y el BOE."
+        "correct": "D",
+        "justification": "En la fase de selección el curador valora la fiabilidad y la utilidad de cada material para el destinatario, conservando únicamente una selección pertinente."
     },
     {
         "id": "TICS-T6-03",
         "num": 3,
-        "question": "¿Qué diferencia fundamental existe entre las fuentes de tipo enciclopedia y las fuentes biográficas?",
+        "question": "Si una profesora añade un comentario propio a cada recurso elegido y reordena los enlaces para explicar qué aporta cada uno, ¿qué fase está realizando?",
         "options": {
-            "A": "Las enciclopedias ofrecen una visión general de un tema, mientras que las fuentes biográficas documentan la vida de una persona",
-            "B": "Las enciclopedias localizan obras en fondos físicos, mientras que las fuentes biográficas aclaran el significado de las palabras",
-            "C": "Las enciclopedias contienen únicamente datos estadísticos públicos, mientras que las fuentes biográficas catalogan colecciones museísticas",
-            "D": "Las enciclopedias requieren suscripción institucional obligatoria, mientras que las fuentes biográficas son exclusivamente de acceso libre"
+            "A": "Búsqueda",
+            "B": "Transformación",
+            "C": "Selección",
+            "D": "Compartición"
         },
-        "correct": "A",
-        "justification": "Las enciclopedias (como Wikipedia o la Británica) ofrecen una visión general de un tema, mientras que las fuentes biográficas (como el Diccionario Biográfico de la Real Academia de la Historia) documentan la vida de una persona."
+        "correct": "B",
+        "justification": "En la fase de transformación se organizan y caracterizan los recursos elegidos, pudiendo añadir un comentario propio o reordenarlos para dar contexto y valor a la selección."
     },
     {
         "id": "TICS-T6-04",
         "num": 4,
-        "question": "Según las recomendaciones de evaluación de la información recogidas en el material, ¿qué acción permite valorar la fiabilidad de una fuente?",
+        "question": "¿Qué competencia del curador se manifiesta al agrupar los recursos en categorías claras para facilitar su recuperación posterior?",
         "options": {
-            "A": "Comprobar exclusivamente el número de visitas o descargas que acumula el documento",
-            "B": "Identificar quién la firma, comprobar cuándo se publicó, revisar las referencias y contrastarla con otra fuente fiable",
-            "C": "Verificar que el recurso incluya gráficos interactivos elaborados mediante hojas de cálculo",
-            "D": "Asegurarse de que la publicación haya sido difundida previamente a través de un agregador de noticias"
+            "A": "Conocimientos actualizados",
+            "B": "Organización y categorización",
+            "C": "Pensamiento crítico",
+            "D": "Capacidad de investigación"
         },
         "correct": "B",
-        "justification": "Para valorar una fuente se recomienda identificar quién la firma, comprobar cuándo se publicó, revisar las referencias y contrastar sus afirmaciones con otra fuente fiable."
+        "justification": "La competencia de organización y categorización se reconoce en la práctica porque permite agrupar los contenidos en categorías claras para que sea fácil recuperarlos."
     },
     {
         "id": "TICS-T6-05",
         "num": 5,
-        "question": "En el contexto de la Sociedad de la Información, ¿en qué consiste exactamente la curación de contenidos?",
+        "question": "Un docente sigue las novedades y avances de su especialidad para ofrecer siempre información vigente al alumnado. ¿Qué competencia del curador aplica?",
         "options": {
-            "A": "En redactar desde cero manuales digitales originales para sustituir la bibliografía tradicional",
-            "B": "En programar algoritmos automatizados que eliminen las publicaciones duplicadas de internet",
-            "C": "En localizar materiales ya existentes en internet, escoger los útiles para una audiencia, darles contexto y volver a difundirlos",
-            "D": "En almacenar enlaces en servidores privados sin añadir comentarios ni modificar su orden original"
+            "A": "Capacidad de investigación",
+            "B": "Comunicación efectiva",
+            "C": "Pensamiento crítico",
+            "D": "Conocimientos actualizados"
         },
-        "correct": "C",
-        "justification": "La curación de contenidos consiste en localizar materiales que ya existen en internet, escoger los útiles para una audiencia, darles contexto y volver a difundirlos, aportando valor mediante la organización y relación entre recursos."
+        "correct": "D",
+        "justification": "Tener conocimientos actualizados implica seguir las novedades y avances de la propia especialidad para garantizar que la información ofrecida esté vigente."
     },
     {
         "id": "TICS-T6-06",
         "num": 6,
-        "question": "¿Cuál es la secuencia correcta de las cuatro fases de la curación de contenidos según el esquema del INTEF?",
+        "question": "Marca la afirmación INCORRECTA sobre las competencias del curador de contenidos:",
         "options": {
-            "A": "Selección, búsqueda, compartición y transformación",
-            "B": "Búsqueda, transformación, selección y compartición",
-            "C": "Búsqueda, selección, compartición y transformación",
-            "D": "Búsqueda, selección, transformación y compartición"
+            "A": "La comunicación efectiva evita fomentar el debate",
+            "B": "El pensamiento crítico distingue lo relevante de lo superfluo",
+            "C": "La capacidad de investigación busca y verifica fuentes",
+            "D": "La categorización facilita recuperar los contenidos"
         },
-        "correct": "D",
-        "justification": "El esquema del INTEF establece cuatro fases en un orden preciso: 1. Búsqueda, 2. Selección, 3. Transformación y 4. Compartición."
+        "correct": "A",
+        "justification": "La comunicación efectiva consiste precisamente en explicar con claridad la selección y fomentar la participación y el debate en el aprendizaje, no en evitarlo."
     },
     {
         "id": "TICS-T6-07",
         "num": 7,
-        "question": "Un docente añade un comentario propio a cada artículo seleccionado y reordena los recursos para que su alumnado comprenda la relación entre ellos antes de publicarlos. ¿En qué fase de la curación de contenidos se encuentra?",
+        "question": "Si un estudiante necesita guardar y organizar enlaces a webs, artículos y recursos educativos, ¿qué herramienta de marcadores sociales debe usar?",
         "options": {
-            "A": "Transformación",
-            "B": "Búsqueda",
-            "C": "Selección",
-            "D": "Compartición"
+            "A": "Feedly",
+            "B": "Symbaloo",
+            "C": "Mentimeter",
+            "D": "Diigo"
         },
-        "correct": "A",
-        "justification": "En la fase de transformación el curador organiza y caracteriza los recursos elegidos para que se entienda qué aporta cada uno, admitiendo intervenciones como añadir un comentario propio o reordenar los contenidos para dar contexto."
+        "correct": "D",
+        "justification": "Diigo es una herramienta de marcadores sociales (bookmarking social) diseñada para guardar y organizar enlaces a webs, artículos y recursos educativos. Feedly es un agregador, Mentimeter recoge contenido y Symbaloo filtra en una página personalizada."
     },
     {
         "id": "TICS-T6-08",
         "num": 8,
-        "question": "¿Qué competencia del curador de contenidos se manifiesta en la práctica cuando el docente agrupa los recursos en categorías claras para facilitar su recuperación?",
+        "question": "¿Cuál es la función principal de un agregador de noticias como Feedly o Flipboard?",
         "options": {
-            "A": "Pensamiento crítico",
-            "B": "Organización y categorización",
-            "C": "Comunicación efectiva",
-            "D": "Capacidad de investigación"
+            "A": "Dibujar mapas mentales en tiempo real",
+            "B": "Suscribirse a fuentes y leerlas reunidas",
+            "C": "Crear encuestas móviles en directo",
+            "D": "Diseñar infografías sin saber programar"
         },
         "correct": "B",
-        "justification": "La competencia de organización y categorización se reconoce en la práctica cuando se agrupan los contenidos en categorías claras para que sea fácil recuperarlos."
+        "justification": "Los agregadores de noticias como Feedly y Flipboard permiten suscribirse a fuentes concretas y leer sus publicaciones reunidas en un mismo lugar."
     },
     {
         "id": "TICS-T6-09",
         "num": 9,
-        "question": "¿Qué distingue principalmente a un agregador de noticias como Feedly frente a un marcador social como Diigo?",
+        "question": "Marca la CORRECTA respecto a las herramientas de curación colaborativa:",
         "options": {
-            "A": "El agregador permite suscribirse a fuentes concretas para leer sus publicaciones reunidas, mientras que el marcador guarda y organiza enlaces elegidos por el usuario",
-            "B": "El agregador crea pizarras digitales colaborativas en tiempo real, mientras que el marcador diseña encuestas interactivas para el aula",
-            "C": "El agregador transforma tablas numéricas en mapas interactivos, mientras que el marcador genera infografías mediante inteligencia artificial",
-            "D": "El agregador funciona exclusivamente sin conexión a internet, mientras que el marcador requiere integrar código HTML en una web"
+            "A": "Pearltrees y Wakelet crean colecciones compartidas",
+            "B": "Symbaloo gestiona bases de datos en equipo",
+            "C": "Diigo permite crear pizarras digitales en tiempo real",
+            "D": "Flipboard recoge votaciones desde el teléfono móvil"
         },
         "correct": "A",
-        "justification": "Los agregadores de noticias (Feedly, Flipboard) permiten suscribirse a fuentes concretas y leer sus publicaciones reunidas en un lugar, mientras que los marcadores sociales (Diigo) sirven para guardar y organizar enlaces a webs, artículos y recursos."
+        "justification": "Pearltrees y Wakelet son herramientas de curación colaborativa que permiten construir colecciones compartidas a las que varias personas aportan recursos."
     },
     {
         "id": "TICS-T6-10",
         "num": 10,
-        "question": "Un equipo docente desea construir de forma conjunta una colección compartida en la que cada miembro pueda aportar enlaces y recursos educativos sobre un proyecto. ¿Qué herramientas son específicas para esta función de curación colaborativa?",
+        "question": "Un equipo docente quiere usar una pizarra digital en tiempo real para organizar un proyecto, hacer lluvia de ideas y dibujar diagramas. ¿Qué herramienta encaja mejor?",
         "options": {
-            "A": "Google Charts y Power BI",
-            "B": "Pearltrees y Wakelet",
-            "C": "TimelineJS y Flourish",
-            "D": "Diigo y Symbaloo"
+            "A": "Miro",
+            "B": "Diigo",
+            "C": "Feedly",
+            "D": "Symbaloo"
         },
-        "correct": "B",
-        "justification": "Pearltrees y Wakelet son herramientas de curación colaborativa diseñadas para construir colecciones compartidas a las que varias personas aportan recursos."
+        "correct": "A",
+        "justification": "Miro permite usar una pizarra digital en tiempo real para organizar proyectos, hacer lluvias de ideas o dibujar mapas mentales y diagramas de forma colaborativa."
     },
     {
         "id": "TICS-T6-11",
         "num": 11,
-        "question": "¿Qué función desempeñan herramientas como Symbaloo y Mentimeter dentro del tratamiento de la información en el aula?",
+        "question": "Si un profesor quiere crear una página personalizada que dé acceso visual a enlaces educativos previamente seleccionados, ¿qué herramienta utilizará?",
         "options": {
-            "A": "Symbaloo realiza filtrado de contenido mediante una página personalizada de enlaces y Mentimeter realiza recogida de contenido del público en directo",
-            "B": "Symbaloo conecta bases de datos institucionales para generar cuadros de mando y Mentimeter ordena acontecimientos históricos en líneas de tiempo",
-            "C": "Symbaloo permite suscribirse a canales RSS de noticias y Mentimeter edita tablas dinámicas en hojas de cálculo",
-            "D": "Symbaloo elabora historias animadas con secuencias de texto y Mentimeter almacena apuntes en bases de datos colaborativas"
+            "A": "Mentimeter",
+            "B": "Symbaloo",
+            "C": "Notion",
+            "D": "Wakelet"
         },
-        "correct": "A",
-        "justification": "Symbaloo cumple la función de filtrado de contenido al crear una página personalizada con enlaces previamente seleccionados, mientras que Mentimeter se emplea para la recogida de contenido del público mediante encuestas, nubes de palabras y votaciones en directo."
+        "correct": "B",
+        "justification": "Symbaloo tiene la función de filtrado de contenido y sirve para crear una página personalizada que da acceso a enlaces educativos previamente seleccionados."
     },
     {
         "id": "TICS-T6-12",
         "num": 12,
-        "question": "En el proceso de visualización de la información (VI), ¿qué ocurre durante la tercera etapa denominada «mapeado visual»?",
+        "question": "Una docente pide a su clase que responda desde el móvil para generar una nube de palabras en directo sobre un tema. ¿Qué herramienta emplea?",
         "options": {
-            "A": "Se limpian y preparan los datos en bruto procedentes de la fuente original",
-            "B": "Se estructuran y transforman los datos en bruto dentro de una tabla ordenada",
-            "C": "Se asigna cada variable de los datos a una forma o posición en el gráfico",
-            "D": "Se ajusta el diseño definitivo y se publica el resultado visual interactivo"
+            "A": "Pearltrees",
+            "B": "Flipboard",
+            "C": "Mentimeter",
+            "D": "Diigo"
         },
         "correct": "C",
-        "justification": "El mapeado visual es la tercera de las cuatro etapas de la visualización de la información y consiste en asignar cada variable a una forma o posición en el gráfico (por ejemplo, que cada barra identifique una comunidad y su longitud represente un valor)."
+        "justification": "Mentimeter se utiliza para la recogida de contenido del público desde el móvil mediante encuestas, nubes de palabras y votaciones en directo."
     },
     {
         "id": "TICS-T6-13",
         "num": 13,
-        "question": "¿Cuál es la característica distintiva de la herramienta Flourish para presentar visualizaciones de datos?",
+        "question": "¿En qué consiste la visualización de la información (VI)?",
         "options": {
-            "A": "Requiere programar directamente en HTML, SVG y CSS para integrar gráficos en una página web",
-            "B": "Permite crear historias que enlazan visualizaciones en una secuencia animada intercalando pantallas con texto e imágenes",
-            "C": "Está orientada exclusivamente a la creación de pizarras digitales para lluvias de ideas y mapas mentales en tiempo real",
-            "D": "Sirve para verificar la veracidad de noticias y entrenar el pensamiento crítico frente a la desinformación"
+            "A": "En almacenar enlaces clasificados por etiquetas",
+            "B": "En suscribirse a blogs mediante canales RSS",
+            "C": "En convertir datos estructurados en gráficos",
+            "D": "En evaluar la fiabilidad de fuentes digitales"
         },
-        "correct": "B",
-        "justification": "Flourish ofrece diversos tipos de visualización y destaca por sus «historias», que enlazan visualizaciones en una secuencia animada capaz de intercalar pantallas con texto e imágenes."
+        "correct": "C",
+        "justification": "Visualizar la información consiste en convertir una estructura de datos en una representación gráfica que el alumnado pueda entender, utilizar e incluso explorar de forma interactiva."
     },
     {
         "id": "TICS-T6-14",
         "num": 14,
-        "question": "Un docente quiere que su alumnado ordene acontecimientos históricos en una línea de tiempo interactiva y multimedia utilizando una herramienta gratuita y de código abierto. ¿Cuál debería elegir?",
+        "question": "¿En qué etapa de la visualización de la información se limpian y preparan los datos en bruto?",
         "options": {
-            "A": "TimelineJS",
-            "B": "AhaSlides",
-            "C": "Data Studio",
-            "D": "Piktochart"
+            "A": "Procesamiento de datos",
+            "B": "Organización del dato",
+            "C": "Mapeado visual",
+            "D": "Transformación final"
         },
         "correct": "A",
-        "justification": "TimelineJS es una herramienta gratuita y de código abierto específica para ordenar acontecimientos en una línea de tiempo interactiva y multimedia."
+        "justification": "La primera etapa de la visualización de la información es el procesamiento de datos, donde se limpian y preparan los datos en bruto antes de estructurarlos."
     },
     {
         "id": "TICS-T6-15",
         "num": 15,
-        "question": "En la práctica de visualización propuesta en el tema sobre el nivel educativo de la población joven de 18 a 24 años por comunidad autónoma, ¿qué secuencia de herramientas se utiliza tras obtener los datos del INE?",
+        "question": "Si una alumna decide que en su gráfico de barras la longitud de cada barra representará el valor de un nivel educativo, ¿qué etapa de la visualización ejecuta?",
         "options": {
-            "A": "Se elabora primero una visualización en Tableau y posteriormente se exporta a Power BI",
-            "B": "Se genera primero una infografía en Piktochart y posteriormente se difunde en AhaSlides",
-            "C": "Se elabora primero una visualización representativa en Google Sheets y posteriormente se recrea en Infogram",
-            "D": "Se crea primero un panel interactivo en Data Studio y posteriormente se enlaza en Flourish"
+            "A": "Procesamiento de datos",
+            "B": "Mapeado visual",
+            "C": "Organización del dato",
+            "D": "Transformación final"
+        },
+        "correct": "B",
+        "justification": "El mapeado visual es la tercera etapa de la visualización de la información y consiste en asignar cada variable de los datos a una forma o posición en el gráfico."
+    },
+    {
+        "id": "TICS-T6-16",
+        "num": 16,
+        "question": "Un estudiante ordena en una tabla los valores estadísticos por comunidad autónoma antes de elegir el tipo de gráfico. ¿Qué etapa de la visualización está realizando?",
+        "options": {
+            "A": "Procesamiento de datos",
+            "B": "Organización del dato",
+            "C": "Mapeado visual",
+            "D": "Transformación final"
+        },
+        "correct": "B",
+        "justification": "En la segunda etapa, la organización del dato, se estructuran y transforman los datos preparados, por ejemplo disponiéndolos en una tabla."
+    },
+    {
+        "id": "TICS-T6-17",
+        "num": 17,
+        "question": "Marca la afirmación INCORRECTA sobre el uso de herramientas de visualización:",
+        "options": {
+            "A": "Las hojas de cálculo permiten operar datos numéricos",
+            "B": "Google Charts está pensado para desarrolladores web",
+            "C": "Tableau permite insertar cuadros de mando web",
+            "D": "Infogram exige conocimientos avanzados de programación"
+        },
+        "correct": "D",
+        "justification": "Infogram destaca precisamente porque permite crear infografías, gráficos y mapas interactivos sin exigir programación ni conocimientos avanzados de diseño."
+    },
+    {
+        "id": "TICS-T6-18",
+        "num": 18,
+        "question": "¿Cuál de las siguientes herramientas es una solución de Microsoft para combinar varias fuentes y crear cuadros de mando interactivos?",
+        "options": {
+            "A": "Data Studio",
+            "B": "Google Charts",
+            "C": "Power BI",
+            "D": "TimelineJS"
         },
         "correct": "C",
-        "justification": "El ejercicio práctico del tema pide buscar los datos en el INE, elaborar una visualización representativa en Google Sheets y recrear esa misma visualización en Infogram manteniendo los datos y la comparación."
+        "justification": "Power BI es la herramienta de Microsoft diseñada para combinar datos de varias fuentes y elaborar informes interactivos y cuadros de mando (dashboards)."
+    },
+    {
+        "id": "TICS-T6-19",
+        "num": 19,
+        "question": "Un profesor quiere conectar Google Analytics y Google Sheets para mostrar paneles interactivos con tablas y mapas. ¿Qué plataforma de Google utilizará?",
+        "options": {
+            "A": "Infogram",
+            "B": "Google Charts",
+            "C": "Data Studio",
+            "D": "Flourish"
+        },
+        "correct": "C",
+        "justification": "Data Studio (anteriormente denominada Looker Studio) es la plataforma de Google que conecta fuentes como Google Analytics, Google Sheets y bases de datos para presentar informes y paneles interactivos."
+    },
+    {
+        "id": "TICS-T6-20",
+        "num": 20,
+        "question": "¿Qué rasgo distingue principalmente a las historias de Flourish?",
+        "options": {
+            "A": "Enlazan visualizaciones en una secuencia animada",
+            "B": "Recopilan enlaces en una página personalizada",
+            "C": "Integran gráficos mediante código HTML y CSS",
+            "D": "Generan nubes de palabras desde el móvil"
+        },
+        "correct": "A",
+        "justification": "Las historias de Flourish enlazan varias visualizaciones en una secuencia animada que puede intercalar pantallas con texto e imágenes para narrar los datos."
+    },
+    {
+        "id": "TICS-T6-21",
+        "num": 21,
+        "question": "Una docente de Historia necesita ordenar acontecimientos clave en una línea de tiempo interactiva y multimedia de código abierto. ¿Qué herramienta es la más adecuada?",
+        "options": {
+            "A": "Power BI",
+            "B": "AhaSlides",
+            "C": "Piktochart",
+            "D": "TimelineJS"
+        },
+        "correct": "D",
+        "justification": "TimelineJS es una herramienta gratuita y de código abierto específica para ordenar acontecimientos en una línea de tiempo interactiva y multimedia."
+    },
+    {
+        "id": "TICS-T6-22",
+        "num": 22,
+        "question": "Si buscas una herramienta para crear presentaciones en línea que incluyan encuestas en tiempo real durante una clase, ¿cuál debes elegir?",
+        "options": {
+            "A": "Tableau",
+            "B": "Infogram",
+            "C": "TimelineJS",
+            "D": "AhaSlides"
+        },
+        "correct": "D",
+        "justification": "AhaSlides permite crear presentaciones en línea con encuestas en tiempo real para que el público participe durante la clase, conferencia o evento."
+    },
+    {
+        "id": "TICS-T6-23",
+        "num": 23,
+        "question": "Marca la CORRECTA respecto a Learn to Check:",
+        "options": {
+            "A": "Ofrece materiales para contrastar y verificar contenidos",
+            "B": "Sirve para programar gráficos web en SVG",
+            "C": "Es una hoja de cálculo de código abierto",
+            "D": "Sustituye a Power BI en cuadros de mando"
+        },
+        "correct": "A",
+        "justification": "Learn to Check es un proyecto educativo y divulgativo con materiales para aprender a contrastar contenidos, trabajar el pensamiento crítico y combatir la desinformación."
+    },
+    {
+        "id": "TICS-T6-24",
+        "num": 24,
+        "question": "Un estudiante introduce un texto en una herramienta y usa su función de inteligencia artificial para generar una infografía sin experiencia en diseño. ¿Qué herramienta utiliza?",
+        "options": {
+            "A": "Diigo",
+            "B": "Google Charts",
+            "C": "Piktochart",
+            "D": "LibreOffice Calc"
+        },
+        "correct": "C",
+        "justification": "Piktochart cuenta con la función Piktochart AI, que genera infografías, informes y presentaciones a partir del contenido aportado sin exigir experiencia en diseño."
+    },
+    {
+        "id": "TICS-T6-25",
+        "num": 25,
+        "question": "¿Cuál es la diferencia fundamental entre un agregador de noticias y un marcador social?",
+        "options": {
+            "A": "El agregador diseña gráficos y el marcador publica",
+            "B": "El agregador es colaborativo y el marcador siempre privado",
+            "C": "El agregador reúne suscripciones y el marcador guarda enlaces",
+            "D": "El agregador edita textos y el marcador hace encuestas"
+        },
+        "correct": "C",
+        "justification": "El agregador de noticias reúne automáticamente publicaciones de fuentes a las que el usuario se ha suscrito, mientras que el marcador social conserva enlaces elegidos por el usuario."
+    },
+    {
+        "id": "TICS-T6-26",
+        "num": 26,
+        "question": "¿Qué se entiende por cuadro de mando en el ámbito de la visualización de datos?",
+        "options": {
+            "A": "Una pizarra digital para hacer lluvias de ideas",
+            "B": "Un formulario web para entregar tareas escolares",
+            "C": "Una secuencia narrativa con texto e imágenes",
+            "D": "Un panel que reúne varias representaciones visuales"
+        },
+        "correct": "D",
+        "justification": "Un cuadro de mando (dashboard) es un panel que reúne diferentes representaciones de datos para poder consultarlas de forma conjunta."
+    },
+    {
+        "id": "TICS-T6-27",
+        "num": 27,
+        "question": "En el estudio sobre el nivel educativo de jóvenes de 18 a 24 años por comunidad autónoma a partir de datos del INE, ¿qué representa la edad?",
+        "options": {
+            "A": "La herramienta de representación visual",
+            "B": "La variable principal de interés educativo",
+            "C": "El criterio que delimita la población",
+            "D": "El territorio utilizado para la comparación"
+        },
+        "correct": "C",
+        "justification": "En el planteamiento del ejercicio con datos del INE, la edad (18 a 24 años) delimita la población, la comunidad autónoma permite comparar territorios y el nivel educativo es la variable de interés."
+    },
+    {
+        "id": "TICS-T6-28",
+        "num": 28,
+        "question": "Marca la afirmación INCORRECTA sobre la elección de fuentes y herramientas de visualización:",
+        "options": {
+            "A": "Una biografía y un catálogo resuelven igual necesidad",
+            "B": "La pregunta inicial determina el tipo de fuente",
+            "C": "Google Sheets e Infogram representan los mismos datos",
+            "D": "La interacción permite al alumnado explorar el resultado"
+        },
+        "correct": "A",
+        "justification": "La pregunta determina la fuente: una biografía, un catálogo de biblioteca y una base estadística resuelven necesidades informativas distintas."
+    },
+    {
+        "id": "TICS-T6-29",
+        "num": 29,
+        "question": "¿Cuál es la función de Notion dentro del tratamiento y curación colaborativa de la información?",
+        "options": {
+            "A": "Integrar gráficos en webs usando solo SVG",
+            "B": "Reunir apuntes, recortes web y bases de datos",
+            "C": "Publicar encuestas y votaciones desde el móvil",
+            "D": "Elaborar líneas de tiempo de código abierto"
+        },
+        "correct": "B",
+        "justification": "Notion actúa como espacio de trabajo común para la curación colaborativa, permitiendo reunir apuntes y recortes web, crear bases de datos y gestionar proyectos."
+    },
+    {
+        "id": "TICS-T6-30",
+        "num": 30,
+        "question": "¿Cuál es el orden correcto de las cuatro fases de la curación de contenidos?",
+        "options": {
+            "A": "Búsqueda, selección, transformación y compartición",
+            "B": "Búsqueda, transformación, selección y compartición",
+            "C": "Selección, búsqueda, compartición y transformación",
+            "D": "Transformación, búsqueda, selección y compartición"
+        },
+        "correct": "A",
+        "justification": "Las cuatro fases de la curación de contenidos siguen este orden lógico: primero búsqueda, luego selección, después transformación y finalmente compartición."
     }
 ]

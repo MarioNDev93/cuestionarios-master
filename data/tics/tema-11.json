@@ -2,196 +2,391 @@
     {
         "id": "TICS-T11-01",
         "num": 1,
-        "question": "¿Cuál es la diferencia fundamental entre seguimiento, evaluación y calificación en el ámbito educativo?",
+        "question": "Si una docente recoge borradores y tickets de salida de forma continua para observar el progreso de cada estudiante, ¿qué acción está realizando?",
         "options": {
-            "A": "El seguimiento y la calificación tienen efectos administrativos directos, mientras que la evaluación se limita a registrar la asistencia en el cuaderno digital.",
-            "B": "El seguimiento expresa formalmente el juicio en una escala numérica, la evaluación recoge borradores y la calificación adapta la enseñanza durante el proceso.",
-            "C": "El seguimiento se aplica exclusivamente al cierre de una etapa, la evaluación observa conductas sin emitir juicios y la calificación diagnostica ideas previas.",
-            "D": "El seguimiento recoge evidencias del progreso, la evaluación las contrasta con criterios para tomar decisiones y la calificación formaliza el juicio en una escala con efectos académicos."
+            "A": "Calificación",
+            "B": "Evaluación",
+            "C": "Seguimiento",
+            "D": "Validación"
         },
-        "correct": "D",
-        "justification": "El seguimiento observa de forma continua y recoge evidencias del progreso; la evaluación interpreta esas evidencias contrastándolas con criterios para decidir si reforzar, avanzar o ajustar; y la calificación formaliza el juicio en una escala cuando lo exige la normativa."
+        "correct": "C",
+        "justification": "El seguimiento consiste en observar de forma continua y sistemática el progreso recogiendo evidencias como tareas, borradores y tickets de salida. La evaluación contrasta esas evidencias con criterios, y la calificación formaliza el juicio en una escala."
     },
     {
         "id": "TICS-T11-02",
         "num": 2,
-        "question": "¿Qué orden secuencial sigue el ciclo de la evaluación propuesto en el material?",
+        "question": "¿Cuál es la finalidad de la evaluación que permite al estudiante regular su propio aprendizaje mediante diarios o autoevaluaciones?",
         "options": {
-            "A": "Recoger, planificar, comunicar y analizar.",
-            "B": "Planificar, recoger, analizar, y decidir y comunicar.",
-            "C": "Analizar, planificar, recoger y calificar.",
-            "D": "Planificar, analizar, decidir y recoger."
+            "A": "Como aprendizaje",
+            "B": "Inicial o diagnóstica",
+            "C": "Formativa o para el aprendizaje",
+            "D": "Sumativa o del aprendizaje"
         },
-        "correct": "B",
-        "justification": "El ciclo de la evaluación consta de cuatro fases ordenadas: 1. Planificar (criterios, evidencias e instrumentos), 2. Recoger (registrar con TIC), 3. Analizar (identificar logros, errores y necesidades) y 4. Decidir y comunicar (dar feedback, ajustar tareas e informar)."
+        "correct": "A",
+        "justification": "En la evaluación como aprendizaje, el alumnado regula su propio progreso mediante instrumentos como el diario, la autoevaluación o la coevaluación. En la formativa, el docente adapta la enseñanza; en la sumativa, se valora el logro final para calificar."
     },
     {
         "id": "TICS-T11-03",
         "num": 3,
-        "question": "Según Black y Wiliam (1998), ¿cuándo adquiere carácter formativo la información obtenida en la evaluación?",
+        "question": "Un profesor usa una nube de palabras al comenzar una unidad didáctica para conocer las ideas previas e intereses del grupo. ¿Qué tipo de evaluación aplica?",
         "options": {
-            "A": "Cuando se traduce en una calificación numérica de 0 a 10 al finalizar el trimestre.",
-            "B": "Cuando sirve para modificar y adaptar la enseñanza según las necesidades detectadas en el alumnado.",
-            "C": "Cuando permite comparar los resultados del grupo con los estándares externos de otras etapas.",
-            "D": "Cuando el alumnado entrega un producto final que se valora mediante una escala holística."
+            "A": "Sumativa",
+            "B": "Inicial o diagnóstica",
+            "C": "Formativa",
+            "D": "Coevaluación"
         },
         "correct": "B",
-        "justification": "De acuerdo con Black y Wiliam (1998), la evaluación es formativa cuando la información recogida durante el proceso se emplea para cambiar y adaptar la enseñanza a las necesidades del alumnado."
+        "justification": "La evaluación inicial o diagnóstica se realiza al empezar un proceso para conocer las ideas previas y los intereses del alumnado, usando ejemplos TIC como cuestionarios breves o nubes de palabras."
     },
     {
         "id": "TICS-T11-04",
         "num": 4,
-        "question": "¿Qué distingue principalmente a la evaluación «como aprendizaje» frente a las demás finalidades evaluativas?",
+        "question": "En relación con las fases del ciclo de evaluación, marca la INCORRECTA:",
         "options": {
-            "A": "Se realiza únicamente al comienzo del curso mediante nubes de palabras para explorar ideas previas.",
-            "B": "Busca certificar el grado de logro al cerrar una etapa educativa mediante un proyecto final.",
-            "C": "Depende exclusivamente del juicio externo del docente para decidir la promoción de curso.",
-            "D": "Se desarrolla de manera continua para que el propio alumnado regule su aprendizaje mediante instrumentos como diarios o autoevaluaciones."
+            "A": "En planificar se eligen criterios, evidencias e instrumentos.",
+            "B": "En recoger se registran productos, observaciones y cuestionarios.",
+            "C": "En decidir y comunicar se da feedback y se ajustan tareas.",
+            "D": "En analizar se comunica la calificación final a las familias."
         },
         "correct": "D",
-        "justification": "La evaluación como aprendizaje tiene lugar en todo momento y persigue que el estudiante autorregule su propio progreso utilizando herramientas como el diario de aprendizaje, la autoevaluación o la coevaluación."
+        "justification": "Comunicar la calificación final e informar a las familias corresponde a la fase de decidir y comunicar. La fase de analizar consiste en identificar qué domina el grupo, qué errores se repiten y quién necesita apoyo."
     },
     {
         "id": "TICS-T11-05",
         "num": 5,
-        "question": "¿A qué referente curricular se vinculan los criterios de evaluación en Formación Profesional (FP), a diferencia de ESO y Bachillerato?",
+        "question": "En la Formación Profesional (FP), los criterios de evaluación se vinculan directamente con:",
         "options": {
-            "A": "A los resultados de aprendizaje (RA) de cada módulo.",
-            "B": "A las competencias específicas de cada materia.",
-            "C": "A los descriptores operativos del perfil de salida.",
-            "D": "A los objetivos generales de etapa establecidos por el centro."
+            "A": "Las competencias específicas",
+            "B": "Los resultados de aprendizaje",
+            "C": "Los saberes básicos",
+            "D": "Los descriptores operativos"
         },
-        "correct": "A",
-        "justification": "Mientras que en ESO y Bachillerato los criterios de evaluación se vinculan a las competencias específicas, en Formación Profesional se vinculan a los resultados de aprendizaje (RA) de cada módulo."
+        "correct": "B",
+        "justification": "En FP, la evaluación es continua y por módulos, valorando los resultados de aprendizaje (RA) mediante sus criterios de evaluación (CE). En ESO y Bachillerato, los criterios se vinculan a las competencias específicas."
     },
     {
         "id": "TICS-T11-06",
         "num": 6,
-        "question": "Un docente de Filosofía pide a su alumnado redactar una entrada privada semanal reflexionando sobre qué ha aprendido, qué le ha costado y qué hará después, respondiendo él con un comentario quincenal. ¿Qué instrumento está empleando?",
+        "question": "¿Qué se entiende por evidencia de aprendizaje?",
         "options": {
-            "A": "Una lista de verificación de conductas observables.",
-            "B": "Un cuaderno digital de registro sistemático.",
-            "C": "Un diario de aprendizaje.",
-            "D": "Un cuestionario autocorregible de salida."
+            "A": "Una producción que muestra lo aprendido",
+            "B": "Un descriptor de nivel en una rúbrica",
+            "C": "Una calificación numérica en una escala",
+            "D": "Una norma estatal sobre evaluación educativa"
         },
-        "correct": "C",
-        "justification": "El diario de aprendizaje plantea preguntas metacognitivas («¿Qué he aprendido?», «¿Qué me ha costado?», «¿Qué haré después?») y, tal como ejemplifica el documento en Filosofía, puede articularse con una entrada privada semanal y un comentario docente quincenal."
+        "correct": "A",
+        "justification": "Una evidencia es cualquier producción o actuación del estudiante que permite mostrar lo que ha aprendido y contrastarlo posteriormente con los criterios de evaluación."
     },
     {
         "id": "TICS-T11-07",
         "num": 7,
-        "question": "¿Cuál es la diferencia entre una lista de verificación y una escala de observación?",
+        "question": "Si una docente quiere comprobar únicamente si el alumnado ha incluido portada y ha citado fuentes en un informe mediante una respuesta binaria (sí/no), ¿qué instrumento debe elegir?",
         "options": {
-            "A": "La lista describe niveles complejos de calidad por criterio, mientras que la escala solo registra asistencia.",
-            "B": "La lista se utiliza exclusivamente para coevaluar en grupo y la escala únicamente para la calificación final.",
-            "C": "La lista requiere puntuaciones ponderadas al 100 % y la escala carece de descriptores observables.",
-            "D": "La lista comprueba la presencia o ausencia de un rasgo, mientras que la escala distingue grados de desempeño."
+            "A": "Rúbrica holística",
+            "B": "Escala de valoración",
+            "C": "Lista de cotejo",
+            "D": "Rúbrica analítica"
         },
-        "correct": "D",
-        "justification": "Tanto las listas como las escalas permiten observar conductas y procesos, pero se diferencian en que la lista comprueba presencia o ausencia y la escala distingue grados."
+        "correct": "C",
+        "justification": "La lista de cotejo comprueba si un indicador o requisito mínimo se cumple o no mediante una respuesta binaria. La escala de valoración gradúa el indicador (por ejemplo, de 1 a 4) y las rúbricas describen niveles de desempeño."
     },
     {
         "id": "TICS-T11-08",
         "num": 8,
-        "question": "Según el modelo de Hattie y Timperley (2007) recogido en el material, ¿qué tres elementos debe articular una retroalimentación eficaz?",
+        "question": "Un profesor necesita valorar de forma rápida y global un gran número de trabajos emitiendo un único juicio de conjunto. ¿Qué instrumento resulta más adecuado?",
         "options": {
-            "A": "Meta, progreso y próximo paso (feed up, feed back y feed forward).",
-            "B": "Autoevaluación, coevaluación y heteroevaluación.",
-            "C": "Contexto, normativa y restricciones de privacidad.",
-            "D": "Planificación, recogida y calificación (plan, collect y grade)."
+            "A": "Rúbrica holística",
+            "B": "Rúbrica analítica",
+            "C": "Rúbrica de un solo punto",
+            "D": "Diario de aprendizaje"
         },
         "correct": "A",
-        "justification": "Hattie y Timperley (2007) estructuran el feedback en tres componentes: feed up (aclarar la meta), feed back (situar el progreso actual) y feed forward (indicar el próximo paso), requiriendo además que el alumnado tenga ocasión de aplicarlo."
+        "justification": "La rúbrica holística describe niveles para el trabajo en su conjunto y produce un único juicio global, siendo idónea para una valoración rápida de muchos trabajos."
     },
     {
         "id": "TICS-T11-09",
         "num": 9,
-        "question": "¿Qué diferencia existe entre una rúbrica analítica, una holística y una de punto único?",
+        "question": "¿Qué característica distingue a la rúbrica de un solo punto frente a la analítica y la holística?",
         "options": {
-            "A": "La analítica desglosa la valoración por criterios y niveles, la holística valora el trabajo en su conjunto y la de punto único describe el nivel esperado para comentar logros y mejoras.",
-            "B": "La analítica evalúa el conjunto globalmente, la holística desglosa por criterios y la de punto único asigna notas automáticas sin comentarios.",
-            "C": "La analítica solo sirve para autoevaluación, la holística requiere inteligencia artificial y la de punto único carece de criterios de evaluación.",
-            "D": "La analítica elimina los niveles de logro, la holística utiliza listas de presencia/ausencia y la de punto único obliga a ponderar cada fila."
+            "A": "Solo admite respuestas binarias de sí o no",
+            "B": "Define únicamente el nivel esperado con espacio lateral",
+            "C": "Asigna un único juicio global a toda la tarea",
+            "D": "Gradúa actitudes de nunca a siempre sin describirlas"
         },
-        "correct": "A",
-        "justification": "Según el glosario del material, la rúbrica analítica evalúa por criterio, la holística valora el conjunto globalmente y la de un solo punto se centra en describir el nivel esperado para comentar sobre él."
+        "correct": "B",
+        "justification": "La rúbrica de un solo punto define solo el nivel esperado y deja espacio a ambos lados para comentar qué falta y qué lo supera, lo que favorece el feedback personalizado."
     },
     {
         "id": "TICS-T11-10",
         "num": 10,
-        "question": "¿En qué consiste el procedimiento de validación y pilotaje de una rúbrica descrito en el material?",
+        "question": "Respecto a la escala de valoración como instrumento de evaluación, marca la CORRECTA:",
         "options": {
-            "A": "En someter la rúbrica a un generador de IA para que calcule automáticamente los pesos sin intervención docente.",
-            "B": "En que dos docentes corrijan 3 o 4 trabajos reales de distinto nivel, comparen resultados para calibrar descriptores y verifiquen con el grupo si se comprenden.",
-            "C": "En aplicar la rúbrica únicamente al finalizar el curso académico para comprobar si coincide con las notas de examen.",
-            "D": "En ocultar los descriptores al alumnado hasta el momento de la entrega para evitar que copien el modelo."
+            "A": "Describe en detalle cada nivel de desempeño por criterio.",
+            "B": "Comprueba la presencia o ausencia de requisitos mínimos.",
+            "C": "Recoge entradas privadas semanales sobre lo aprendido.",
+            "D": "Gradúa un indicador sin describir cada grado intermedio."
         },
-        "correct": "B",
-        "justification": "La validación y pilotaje consiste en que dos docentes corrijan 3 o 4 trabajos reales de distinto nivel y comparen resultados (calibración), además de consultar al alumnado qué descriptores no entiende y comprobar que la nota refleje el juicio global."
+        "correct": "D",
+        "justification": "La escala de valoración gradúa un indicador (por ejemplo, de 1 a 4 o de nunca a siempre) sin describir cada grado, resultando útil para observar con rapidez actitudes o procesos frecuentes."
     },
     {
         "id": "TICS-T11-11",
         "num": 11,
-        "question": "¿Cuáles son las cinco piezas recomendadas para redactar un prompt eficaz al generar una rúbrica con inteligencia artificial?",
+        "question": "Un estudiante mantiene un registro semanal privado donde responde qué ha aprendido, qué le ha costado y qué hará después, recibiendo comentarios docentes quincenales. ¿Qué instrumento está utilizando?",
         "options": {
-            "A": "Autor, fecha, licencia Creative Commons, escala numérica y bibliografía.",
-            "B": "Diagnóstico, seguimiento, calificación, ponderación y publicación.",
-            "C": "Contexto, tarea, normativa, formato y restricciones.",
-            "D": "Dominio institucional, permiso OAuth, hoja de cálculo, formulario y correo."
+            "A": "Diario de aprendizaje",
+            "B": "Portfolio digital",
+            "C": "Cuaderno digital",
+            "D": "Ticket de salida"
         },
-        "correct": "C",
-        "justification": "Para obtener un buen borrador de rúbrica mediante IA se deben incluir cinco piezas en el prompt: contexto (etapa, materia, país, edad), tarea, normativa (CE o RA), formato (tipo de tabla, criterios, niveles y pesos al 100 %) y restricciones (lenguaje claro, logros observables y sin datos personales)."
+        "correct": "A",
+        "justification": "El diario de aprendizaje recoge la reflexión periódica del estudiante sobre qué ha aprendido, qué dificultades ha encontrado y cuáles serán sus próximos pasos."
     },
     {
         "id": "TICS-T11-12",
         "num": 12,
-        "question": "Un departamento quiere usar el complemento CoRubrics en Hojas de cálculo de Google para evaluar un proyecto. ¿Qué requisito técnico y organizativo exige su configuración inicial?",
+        "question": "Según la investigación de Black y Wiliam sobre la evaluación formativa, marca la CORRECTA:",
         "options": {
-            "A": "Que el alumnado utilice cuentas personales de Gmail externas para garantizar el anonimato frente al centro.",
-            "B": "Que se instalen licencias de pago único en dispositivos iPad o Mac para almacenar los datos localmente.",
-            "C": "Que profesorado y alumnado empleen cuentas educativas del mismo dominio de Google Workspace y se verifique la autorización OAuth.",
-            "D": "Que la columna de pesos se sitúe siempre en la primera columna de la hoja «Alumnado» antes de crear el formulario."
+            "A": "Una nota numérica aislada mejora más que un comentario.",
+            "B": "Compartir los criterios previamente perjudica la autonomía.",
+            "C": "Un comentario sin nota suele ayudar más al aprendizaje.",
+            "D": "El feedback solo resulta útil al cerrar la evaluación final."
         },
         "correct": "C",
-        "justification": "CoRubrics requiere que tanto el alumnado como el profesorado usen cuentas educativas del mismo dominio de Google Workspace, comprobando si el administrador debe autorizar los permisos mediante OAuth (y en la hoja «Rúbrica», la columna de pesos va siempre al final)."
+        "justification": "Black y Wiliam (1998) destacan que compartir criterios e implicar al alumnado favorece la mejora y que un comentario sin nota suele ayudar más que una nota aislada."
     },
     {
         "id": "TICS-T11-13",
         "num": 13,
-        "question": "Tras procesar las respuestas en CoRubrics, ¿cómo organiza y comunica esta herramienta los resultados obtenidos?",
+        "question": "¿Cuál es la diferencia entre calibración y ponderación en la evaluación?",
         "options": {
-            "A": "Muestra por separado las medias de coevaluación, autoevaluación y evaluación docente, y envía por correo a cada alumno o grupo únicamente sus propios resultados.",
-            "B": "Funde todas las respuestas en una única nota media anónima y publica una tabla general compartida con toda la clase.",
-            "C": "Elimina las valoraciones del profesorado cuando difieren más de un punto respecto a la media de los compañeros.",
-            "D": "Exporta las calificaciones directamente a Moodle sin permitir añadir comentarios individualizados."
+            "A": "Calibrar unifica descriptores y ponderar define el peso porcentual.",
+            "B": "Calibrar asigna porcentajes y ponderar corrige trabajos reales.",
+            "C": "Calibrar es evaluar en FP y ponderar es evaluar en ESO.",
+            "D": "Calibrar es dar feedback y ponderar es redactar el prompt."
         },
         "correct": "A",
-        "justification": "Al procesar las respuestas, CoRubrics crea una hoja con fecha y hora que separa las medias de coevaluación, autoevaluación y evaluación del profesor, y al enviar resultados comunica a cada estudiante o grupo solo su propia información."
+        "justification": "La calibración unifica la interpretación de los descriptores entre docentes, mientras que la ponderación determina cuánto cuenta o qué peso tiene cada elemento en la nota."
     },
     {
         "id": "TICS-T11-14",
         "num": 14,
-        "question": "En relación con la protección de datos personales en la evaluación con TIC, ¿qué establecen el RGPD (art. 5.1.c) y la LOPDGDD (art. 5)?",
+        "question": "En el proceso de validación y pilotaje de una rúbrica, ¿qué procedimiento se recomienda?",
         "options": {
-            "A": "El RGPD obliga a publicar las rúbricas calificadas en abierto y la LOPDGDD exime de confidencialidad en entornos educativos.",
-            "B": "El RGPD autoriza subir fotografías identificables de menores a portfolios públicos y la LOPDGDD permite usar cualquier web gratuita sin revisar sus condiciones.",
-            "C": "El RGPD limita la recogida de datos a los estrictamente necesarios para el fin previsto y la LOPDGDD impone el deber de confidencialidad a quienes los traten.",
-            "D": "El RGPD prohíbe el uso de cuadernos digitales en centros públicos y la LOPDGDD exige consentimiento escrito para cada ticket de salida."
+            "A": "Que dos docentes corrijan varios trabajos reales y comparen",
+            "B": "Aplicarla directamente sin mostrarla antes al alumnado",
+            "C": "Eliminar los descriptores que el grupo no entienda bien",
+            "D": "Mantenerla fija sin permitir ediciones en hojas de cálculo"
         },
-        "correct": "C",
-        "justification": "El art. 5.1.c del RGPD establece el principio de minimización (limitar los datos a los necesarios para el fin previsto) y el art. 5 de la LOPDGDD impone el deber de confidencialidad a quienes intervienen en su tratamiento."
+        "correct": "A",
+        "justification": "Para validar y pilotar una rúbrica se recomienda que dos docentes corrijan 3 o 4 trabajos reales de distinto nivel y comparen resultados, además de preguntar al grupo si comprende los descriptores."
     },
     {
         "id": "TICS-T11-15",
         "num": 15,
-        "question": "Una profesora de Formación Profesional a distancia necesita que cada estudiante evalúe dos vídeos de sus compañeros comentando según criterios establecidos dentro del aula virtual del centro. Según la comparativa de herramientas del tema, ¿qué recurso integrado responde directamente a esta necesidad?",
+        "question": "¿Qué tres elementos componen el feedback eficaz según el modelo de Hattie y Timperley?",
         "options": {
-            "A": "Rubistar, porque permite organizar evaluaciones entre iguales en tiempo real.",
-            "B": "Google Classroom, porque incorpora de forma nativa la coevaluación automatizada entre compañeros.",
-            "C": "Quick Rubric, porque sincroniza automáticamente las coevaluaciones con el libro de calificaciones.",
-            "D": "La actividad Taller de Moodle, porque permite la evaluación entre iguales mediante rúbricas o guías."
+            "A": "Nota, comentario y sanción",
+            "B": "Criterio, evidencia y rúbrica",
+            "C": "Meta, progreso y próximo paso",
+            "D": "Inicio, desarrollo y calificación"
+        },
+        "correct": "C",
+        "justification": "El modelo de Hattie y Timperley (2007) distingue feed up (meta), feed back (progreso actual) y feed forward (próximo paso)."
+    },
+    {
+        "id": "TICS-T11-16",
+        "num": 16,
+        "question": "Cuando un docente adapta los medios y los tiempos de evaluación para un estudiante con necesidades específicas sin alterar el criterio de evaluación, está aplicando:",
+        "options": {
+            "A": "Ponderación diferenciada",
+            "B": "Evaluación sumativa alternativa",
+            "C": "Diseño Universal para el Aprendizaje",
+            "D": "Calibración de descriptores"
+        },
+        "correct": "C",
+        "justification": "El Diseño Universal para el Aprendizaje (DUA) permite variar los medios y los tiempos de expresión o evaluación sin cambiar el criterio que se valora."
+    },
+    {
+        "id": "TICS-T11-17",
+        "num": 17,
+        "question": "Sobre la redacción de un prompt para generar una rúbrica con inteligencia artificial, marca la INCORRECTA:",
+        "options": {
+            "A": "Es útil incluir los datos personales reales del alumnado.",
+            "B": "Conviene indicar el contexto, como la materia y el curso.",
+            "C": "Se debe precisar la tarea y copiar los criterios normativos.",
+            "D": "Hay que especificar el formato, niveles y pesos deseados."
+        },
+        "correct": "A",
+        "justification": "Entre las restricciones del prompt se exige lenguaje claro, logros observables y no incluir datos personales del alumnado, respetando la protección de datos."
+    },
+    {
+        "id": "TICS-T11-18",
+        "num": 18,
+        "question": "En relación con el uso de inteligencia artificial para evaluar resultados de aprendizaje, marca la CORRECTA:",
+        "options": {
+            "A": "Crear un borrador equivale legalmente a calificar automáticamente.",
+            "B": "La IA puede sustituir el juicio profesional en exámenes finales.",
+            "C": "El docente debe revisar, probar y compartir antes la rúbrica.",
+            "D": "Los sistemas de evaluación educativa están fuera de alto riesgo."
+        },
+        "correct": "C",
+        "justification": "La IA puede proponer un borrador de rúbrica, pero el docente debe revisarlo, probarlo y compartirlo antes de la tarea. Evaluar resultados de aprendizaje con IA se considera de alto riesgo, a diferencia de crear un borrador."
+    },
+    {
+        "id": "TICS-T11-19",
+        "num": 19,
+        "question": "¿Cuál es la principal función de CoRubrics como herramienta de evaluación?",
+        "options": {
+            "A": "Maquetar e imprimir rúbricas sin calcular calificaciones",
+            "B": "Combinar Hojas, Formularios y Gmail para evaluar en grupo",
+            "C": "Almacenar datos únicamente en el disco local del docente",
+            "D": "Generar borradores de rúbricas con inteligencia artificial"
+        },
+        "correct": "B",
+        "justification": "CoRubrics es un complemento gratuito de Hojas de cálculo de Google que combina Hojas, Formularios y Gmail para recoger autoevaluación, coevaluación y valoración docente, calcular resultados y enviarlos de forma privada."
+    },
+    {
+        "id": "TICS-T11-20",
+        "num": 20,
+        "question": "En la plantilla inicial de CoRubrics, ¿dónde debe colocarse la columna de pesos dentro de la hoja Rúbrica?",
+        "options": {
+            "A": "En la primera columna",
+            "B": "En una hoja separada",
+            "C": "Junto a cada estudiante",
+            "D": "Siempre al final"
         },
         "correct": "D",
-        "justification": "Según la tabla comparativa de plataformas y el ejemplo práctico de FP a distancia del documento, Moodle permite evaluar entre iguales mediante la actividad Taller (a diferencia de Classroom, Rubistar o Quick Rubric, donde la coevaluación no está integrada de ese modo)."
+        "justification": "En la hoja inicial 'Rúbrica' de CoRubrics se editan aspectos, puntuaciones y niveles, y la columna de pesos debe ir siempre al final."
+    },
+    {
+        "id": "TICS-T11-21",
+        "num": 21,
+        "question": "Una docente quiere usar CoRubrics para gestionar una coevaluación. ¿Qué requisito técnico deben cumplir las cuentas de alumnado y profesorado?",
+        "options": {
+            "A": "Desactivar la verificación en dos pasos del centro",
+            "B": "Crear una cuenta personal gratuita en Quick Rubric",
+            "C": "Tener instalada la aplicación de pago para iPad",
+            "D": "Usar cuentas educativas del mismo dominio Google Workspace"
+        },
+        "correct": "D",
+        "justification": "Para utilizar CoRubrics, alumnado y profesorado deben emplear cuentas educativas pertenecientes al mismo dominio de Google Workspace, comprobando los permisos OAuth con el administrador."
+    },
+    {
+        "id": "TICS-T11-22",
+        "num": 22,
+        "question": "Sobre las cuatro operaciones del menú de CoRubrics, marca la INCORRECTA:",
+        "options": {
+            "A": "Crear el formulario guarda este en la misma carpeta.",
+            "B": "Al procesar respuestas se mezclan todas las medias juntas.",
+            "C": "El enlace se distribuye al alumnado por correo electrónico.",
+            "D": "Cada alumno o grupo recibe únicamente sus resultados."
+        },
+        "correct": "B",
+        "justification": "Al procesar las respuestas del formulario en CoRubrics se crea una nueva hoja identificada con fecha y hora que muestra por separado las medias de coevaluación, autoevaluación y evaluación del profesor."
+    },
+    {
+        "id": "TICS-T11-23",
+        "num": 23,
+        "question": "Comparar la propia valoración con la del profesor en CoRubrics favorece principalmente:",
+        "options": {
+            "A": "La calibración normativa",
+            "B": "La metacognición",
+            "C": "La evaluación sumativa",
+            "D": "La ponderación global"
+        },
+        "correct": "B",
+        "justification": "Comparar la autoevaluación con la valoración docente favorece la metacognición, es decir, la reflexión del estudiante sobre cómo aprende."
+    },
+    {
+        "id": "TICS-T11-24",
+        "num": 24,
+        "question": "En una asignatura de Formación Profesional a distancia en Moodle, ¿qué actividad permite que cada estudiante revise y comente los vídeos de dos compañeros según unos criterios?",
+        "options": {
+            "A": "Cuestionario",
+            "B": "Portfolio",
+            "C": "Cuaderno digital",
+            "D": "Taller"
+        },
+        "correct": "D",
+        "justification": "En Moodle, la actividad 'Taller' es la que permite organizar la evaluación entre iguales (coevaluación) comentando por criterio los trabajos de otros estudiantes."
+    },
+    {
+        "id": "TICS-T11-25",
+        "num": 25,
+        "question": "Un profesor busca una aplicación de pago único para iPad y Mac que funcione como cuaderno de evaluación y guarde los datos localmente en el dispositivo. ¿Qué herramienta encaja mejor?",
+        "options": {
+            "A": "Additio App",
+            "B": "Quick Rubric",
+            "C": "Rubistar",
+            "D": "iDoceo"
+        },
+        "correct": "D",
+        "justification": "iDoceo es una aplicación de pago único para iPad y Mac que funciona como cuaderno con rúbricas y guarda los datos en el propio dispositivo."
+    },
+    {
+        "id": "TICS-T11-26",
+        "num": 26,
+        "question": "Sobre las herramientas de diseño y gestión de rúbricas, marca la CORRECTA:",
+        "options": {
+            "A": "Rubistar permite organizar coevaluaciones entre iguales.",
+            "B": "Google Classroom admite hasta 50 criterios y 10 niveles.",
+            "C": "Quick Rubric calcula medias y envía correos automáticos.",
+            "D": "Teams Tareas incluye coevaluación integrada por defecto."
+        },
+        "correct": "B",
+        "justification": "En Google Classroom las rúbricas son docentes, admiten hasta 50 criterios y 10 niveles, y se pueden reutilizar y exportar. Rubistar y Quick Rubric no realizan evaluación entre iguales ni calificaciones automáticas, y en Teams la coevaluación se organiza aparte."
+    },
+    {
+        "id": "TICS-T11-27",
+        "num": 27,
+        "question": "Antes de iniciar una coevaluación en el aula, ¿qué medida es imprescindible según las buenas prácticas de evaluación?",
+        "options": {
+            "A": "Ocultar cómo se calculará la nota para evitar sesgos",
+            "B": "Evitar que el alumnado participe en la revisión de criterios",
+            "C": "Publicar las notas de todo el grupo en una tabla abierta",
+            "D": "Practicar con ejemplos y explicar cómo se calculará la nota"
+        },
+        "correct": "D",
+        "justification": "Para coevaluar de forma rigurosa y justa es necesario practicar con ejemplos, proteger los datos personales y explicar de antemano cómo se calculará la nota."
+    },
+    {
+        "id": "TICS-T11-28",
+        "num": 28,
+        "question": "En cuanto al tratamiento de las calificaciones según el RGPD y la LOPDGDD, marca la CORRECTA:",
+        "options": {
+            "A": "Solo se aplican a imágenes, no a las notas escolares.",
+            "B": "Permiten difundir notas en abierto si mejora el esfuerzo.",
+            "C": "Exigen recoger lo mínimo y comunicarlo de forma privada.",
+            "D": "Prohíben usar cuadernos digitales en centros educativos."
+        },
+        "correct": "C",
+        "justification": "El RGPD y la LOPDGDD se aplican a las notas como datos personales, por lo que hay que recoger la información mínima necesaria y comunicar las calificaciones de forma privada."
+    },
+    {
+        "id": "TICS-T11-29",
+        "num": 29,
+        "question": "Si una docente desea elaborar un portfolio digital en FP con evidencias de empresa vinculadas al resultado de aprendizaje, ¿qué precaución de privacidad debe seguir?",
+        "options": {
+            "A": "Compartir el enlace abierto en redes sociales",
+            "B": "Evitar subir fotos de menores identificables",
+            "C": "Incluir los datos bancarios del centro de prácticas",
+            "D": "Sustituir las evidencias por una nota sin comentarios"
+        },
+        "correct": "B",
+        "justification": "En el portfolio digital de FP se incluyen evidencias de empresa vinculadas al RA, evitando siempre incluir fotos de menores identificables para proteger su privacidad."
+    },
+    {
+        "id": "TICS-T11-30",
+        "num": 30,
+        "question": "¿Cuál es la principal diferencia entre la evaluación sumativa y la evaluación formativa?",
+        "options": {
+            "A": "La sumativa usa rúbricas y la formativa solo exámenes.",
+            "B": "La sumativa es continua y la formativa es solo final.",
+            "C": "La formativa adapta la enseñanza y la sumativa califica.",
+            "D": "La formativa la exige la ley y la sumativa es opcional."
+        },
+        "correct": "C",
+        "justification": "La evaluación es formativa (para el aprendizaje) cuando la información recogida durante el proceso sirve para detectar dificultades y adaptar la enseñanza; la sumativa (del aprendizaje) se aplica al cerrar una etapa para valorar el grado de logro y calificar."
     }
 ]

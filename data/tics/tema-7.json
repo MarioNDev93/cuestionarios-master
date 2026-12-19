@@ -2,196 +2,391 @@
     {
         "id": "TICS-T7-01",
         "num": 1,
-        "question": "¿Con qué herramientas de inteligencia artificial cuenta la Universidad Miguel Hernández (UMH) mediante acuerdos institucionales para su comunidad?",
+        "question": "Un docente quiere que el alumnado genere imágenes o traduzca textos mediante instrucciones en lenguaje natural dentro de una conversación. ¿Qué herramienta básica describe esta situación?",
         "options": {
-            "A": "ChatGPT (OpenAI) y Claude (Anthropic)",
-            "B": "Copilot (Microsoft) y Gemini (Google)",
-            "C": "Perplexity y DeepSeek",
-            "D": "Copilot (Microsoft) y ChatGPT (OpenAI)"
+            "A": "Un detector de texto generado",
+            "B": "Un navegador con agente de voz",
+            "C": "Un chatbot generativo",
+            "D": "Un sistema de gestión del aprendizaje"
         },
-        "correct": "B",
-        "justification": "La Universidad Miguel Hernández (UMH) dispone de acuerdos institucionales para que su comunidad utilice Copilot (Microsoft) y Gemini (Google), acompañados de una guía de buenas prácticas."
+        "correct": "C",
+        "justification": "Un chatbot generativo responde a las instrucciones del usuario mediante una conversación y puede traducir un texto o generar una imagen según el prompt recibido. Los detectores solo clasifican textos por patrones, y un LMS sirve para alojar y gestionar cursos."
     },
     {
         "id": "TICS-T7-02",
         "num": 2,
-        "question": "Respecto a las herramientas vinculadas a la detección de textos generados por IA, ¿qué función específica realiza Uncheck.ai en comparación con ZeroGPT, QuillBot y Smodin?",
+        "question": "Si una universidad ofrece a su comunidad educativa dos chatbots específicos mediante acuerdos institucionales, ¿a qué dos herramientas se refiere el material de referencia?",
         "options": {
-            "A": "Analiza patrones estadísticos para detectar exclusivamente falsos positivos en trabajos académicos",
-            "B": "Verifica la autenticidad de las citas bibliográficas generadas por modelos de lenguaje",
-            "C": "Modifica un texto generado por IA para darle apariencia de escritura humana",
-            "D": "Compara simultáneamente el resultado de varios detectores para emitir un informe definitivo"
+            "A": "ChatGPT y Claude",
+            "B": "Perplexity y Grok",
+            "C": "Copilot y Gemini",
+            "D": "DeepSeek y MagicSchool"
         },
         "correct": "C",
-        "justification": "Mientras que ZeroGPT, QuillBot y Smodin buscan patrones de generación artificial en un texto, Uncheck.ai realiza la operación inversa: modifica un texto creado por IA para darle apariencia de escritura humana."
+        "justification": "La Universidad Miguel Hernández (UMH) cuenta con acuerdos para que su comunidad utilice Copilot (Microsoft) y Gemini (Google), además de una guía de buenas prácticas que también orienta otros niveles educativos."
     },
     {
         "id": "TICS-T7-03",
         "num": 3,
-        "question": "Un docente utiliza un detector de IA para revisar los ensayos de su alumnado y la herramienta marca como artificial una redacción escrita íntegramente por un estudiante. ¿Cómo se denomina este error?",
+        "question": "Una profesora sospecha que un trabajo ha sido redactado con IA y lo introduce en una plataforma para buscar patrones no evidentes a simple vista. ¿Qué tipo de herramienta está utilizando?",
         "options": {
-            "A": "Falso negativo",
-            "B": "Falso positivo",
-            "C": "Sesgo de confirmación algorítmica",
-            "D": "Alucinación de atribución"
+            "A": "Un asistente de diseño asistido",
+            "B": "Un detector de texto generado",
+            "C": "Un humanizador de texto",
+            "D": "Un generador de rutas de aprendizaje"
         },
         "correct": "B",
-        "justification": "Un falso positivo ocurre cuando un detector clasifica como artificial un texto redactado por un ser humano; por el contrario, un falso negativo sucede cuando clasifica como humano un texto generado por IA."
+        "justification": "Herramientas como ZeroGPT, QuillBot y Smodin son detectores que clasifican textos buscando patrones que pueden pasar inadvertidos en la lectura humana, aunque pueden equivocarse al atribuir la autoría."
     },
     {
         "id": "TICS-T7-04",
         "num": 4,
-        "question": "¿Cuál es el procedimiento indicado en el material para traducir un archivo PDF utilizando las herramientas de Documentos de Google?",
+        "question": "Marca la afirmación INCORRECTA respecto a las herramientas de detección y modificación de texto generado por IA:",
         "options": {
-            "A": "Subir el PDF a Gmail y seleccionar la opción de traducción directa en el menú del mensaje",
-            "B": "Abrir el PDF en Chrome y modificar el idioma predeterminado en Configuración",
-            "C": "Convertir primero el PDF en un documento de Google y usar el menú Herramientas > Traducir documento",
-            "D": "Importar el archivo en DeepL para transformarlo en formato editable antes de abrirlo en Drive"
+            "A": "ZeroGPT, QuillBot y Smodin buscan patrones en el texto",
+            "B": "Los detectores garantizan la autoría sin margen de error",
+            "C": "Uncheck.ai modifica textos de IA para parecer humanos",
+            "D": "Los detectores pueden equivocarse al atribuir la autoría"
         },
-        "correct": "C",
-        "justification": "Para traducir un PDF con Documentos de Google, el procedimiento descrito consiste en convertirlo previamente en un documento de Google y, una vez abierto en Drive, utilizar la ruta Herramientas > Traducir documento."
+        "correct": "B",
+        "justification": "Los detectores clasifican textos por patrones y pueden atribuir erróneamente la autoría en ambos sentidos; nunca garantizan el resultado sin margen de error."
     },
     {
         "id": "TICS-T7-05",
         "num": 5,
-        "question": "En el ámbito de la generación de imágenes mediante IA, ¿cuál de las siguientes herramientas se caracteriza por centrarse específicamente en el diseño de logotipos y marcas?",
+        "question": "Un estudiante introduce un borrador generado por IA en una web para que modifique su redacción y le dé apariencia de escritura humana. ¿Qué herramienta realiza exactamente esa función?",
         "options": {
-            "A": "Ideogram",
-            "B": "Looka",
-            "C": "Lovino",
-            "D": "Nano Banana"
+            "A": "ZeroGPT",
+            "B": "Smodin",
+            "C": "QuillBot",
+            "D": "Uncheck.ai"
         },
-        "correct": "B",
-        "justification": "Dentro de los generadores especializados citados en el material, Ideogram y Lovino se presentan como herramientas de creación de imágenes generales, mientras que Looka se centra específicamente en el diseño de logotipos y marcas."
+        "correct": "D",
+        "justification": "Uncheck.ai realiza la operación inversa a los detectores: modifica un texto generado por IA para darle apariencia de escritura humana. ZeroGPT, Smodin y QuillBot se emplean para detectar patrones."
     },
     {
         "id": "TICS-T7-06",
         "num": 6,
-        "question": "¿Qué diferencia fundamental existe entre el funcionamiento de RAG (Generación Aumentada por Recuperación) y el ajuste fino (fine-tuning)?",
+        "question": "¿En qué consiste el ajuste fino (fine-tuning) de un modelo de inteligencia artificial?",
         "options": {
-            "A": "RAG continúa el entrenamiento del modelo con ejemplos nuevos, mientras que el ajuste fino solo lee documentos externos sin modificar pesos",
-            "B": "RAG recupera fragmentos pertinentes de documentos seleccionados al elaborar cada respuesta, mientras que el ajuste fino continúa el entrenamiento del modelo para modificar su comportamiento",
-            "C": "RAG se utiliza exclusivamente para generar imágenes y audio, mientras que el ajuste fino se emplea únicamente en traducción automática",
-            "D": "RAG requiere programar redes neuronales desde cero, mientras que el ajuste fino funciona mediante instrucciones en lenguaje natural"
+            "A": "En continuar su entrenamiento con ejemplos de una tarea concreta",
+            "B": "En consultar documentos externos al elaborar cada respuesta",
+            "C": "En modificar un texto para darle apariencia de escritura humana",
+            "D": "En agrupar respuestas de exámenes para corregir con rapidez"
         },
-        "correct": "B",
-        "justification": "En RAG, el sistema recupera fragmentos pertinentes de las fuentes seleccionadas y los aporta como contexto al redactar cada respuesta; en cambio, el ajuste fino (fine-tuning) continúa el entrenamiento de un modelo ya entrenado con ejemplos concretos para modificar su comportamiento."
+        "correct": "A",
+        "justification": "El ajuste fino consiste en continuar el entrenamiento de un modelo ya entrenado con ejemplos de una tarea concreta para modificar su comportamiento. La consulta de documentos externos al generar cada respuesta corresponde al RAG."
     },
     {
         "id": "TICS-T7-07",
         "num": 7,
-        "question": "Dentro de la interfaz de Gemini Notebook, ¿en qué sección se generan resúmenes de audio o vídeo, mapas mentales, tarjetas didácticas y cuestionarios a partir de las fuentes?",
+        "question": "Marca la afirmación CORRECTA sobre la diferencia entre ajuste fino (fine-tuning) y RAG:",
         "options": {
-            "A": "Fuentes",
-            "B": "Conversación",
-            "C": "Studio",
-            "D": "Notas guardadas"
+            "A": "En RAG los documentos se consultan al elaborar cada respuesta",
+            "B": "En el ajuste fino se consultan documentos al responder",
+            "C": "RAG entrena desde cero el modelo con ejemplos específicos",
+            "D": "Ambos procesos impiden por completo el uso de fuentes"
         },
-        "correct": "C",
-        "justification": "El cuaderno de Gemini Notebook se divide en tres partes: Fuentes (para incorporar y seleccionar materiales), Conversación (para consultar síntesis y hacer preguntas) y Studio (para generar resúmenes de audio o vídeo, mapas mentales, tarjetas didácticas, cuestionarios, etc.)."
+        "correct": "A",
+        "justification": "Mientras el ajuste fino continúa el entrenamiento de un modelo con ejemplos concretos para adaptar su comportamiento, en RAG (generación aumentada por recuperación) los documentos se consultan e incorporan como contexto al elaborar cada respuesta."
     },
     {
         "id": "TICS-T7-08",
         "num": 8,
-        "question": "Un profesor desea transformar unos apuntes en formato texto en diagramas, esquemas y mapas conceptuales sin tener conocimientos avanzados de diseño gráfico. ¿Qué herramienta específica resulta más adecuada según el tema?",
+        "question": "Una docente quiere que el alumnado reciba una ruta de aprendizaje personalizada y tareas adaptadas a partir de un tema concreto. ¿Qué par de herramientas responde a esa necesidad?",
         "options": {
-            "A": "Napkin AI",
-            "B": "Gradescope",
-            "C": "Grammarly",
-            "D": "Summarizer"
+            "A": "ZeroGPT y Smodin",
+            "B": "Beautiful.ai y Gamma",
+            "C": "Gradescope y Course Box",
+            "D": "Tutor AI y MagicSchool"
         },
-        "correct": "A",
-        "justification": "Napkin AI está diseñada para visualizar ideas transformando un texto en diagramas, esquemas, mapas conceptuales o infografías sin requerir conocimientos avanzados de diseño."
+        "correct": "D",
+        "justification": "Tutor AI y MagicSchool personalizan el aprendizaje proponiendo una ruta adaptada a partir de un tema y generando tareas para recorrerla."
     },
     {
         "id": "TICS-T7-09",
         "num": 9,
-        "question": "¿Cómo agiliza la herramienta Gradescope el proceso de evaluación y corrección por parte del docente?",
+        "question": "Un profesor busca una herramienta que ofrezca cientos de diapositivas inteligentes y plantillas con diseño asistido para componer presentaciones visuales. ¿Cuál debería elegir?",
         "options": {
-            "A": "Redacta automáticamente rúbricas analíticas y genera situaciones de aprendizaje gamificadas",
-            "B": "Agrupa las respuestas de los exámenes subidos por el docente para que este las revise con mayor rapidez",
-            "C": "Corrige de forma autónoma ensayos largos sin necesidad de supervisión ni validación humana",
-            "D": "Detecta similitudes entre exámenes mediante patrones lingüísticos para emitir sanciones académicas"
+            "A": "Beautiful.ai",
+            "B": "Summarizer",
+            "C": "Napkin AI",
+            "D": "Gradescope"
         },
-        "correct": "B",
-        "justification": "Gradescope permite que el docente suba los exámenes realizados y utiliza la IA para agrupar las respuestas similares, facilitando así que el profesorado las revise y califique con mayor rapidez."
+        "correct": "A",
+        "justification": "Beautiful.ai está orientada al diseño de diapositivas y ofrece cientos de diapositivas inteligentes y plantillas con diseño asistido. Summarizer resume textos y Napkin AI transforma texto en diagramas o infografías."
     },
     {
         "id": "TICS-T7-10",
         "num": 10,
-        "question": "¿Qué característica define a Course Box dentro de las herramientas de IA aplicadas a la práctica docente?",
+        "question": "Si una alumna parte de unas notas o un documento y necesita convertirlo en una presentación editable exportable a PDF, PowerPoint o PNG, ¿qué herramienta encaja mejor?",
         "options": {
-            "A": "Crea rutas de aprendizaje adaptativas en tiempo real mientras el estudiante resuelve ejercicios de escritura",
-            "B": "Genera una estructura y borrador de contenidos de un curso que puede exportarse a un sistema de gestión del aprendizaje (LMS)",
-            "C": "Sintetiza textos extensos de forma gratuita y sin límite de palabras para presentarlos directamente en diapositivas",
-            "D": "Ofrece plantillas inteligentes con diseño asistido exclusivamente para mejorar el aspecto visual de presentaciones"
+            "A": "Grammarly",
+            "B": "Course Box",
+            "C": "Gamma",
+            "D": "EdutekaLab"
         },
-        "correct": "B",
-        "justification": "Course Box genera la estructura y un borrador de contenidos de un curso para que el docente lo revise y complete, permitiendo mantenerlo privado, hacerlo público, venderlo o exportarlo a un LMS."
+        "correct": "C",
+        "justification": "Gamma parte de un título, esquema, notas o documento para convertirlo en una presentación editable que se puede compartir en línea o exportar a PDF, PowerPoint o PNG."
     },
     {
         "id": "TICS-T7-11",
         "num": 11,
-        "question": "¿Cuál es la diferencia principal entre Gamma y Beautiful.ai en la creación de presentaciones educativas?",
+        "question": "Un estudiante necesita extraer las ideas centrales de un artículo largo, destacar frases y mostrar el resumen en diapositivas sin límite de palabras. ¿Qué herramienta cumple esta función?",
         "options": {
-            "A": "Beautiful.ai convierte textos en mapas conceptuales, mientras que Gamma corrige la gramática y el estilo de las diapositivas",
-            "B": "Beautiful.ai ofrece plantillas inteligentes con diseño asistido, mientras que Gamma genera una presentación editable a partir de un título, esquema, notas o documento",
-            "C": "Gamma solo permite visualizar presentaciones en línea, mientras que Beautiful.ai permite exportarlas a PDF, PowerPoint y PNG",
-            "D": "Beautiful.ai está orientada a la gamificación en el aula, mientras que Gamma se centra en la creación de cursos completos para LMS"
+            "A": "Megaprofe",
+            "B": "Summarizer",
+            "C": "Tutor AI",
+            "D": "Comet"
         },
         "correct": "B",
-        "justification": "Beautiful.ai se enfoca en el diseño de diapositivas mediante plantillas inteligentes con diseño asistido, mientras que Gamma convierte contenido (un título, esquema, notas o documento) en una presentación editable exportable a PDF, PowerPoint o PNG."
+        "justification": "Summarizer resume textos extrayendo ideas centrales, destaca frases y permite presentar el resumen en diapositivas; además, se describe como gratuito y sin límite de palabras."
     },
     {
         "id": "TICS-T7-12",
         "num": 12,
-        "question": "¿Qué función distingue al Modo de estudio de ChatGPT (Study Mode) frente a una búsqueda convencional o un navegador con asistente?",
+        "question": "¿Cuál es la función principal de Grammarly en el trabajo escrito del alumnado?",
         "options": {
-            "A": "Actúa directamente sobre las pestañas del navegador abriendo enlaces y rellenando formularios por el usuario",
-            "B": "Sintetiza resultados web ofreciendo una respuesta directa y cerrada a preguntas complejas de investigación",
-            "C": "Guía la comprensión como una tutoría, planteando preguntas, explicando paso a paso y comprobando lo entendido antes de avanzar",
-            "D": "Agrupa respuestas de cuestionarios de varios estudiantes para acelerar la calificación docente"
+            "A": "Agrupar exámenes escritos para agilizar su calificación",
+            "B": "Exportar cursos completos a un sistema LMS",
+            "C": "Ofrecer retroalimentación y sugerir cambios mientras escribe",
+            "D": "Transformar un texto largo en infografías y diagramas"
         },
         "correct": "C",
-        "justification": "El Modo de estudio de ChatGPT (Study Mode) está diseñado para guiar el aprendizaje como en una tutoría: plantea preguntas, ofrece explicaciones paso a paso y comprueba qué ha comprendido el estudiante antes de pasar al siguiente punto."
+        "justification": "Grammarly mejora la escritura ofreciendo retroalimentación en tiempo real mientras el estudiante redacta, con funciones generativas opcionales que sugieren ideas y cambios de redacción."
     },
     {
         "id": "TICS-T7-13",
         "num": 13,
-        "question": "¿Qué capacidades incorpora Comet, el navegador desarrollado por Perplexity?",
+        "question": "Un docente sin conocimientos avanzados de diseño quiere transformar un párrafo explicativo en un mapa conceptual, un esquema o una infografía. ¿Qué herramienta resulta más adecuada?",
         "options": {
-            "A": "Permite traducir documentos PDF de Drive sin necesidad de convertirlos previamente a formato editable",
-            "B": "Integra un asistente de texto y voz capaz de leer pestañas y ejecutar acciones como abrir enlaces o rellenar formularios",
-            "C": "Funciona como un detector de plagio que analiza patrones de escritura en tiempo real dentro del campus virtual",
-            "D": "Genera logotipos vectoriales y paquetes de identidad visual a partir de las búsquedas del usuario"
+            "A": "ZeroGPT",
+            "B": "Summarizer",
+            "C": "Grammarly",
+            "D": "Napkin AI"
         },
-        "correct": "B",
-        "justification": "Comet es un navegador con asistente de texto y voz que puede leer las pestañas abiertas y actuar siguiendo instrucciones del usuario, como abrir enlaces o rellenar formularios."
+        "correct": "D",
+        "justification": "Napkin AI sirve para visualizar ideas: transforma texto en diagramas, esquemas, mapas conceptuales o infografías sin requerir conocimientos avanzados de diseño."
     },
     {
         "id": "TICS-T7-14",
         "num": 14,
-        "question": "En el caso práctico con Gemini Notebook planteado en el material, ¿cuáles son los requisitos cuantitativos mínimos establecidos para elaborar el cuaderno propio?",
+        "question": "Tras realizar un examen escrito a tres grupos, un profesor sube las pruebas a una plataforma cuya IA agrupa las respuestas para corregirlas más rápido. ¿Qué herramienta está usando?",
         "options": {
-            "A": "Al menos 3 fuentes, 4 tipos de recursos, un cuestionario de 15 preguntas y 2 errores detectados",
-            "B": "Al menos 4 fuentes fiables en distintos formatos, 5 tipos de recursos, un cuestionario de 10 preguntas y 3 errores o aspectos mejorables identificados",
-            "C": "Al menos 5 fuentes en formato PDF, 3 tipos de recursos audiovisuales, un cuestionario de 10 preguntas y 5 fortalezas",
-            "D": "Al menos 4 fuentes web, 5 cuestionarios de 10 preguntas cada uno y 3 propuestas de mejora para el equipo propio"
+            "A": "Course Box",
+            "B": "Gradescope",
+            "C": "Beautiful.ai",
+            "D": "Gamma"
         },
         "correct": "B",
-        "justification": "Las cifras del reto exigen incorporar al menos 4 fuentes fiables en distintos formatos, generar 5 tipos de recursos (pódcast, mapa conceptual, infografía, tarjetas de estudio y cuestionario de 10 preguntas) e identificar al menos 3 errores, limitaciones o mejoras en el cuaderno propio."
+        "justification": "Gradescope agiliza la corrección: el docente sube los exámenes y la IA agrupa las respuestas para que el profesorado las revise con mayor rapidez."
     },
     {
         "id": "TICS-T7-15",
         "num": 15,
-        "question": "Durante la evaluación del caso práctico con Gemini Notebook, ¿qué criterio central debe prevalecer al valorar los materiales generados?",
+        "question": "Una formadora necesita generar la estructura y el borrador de un curso para después revisarlo, completarlo y exportarlo a un LMS. ¿Qué herramienta se ajusta a esta necesidad?",
         "options": {
-            "A": "La sofisticación estética y el atractivo visual de las infografías y presentaciones generadas",
-            "B": "La capacidad de los recursos para generar aprendizaje real por encima de su calidad visual por sí sola",
-            "C": "La rapidez con la que la herramienta genera las respuestas sin intervención ni revisión del alumnado",
-            "D": "El número total de fuentes cargadas en el cuaderno independientemente de su fiabilidad o formato"
+            "A": "Course Box",
+            "B": "EdutekaLab",
+            "C": "Napkin AI",
+            "D": "Tutor AI"
+        },
+        "correct": "A",
+        "justification": "Course Box genera una estructura y un borrador de contenidos que el docente revisa y completa; el curso puede ser público o privado, venderse o exportarse a un LMS."
+    },
+    {
+        "id": "TICS-T7-16",
+        "num": 16,
+        "question": "¿Qué aporta la herramienta Megaprofe al trabajo diario del profesorado?",
+        "options": {
+            "A": "Genera diagramas visuales a partir de notas breves",
+            "B": "Crea situaciones de aprendizaje, actividades, rúbricas y cuestionarios",
+            "C": "Actúa como navegador controlado por voz en pestañas",
+            "D": "Modifica textos de IA para simular escritura humana"
         },
         "correct": "B",
-        "justification": "El criterio central establecido para el caso práctico indica que la capacidad de los recursos para generar aprendizaje pesa más que su calidad visual por sí sola."
+        "justification": "Megaprofe reúne chatbots educativos y herramientas destinadas a crear situaciones de aprendizaje, actividades, rúbricas y cuestionarios."
+    },
+    {
+        "id": "TICS-T7-17",
+        "num": 17,
+        "question": "Marca la afirmación CORRECTA respecto a EdutekaLab:",
+        "options": {
+            "A": "Agrupa respuestas de exámenes escaneados para su corrección",
+            "B": "Se limita a detectar plagio en trabajos escritos",
+            "C": "Agrupa planificación de clases, gamificación, rúbricas y cursos",
+            "D": "Convierte enlaces web en presentaciones exportables a PNG"
+        },
+        "correct": "C",
+        "justification": "EdutekaLab agrupa herramientas de planificación personalizada de clases, gamificación, elaboración de rúbricas y creación, planificación y organización de cursos."
+    },
+    {
+        "id": "TICS-T7-18",
+        "num": 18,
+        "question": "Marca la afirmación INCORRECTA sobre las herramientas específicas para la docencia:",
+        "options": {
+            "A": "Gamma permite exportar presentaciones a PDF, PowerPoint o PNG",
+            "B": "Course Box permite exportar cursos creados a un LMS",
+            "C": "Summarizer extrae ideas centrales y las pasa a diapositivas",
+            "D": "Gradescope transforma textos en diagramas e infografías"
+        },
+        "correct": "D",
+        "justification": "Quien transforma textos en diagramas e infografías es Napkin AI, no Gradescope. Gradescope se utiliza para subir exámenes y agrupar respuestas agilizando la corrección."
+    },
+    {
+        "id": "TICS-T7-19",
+        "num": 19,
+        "question": "Una docente utiliza el Modo IA de Google para preparar una clase. ¿Cómo interviene la inteligencia artificial en esta herramienta?",
+        "options": {
+            "A": "Sintetiza información y responde conversacionalmente en la búsqueda",
+            "B": "Lee pestañas del navegador para rellenar formularios automáticamente",
+            "C": "Sustituye el diseño visual de diapositivas mediante plantillas",
+            "D": "Reescribe textos escolares para evitar detectores de plagio"
+        },
+        "correct": "A",
+        "justification": "En el Modo IA de Google, Gemini participa en la búsqueda sintetizando información, analizando datos y ofreciendo una respuesta directa y conversacional a preguntas complejas."
+    },
+    {
+        "id": "TICS-T7-20",
+        "num": 20,
+        "question": "Un usuario pide por voz a su navegador que lea las pestañas abiertas, busque un portátil con ciertas prestaciones y rellene un formulario. ¿Qué herramienta realiza estas acciones?",
+        "options": {
+            "A": "Gemini Notebook",
+            "B": "Comet (Perplexity)",
+            "C": "Study Mode de ChatGPT",
+            "D": "Modo IA de Google"
+        },
+        "correct": "B",
+        "justification": "Comet (de Perplexity) es un navegador con asistente de texto y voz que puede leer pestañas y actuar siguiendo instrucciones, como abrir enlaces o rellenar formularios."
+    },
+    {
+        "id": "TICS-T7-21",
+        "num": 21,
+        "question": "Si una herramienta plantea preguntas, explica paso a paso y comprueba qué ha entendido el estudiante antes de avanzar en el temario, ¿cuál es?",
+        "options": {
+            "A": "El Modo IA de Google",
+            "B": "El Modo de estudio de ChatGPT",
+            "C": "El navegador Comet de Perplexity",
+            "D": "La función de generación Nano Banana"
+        },
+        "correct": "B",
+        "justification": "El Modo de estudio de ChatGPT (Study Mode) guía la comprensión como una tutoría: plantea preguntas, explica paso a paso y verifica la comprensión del alumnado antes de continuar."
+    },
+    {
+        "id": "TICS-T7-22",
+        "num": 22,
+        "question": "¿Qué diferencia a Gemini Notebook de un chatbot generalista sin fuentes cargadas?",
+        "options": {
+            "A": "Elimina la necesidad de intervención o criterio docente",
+            "B": "Solo funciona para corregir exámenes escritos escaneados",
+            "C": "El docente selecciona las fuentes que sustentan las respuestas",
+            "D": "Impide generar cuestionarios o materiales de estudio"
+        },
+        "correct": "C",
+        "justification": "En Gemini Notebook, el docente selecciona las fuentes concretas que sustentan las respuestas y los materiales de estudio que se obtienen del cuaderno."
+    },
+    {
+        "id": "TICS-T7-23",
+        "num": 23,
+        "question": "¿Qué es el Procesamiento del Lenguaje Natural (PLN) según los conceptos básicos del uso de la IA en el aula?",
+        "options": {
+            "A": "Un sistema para gestionar cursos y matrículas escolares",
+            "B": "Un tipo de plantilla visual para diseñar diapositivas",
+            "C": "Un navegador web que abre enlaces mediante órdenes vocales",
+            "D": "Un ámbito cuya aplicación incluye la traducción automática"
+        },
+        "correct": "D",
+        "justification": "El PLN (procesamiento del lenguaje natural) es el campo vinculado al tratamiento computacional del lenguaje; la traducción automática es una de sus aplicaciones más directas."
+    },
+    {
+        "id": "TICS-T7-24",
+        "num": 24,
+        "question": "Cuando un docente da una misma instrucción (prompt) para crear una imagen en un chatbot generativo, ¿qué característica se destaca en el comportamiento del sistema?",
+        "options": {
+            "A": "Produce siempre exactamente el mismo archivo visual",
+            "B": "Solo devuelve esquemas en blanco y negro",
+            "C": "Bloquea la generación si no se adjuntan fuentes externas",
+            "D": "Una misma petición puede dar resultados distintos"
+        },
+        "correct": "D",
+        "justification": "El chatbot recibe una instrucción o prompt y, en el caso de la generación de imágenes, una misma petición puede dar resultados distintos en cada ejecución."
+    },
+    {
+        "id": "TICS-T7-25",
+        "num": 25,
+        "question": "¿Qué es Nano Banana dentro del ecosistema de herramientas presentadas para la práctica docente?",
+        "options": {
+            "A": "Un repositorio de cursos exportables a Moodle",
+            "B": "Un detector de textos escritos por inteligencia artificial",
+            "C": "Una función de generación de imágenes en Gemini",
+            "D": "Una aplicación para corregir faltas de ortografía"
+        },
+        "correct": "C",
+        "justification": "Nano Banana corresponde a la generación de imágenes en Gemini, destacada en el desarrollo del tema junto con el uso de prompts visuales."
+    },
+    {
+        "id": "TICS-T7-26",
+        "num": 26,
+        "question": "¿Qué significa el acrónimo LMS en el contexto de la creación de cursos con herramientas como Course Box?",
+        "options": {
+            "A": "Lenguaje de Modelado de Sistemas",
+            "B": "Sistema de gestión del aprendizaje",
+            "C": "Lista de Materiales Seleccionados",
+            "D": "Lectura Múltiple Supervisada"
+        },
+        "correct": "B",
+        "justification": "LMS corresponde a sistema de gestión del aprendizaje, la plataforma educativa a la que se puede exportar un curso creado con Course Box."
+    },
+    {
+        "id": "TICS-T7-27",
+        "num": 27,
+        "question": "En la evaluación de recursos generados con IA para el aula, ¿qué criterio debe pesar más que la calidad visual por sí sola?",
+        "options": {
+            "A": "La rapidez con la que se oculta la autoría",
+            "B": "El número de plantillas animadas que incluye la web",
+            "C": "La capacidad de los recursos para generar aprendizaje",
+            "D": "El volumen de texto generado sin revisión humana"
+        },
+        "correct": "C",
+        "justification": "El criterio central para valorar estos recursos es que su capacidad para generar aprendizaje pesa más que su calidad visual por sí sola."
+    },
+    {
+        "id": "TICS-T7-28",
+        "num": 28,
+        "question": "Marca la afirmación INCORRECTA respecto a las novedades de búsqueda, navegación y tutoría con IA:",
+        "options": {
+            "A": "Comet sirve exclusivamente para agrupar respuestas de exámenes",
+            "B": "Comet puede abrir enlaces y rellenar formularios siguiendo instrucciones",
+            "C": "El Modo de estudio de ChatGPT comprueba qué entiende el alumno",
+            "D": "El Modo IA de Google sintetiza datos en la búsqueda"
+        },
+        "correct": "A",
+        "justification": "Comet (Perplexity) es un navegador con asistente capaz de leer pestañas, abrir enlaces y rellenar formularios; agrupar respuestas de exámenes es la función de Gradescope."
+    },
+    {
+        "id": "TICS-T7-29",
+        "num": 29,
+        "question": "Una profesora diseña una actividad en la que su alumnado primero contrasta sus propios apuntes en un cuaderno de IA y luego revisa el trabajo de otro grupo. ¿Qué enfoque refleja esta dinámica?",
+        "options": {
+            "A": "Revisar el cuaderno propio y evaluar el aprendizaje ajeno",
+            "B": "Delegar toda la calificación final en un detector",
+            "C": "Sustituir las fuentes académicas por respuestas sin cita",
+            "D": "Ocultar la justificación pedagógica de los materiales"
+        },
+        "correct": "A",
+        "justification": "La dinámica del reto educativo combina revisar el cuaderno propio (detectando errores, limitaciones o mejoras) y evaluar el aprendizaje y los recursos de otro equipo."
+    },
+    {
+        "id": "TICS-T7-30",
+        "num": 30,
+        "question": "Marca la afirmación CORRECTA sobre la relación entre la tarea docente y las herramientas de IA:",
+        "options": {
+            "A": "La herramienta elegida obliga a cambiar el objetivo curricular",
+            "B": "Un detector basta por sí solo para probar el plagio",
+            "C": "El ajuste fino está confirmado en todas las plataformas",
+            "D": "La tarea docente determina qué herramienta de IA conviene usar"
+        },
+        "correct": "D",
+        "justification": "Es la tarea docente la que determina qué herramienta de IA conviene utilizar y cómo comprobar si el recurso ayuda a aprender. Además, el ajuste fino se plantea solo como hipótesis en algunas plataformas y los detectores pueden equivocarse."
     }
 ]

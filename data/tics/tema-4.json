@@ -2,261 +2,391 @@
     {
         "id": "TICS-T4-01",
         "num": 1,
-        "question": "¿Cuál es la diferencia terminológica que señala el material respecto a los términos «gamificación» y «ludificación» en relación con la Real Academia Española (RAE)?",
+        "question": "¿Qué significa que el resultado de un juego sea incierto?",
         "options": {
-            "A": "Ambos términos figuran en el diccionario de la RAE con idéntica acepción educativa",
-            "B": "«Gamificación» procede de gamification y no figura en la RAE, mientras que «ludificación» sí está recogida",
-            "C": "«Ludificación» es un anglicismo rechazado por la RAE, que recomienda exclusivamente «gamificación»",
-            "D": "Ninguno de los dos términos aparece en la RAE, aunque «jugar» incluye el sentido de ludificar"
+            "A": "La partida plantea obstáculos que el jugador debe superar para avanzar.",
+            "B": "El jugador recibe información sobre las consecuencias de sus últimas decisiones.",
+            "C": "El jugador conoce los límites que rigen las acciones de la partida.",
+            "D": "El desenlace depende de las decisiones, la habilidad o el azar."
         },
-        "correct": "B",
-        "justification": "El documento indica expresamente que «gamificación» procede del inglés gamification y no figura en el diccionario de la RAE, mientras que «ludificación» sí es una voz recogida por dicha institución."
+        "correct": "D",
+        "justification": "El resultado es incierto cuando lo que ocurra depende de cómo se juegue o del azar. Conocer las consecuencias de una decisión ya tomada corresponde a la retroalimentación."
     },
     {
         "id": "TICS-T4-02",
         "num": 2,
-        "question": "Según la clasificación de elementos de la gamificación recogida en el material, ¿a qué categoría pertenecen las emociones, las relaciones, la progresión y la narrativa?",
+        "question": "Un docente llama «superpoderes» a los ejercicios de un circuito. ¿Qué cambio introduciría una mecánica de juego vinculada al aprendizaje?",
         "options": {
-            "A": "Dinámicas, que responden a qué vive el alumnado durante la experiencia",
-            "B": "Mecánicas, que determinan las reglas y cómo funciona la actividad",
-            "C": "Componentes, que constituyen los elementos concretos que hacen visible el juego",
-            "D": "Recompensas sociales, que reconocen la aportación al grupo"
+            "A": "Desbloquear retos al dominar cada ejercicio.",
+            "B": "Decorar las fichas con emblemas de superhéroes.",
+            "C": "Asignar nombres de héroes a las estaciones.",
+            "D": "Presentar la rotación habitual como una aventura."
         },
         "correct": "A",
-        "justification": "Las dinámicas responden a la pregunta «¿Qué vive el alumnado?» e incluyen ejemplos como emociones, relaciones, progresión y narrativa; las mecánicas explican cómo funciona la actividad y los componentes son los elementos visibles."
+        "justification": "El dominio de un ejercicio pasa a ser la condición para acceder al siguiente reto. Cambiar los nombres o la decoración mantiene intacto el funcionamiento del circuito."
     },
     {
         "id": "TICS-T4-03",
         "num": 3,
-        "question": "En la teoría de la autodeterminación (SDT) de Edward Deci y Richard Ryan citada en el material, ¿cómo se favorece específicamente la necesidad psicológica básica de «competencia»?",
+        "question": "Sobre los elementos de la gamificación, marca la CORRECTA.",
         "options": {
-            "A": "Permitiendo al estudiante elegir libremente sus propias misiones o estrategias",
-            "B": "Fomentando la cooperación en misiones grupales con metas compartidas",
-            "C": "Ajustando la dificultad de las tareas y proporcionando información sobre los avances",
-            "D": "Utilizando clasificaciones públicas individuales que ordenen los puntos obtenidos"
+            "A": "Los avatares son dinámicas de la experiencia.",
+            "B": "La narrativa es una mecánica de la actividad.",
+            "C": "Las emociones son componentes visibles del juego.",
+            "D": "La cooperación es una mecánica de juego."
         },
-        "correct": "C",
-        "justification": "Según la tabla de la teoría de la autodeterminación, la necesidad de competencia («Soy capaz de mejorar») se favorece ajustando la dificultad y dando información sobre los avances, mientras que elegir misiones favorece la autonomía y cooperar favorece la relación."
+        "correct": "D",
+        "justification": "Las mecánicas organizan lo que hacen los participantes, como cooperar o competir. Las emociones y la narrativa son dinámicas, mientras que los avatares son componentes."
     },
     {
         "id": "TICS-T4-04",
         "num": 4,
-        "question": "De acuerdo con la descripción del estado de flujo o flow formulada por Mihály Csíkszentmihályi (1975), ¿qué consecuencia produce plantear un reto demasiado fácil respecto a las habilidades del alumnado?",
+        "question": "Una alumna empieza un reto por los puntos y sigue por curiosidad cuando ya no hay premios. ¿Cómo cambia su motivación?",
         "options": {
-            "A": "Genera ansiedad, frustración y abandono de la actividad",
-            "B": "Provoca aburrimiento y pérdida de interés en la tarea",
-            "C": "Favorece la inmersión intensa y la sensación de control",
-            "D": "Estimula la motivación intrínseca mediante la superación rápida"
+            "A": "Pasa de intrínseca a extrínseca.",
+            "B": "Sigue siendo intrínseca en ambas fases.",
+            "C": "Pasa de extrínseca a intrínseca.",
+            "D": "Sigue siendo extrínseca en ambas fases."
         },
-        "correct": "B",
-        "justification": "El modelo de flujo de Csíkszentmihályi establece que un reto demasiado fácil provoca aburrimiento y pérdida de interés, un reto demasiado difícil causa frustración, ansiedad y abandono, y solo un reto equilibrado favorece el flujo."
+        "correct": "C",
+        "justification": "Al principio la alumna actúa para obtener una recompensa externa. Después la mueve la curiosidad por la propia actividad, que es una fuente de motivación intrínseca."
     },
     {
         "id": "TICS-T4-05",
         "num": 5,
-        "question": "Un docente de Educación Física organiza seis estaciones de resistencia, coordinación y fuerza y les pone nombres de superhéroes, pero mantiene la misma rotación tradicional sin decisiones ni avances ligados al aprendizaje. Según los casos prácticos analizados en el material, ¿cómo debe valorarse esta propuesta?",
+        "question": "Según la teoría de la autodeterminación, marca la INCORRECTA.",
         "options": {
-            "A": "Como una gamificación completa basada en narrativa y componentes simbólicos",
-            "B": "Como un juego serio diseñado para entrenar habilidades físicas en un entorno controlado",
-            "C": "Como una actividad sin gamificación, ya que cambiar los nombres no introduce decisiones ni avances ligados al aprendizaje",
-            "D": "Como una simulación profesional equivalente a la práctica de protocolos técnicos"
+            "A": "Decidir qué misión realizar permite al alumnado ejercer su autonomía.",
+            "B": "Elegir entre varias estrategias refuerza la necesidad de relación.",
+            "C": "Comprobar los avances propios favorece la percepción de competencia.",
+            "D": "Cooperar para lograr una meta común favorece la relación."
         },
-        "correct": "C",
-        "justification": "En el caso 1 («Circuito de superhéroes»), el material concluye que no se aprecia gamificación porque llamar «superpoderes» a las estaciones no cambia la rotación ni introduce decisiones o avances ligados al aprendizaje."
+        "correct": "B",
+        "justification": "Elegir una estrategia permite al estudiante tomar decisiones y satisface su necesidad de autonomía. La relación se vincula con sentirse parte del grupo."
     },
     {
         "id": "TICS-T4-06",
         "num": 6,
-        "question": "En el diseño de una experiencia gamificada, ¿qué diferencia conceptual establece el material entre la «meta educativa» y la «meta del juego»?",
+        "question": "Una alumna que ya domina los retos empieza a aburrirse. ¿Qué ajuste favorecería que recuperase el estado de flujo?",
         "options": {
-            "A": "La meta educativa define el objetivo dentro de la historia y la meta del juego fija los criterios de evaluación",
-            "B": "La meta educativa concreta el aprendizaje previsto en la programación y la meta del juego plantea el objetivo dentro de la misión o desafío",
-            "C": "La meta educativa es opcional para el alumnado y la meta del juego es obligatoria para superar la asignatura",
-            "D": "La meta educativa se evalúa mediante puntos y la meta del juego exclusivamente mediante insignias simbólicas"
+            "A": "Reducir la dificultad para consolidar los aciertos.",
+            "B": "Aplazar los comentarios sobre errores hasta el final.",
+            "C": "Repetir los retos con recompensas más atractivas.",
+            "D": "Elevar la dificultad conforme mejoran sus habilidades."
         },
-        "correct": "B",
-        "justification": "El material distingue ambas metas indicando que la meta educativa define el aprendizaje previsto según los resultados de aprendizaje y criterios de evaluación, mientras que la meta del juego es el objetivo perseguido dentro de la historia o misión."
+        "correct": "D",
+        "justification": "Un reto demasiado fácil puede provocar aburrimiento. Para favorecer el flujo conviene equilibrar la dificultad con las habilidades y comunicar enseguida los aciertos y errores."
     },
     {
         "id": "TICS-T4-07",
         "num": 7,
-        "question": "¿Cuál es la «prueba de coherencia» que propone el material para verificar si una actividad gamificada está bien conectada con el currículo?",
+        "question": "¿Qué define la gamificación educativa?",
         "options": {
-            "A": "Comprobar si la narrativa resulta atractiva para la totalidad del alumnado del grupo",
-            "B": "Verificar si se puede ganar o superar la misión del juego sin demostrar el aprendizaje previsto",
-            "C": "Confirmar que todos los estudiantes obtienen al menos una insignia al finalizar la sesión",
-            "D": "Asegurar que el tiempo de juego no supera el tiempo dedicado a la explicación teórica"
+            "A": "Incorporar elementos de juego a tareas habituales.",
+            "B": "Recrear una situación profesional para ensayar protocolos.",
+            "C": "Calificar cada ejercicio con una puntuación numérica.",
+            "D": "Diseñar un juego completo para entrenar habilidades."
         },
-        "correct": "B",
-        "justification": "La prueba de coherencia consiste en preguntarse si se puede superar la misión del juego (por ejemplo, recuperar ecosistemas) sin realizar el aprendizaje previsto (investigar causas y justificar medidas); si es así, el diseño falla porque permite ganar sin demostrar lo aprendido."
+        "correct": "A",
+        "justification": "La gamificación integra elementos y técnicas de diseño de juegos en una actividad educativa para favorecer la motivación, el compromiso y el aprendizaje. Diseñar un juego con finalidad formativa corresponde al juego serio."
     },
     {
         "id": "TICS-T4-08",
         "num": 8,
-        "question": "Según la taxonomía revisada de Bloom (Anderson y Krathwohl, 2001) citada en el material para orientar la progresión de los retos, ¿qué proceso cognitivo ocupa el nivel superior de complejidad?",
+        "question": "La meta educativa es justificar medidas de conservación. Se puede salvar un bosque acumulando visitas virtuales. ¿Qué cambio alinearía ambas metas?",
         "options": {
-            "A": "Evaluar",
-            "B": "Analizar",
-            "C": "Crear",
-            "D": "Aplicar"
+            "A": "Desbloquear el bosque tras visitar cada zona.",
+            "B": "Exigir que se fundamenten las medidas elegidas.",
+            "C": "Premiar al equipo que complete antes las visitas.",
+            "D": "Dar más puntos por visitar zonas amenazadas."
         },
-        "correct": "C",
-        "justification": "El material señala que los seis procesos cognitivos de la taxonomía revisada de Bloom (2001), de menor a mayor complejidad, son recordar, comprender, aplicar, analizar, evaluar y crear, ocupando «crear» el nivel superior por encima de evaluar."
+        "correct": "B",
+        "justification": "La misión debe exigir que se demuestre el aprendizaje previsto. Acumular visitas permite ganar sin explicar por qué serían adecuadas las medidas de conservación."
     },
     {
         "id": "TICS-T4-09",
         "num": 9,
-        "question": "¿Qué criterio establece el material para utilizar adecuadamente los «logros» (achievements) en el seguimiento del progreso del alumnado?",
+        "question": "Varios alumnos investigan por separado y deben elaborar un único plan. Sobre la cooperación en este reto, marca la CORRECTA.",
         "options": {
-            "A": "Concederlos por la mera asistencia o participación general para mantener la motivación",
-            "B": "Utilizarlos únicamente para cuantificar acciones mediante una cifra numérica acumulada",
-            "C": "Exigir evidencias claras, observables y verificables que acrediten una competencia concreta",
-            "D": "Asignarlos exclusivamente a los tres primeros estudiantes que terminen cada reto"
+            "A": "La cooperación se demuestra sumando las notas de las entregas individuales.",
+            "B": "El equipo debe coordinar sus aportaciones para alcanzar una meta común.",
+            "C": "El reto se vuelve cooperativo al aumentar la complejidad de cada fase.",
+            "D": "El trabajo es cooperativo cuando cada estudiante comprueba su propio avance."
         },
-        "correct": "C",
-        "justification": "El documento establece que un logro reconoce un hito concreto e identifica lo aprendido, por lo que exige evidencias claras, observables y verificables, advirtiendo expresamente que asistir o participar no basta para acreditar una competencia."
+        "correct": "B",
+        "justification": "El reto cooperativo exige integrar las aportaciones en un resultado compartido. El aumento de la complejidad caracteriza al reto progresivo y la comprobación del avance propio es una finalidad del individual."
     },
     {
         "id": "TICS-T4-10",
         "num": 10,
-        "question": "En una experiencia gamificada, un estudiante demuestra dominar el análisis de textos y obtiene una insignia que, además de representar ese hito, le permite desbloquear una misión adicional a su elección. Según la distinción del material, ¿cómo se clasifican estos elementos?",
+        "question": "Una clase ya ha evaluado varias propuestas de conservación. ¿Qué tarea supone un paso más en la taxonomía revisada de Bloom?",
         "options": {
-            "A": "La insignia es una recompensa funcional y elegir la misión es una recompensa social",
-            "B": "La insignia es una recompensa simbólica y la posibilidad de elegir misión es una recompensa funcional",
-            "C": "Ambos elementos constituyen recompensas sociales porque reconocen su aportación al grupo",
-            "D": "La insignia es una dinámica de progresión y elegir misión es una mecánica de competición"
+            "A": "Explicar las medidas de cada propuesta.",
+            "B": "Aplicar un plan previamente elaborado por expertos.",
+            "C": "Diseñar un plan de conservación original.",
+            "D": "Comparar las causas de dos amenazas."
         },
-        "correct": "B",
-        "justification": "El material aclara explícitamente que el logro reconoce una competencia demostrada, la insignia que lo representa es una recompensa simbólica y la posibilidad de elegir otra misión o desbloquearla es una recompensa funcional."
+        "correct": "C",
+        "justification": "En la taxonomía revisada, crear ocupa un nivel superior a evaluar. Diseñar un plan original exige crear, mientras que ejecutar uno ya elaborado supone aplicar."
     },
     {
         "id": "TICS-T4-11",
         "num": 11,
-        "question": "Dado que una tabla de clasificación (leaderboard) pública y constante puede generar ansiedad o exclusión en quienes quedan atrás, ¿cuál de las siguientes opciones constituye una alternativa recomendada en el material?",
+        "question": "Al diseñar una experiencia gamificada, marca la INCORRECTA.",
         "options": {
-            "A": "Sustituir los puntos por penalizaciones individuales cada vez que se comete un error",
-            "B": "Aplicar el reconocimiento diversificado valorando capacidades distintas como creatividad o investigación",
-            "C": "Publicar únicamente la lista de los estudiantes con menor puntuación para incentivar su esfuerzo",
-            "D": "Eliminar cualquier tipo de retroalimentación sobre el progreso hasta el examen final"
+            "A": "La posición final acredita las competencias de cada participante.",
+            "B": "Los conocimientos previos orientan la dificultad de los desafíos.",
+            "C": "Los criterios de evaluación ayudan a concretar la meta educativa.",
+            "D": "Cada insignia debe indicar qué competencia se ha demostrado."
         },
-        "correct": "B",
-        "justification": "El material propone cuatro alternativas a los rankings públicos tradicionales: progreso individual, clasificación cooperativa, meta colectiva y reconocimiento diversificado (valorando capacidades distintas como creatividad, investigación o cooperación)."
+        "correct": "A",
+        "justification": "La posición en una clasificación indica un resultado relativo. El diseño debe permitir comprobar qué ha aprendido cada participante incluso cuando nadie gana."
     },
     {
         "id": "TICS-T4-12",
         "num": 12,
-        "question": "¿Cuál es la diferencia fundamental entre la gamificación y un juego serio (serious game) según el cuadro comparativo del documento?",
+        "question": "¿Qué distingue a un logro de los puntos y los niveles?",
         "options": {
-            "A": "La gamificación solo se aplica en educación formal y los juegos serios únicamente en marketing",
-            "B": "La gamificación incorpora elementos de juego a una actividad habitual, mientras que el juego serio se diseña como un juego con finalidad formativa",
-            "C": "Los juegos serios carecen de reglas y decisiones, mientras que la gamificación siempre emplea simuladores virtuales",
-            "D": "La gamificación busca entrenar habilidades en un entorno realista y el juego serio solo pretende otorgar premios"
+            "A": "Reconoce un hito concreto demostrado con evidencias.",
+            "B": "Cuantifica las acciones realizadas durante una misión.",
+            "C": "Ordena a los participantes por los resultados obtenidos.",
+            "D": "Sitúa al participante en una etapa del recorrido."
         },
-        "correct": "B",
-        "justification": "Según el cuadro comparativo, en la gamificación se diseña una actividad habitual a la que se incorporan elementos de juego para aumentar la motivación y participación, mientras que un juego serio es un juego completo con finalidad formativa donde se practican habilidades en un entorno realista y controlado."
+        "correct": "A",
+        "justification": "Un logro identifica algo concreto que el estudiante ha demostrado y orienta su siguiente esfuerzo. Los puntos cuantifican, los niveles indican etapas y la clasificación ordena a los participantes."
     },
     {
         "id": "TICS-T4-13",
         "num": 13,
-        "question": "Un docente desea emplear una herramienta digital para que su alumnado trabaje en grupo resolviendo acertijos y encadenando desafíos con el fin de «escapar» mediante una dinámica de escape room de aula. ¿Qué recurso de los analizados en el tema responde específicamente a este uso?",
+        "question": "Un equipo demuestra que sabe investigar. ¿Qué premio constituye una recompensa funcional?",
         "options": {
-            "A": "Quizlet",
-            "B": "Breakout EDU",
-            "C": "Socrative",
-            "D": "Mathway"
+            "A": "Un certificado de competencia en investigación.",
+            "B": "Una medalla por el trabajo realizado.",
+            "C": "Una insignia de excelencia en investigación.",
+            "D": "Acceso a nuevos recursos de investigación."
         },
-        "correct": "B",
-        "justification": "En la tabla de herramientas de gamificación, Breakout EDU se define específicamente como un escape room de aula en el que el equipo resuelve acertijos y encadena desafíos para «escapar»."
+        "correct": "D",
+        "justification": "Una recompensa funcional abre nuevas posibilidades dentro de la actividad, como utilizar recursos adicionales. La insignia, el certificado y la medalla representan el logro y son recompensas simbólicas."
     },
     {
         "id": "TICS-T4-14",
         "num": 14,
-        "question": "Antes de seleccionar una herramienta o recurso de gamificación para el aula, ¿qué cinco factores recomienda revisar previamente el material?",
+        "question": "Un docente elimina la clasificación general y distingue por separado la creatividad, la investigación y la cooperación. ¿Qué alternativa aplica?",
         "options": {
-            "A": "Coste de licencia, compatibilidad con iOS, número de avatares, estética visual y duración de la sesión",
-            "B": "Dificultades de aprendizaje o discapacidades, peso de la rapidez, competencia excesiva, variedad de preguntas y dependencia de internet",
-            "C": "Nivel educativo, tamaño del aula, disponibilidad de proyector, formación previa del centro y autorización familiar",
-            "D": "Número de insignias, longitud de la narrativa, idioma de la interfaz, exportación a PDF y uso de cámaras"
+            "A": "Meta colectiva",
+            "B": "Clasificación cooperativa",
+            "C": "Progreso individual",
+            "D": "Reconocimiento diversificado"
         },
-        "correct": "B",
-        "justification": "El documento señala explícitamente cinco factores a revisar antes de elegir una herramienta de gamificación: si hay dificultades de aprendizaje o discapacidades, si pesa demasiado la rapidez, si existe competencia excesiva, si hay variedad de preguntas y si se depende de la conexión a internet."
+        "correct": "D",
+        "justification": "El reconocimiento diversificado valora capacidades distintas. Una clasificación cooperativa ordenaría a los equipos por sus resultados conjuntos."
     },
     {
         "id": "TICS-T4-15",
         "num": 15,
-        "question": "¿Cómo distingue el material el «aprendizaje móvil» (m-learning) del «aprendizaje combinado» (blended learning)?",
+        "question": "¿Qué función cumple la narrativa en una experiencia gamificada?",
         "options": {
-            "A": "«Móvil» identifica el dispositivo empleado para aprender en cualquier lugar y momento, mientras que «combinado» indica la articulación de actividades presenciales y en línea",
-            "B": "«Móvil» se refiere exclusivamente al estudio autónomo fuera del centro y «combinado» al uso de tabletas dentro del aula",
-            "C": "«Móvil» exige conexión permanente a internet y «combinado» se realiza únicamente mediante materiales impresos",
-            "D": "«Móvil» es una metodología exclusiva de educación superior y «combinado» se restringe a educación secundaria"
+            "A": "Graduar la complejidad cognitiva de las tareas.",
+            "B": "Establecer qué acciones se permiten en la partida.",
+            "C": "Unir las tareas mediante una historia común.",
+            "D": "Comunicar los aciertos y errores tras cada intento."
         },
-        "correct": "A",
-        "justification": "El material aclara que el aprendizaje móvil integra teléfonos inteligentes y tabletas permitiendo aprender en cualquier lugar y momento, mientras que el aprendizaje combinado (blended learning) integra actividades presenciales y en línea en un mismo curso: «móvil» identifica el dispositivo y «combinado» cómo se articulan las modalidades."
+        "correct": "C",
+        "justification": "La narrativa da continuidad a las tareas y ayuda a entender qué propósito comparten. Su valor educativo depende de que facilite comprender y aplicar los contenidos."
     },
     {
         "id": "TICS-T4-16",
         "num": 16,
-        "question": "Respecto a las directrices de la UNESCO (2013) para las políticas de aprendizaje móvil, ¿qué discrepancia señala el documento entre el contenido visto en clase y la fuente original?",
+        "question": "En FP se ensaya un protocolo con roles profesionales, una lista de cotejo y comentarios finales. Marca la CORRECTA.",
         "options": {
-            "A": "La fuente original prohíbe el uso de teléfonos inteligentes en secundaria y las diapositivas lo recomiendan",
-            "B": "Las diapositivas recogen nueve directrices y omiten una décima propuesta de la UNESCO sobre usar los móviles para apoyar y formar al profesorado",
-            "C": "Las diapositivas incluyen doce directrices mientras que la UNESCO solo publicó cinco orientaciones generales",
-            "D": "La fuente original se centra únicamente en la compra de tabletas y las diapositivas solo abordan la igualdad de género"
+            "A": "Los roles permiten simular una situación profesional.",
+            "B": "La lista de cotejo funciona como clasificación pública.",
+            "C": "Los comentarios finales constituyen una recompensa funcional.",
+            "D": "El reparto de papeles establece niveles de dificultad."
         },
-        "correct": "B",
-        "justification": "El material destaca que el documento original de la UNESCO (2013) incluye diez directrices, mientras que las diapositivas de clase recogen nueve y omiten la distinción de usar los móviles para ofrecer apoyo y formación al profesorado (además de capacitarlo para enseñar con ellos)."
+        "correct": "A",
+        "justification": "Representar una situación profesional permite practicar el protocolo mediante una simulación. Ni la lista de cotejo ni los comentarios finales implican por sí mismos una mecánica de juego."
     },
     {
         "id": "TICS-T4-17",
         "num": 17,
-        "question": "Según la tabla de aplicaciones para aprender con dispositivos móviles incluida en el tema, ¿qué recurso se cita junto a Scratch como herramienta similar para aprender programación creando proyectos interactivos?",
+        "question": "El alumnado ya identifica tesis y detecta falacias. ¿Qué evidencia permitiría superar una misión de revisión del texto argumentativo propio?",
         "options": {
-            "A": "Blockly Games",
-            "B": "Duolingo",
-            "C": "Poll Everywhere",
-            "D": "MediaWiki"
+            "A": "Corregir los fallos y defender la tesis con argumentos.",
+            "B": "Enumerar las falacias que aparecen en un texto ajeno.",
+            "C": "Localizar la tesis y subrayar los argumentos del borrador.",
+            "D": "Enumerar los argumentos del borrador en el orden de aparición."
         },
         "correct": "A",
-        "justification": "En la sección de aplicaciones para aprender, se indica que Scratch facilita aprender programación creando juegos y proyectos interactivos, y se cita expresamente a Blockly Games como recurso similar."
+        "justification": "Revisar el texto propio exige corregir los fallos y fundamentar la tesis. Localizar la tesis o detectar falacias demuestra habilidades de fases anteriores."
     },
     {
         "id": "TICS-T4-18",
         "num": 18,
-        "question": "En el funcionamiento de una comunidad virtual educativa, ¿cuál se identifica como su objetivo principal y cuál como su factor clave de éxito?",
+        "question": "¿Qué caracteriza a un juego serio?",
         "options": {
-            "A": "El objetivo es la competición individual y el factor de éxito es la comunicación exclusivamente síncrona",
-            "B": "El objetivo es construir conocimiento colectivo y el factor de éxito es el sentimiento de pertenencia",
-            "C": "El objetivo es sustituir la docencia presencial y el factor de éxito es el anonimato de los participantes",
-            "D": "El objetivo es difundir revistas digitales y el factor de éxito es el uso de tableros de tareas"
+            "A": "Se incorporan insignias a una práctica de aula ya existente.",
+            "B": "Se otorgan puntos por completar los ejercicios habituales de clase.",
+            "C": "Se diseña para entrenar habilidades durante la propia partida.",
+            "D": "Se añaden misiones a las tareas habituales del curso."
         },
-        "correct": "B",
-        "justification": "El documento establece de forma directa que el objetivo de una comunidad virtual educativa es construir conocimiento colectivo y que su factor de éxito es el sentimiento de pertenencia, el cual favorece la implicación en el trabajo común."
+        "correct": "C",
+        "justification": "El juego serio se crea con una finalidad formativa y permite tomar decisiones y experimentar sus consecuencias en un entorno controlado. Las otras opciones describen elementos añadidos a tareas habituales."
     },
     {
         "id": "TICS-T4-19",
         "num": 19,
-        "question": "¿Cuál es la diferencia fundamental entre la comunicación síncrona y la comunicación asíncrona en los espacios colaborativos?",
+        "question": "Sobre los posibles beneficios de gamificar, marca la INCORRECTA.",
         "options": {
-            "A": "La comunicación síncrona solo utiliza texto escrito y la asíncrona emplea exclusivamente videoconferencia",
-            "B": "En la comunicación síncrona las personas coinciden en el tiempo, mientras que en la asíncrona pueden intervenir en momentos distintos",
-            "C": "La comunicación síncrona ocurre únicamente en redes sociales y la asíncrona solo en aplicaciones de mensajería instantánea",
-            "D": "En la comunicación síncrona no existe interacción entre docentes y alumnado, mientras que en la asíncrona sí"
+            "A": "Comunicar los errores durante la actividad permite corregirlos en ese momento.",
+            "B": "La comparación pública constante alivia la ansiedad de quienes quedan atrás.",
+            "C": "Fijar metas a corto plazo favorece la perseverancia en la tarea.",
+            "D": "Repetir una actividad de bajo riesgo reduce el miedo a equivocarse."
         },
         "correct": "B",
-        "justification": "Según la definición recogida en el material, en la comunicación síncrona las personas coinciden en el tiempo (como en un chat en directo o videoconferencia), mientras que en la asíncrona intervienen en momentos distintos (como publicar en un foro y responder más tarde)."
+        "justification": "La comparación pública constante puede generar ansiedad, exclusión y desmotivación en quienes suelen quedar atrás. La posibilidad de volver a intentarlo en un entorno de bajo riesgo ayuda a reducir el miedo al error."
     },
     {
         "id": "TICS-T4-20",
         "num": 20,
-        "question": "Un equipo de estudiantes necesita organizar las fases de un proyecto mediante tableros y tarjetas, debatir por canales temáticos separados y, finalmente, publicar el documento resultante en formato de revista digital. Según el tema, ¿qué secuencia de herramientas resulta más adecuada?",
+        "question": "Una profesora quiere organizar un escape room de aula. ¿Qué actividad encaja con ese diseño?",
         "options": {
-            "A": "Poll Everywhere para los tableros, Discord para las revistas y Kahoot! para los canales",
-            "B": "Trello para gestionar tareas con tarjetas, Slack para debatir por canales e Issuu para publicar el resultado",
-            "C": "Issuu para organizar tarjetas, Trello para encuestas anónimas y Slack para escribir en una wiki",
-            "D": "Telegram para tableros de proyecto, Wikiversity para canales de voz y Blooket para difundir catálogos"
+            "A": "Contestar preguntas de opción múltiple en directo.",
+            "B": "Competir en partidas con preguntas y azar.",
+            "C": "Practicar con tarjetas de memoria creadas en clase.",
+            "D": "Resolver en equipo acertijos encadenados para escapar."
+        },
+        "correct": "D",
+        "justification": "En un escape room, el equipo resuelve acertijos enlazados para alcanzar una salida común. Las preguntas con azar y competición corresponden a otra modalidad de juego en línea."
+    },
+    {
+        "id": "TICS-T4-21",
+        "num": 21,
+        "question": "Sobre el uso de herramientas de gamificación, marca la CORRECTA.",
+        "options": {
+            "A": "Breakout EDU combina preguntas y azar en partidas competitivas.",
+            "B": "Kahoot! centra el repaso en elaborar tarjetas de memoria.",
+            "C": "Socrative ofrece encuestas en tiempo real con retroalimentación inmediata.",
+            "D": "Quizlet organiza juegos de escape con acertijos encadenados para equipos."
+        },
+        "correct": "C",
+        "justification": "Socrative permite plantear cuestionarios y encuestas en tiempo real. Las tarjetas de memoria corresponden a Quizlet, los acertijos encadenados a Breakout EDU y la combinación de preguntas, azar y competición a Blooket."
+    },
+    {
+        "id": "TICS-T4-22",
+        "num": 22,
+        "question": "En un concurso, varios alumnos saben la respuesta, pero el tiempo se agota antes de que puedan marcarla. ¿Qué ajuste favorece la inclusión?",
+        "options": {
+            "A": "Ampliar el tiempo y priorizar los aciertos.",
+            "B": "Conceder puntos adicionales por cada acierto consecutivo.",
+            "C": "Reducir la penalización por cada respuesta incorrecta.",
+            "D": "Sustituir la clasificación individual por una de equipos."
+        },
+        "correct": "A",
+        "justification": "La rapidez puede convertirse en una barrera para demostrar el aprendizaje. Adaptar las reglas y el tiempo de respuesta permite que el conocimiento tenga más peso que la velocidad."
+    },
+    {
+        "id": "TICS-T4-23",
+        "num": 23,
+        "question": "¿Qué diferencia al aprendizaje móvil del combinado?",
+        "options": {
+            "A": "El aprendizaje combinado requiere que todos utilicen teléfonos inteligentes.",
+            "B": "El aprendizaje combinado se define por el uso de tabletas.",
+            "C": "El aprendizaje móvil se define por los dispositivos empleados.",
+            "D": "El aprendizaje móvil exige alternar clases presenciales y virtuales."
+        },
+        "correct": "C",
+        "justification": "El aprendizaje móvil integra teléfonos inteligentes o tabletas y permite aprender en distintos lugares y momentos. El combinado articula actividades presenciales y en línea, que pueden incluir el uso del móvil."
+    },
+    {
+        "id": "TICS-T4-24",
+        "num": 24,
+        "question": "Sobre las políticas de aprendizaje móvil, marca la INCORRECTA.",
+        "options": {
+            "A": "Conviene dar prioridad a los centros con mejor conexión previa.",
+            "B": "Conviene promover un uso seguro y saludable de la tecnología móvil.",
+            "C": "Conviene capacitar al profesorado para enseñar mediante el uso de móviles.",
+            "D": "Conviene adaptar los contenidos educativos al uso en dispositivos móviles."
+        },
+        "correct": "A",
+        "justification": "Las directrices proponen ampliar y mejorar la conectividad con criterios de equidad. Priorizar a los centros que ya tienen mejor conexión contradice el propósito de facilitar el acceso en condiciones de igualdad."
+    },
+    {
+        "id": "TICS-T4-25",
+        "num": 25,
+        "question": "Una alumna amplía el texto en la tableta y activa la lectura en voz alta. ¿Qué ventaja del aprendizaje móvil se aprecia directamente?",
+        "options": {
+            "A": "Evaluación inmediata del aprendizaje",
+            "B": "Colaboración entre los estudiantes",
+            "C": "Personalización del ritmo individual",
+            "D": "Accesibilidad de los recursos"
+        },
+        "correct": "D",
+        "justification": "Ampliar el texto o escuchar su lectura facilita el acceso al contenido. Ajustar el ritmo de trabajo es una forma distinta de personalizar el aprendizaje."
+    },
+    {
+        "id": "TICS-T4-26",
+        "num": 26,
+        "question": "Una docente selecciona aplicaciones para trabajar distintas habilidades. Marca la CORRECTA.",
+        "options": {
+            "A": "Con Mathway se practican vocabulario y gramática mediante juegos.",
+            "B": "Con Scratch se crean juegos y proyectos interactivos.",
+            "C": "Con Blockly Games se obtiene ayuda para resolver ecuaciones.",
+            "D": "Con Duolingo se aprende programación creando proyectos interactivos."
         },
         "correct": "B",
-        "justification": "El material distingue estas herramientas indicando que Trello sirve para organizar el trabajo con tableros y tarjetas, Slack para separar conversaciones y debatir por canales específicos, e Issuu para publicar y difundir revistas, libros o documentos digitales."
+        "justification": "Scratch y Blockly Games sirven para aprender programación mediante actividades interactivas. Mathway ayuda a resolver problemas matemáticos y ecuaciones, mientras que Duolingo permite practicar vocabulario y gramática."
+    },
+    {
+        "id": "TICS-T4-27",
+        "num": 27,
+        "question": "Sobre las comunidades virtuales educativas, marca la INCORRECTA.",
+        "options": {
+            "A": "El trabajo compartido permite construir conocimiento entre los miembros de la comunidad.",
+            "B": "La interacción en línea favorece la participación de los miembros del grupo.",
+            "C": "El sentimiento de pertenencia favorece la implicación en el trabajo común.",
+            "D": "El sentimiento de pertenencia constituye la finalidad última de la comunidad."
+        },
+        "correct": "D",
+        "justification": "La finalidad de la comunidad es construir conocimiento colectivo. El sentimiento de pertenencia es un factor de éxito porque favorece la implicación de sus miembros."
+    },
+    {
+        "id": "TICS-T4-28",
+        "num": 28,
+        "question": "Una clase debate por chat en directo y después responde en un foro durante la semana. ¿Qué secuencia de comunicación sigue?",
+        "options": {
+            "A": "Primero asíncrona y después síncrona.",
+            "B": "Primero síncrona y después asíncrona.",
+            "C": "Ambas actividades son de comunicación asíncrona.",
+            "D": "Ambas actividades son de comunicación síncrona."
+        },
+        "correct": "B",
+        "justification": "En el chat en directo los participantes coinciden en el tiempo. En el foro pueden intervenir en momentos distintos, por lo que la segunda actividad es asíncrona."
+    },
+    {
+        "id": "TICS-T4-29",
+        "num": 29,
+        "question": "Un grupo quiere redactar una revista en común y después difundir el número terminado. ¿Qué secuencia de herramientas encaja mejor?",
+        "options": {
+            "A": "Redactar en Issuu y publicar en una wiki.",
+            "B": "Redactar en Trello y publicar en una wiki.",
+            "C": "Redactar en una wiki y publicar en Issuu.",
+            "D": "Redactar en una wiki y publicar en Trello."
+        },
+        "correct": "C",
+        "justification": "Una wiki permite que varias personas creen y editen la información. Issuu facilita la publicación y difusión de revistas y otros documentos digitales. Los tableros de Trello sirven para organizar las tareas del proyecto."
+    },
+    {
+        "id": "TICS-T4-30",
+        "num": 30,
+        "question": "Un equipo quiere separar los debates por proyectos y consultar a la clase de forma anónima y sin cuenta. Marca la CORRECTA.",
+        "options": {
+            "A": "Poll Everywhere organiza los canales y Trello permite realizar la consulta.",
+            "B": "Slack permite crear canales y Poll Everywhere recoge respuestas anónimas.",
+            "C": "Telegram permite consultar sin cuenta y Poll Everywhere organiza los canales.",
+            "D": "Trello separa los debates por canales y Slack recoge respuestas sin cuenta."
+        },
+        "correct": "B",
+        "justification": "Slack organiza las conversaciones en canales específicos para temas y proyectos. Poll Everywhere permite responder de forma anónima y sin cuenta desde el móvil, la tableta o el ordenador."
     }
 ]
