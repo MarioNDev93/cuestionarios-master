@@ -2,261 +2,391 @@
     {
         "id": "SFE-T4-01",
         "num": 1,
-        "question": "¿Por qué se afirma que la influencia educativa de la familia es especialmente intensa en comparación con la del profesorado?",
+        "question": "¿Cuál es el primer agente de socialización en el que el niño aprende normas, valores y formas de relación?",
         "options": {
-            "A": "Porque la familia transmite exclusivamente normas formales y contenidos académicos estructurados.",
-            "B": "Porque la familia constituye el segundo agente socializador tras la escuela en la construcción de la identidad.",
-            "C": "Porque los hijos suelen identificarse con sus progenitores y comparten con ellos más tiempo que con los docentes.",
-            "D": "Porque las relaciones familiares se basan únicamente en el afecto y carecen de normas organizativas."
+            "A": "La escuela infantil",
+            "B": "La familia",
+            "C": "El grupo de iguales",
+            "D": "Los medios de comunicación"
         },
-        "correct": "C",
-        "justification": "Los hijos suelen identificarse con sus progenitores, a veces de forma inconsciente, y comparten con ellos más tiempo que con el profesorado, lo que hace que su influencia educativa sea especialmente intensa."
+        "correct": "B",
+        "justification": "La familia es el primer espacio de encuentro social del niño, donde adquiere normas de conducta, valores, hábitos y habilidades para relacionarse socialmente. Junto con la escuela, que es el segundo agente socializador destacado, forma el binomio familia-escuela."
     },
     {
         "id": "SFE-T4-02",
         "num": 2,
-        "question": "Desde la mirada sociológica sobre la familia, ¿cuál es el objeto de estudio de la perspectiva microsociológica?",
+        "question": "Si una pareja mantiene una relación estable pero decide no convivir habitualmente bajo el mismo techo, ¿qué modelo familiar conforma?",
         "options": {
-            "A": "El análisis de las estructuras familiares y sus grandes transformaciones históricas.",
-            "B": "La función de la familia como organismo político al servicio de la ciudad y los ciudadanos.",
-            "C": "El estudio de las interacciones y relaciones que se producen dentro de la familia.",
-            "D": "La clasificación estadística de los distintos tipos de hogares según su extensión."
+            "A": "Unión de hecho",
+            "B": "Familia extensa",
+            "C": "Familia nuclear",
+            "D": "Pareja LAT"
         },
-        "correct": "C",
-        "justification": "La perspectiva microsociológica se centra en las interacciones y relaciones que tienen lugar en el interior de la familia, mientras que la macrosociológica la estudia como institución social, sus estructuras y transformaciones."
+        "correct": "D",
+        "justification": "Las parejas LAT se definen como relaciones estables sin convivencia habitual bajo el mismo techo. Por el contrario, la unión de hecho implica un proyecto de vida común y convivencia sin matrimonio."
     },
     {
         "id": "SFE-T4-03",
         "num": 3,
-        "question": "¿Qué planteamiento central sobre el matrimonio introducen Marx y Engels (1848)?",
+        "question": "¿En qué consiste la función asistencial de la familia?",
         "options": {
-            "A": "Su concepción como un organismo exclusivamente político y jurídico al margen del afecto.",
-            "B": "El paso de entenderlo como unión de dos bienes a concebirlo como unión de dos corazones basada en la libertad.",
-            "C": "La necesidad de mantener la simbiosis entre la familia y la comunidad tradicional.",
-            "D": "La supremacía de la regulación de clase sobre cualquier vínculo emocional entre los cónyuges."
+            "A": "En ofrecer atención especial ante un problema o necesidad específica",
+            "B": "En poner recursos en común para cubrir la alimentación básica",
+            "C": "En transmitir creencias culturales y normas de conducta",
+            "D": "En proporcionar consuelo y apoyo emocional cotidiano"
         },
-        "correct": "B",
-        "justification": "Marx y Engels (1848) destacan que el amor debe ocupar un lugar central, de modo que el matrimonio deja de entenderse como la unión de dos bienes y pasa a concebirse como la unión de dos corazones basada en la libertad."
+        "correct": "A",
+        "justification": "La función asistencial consiste en ofrecer atención y ayuda especiales cuando algún miembro presenta un problema o necesidad específica. La puesta en común de recursos corresponde a la función económica, el apoyo emocional a la afectiva y la transmisión de valores a la socializadora."
     },
     {
         "id": "SFE-T4-04",
         "num": 4,
-        "question": "Según Philippe Ariès, ¿qué rasgo caracteriza a la familia durante la Edad Media y el Antiguo Régimen?",
+        "question": "Unos progenitores muestran afecto explícito, dialogan con su hijo y razonan las normas, pero mantienen un control firme y exigente sobre su cumplimiento. ¿Qué estilo educativo aplican?",
         "options": {
-            "A": "El predominio de la intimidad afectiva estrecha entre los cónyuges y hacia los hijos.",
-            "B": "La ausencia de predominio de la intimidad afectiva, existiendo distancia en la pareja y entre padres e hijos.",
-            "C": "La separación radical entre la esfera familiar privada y la intervención del Estado.",
-            "D": "El nacimiento de la sociología de la familia para racionalizar las relaciones domésticas."
+            "A": "Democrático",
+            "B": "Autoritario",
+            "C": "Permisivo",
+            "D": "Negligente"
         },
-        "correct": "B",
-        "justification": "Según Philippe Ariès, en la Edad Media y el Antiguo Régimen no predomina la intimidad afectiva entre los miembros de la familia, alcanzando la distancia tanto a la pareja como a las relaciones entre padres e hijos."
+        "correct": "A",
+        "justification": "El estilo democrático combina niveles altos tanto en la dimensión de afecto y comunicación como en la de control y disciplina, ejerciendo la exigencia mediante el diálogo y el razonamiento."
     },
     {
         "id": "SFE-T4-05",
         "num": 5,
-        "question": "¿Qué autor del siglo XIX definió a la familia como el «verdadero elemento sociológico» y la sociedad más pequeña, considerándola fuente del orden social?",
+        "question": "Respecto al concepto de familia como agente socializador, marca la afirmación INCORRECTA:",
         "options": {
-            "A": "Lewis Henry Morgan",
-            "B": "John Locke",
-            "C": "Frédéric Le Play",
-            "D": "Auguste Comte"
+            "A": "Es una institución básica presente en todas las sociedades",
+            "B": "Presenta una única forma histórica y una definición universal",
+            "C": "Influye de forma intensa porque los hijos se identifican con sus progenitores",
+            "D": "Sus formas varían según la época, la cultura y el contexto social"
         },
-        "correct": "D",
-        "justification": "Auguste Comte define la familia como el «verdadero elemento sociológico» y la sociedad más pequeña, situándola como fuente y elemento del orden social."
+        "correct": "B",
+        "justification": "No existe una única forma histórica ni una definición universal de familia; por ello, resulta más adecuado hablar de familias en plural y atender también a sus funciones y relaciones."
     },
     {
         "id": "SFE-T4-06",
         "num": 6,
-        "question": "Según los indicadores demográficos de España recogidos en el material (serie 1976-2021), ¿qué tendencia se observa respecto a los hijos de madre no casada?",
+        "question": "Si una adulta se encarga simultáneamente del cuidado de sus hijos menores y de la atención a sus padres mayores, ¿a qué concepto corresponde esta situación?",
         "options": {
-            "A": "Un descenso progresivo desde casi la mitad de los nacimientos en 1976 hasta situarse por debajo del 3 % en 2021.",
-            "B": "Un incremento continuado que pasa del 2,15 % en 1976 al 49,25 % en 2021.",
-            "C": "Un mantenimiento estable en torno al 10 % durante todo el periodo analizado.",
-            "D": "Un aumento brusco hasta 1990 seguido de una caída constante hasta 2021."
+            "A": "Generación sándwich",
+            "B": "Segunda transición demográfica",
+            "C": "Desfamiliarización social",
+            "D": "Sociedad post-materialista"
         },
-        "correct": "B",
-        "justification": "La tabla de indicadores demográficos de España muestra que el porcentaje de hijos de madre no casada aumenta de forma continua desde el 2,15 % en 1976, pasando por el 9,60 % en 1990 y el 34,48 % en 2009, hasta alcanzar el 49,25 % en 2021."
+        "correct": "A",
+        "justification": "La generación sándwich es la denominación aplicada a las personas adultas que atienden a la vez a sus descendientes y a sus progenitores mayores."
     },
     {
         "id": "SFE-T4-07",
         "num": 7,
-        "question": "¿Cuál de los siguientes rasgos forma parte de la teoría de la segunda transición demográfica formulada por Lesthaeghe (1995)?",
+        "question": "En el proceso de socialización familiar, ¿a qué responde la dimensión denominada «aspecto formal o disciplina familiar»?",
         "options": {
-            "A": "El adelanto de la edad al primer matrimonio y el aumento de la fecundidad tradicional.",
-            "B": "La consolidación exclusiva de la familia nuclear moderna parsoniana frente a otras formas.",
-            "C": "El incremento simultáneo de las tasas brutas de mortalidad y nupcialidad en sociedades occidentales.",
-            "D": "El descenso y retraso de la nupcialidad y la fecundidad junto con el aumento de separaciones y divorcios."
+            "A": "A qué valores y normas culturales se transmiten",
+            "B": "A qué nivel socioeconómico posee la familia",
+            "C": "A cómo se transmiten los contenidos educativos",
+            "D": "A cuántas generaciones conviven en el hogar"
         },
-        "correct": "D",
-        "justification": "Lesthaeghe (1995) explica que la segunda transición demográfica en sociedades con bajas tasas de natalidad y mortalidad incluye el descenso y retraso de la nupcialidad y la fecundidad, la decisión de no casarse o no tener hijos, el aumento de separaciones y divorcios y una mayor visibilidad de diversas formas familiares."
+        "correct": "C",
+        "justification": "El proceso de socialización tiene dos dimensiones inseparables: el contenido (qué se socializa) y el aspecto formal o disciplina familiar (cómo se socializa mediante normas, supervisión, diálogo y prácticas educativas)."
     },
     {
         "id": "SFE-T4-08",
         "num": 8,
-        "question": "De acuerdo con Del Campo (2004), ¿qué valores prioriza la sociedad post-materialista con la que se relacionan las transformaciones familiares actuales?",
+        "question": "Un alumno se muestra alegre y creativo en clase, pero presenta escaso autocontrol y dificultades para respetar los límites. ¿Qué estilo educativo predomina probablemente en su casa?",
         "options": {
-            "A": "La obediencia jerárquica, la división rígida de roles y la autoridad patriarcal.",
-            "B": "La acumulación patrimonial, la homogeneidad institucional y la indisolubilidad marital.",
-            "C": "La autoexpresión, la tolerancia, la igualdad, la libertad y la calidad de vida.",
-            "D": "La subordinación de la autonomía individual a las normas de la comunidad local."
+            "A": "Democrático",
+            "B": "Permisivo",
+            "C": "Autoritario",
+            "D": "Negligente"
         },
-        "correct": "C",
-        "justification": "Del Campo (2004) relaciona las transformaciones familiares con una sociedad post-materialista que prioriza valores como la autoexpresión, la tolerancia, la igualdad, la libertad y la calidad de vida."
+        "correct": "B",
+        "justification": "El estilo permisivo combina alto afecto y comunicación con bajas exigencias y escasa supervisión de normas, lo que suele asociarse con hijos alegres y creativos pero con escaso autocontrol."
     },
     {
         "id": "SFE-T4-09",
         "num": 9,
-        "question": "¿Cómo se define el concepto de pareja LAT (Living Apart Together) según el glosario del material?",
+        "question": "Cuando los hijos reciben apoyo financiero de sus padres adultos ante una situación de desempleo, ¿qué función familiar está operando principalmente?",
         "options": {
-            "A": "Una relación estable sin convivencia habitual bajo el mismo techo.",
-            "B": "Una pareja con proyecto de vida común que convive bajo el mismo techo sin haber contraído matrimonio.",
-            "C": "Una familia extensa en la que conviven tres generaciones en el mismo domicilio.",
-            "D": "Una unión reconstruida tras un proceso de separación o divorcio con hijos previos."
+            "A": "Función afectiva",
+            "B": "Función socializadora",
+            "C": "Función económica",
+            "D": "Función reproductiva"
         },
-        "correct": "A",
-        "justification": "El material define la pareja LAT como una relación estable en la que sus miembros no mantienen convivencia habitual bajo el mismo techo, diferenciándola de la unión de hecho."
+        "correct": "C",
+        "justification": "La función económica consiste en poner recursos en común y cubrir necesidades básicas, incluyendo el apoyo financiero a hijos adultos y actuando como red de protección ante el desempleo o la discapacidad."
     },
     {
         "id": "SFE-T4-10",
         "num": 10,
-        "question": "Respecto al debate sobre la «desfamiliarización», ¿qué postura sostiene Beck-Gernsheim (2003)?",
+        "question": "¿Qué caracteriza a la perspectiva de la microsociología en el estudio de la familia?",
         "options": {
-            "A": "Considera que la pérdida de hegemonía del modelo tradicional provoca el colapso de la cohesión social.",
-            "B": "Defiende el retorno a la división rígida de roles por género para garantizar la estabilidad infantil.",
-            "C": "Valora positivamente la transformación por el abanico de posibilidades que abre en las formas de convivencia.",
-            "D": "Sostiene que la estructura familiar tradicional es el único factor que garantiza el ajuste psicosocial."
+            "A": "Analiza la familia como institución y estructura social",
+            "B": "Examina la evolución legislativa del derecho al matrimonio",
+            "C": "Estudia las relaciones y las interacciones internas familiares",
+            "D": "Mide las tasas demográficas de natalidad y fecundidad"
         },
         "correct": "C",
-        "justification": "En el debate sobre la desfamiliarización, Beck-Gernsheim (2003) valora positivamente la transformación familiar debido al abanico de posibilidades que abre, debilitando el papel del patriarca y la división rígida de roles."
+        "justification": "La microsociología se centra en las relaciones e interacciones internas de la familia, mientras que la macrosociología la analiza como institución y estructura social."
     },
     {
         "id": "SFE-T4-11",
         "num": 11,
-        "question": "Un docente observa que dos estudiantes de su aula pertenecen a estructuras familiares distintas (uno a una familia nuclear y otro a una familia monoparental), pero ambos muestran un excelente bienestar emocional. ¿Qué principio del material explica esta situación?",
+        "question": "Sobre la socialización a lo largo del ciclo vital, marca la afirmación CORRECTA:",
         "options": {
-            "A": "La estructura familiar por sí sola no determina el ajuste de los hijos, sino el clima familiar y las prácticas educativas.",
-            "B": "Las estructuras familiares diversas producen exactamente los mismos resultados que la familia extensa tradicional.",
-            "C": "El ajuste psicosocial del alumnado depende exclusivamente de la escuela una vez iniciada la escolarización.",
-            "D": "La ausencia de uno de los progenitores elimina la influencia de la disciplina familiar en el desarrollo."
+            "A": "Las habilidades sociales aprendidas en casa se trasladan al contexto escolar",
+            "B": "La búsqueda de autonomía en la adolescencia siempre destruye el vínculo familiar",
+            "C": "Los hijos son receptores pasivos de la influencia de sus progenitores",
+            "D": "La influencia de los iguales supera a la familia desde la primera infancia"
         },
         "correct": "A",
-        "justification": "El material sostiene que la estructura familiar por sí sola no determina el ajuste de los hijos: el bienestar emocional y psicosocial depende más directamente de la capacidad de crear un clima familiar positivo y unas prácticas educativas adecuadas."
+        "justification": "En la etapa de la niñez, las habilidades sociales aprendidas en el hogar se trasladan al contexto escolar. Las demás son falsas porque la socialización es bidireccional, los conflictos adolescentes pueden servir para renegociar normas y en la infancia los padres son la primera relación interpersonal."
     },
     {
         "id": "SFE-T4-12",
         "num": 12,
-        "question": "Dentro de las funciones de la familia, ¿en qué consiste específicamente la función asistencial?",
+        "question": "Un adolescente muestra baja autoestima, dependencia del control externo y cierta tendencia a la agresividad. Según la tipología parental, ¿con qué estilo se asocian estas consecuencias?",
         "options": {
-            "A": "En poner recursos financieros en común para cubrir la alimentación y la crianza ordinaria.",
-            "B": "En ofrecer atención y ayuda especiales cuando algún miembro presenta un problema o necesidad específica.",
-            "C": "En transmitir normas culturales y valores mediante prácticas educativas cotidianas.",
-            "D": "En delegar la educación formal y religiosa en colegios e instituciones especializadas."
+            "A": "Democrático",
+            "B": "Autoritario",
+            "C": "Permisivo",
+            "D": "Asistencial"
         },
         "correct": "B",
-        "justification": "La función asistencial consiste en ofrecer atención y ayuda especiales cuando algún miembro de la familia presenta un problema o necesidad específica, diferenciándose de las funciones económica, socializadora y afectiva."
+        "justification": "El estilo autoritario (bajo afecto y alto control, con ausencia de diálogo) se asocia con menor autoestima, dependencia del control externo y posible tendencia a la agresividad."
     },
     {
         "id": "SFE-T4-13",
         "num": 13,
-        "question": "¿Cuál es la meta principal del proceso de socialización según Molpeceres, Musitu y Lila (1994)?",
+        "question": "¿Qué se entiende por «unión de hecho»?",
         "options": {
-            "A": "Garantizar la obediencia externa inmediata a las normas establecidas por la autoridad adulta.",
-            "B": "Asegurar que los hijos reproduzcan sin cambios las costumbres de la generación anterior.",
-            "C": "Sustituir los modelos de conducta familiares por los del grupo de iguales durante la infancia.",
-            "D": "Interiorizar un sistema coherente de valores que sirva de guía para valorar la propia conducta."
+            "A": "Una relación estable sin convivencia bajo el mismo techo",
+            "B": "Un grupo de adultos que comparten vivienda por motivos económicos",
+            "C": "Un matrimonio civil celebrado tras una separación previa",
+            "D": "Una pareja con proyecto de vida común sin matrimonio"
         },
         "correct": "D",
-        "justification": "Según Molpeceres, Musitu y Lila (1994), la meta de la socialización es interiorizar un sistema coherente de valores que sirva de guía para valorar la propia conducta."
+        "justification": "La unión de hecho se define como una pareja con un proyecto de vida común sin matrimonio, diferenciándose de las parejas LAT en que estas últimas no conviven habitualmente bajo el mismo techo."
     },
     {
         "id": "SFE-T4-14",
         "num": 14,
-        "question": "En el análisis del proceso de socialización familiar, ¿qué diferencia a la dimensión de «contenido» de la dimensión formal o «disciplina familiar»?",
+        "question": "En el contexto de las funciones familiares actuales, marca la afirmación INCORRECTA:",
         "options": {
-            "A": "El contenido se refiere a las estrategias de supervisión y diálogo, y la disciplina a las creencias culturales.",
-            "B": "El contenido depende de la genética de los progenitores y la disciplina del entorno escolar.",
-            "C": "El contenido actúa únicamente en la infancia y la disciplina familiar se activa en la adolescencia.",
-            "D": "El contenido responde a qué se socializa (valores y normas), mientras que la disciplina responde a cómo se socializa."
+            "A": "La función reproductiva pierde centralidad en parejas sin hijos",
+            "B": "La educación formal se delega en colegios e institutos",
+            "C": "La familia pierde totalmente su papel en el apoyo afectivo",
+            "D": "El cuidado de mayores puede ser asumido por servicios especializados"
         },
-        "correct": "D",
-        "justification": "El material distingue dos dimensiones inseparables: el contenido responde a «¿qué se socializa?» (valores, creencias, normas, costumbres) y el aspecto formal o disciplina familiar responde a «¿cómo se socializa?» (estrategias, normas, supervisión, diálogo y prácticas educativas)."
+        "correct": "C",
+        "justification": "Aunque algunas tareas se han desplazado a otras instituciones, la familia mantiene un papel central e insustituible en el apoyo afectivo, la intimidad, el cuidado mutuo y el apoyo económico."
     },
     {
         "id": "SFE-T4-15",
         "num": 15,
-        "question": "¿Por qué se afirma en el documento que la socialización familiar es un proceso bidireccional?",
+        "question": "¿Qué rasgo define a la «sociedad post-materialista»?",
         "options": {
-            "A": "Porque los hijos no son receptores pasivos y todos los miembros se influyen mutuamente.",
-            "B": "Porque se desarrolla simultáneamente en el hogar y en el centro educativo.",
-            "C": "Porque participan tanto el padre como la madre en igualdad de condiciones.",
-            "D": "Porque combina la transmisión de afecto con el establecimiento de límites normativos."
+            "A": "La priorización de autoexpresión, tolerancia, igualdad y calidad de vida",
+            "B": "El predominio de valores de obediencia y conformidad tradicional",
+            "C": "La desaparición total de la familia como unidad económica básica",
+            "D": "El retorno al modelo único de familia nuclear tradicional"
         },
         "correct": "A",
-        "justification": "La socialización es un proceso bidireccional porque los hijos no son receptores pasivos: todos los miembros de la familia pueden influirse mutuamente en conductas, actitudes, sentimientos y valores."
+        "justification": "La sociedad post-materialista se caracteriza por la emergencia de valores como la autoexpresión, la tolerancia, la igualdad, la libertad y la calidad de vida."
     },
     {
         "id": "SFE-T4-16",
         "num": 16,
-        "question": "Durante la adolescencia, la búsqueda de identidad y autonomía suele generar distanciamiento y conflictos familiares. ¿Qué papel atribuye el material a estos conflictos?",
+        "question": "Si unos progenitores presentan una baja implicación en la educación de su hijo, con escaso afecto y casi ninguna supervisión de normas, ¿qué estilo ejercen?",
         "options": {
-            "A": "Son un indicador inevitable de fracaso en el apego seguro desarrollado durante la infancia.",
-            "B": "Exigen que los progenitores reduzcan su apoyo emocional para acelerar la independencia adulta.",
-            "C": "Pueden servir para renegociar normas, requiriendo que la familia se adapte y mantenga el apoyo afectivo.",
-            "D": "Demuestran que la influencia familiar desaparece por completo frente al grupo de iguales."
+            "A": "Democrático",
+            "B": "Permisivo",
+            "C": "Autoritario",
+            "D": "Negligente"
         },
-        "correct": "C",
-        "justification": "En la adolescencia, los conflictos derivados de la búsqueda de identidad y autonomía pueden servir para renegociar normas, por lo que la familia debe adaptarse y mantener el apoyo afectivo."
+        "correct": "D",
+        "justification": "El estilo negligente se caracteriza por una baja implicación parental, situándose en niveles bajos tanto en afecto y comunicación como en control y exigencia."
     },
     {
         "id": "SFE-T4-17",
         "num": 17,
-        "question": "En el ciclo vital familiar, ¿a quiénes se aplica la denominación de «generación sándwich»?",
+        "question": "¿Qué fenómeno describe el concepto de «segunda transición demográfica»?",
         "options": {
-            "A": "A los adolescentes que se encuentran entre las exigencias de la familia y la presión del grupo de iguales.",
-            "B": "A las personas adultas que atienden a la vez a sus descendientes y a sus progenitores mayores.",
-            "C": "A los abuelos que asumen en solitario la crianza de sus nietos por ausencia de los padres.",
-            "D": "A los jóvenes adultos que retrasan su emancipación manteniendo la convivencia en el hogar de origen."
+            "A": "El aumento de la natalidad y la reducción de la edad del matrimonio",
+            "B": "La obligatoriedad legal del matrimonio para formar un hogar",
+            "C": "La sustitución de la familia extensa por la comunidad escolar",
+            "D": "El retraso y descenso de nupcialidad y fecundidad con mayor diversidad familiar"
         },
-        "correct": "B",
-        "justification": "La «generación sándwich» designa a las personas adultas que atienden simultáneamente a sus descendientes y a sus progenitores mayores, evidenciando que la familia nuclear sigue necesitando la red de apoyo de la familia extensa."
+        "correct": "D",
+        "justification": "La segunda transición demográfica describe el retraso y descenso de la nupcialidad y la fecundidad, junto con el aumento de no-uniones, separaciones y diversidad familiar."
     },
     {
         "id": "SFE-T4-18",
         "num": 18,
-        "question": "¿Cómo se configura el estilo educativo democrático a partir de las dos dimensiones propuestas en el material (López, 2005)?",
+        "question": "¿Cuál es la meta principal del proceso de socialización?",
         "options": {
-            "A": "Mantiene niveles bajos tanto en la dimensión de afecto-comunicación como en la de control-disciplina.",
-            "B": "Presenta niveles altos de afecto y comunicación junto con niveles bajos de control y exigencia.",
-            "C": "Prioriza niveles altos de control y disciplina estricta con niveles bajos de expresión afectiva.",
-            "D": "Combina niveles altos de afecto y comunicación con niveles altos de control y disciplina razonada."
+            "A": "Asegurar que el individuo obedezca sin cuestionar la autoridad externa",
+            "B": "Interiorizar un sistema coherente de valores que guíe la propia conducta",
+            "C": "Sustituir las normas culturales por los intereses individuales inmediatos",
+            "D": "Evitar cualquier conflicto entre generaciones durante la adolescencia"
         },
-        "correct": "D",
-        "justification": "Los estilos educativos se organizan en torno a dos dimensiones (afecto/comunicación y control/disciplina), y el estilo democrático se caracteriza por combinar ambas dimensiones en niveles altos mediante afecto, comunicación y disciplina razonada."
+        "correct": "B",
+        "justification": "La meta de la socialización es interiorizar un sistema coherente de valores que sirva de guía para valorar la propia conducta y adaptarse a la sociedad."
     },
     {
         "id": "SFE-T4-19",
         "num": 19,
-        "question": "Según el material, ¿qué tendencia se asocia al nivel educativo de los progenitores en las prácticas de socialización familiar?",
+        "question": "Sobre las dos dimensiones básicas de los estilos educativos parentales, marca la afirmación CORRECTA:",
         "options": {
-            "A": "Niveles educativos más altos se asocian con mayor énfasis en la autonomía, el razonamiento y la expresión emocional.",
-            "B": "Niveles educativos más altos se asocian con mayor énfasis en la obediencia estricta y la conformidad.",
-            "C": "Niveles educativos más bajos se asocian con un rechazo sistemático al establecimiento de normas.",
-            "D": "El nivel educativo de los progenitores no guarda relación alguna con las pautas educativas empleadas."
+            "A": "Son la estabilidad económica y el nivel de estudios de los padres",
+            "B": "Son la función reproductiva y la función asistencial del hogar",
+            "C": "Son la genética heredada y la influencia del grupo de iguales",
+            "D": "Son el afecto y comunicación, y el control y disciplina"
         },
-        "correct": "A",
-        "justification": "El material señala como tendencia (no como regla universal) que niveles educativos más altos de los progenitores se asocian con un mayor énfasis en la autonomía, el razonamiento y la expresión emocional, mientras que niveles más bajos enfatizan más la obediencia y la conformidad."
+        "correct": "D",
+        "justification": "Los estilos educativos se organizan en torno a dos dimensiones básicas: afecto/comunicación (aceptación, diálogo, cercanía) y control/disciplina (exigencia, normas y supervisión)."
     },
     {
         "id": "SFE-T4-20",
         "num": 20,
-        "question": "Un niño muestra seguridad en sus relaciones escolares y buen ajuste psicosocial. Según el enfoque sobre los estilos de educación familiar del texto, ¿qué conducta parental temprana favorece este desarrollo?",
+        "question": "Un niño de tres años cuenta con progenitores sensibles y disponibles que responden adecuadamente a sus necesidades. Según el modelo tradicional de socialización, ¿qué favorecerá esta actitud?",
         "options": {
-            "A": "La disponibilidad y sensibilidad parental, que favorecen el desarrollo de un apego seguro.",
-            "B": "La falta de respuesta parental para estimular tempranamente la autosuficiencia emocional.",
-            "C": "La aplicación de una disciplina rígida invariable independientemente de la edad y madurez del hijo.",
-            "D": "La delegación temprana de la función afectiva en redes institucionales externas al hogar."
+            "A": "Inseguridad e introversión",
+            "B": "Tendencia a la agresividad",
+            "C": "Dependencia del control externo",
+            "D": "Un apego seguro"
+        },
+        "correct": "D",
+        "justification": "La disponibilidad y sensibilidad parental favorecen un apego seguro, que se relaciona con un buen ajuste psicosocial posterior; en cambio, la falta de respuesta puede favorecer inseguridad e introversión."
+    },
+    {
+        "id": "SFE-T4-21",
+        "num": 21,
+        "question": "¿A qué hace referencia el debate sobre la «desfamiliarización»?",
+        "options": {
+            "A": "A la obligación legal de separar la familia y el Estado",
+            "B": "Al aumento de la convivencia entre abuelos, padres y nietos",
+            "C": "A la pérdida de hegemonía de la familia como institución social",
+            "D": "Al incremento de la participación familiar en la escuela"
+        },
+        "correct": "C",
+        "justification": "La desfamiliarización alude al debate sobre la pérdida de hegemonía de la familia como institución social a medida que otras instancias asumen parte de sus funciones."
+    },
+    {
+        "id": "SFE-T4-22",
+        "num": 22,
+        "question": "Si una familia transmite valores, costumbres y repertorios de comportamiento influidos por su entorno cultural, ¿en qué dimensión de la socialización está actuando?",
+        "options": {
+            "A": "Disciplina familiar",
+            "B": "Contenido",
+            "C": "Aspecto formal",
+            "D": "Función asistencial"
+        },
+        "correct": "B",
+        "justification": "El contenido responde a la pregunta «¿qué se socializa?» e incluye los valores, creencias, normas, costumbres y repertorios de comportamiento transmitidos."
+    },
+    {
+        "id": "SFE-T4-23",
+        "num": 23,
+        "question": "Respecto al ajuste personal y social de los hijos en función del modelo familiar, marca la afirmación INCORRECTA:",
+        "options": {
+            "A": "La estructura familiar por sí sola no determina el ajuste de los hijos",
+            "B": "El clima familiar y el apoyo educativo resultan especialmente relevantes",
+            "C": "Los modelos de apego inicial son inmutables a lo largo de la vida",
+            "D": "La implicación familiar es compatible con la diversidad de estructuras"
+        },
+        "correct": "C",
+        "justification": "Aunque los primeros modelos de apego no desaparecen por completo, no son inmutables: pueden transformarse mediante experiencias posteriores a lo largo del desarrollo."
+    },
+    {
+        "id": "SFE-T4-24",
+        "num": 24,
+        "question": "En la etapa de la adolescencia, los conflictos entre padres e hijos suelen aumentar por la búsqueda de autonomía. ¿Qué papel positivo pueden cumplir estos conflictos?",
+        "options": {
+            "A": "Servir como oportunidad para renegociar las normas familiares",
+            "B": "Eliminar por completo la necesidad de apoyo afectivo",
+            "C": "Demostrar que la familia ha perdido su función socializadora",
+            "D": "Imponer definitivamente el estilo educativo autoritario"
         },
         "correct": "A",
-        "justification": "El material explica que la disponibilidad y sensibilidad parental favorecen un apego seguro, el cual se relaciona con un mejor ajuste psicosocial posterior, mientras que la falta de respuesta puede favorecer inseguridad e introversión."
+        "justification": "Durante la adolescencia, el distanciamiento y los conflictos derivados de la búsqueda de identidad pueden servir para renegociar normas, mientras la familia se adapta y mantiene el apoyo afectivo."
+    },
+    {
+        "id": "SFE-T4-25",
+        "num": 25,
+        "question": "¿Qué tendencia describe el material al relacionar el nivel educativo de los progenitores con sus prácticas parentales?",
+        "options": {
+            "A": "El nivel educativo no guarda ninguna relación con las prácticas",
+            "B": "Niveles más altos suelen priorizar la obediencia y la conformidad",
+            "C": "Niveles más bajos suelen fomentar la expresión emocional abierta",
+            "D": "Niveles más altos suelen enfatizar la autonomía y el razonamiento"
+        },
+        "correct": "D",
+        "justification": "El material asocia niveles educativos más altos con un mayor énfasis en la autonomía, el razonamiento y la expresión emocional, y niveles más bajos con mayor énfasis en la obediencia y conformidad, entendiéndolo como una tendencia y no como una regla universal."
+    },
+    {
+        "id": "SFE-T4-26",
+        "num": 26,
+        "question": "Un docente atiende a un alumno cuyos padres muestran desinterés total, falta de normas y escaso afecto; el menor presenta pobres valores y conflictos sociales. ¿Qué consecuencia se alinea con el estilo negligente?",
+        "options": {
+            "A": "Dificultades de autocontrol y baja autoestima",
+            "B": "Alta competencia social e independencia",
+            "C": "Elevada creatividad con falta de límites",
+            "D": "Dependencia exclusiva del control externo"
+        },
+        "correct": "A",
+        "justification": "El estilo negligente se asocia con pobres valores, baja autoestima, dificultades de autocontrol y conflictos sociales."
+    },
+    {
+        "id": "SFE-T4-27",
+        "num": 27,
+        "question": "Sobre la red de apoyos con la que cuenta la familia, marca la afirmación CORRECTA:",
+        "options": {
+            "A": "Las amistades y el vecindario son apoyos institucionales formales",
+            "B": "La familia extensa actúa como una red de apoyo informal",
+            "C": "La familia nuclear actual no necesita ninguna ayuda externa",
+            "D": "Los abuelos nunca participan en la crianza de los nietos"
+        },
+        "correct": "B",
+        "justification": "Las familias recurren tanto a redes informales (familia extensa, amistades y vecindario) como a apoyos formales e institucionales. Además, la familia nuclear sigue necesitando el apoyo de la extensa, por ejemplo en el cuidado de los nietos."
+    },
+    {
+        "id": "SFE-T4-28",
+        "num": 28,
+        "question": "¿Cuál de las siguientes funciones corresponde a la función socializadora de la familia?",
+        "options": {
+            "A": "Proporcionar soporte financiero ante una situación de discapacidad",
+            "B": "Promover el desarrollo integral transmitiendo valores mediante prácticas educativas",
+            "C": "Ofrecer un espacio de consuelo para expresar afectos y emociones",
+            "D": "Prestar atención específica cuando surge un problema puntual"
+        },
+        "correct": "B",
+        "justification": "La función socializadora cuida y atiende a los hijos para promover su desarrollo integral, psicológico y social, transmitiendo valores mediante prácticas educativas concretas."
+    },
+    {
+        "id": "SFE-T4-29",
+        "num": 29,
+        "question": "Respecto a la legislación española sobre la familia mencionada en el tema, marca la afirmación CORRECTA:",
+        "options": {
+            "A": "La Ley 15/2005 regula el derecho a contraer matrimonio",
+            "B": "La Ley 13/2005 modifica el Código Civil sobre separación y divorcio",
+            "C": "La Ley 13/2005 modifica el Código Civil en materia de matrimonio",
+            "D": "La Ley 15/2005 suprime la función económica de la familia"
+        },
+        "correct": "C",
+        "justification": "La Ley 13/2005, de 1 de julio, modifica el Código Civil en materia de derecho a contraer matrimonio, mientras que la Ley 15/2005, de 8 de julio, lo hace en materia de separación y divorcio."
+    },
+    {
+        "id": "SFE-T4-30",
+        "num": 30,
+        "question": "Sobre el papel de la familia en la etapa de la adultez y con los padres mayores, marca la afirmación INCORRECTA:",
+        "options": {
+            "A": "Los hijos adultos no pueden recibir apoyo emocional ni económico",
+            "B": "La relación puede mejorar gracias a una comprensión más madura",
+            "C": "Los mayores pueden aportar experiencia e información a la familia",
+            "D": "El adulto suele actuar como puente entre distintas generaciones"
+        },
+        "correct": "A",
+        "justification": "En esta etapa, los hijos adultos pueden seguir recibiendo apoyo económico y emocional de sus progenitores, a la vez que los mayores aportan experiencia, información y cuidado de los nietos."
     }
 ]

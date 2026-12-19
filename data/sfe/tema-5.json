@@ -2,261 +2,391 @@
     {
         "id": "SFE-T5-01",
         "num": 1,
-        "question": "¿Cómo se define el concepto de «bondad de ajuste» formulado por Thomas y Chess (1977) en relación con el desarrollo del alumnado?",
+        "question": "Cuando las características personales del alumnado encajan adecuadamente con las demandas del entorno familiar y escolar, favoreciendo su desarrollo óptimo, ¿qué concepto se produce?",
         "options": {
-            "A": "Como la adecuación entre las características personales del estudiante y las demandas de su entorno, lo que favorece un desarrollo óptimo.",
-            "B": "Como la capacidad del centro educativo para compensar las carencias del entorno familiar mediante refuerzo curricular.",
-            "C": "Como la duplicación de funciones educativas entre la familia y la escuela para asegurar la coherencia normativa.",
-            "D": "Como la estabilidad permanente del capital económico, social y cultural de la familia a lo largo de la escolarización."
+            "A": "Pobreza de ajuste",
+            "B": "Complementariedad educativa",
+            "C": "Bondad de ajuste",
+            "D": "Ajuste psicosocial"
         },
-        "correct": "A",
-        "justification": "La bondad de ajuste, planteada por Thomas y Chess (1977), se define como la adecuación entre las características personales (variables organísmicas) y las demandas del entorno (variables ambientales), favoreciendo un desarrollo óptimo."
+        "correct": "C",
+        "justification": "La bondad de ajuste aparece cuando las variables personales (organísmicas) y las demandas del entorno (ambientales) encajan adecuadamente, favoreciendo un desarrollo óptimo. Por el contrario, la pobreza de ajuste refleja falta de correspondencia entre persona y entorno."
     },
     {
         "id": "SFE-T5-02",
         "num": 2,
-        "question": "¿Qué autores sostienen que el ajuste social del niño o adolescente resulta de la interacción entre variables organísmicas o personales y variables ambientales?",
+        "question": "Si las demandas de un entorno escolar rígido no se corresponden con las características personales de un alumno y esto le genera desadaptación, ¿ante qué situación nos encontramos?",
         "options": {
-            "A": "Buss y Plomin (1984) y Bronfenbrenner y Morris (1998)",
-            "B": "Marchesi y Martín (2014)",
-            "C": "López-Larrosa (2003) y Jurado (2009)",
-            "D": "Kuppens y Ceulemans (2019)"
+            "A": "Barrera organizativa",
+            "B": "Falta de expectativas",
+            "C": "Duplicación de funciones",
+            "D": "Pobreza de ajuste"
         },
-        "correct": "A",
-        "justification": "El material atribuye a distintos modelos del desarrollo, concretamente a Buss y Plomin (1984) y Bronfenbrenner y Morris (1998), la idea de que el ajuste social surge de la interacción entre variables organísmicas o personales y variables ambientales."
+        "correct": "D",
+        "justification": "La pobreza de ajuste se define como la falta de correspondencia entre las características personales del alumnado y las demandas de su entorno, lo que puede dar lugar a problemas de desadaptación."
     },
     {
         "id": "SFE-T5-03",
         "num": 3,
-        "question": "En el estudio del entorno familiar y su impacto en el aprendizaje, ¿qué distinción establecen Marchesi y Martín (2014)?",
+        "question": "¿Cuál de los siguientes elementos NO es un pilar de la armonía y estabilidad familiar?",
         "options": {
-            "A": "Entre las barreras organizativas del centro educativo y las barreras informativas de las familias.",
-            "B": "Entre las variables organísmicas estables del estudiante y las estrategias metodológicas aplicadas en el aula.",
-            "C": "Entre la participación formal en el Consejo Escolar y la asistencia informal a las tutorías individuales.",
-            "D": "Entre el contexto social y cultural, de influencia amplia y general, y el entorno familiar próximo, que afecta directamente a cada hijo-alumno."
+            "A": "Comunicación empática",
+            "B": "Control rígido del tiempo",
+            "C": "Disciplina consistente",
+            "D": "Resolución dialogada de conflictos"
         },
-        "correct": "D",
-        "justification": "Marchesi y Martín (2014) distinguen entre el contexto social y cultural, cuya influencia sobre familias, centros y estudiantes es amplia y general, y el entorno familiar próximo, que incide directamente sobre cada hijo-alumno y su aprendizaje."
+        "correct": "B",
+        "justification": "La armonía y estabilidad familiar se apoyan en la comunicación empática, la resolución dialogada de conflictos, la disciplina consistente y el vínculo afectivo. El control del tiempo en el aprendizaje debe ser equilibrado, no rígido."
     },
     {
         "id": "SFE-T5-04",
         "num": 4,
-        "question": "Según el planteamiento sobre el capital económico, social y cultural de las familias recogido en el material, ¿qué diferencia a sus dimensiones?",
+        "question": "Unos progenitores muestran confianza en que su hija superará con éxito el curso gracias a su esfuerzo. ¿Cuál de las seis claves del efecto de la familia en el aprendizaje están aplicando?",
         "options": {
-            "A": "El capital económico determina exclusivamente el rendimiento escolar, mientras que las prácticas educativas carecen de efecto medible.",
-            "B": "Todas las dimensiones del capital familiar cambian de forma inmediata cuando el centro ofrece información práctica a los progenitores.",
-            "C": "Algunas dimensiones son relativamente estables a corto plazo (como ingresos o estudios), mientras que ciertas prácticas familiares sí pueden orientarse para mejorar el aprendizaje.",
-            "D": "Las prácticas familiares cotidianas son inmodificables, por lo que la intervención tutorial debe centrarse únicamente en los recursos materiales."
+            "A": "Seguimiento de las tareas",
+            "B": "Provisión de recursos",
+            "C": "Expectativas académicas elevadas",
+            "D": "Actividades extracurriculares enriquecedoras"
         },
         "correct": "C",
-        "justification": "El material explica que dentro del capital económico, social y cultural existen dimensiones relativamente estables que no cambian de inmediato (ingresos, estatus social, nivel de estudios), junto a prácticas familiares que sí pueden orientarse para mejorar su efecto en el aprendizaje."
+        "justification": "Las expectativas académicas elevadas consisten en transmitir confianza en las posibilidades de aprendizaje y progreso del hijo. El seguimiento se centra en supervisar deberes y la provisión de recursos en facilitar materiales como libros u ordenadores."
     },
     {
         "id": "SFE-T5-05",
         "num": 5,
-        "question": "¿Cuál de las siguientes opciones recoge correctamente las «seis claves del efecto de la familia en el aprendizaje» propuestas por Marchesi y Martín (2014)?",
+        "question": "Si una familia compra libros de consulta y facilita un ordenador con conexión para que su hijo estudie en casa, ¿qué clave del aprendizaje familiar está potenciando?",
         "options": {
-            "A": "Comunicación, seguimiento de las tareas, expectativas académicas elevadas, provisión de recursos, actividades extracurriculares enriquecedoras y control del tiempo.",
-            "B": "Habitualidad, acogida, objetivos comunes, soluciones consensuadas, seguimiento y evaluación.",
-            "C": "Información, normas, delegación, tiempo, tradición participativa y flexibilidad de horarios.",
-            "D": "Capacidad intelectual, desarrollo evolutivo, motivación intrínseca, calidad de la enseñanza, tiempo de aprendizaje y clima de aula."
+            "A": "Provisión de recursos",
+            "B": "Comunicación escolar",
+            "C": "Control del tiempo",
+            "D": "Seguimiento de tareas"
         },
         "correct": "A",
-        "justification": "Las seis claves de Marchesi y Martín (2014) sobre el efecto familiar en el aprendizaje son: comunicación, seguimiento de las tareas, expectativas académicas elevadas, provisión de recursos, actividades extracurriculares enriquecedoras y control del tiempo y las actividades."
+        "justification": "La provisión de recursos implica facilitar materiales útiles para el estudio, como libros u ordenadores. No debe confundirse con la comunicación ni con la supervisión directa de las tareas."
     },
     {
         "id": "SFE-T5-06",
         "num": 6,
-        "question": "Una madre revisa cada tarde cuánto tiempo dedica su hijo de 1.º de ESO a los deberes y cuánto al uso de pantallas, buscando un reparto equilibrado de su jornada. ¿Qué clave del impacto familiar en el aprendizaje está aplicando principalmente?",
+        "question": "En el entorno familiar próximo, ¿cuál de los siguientes factores es relativamente estable y no se modifica de forma inmediata?",
         "options": {
-            "A": "Provisión de recursos materiales",
-            "B": "Control del tiempo y las actividades",
-            "C": "Expectativas académicas elevadas",
-            "D": "Actividades extracurriculares enriquecedoras"
+            "A": "El seguimiento de las tareas",
+            "B": "La comunicación sobre la escuela",
+            "C": "El nivel de estudios parental",
+            "D": "La supervisión del tiempo libre"
         },
-        "correct": "B",
-        "justification": "La clave «control del tiempo y las actividades» consiste precisamente en supervisar de forma equilibrada cómo distribuye el hijo su tiempo y qué actividades realiza."
+        "correct": "C",
+        "justification": "Los ingresos, el estatus social o el nivel de estudios de los progenitores forman parte de dimensiones relativamente estables que no cambian a corto plazo, a diferencia de prácticas educativas orientables como la comunicación o el seguimiento."
     },
     {
         "id": "SFE-T5-07",
         "num": 7,
-        "question": "En el esquema de factores que influyen en el aprendizaje escolar de Musitu (2012), ¿qué elementos se agrupan dentro del bloque «Proceso de enseñanza»?",
+        "question": "Según la diferenciación entre contexto social y cultural y entorno familiar próximo, marca la CORRECTA:",
         "options": {
-            "A": "Capacidad, desarrollo y motivación",
-            "B": "Calidad de la enseñanza y tiempo de aprendizaje",
-            "C": "Familia, aula, amistades y medios de comunicación",
-            "D": "Comunicación, seguimiento de tareas y provisión de recursos"
+            "A": "El contexto social afecta solo a los docentes.",
+            "B": "El entorno familiar próximo influye de forma indirecta.",
+            "C": "El contexto social ejerce una influencia amplia y general.",
+            "D": "El entorno familiar próximo no afecta al rendimiento."
         },
-        "correct": "B",
-        "justification": "En el esquema de Musitu (2012), los factores del aprendizaje se dividen en Persona (capacidad, desarrollo, motivación), Proceso de enseñanza (calidad de la enseñanza y tiempo de aprendizaje) y Entorno (familia, aula, amistades y medios de comunicación)."
+        "correct": "C",
+        "justification": "El contexto social y cultural ejerce una influencia amplia y general sobre familias, centros y estudiantes, mientras que el entorno familiar próximo afecta directamente a cada hijo-alumno y a su aprendizaje."
     },
     {
         "id": "SFE-T5-08",
         "num": 8,
-        "question": "¿Qué papel ocupa la implicación familiar dentro de los factores que promueven el aprendizaje escolar según Musitu (2012)?",
+        "question": "En el esquema de factores que influyen en el aprendizaje escolar, ¿qué variable pertenece al bloque de 'Persona'?",
         "options": {
-            "A": "Es el único factor determinante del éxito académico en la educación secundaria.",
-            "B": "Garantiza automáticamente la ausencia de conductas de riesgo en la adolescencia.",
-            "C": "Actúa de forma independiente sin interacción con el aula ni con las amistades.",
-            "D": "Se encuentra entre los nueve factores más efectivos para promover el aprendizaje escolar."
+            "A": "Calidad de la enseñanza",
+            "B": "Motivación",
+            "C": "Tiempo de aprendizaje",
+            "D": "Amistades"
         },
-        "correct": "D",
-        "justification": "El material señala explícitamente que la implicación familiar se encuentra entre los nueve factores más efectivos para promover el aprendizaje escolar (Musitu, 2012), actuando junto a otros factores personales, escolares y del entorno."
+        "correct": "B",
+        "justification": "El bloque 'Persona' agrupa la capacidad, el desarrollo y la motivación. La calidad y el tiempo pertenecen al 'Proceso de enseñanza', y las amistades al 'Entorno'."
     },
     {
         "id": "SFE-T5-09",
         "num": 9,
-        "question": "¿Por qué sostiene el material que la relación entre familia y escuela debe regirse por el principio de «complementariedad»?",
+        "question": "En los factores que influyen en el aprendizaje escolar, la calidad de la enseñanza y el tiempo de aprendizaje pertenecen al bloque de:",
         "options": {
-            "A": "Porque las familias carecen de capacidad pedagógica para influir en las dimensiones cognitiva y social del alumnado.",
-            "B": "Porque la escuela debe asumir la crianza afectiva primaria mientras la familia se encarga del currículo académico.",
-            "C": "Porque la duplicación exacta de tareas escolares en el hogar elimina las diferencias socioeconómicas de partida.",
-            "D": "Porque ambas instituciones tienen funciones educativas diferentes que deben sumarse y no duplicarse como copias una de otra."
+            "A": "Persona",
+            "B": "Entorno próximo",
+            "C": "Proceso de enseñanza",
+            "D": "Contexto cultural"
         },
-        "correct": "D",
-        "justification": "La familia y la escuela desempeñan funciones educativas distintas que deben complementarse en lugar de convertirse en copias una de otra, potenciando conjuntamente las dimensiones física, cognitiva, social y afectiva del alumnado."
+        "correct": "C",
+        "justification": "Dentro de los tres grandes grupos de factores, el proceso de enseñanza incluye específicamente la calidad de la enseñanza y el tiempo de aprendizaje."
     },
     {
         "id": "SFE-T5-10",
         "num": 10,
-        "question": "Según el material, ¿a quién corresponde la iniciativa de proponer estrategias concretas que faciliten la colaboración entre familia y centro educativo?",
+        "question": "Respecto al papel del entorno en el aprendizaje escolar, marca la INCORRECTA:",
         "options": {
-            "A": "Exclusivamente a las asociaciones de madres y padres (AMPA) del centro.",
-            "B": "Únicamente a la administración educativa mediante decretos de participación obligatoria.",
-            "C": "Al profesorado, que necesita contar con los progenitores para desarrollar eficazmente su labor.",
-            "D": "Al alumnado, que actúa como mediador principal entre las normas del aula y el hogar."
+            "A": "La familia actúa junto a la escuela y amistades.",
+            "B": "Los medios de comunicación forman parte del entorno.",
+            "C": "El aula se incluye en el bloque de entorno.",
+            "D": "La familia es el único factor del aprendizaje."
         },
-        "correct": "C",
-        "justification": "El material atribuye explícitamente al profesorado la iniciativa de proponer estrategias concretas que faciliten la colaboración con las familias, dado que necesita contar con ellas para desarrollar eficazmente su labor."
+        "correct": "D",
+        "justification": "El aprendizaje no depende de un único factor: intervienen la persona, el proceso de enseñanza y un entorno compuesto por familia, aula, amistades y medios de comunicación."
     },
     {
         "id": "SFE-T5-11",
         "num": 11,
-        "question": "¿Cuál de las siguientes afirmaciones refleja con mayor precisión la relación entre colaboración familia-escuela y resultados del alumnado según el texto?",
+        "question": "En la relación entre familia y escuela, ¿cuál es el principio fundamental que debe regir sus funciones educativas?",
         "options": {
-            "A": "La participación familiar garantiza automáticamente un rendimiento excelente y la desaparición del absentismo.",
-            "B": "La colaboración se asocia favorablemente con mejor rendimiento, ajuste psicosocial y menor implicación en conductas de riesgo, aunque no es una garantía automática.",
-            "C": "La colaboración familia-escuela mejora el clima del profesorado, pero no guarda relación con las conductas de riesgo del alumnado.",
-            "D": "El impacto positivo de la participación familiar se limita exclusivamente al rendimiento académico en etapas de educación primaria."
+            "A": "Complementariedad",
+            "B": "Duplicación",
+            "C": "Sustitución",
+            "D": "Independencia"
         },
-        "correct": "B",
-        "justification": "La participación y colaboración familia-escuela se asocian con mejor rendimiento, mayor bienestar y ajuste psicosocial y menor implicación en conductas de riesgo (alcohol, actos violentos, absentismo), precisándose que se trata de una asociación favorable y no de una garantía automática."
+        "correct": "A",
+        "justification": "Familia y escuela tienen funciones educativas diferentes que deben complementarse y no convertirse en copias una de otra, manteniendo una comunicación bidireccional."
     },
     {
         "id": "SFE-T5-12",
         "num": 12,
-        "question": "En el esquema de las dos direcciones de la colaboración de Musitu (2012), ¿qué pregunta central define la dirección «Escuela → familia»?",
+        "question": "Respecto a la colaboración familia-escuela, marca la INCORRECTA:",
         "options": {
-            "A": "¿Cómo puede el centro implicar a madres y padres en el currículo escolar y en qué medida necesita su participación?",
-            "B": "¿Cómo pueden los tutores traducir las abreviaturas de los boletines trimestrales para evitar el abandono escolar?",
-            "C": "¿Cómo pueden las asociaciones de familias evaluar la programación general anual del centro educativo?",
-            "D": "¿Cómo puede el profesorado reforzar el aprendizaje incorporando el currículo y las experiencias del hogar a los procesos educativos?"
+            "A": "Se asocia con mejor rendimiento escolar.",
+            "B": "Favorece un mayor ajuste psicosocial.",
+            "C": "Reduce la implicación en conductas de riesgo.",
+            "D": "Garantiza automáticamente el éxito educativo."
         },
         "correct": "D",
-        "justification": "En el esquema de Musitu (2012), la dirección «Escuela → familia» responde a cómo puede el profesorado reforzar el aprendizaje incorporando el currículo y las experiencias del hogar a los procesos educativos, mientras que «Familia → escuela» aborda cómo implicar a los progenitores en el currículo escolar."
+        "justification": "La participación y colaboración familia-escuela se asocian favorablemente con mejor rendimiento, bienestar y menor absentismo o conductas de riesgo, pero constituyen una asociación favorable y no una garantía automática de resultados."
     },
     {
         "id": "SFE-T5-13",
         "num": 13,
-        "question": "¿Qué conjunto de barreras dificulta la participación de las familias en los centros escolares según Jurado (2009)?",
+        "question": "Si el profesorado se pregunta cómo reforzar el aprendizaje incorporando las experiencias del hogar a los procesos educativos del aula, ¿qué dirección de colaboración está aplicando?",
         "options": {
-            "A": "Temperamento, motivación, nivel intelectual y habilidades sociales.",
-            "B": "Información, normas, delegación, tiempo, tradición participativa y horarios.",
-            "C": "Ingresos económicos, estatus profesional, vivienda y redes vecinales.",
-            "D": "Comunicación, seguimiento, expectativas, recursos y control del tiempo."
+            "A": "Escuela hacia familia",
+            "B": "Familia hacia escuela",
+            "C": "Duplicación de funciones",
+            "D": "Barrera informativa"
         },
-        "correct": "B",
-        "justification": "El material recoge la clasificación de Jurado (2009), que identifica como barreras de participación la información, las normas, la delegación, el tiempo, la tradición participativa y los horarios."
+        "correct": "A",
+        "justification": "La dirección escuela hacia familia responde a cómo puede el profesorado reforzar el aprendizaje incorporando el currículo y las experiencias del hogar. La dirección inversa aborda cómo implicar a las familias en el currículo escolar."
     },
     {
         "id": "SFE-T5-14",
         "num": 14,
-        "question": "¿Cómo debe interpretarse la observación del estudio de Martín (2006) citada en el material sobre la menor presencia de padres que de madres en el centro educativo?",
+        "question": "¿Quién tiene principalmente la iniciativa de proponer estrategias concretas que faciliten la colaboración entre familia y centro?",
         "options": {
-            "A": "Como una observación contextualizada de aquella investigación concreta, y no como un dato actual generalizable.",
-            "B": "Como una ley sociológica invariable que impide diseñar horarios de tutoría dirigidos a los padres.",
-            "C": "Como una prueba de que las madres presentan mejores competencias comunicativas en la entrevista tutorial.",
-            "D": "Como una barrera normativa establecida por los reglamentos de régimen interior de los institutos."
+            "A": "El alumnado",
+            "B": "El vecindario",
+            "C": "Las familias",
+            "D": "El profesorado"
         },
-        "correct": "A",
-        "justification": "El material advierte expresamente que la observación de Martín (2006) sobre la menor presencia de padres que de madres en el centro debe leerse como un hallazgo de aquella investigación y no como un dato actual generalizable."
+        "correct": "D",
+        "justification": "Aunque la colaboración es bidireccional, la iniciativa de proponer estrategias concretas que faciliten la implicación de las familias corresponde al profesorado."
     },
     {
         "id": "SFE-T5-15",
         "num": 15,
-        "question": "En la actividad de reflexión sobre «el alumno invisible» (el caso de Pablo, de 12 años, con descenso de notas y escaso contacto familiar), ¿qué principio de actuación educativa se plantea?",
+        "question": "Un tutor decide comunicar a las familias la evolución académica únicamente cuando el alumno suspende o presenta problemas graves. ¿Qué principio de la entrevista tutor-familia incumple?",
         "options": {
-            "A": "Esperar a que la familia solicite formalmente una entrevista antes de activar cualquier medida de apoyo en el aula.",
-            "B": "Detectar y atender las necesidades del alumno desde las posibilidades y recursos realistas de la escuela, sin culpabilizar al estudiante ni a su familia.",
-            "C": "Aplicar medidas disciplinarias inmediatas para forzar la comparecencia de los progenitores en el departamento de orientación.",
-            "D": "Centrar la intervención exclusivamente en exigir soluciones al propio alumno desde la primera tutoría."
+            "A": "Considerarla una vía habitual",
+            "B": "Buscar objetivos comunes",
+            "C": "Acoger y escuchar",
+            "D": "Fijar el seguimiento"
         },
-        "correct": "B",
-        "justification": "La dinámica del «alumno invisible» propone escuchar primero las emociones y necesidades del estudiante y responder desde la escuela con posibilidades, límites y recursos realistas, atendiendo sus necesidades aunque la familia no pueda o no sepa implicarse y sin culpabilizar a ninguna de las partes."
+        "correct": "A",
+        "justification": "El primer paso para una entrevista eficaz es considerarla una vía habitual de conexión con las familias, sin reservarla exclusivamente para los momentos en que surgen problemas."
     },
     {
         "id": "SFE-T5-16",
         "num": 16,
-        "question": "Según López-Larrosa (2003), ¿cuáles son los cinco pasos que estructuran una entrevista eficaz entre tutor y familia?",
+        "question": "Durante una tutoría, un docente escucha el punto de vista de la madre, utiliza un lenguaje accesible y evita cualquier reproche. ¿En qué paso de la entrevista se encuentra?",
         "options": {
-            "A": "Convocatoria formal, diagnóstico unilateral, prescripción de tareas, sanción y cierre.",
-            "B": "Recepción normativa, exposición de calificaciones, derivación externa, firma de compromisos y evaluación.",
-            "C": "Habitualidad, acogida, objetivos comunes, soluciones consensuadas y seguimiento.",
-            "D": "Presentación del currículo, revisión del capital cultural, asignación de recursos, control del tiempo y balance."
+            "A": "Considerarla vía habitual",
+            "B": "Proponer soluciones graduales",
+            "C": "Acoger y escuchar",
+            "D": "Fijar el seguimiento"
         },
         "correct": "C",
-        "justification": "López-Larrosa (2003) estructura la entrevista tutor-familia en cinco pasos: habitualidad, acogida, objetivos comunes, soluciones consensuadas y seguimiento."
+        "justification": "Acoger y escuchar implica comprender la perspectiva familiar, usar un lenguaje accesible y preciso, mostrar interés e informar sin culpabilizar ni reprochar."
     },
     {
         "id": "SFE-T5-17",
         "num": 17,
-        "question": "Un tutor de Educación Secundaria prepara una reunión con una familia recién llegada al sistema educativo español, traduce las siglas de los informes de evaluación, les facilita un teléfono de contacto y destaca los avances del alumno en clase. ¿Con qué enfoque del tema se corresponden estas actuaciones?",
+        "question": "En el cierre de una entrevista tutor-familia, ambas partes acuerdan revisar los avances del alumno mediante una breve llamada en dos semanas. ¿Qué paso están ejecutando?",
         "options": {
-            "A": "Las buenas prácticas de comunicación con las familias propuestas por Musitu (2012).",
-            "B": "Las funciones exclusivas atribuidas al Consejo Escolar por el artículo 127 de la LOE.",
-            "C": "La evaluación de las variables organísmicas del alumnado según Buss y Plomin (1984).",
-            "D": "El modelo de pobreza de ajuste entre el temperamento infantil y las demandas del hogar."
+            "A": "Buscar objetivos comunes",
+            "B": "Proponer soluciones consensuadas",
+            "C": "Fijar el seguimiento",
+            "D": "Acoger y escuchar"
         },
-        "correct": "A",
-        "justification": "Enviar información práctica (horarios, teléfonos, explicación de abreviaturas), traducir la jerga escolar de reuniones e informes, atender a familias diversas y reconocer los aspectos positivos de los hijos forman parte de las buenas prácticas de comunicación de Musitu (2012)."
+        "correct": "C",
+        "justification": "Fijar el seguimiento consiste en acordar cómo se comprobará la evolución del alumno y la familia, pudiendo emplearse entrevistas, llamadas telefónicas o mensajes."
     },
     {
         "id": "SFE-T5-18",
         "num": 18,
-        "question": "De acuerdo con el texto consolidado de la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE) recogido en la actualización normativa del material, ¿qué artículo establece entre las funciones del profesorado la tutoría, la orientación del aprendizaje y la información periódica a las familias?",
+        "question": "Respecto a la búsqueda de objetivos comunes en una entrevista tutor-familia, marca la CORRECTA:",
         "options": {
-            "A": "El artículo 127",
-            "B": "El artículo 119",
-            "C": "El artículo 91",
-            "D": "El artículo 19"
+            "A": "El tutor debe imponer los objetivos del centro.",
+            "B": "Conviene centrarse en los fallos pasados del alumno.",
+            "C": "Es preferible evitar hablar de los problemas.",
+            "D": "Se deben identificar fortalezas y orientar a soluciones."
         },
-        "correct": "C",
-        "justification": "En el texto consolidado de la LOE citado en el material, el artículo 91 recoge entre las funciones del profesorado la tutoría y orientación del aprendizaje, así como la información periódica a las familias sobre el proceso de aprendizaje y la orientación para que cooperen en él."
+        "correct": "D",
+        "justification": "Buscar objetivos comunes requiere identificar las fortalezas del alumno, acordar qué se quiere mantener y orientar la conversación hacia soluciones futuras en lugar de imponer objetivos."
     },
     {
         "id": "SFE-T5-19",
         "num": 19,
-        "question": "En relación con los órganos de participación de la comunidad educativa regulados en la LOE según el material, ¿qué función específica corresponde al artículo 127 frente al artículo 119?",
+        "question": "En una entrevista, tras acordar un plan de mejora, el tutor sugiere aplicar los cambios poco a poco teniendo en cuenta lo que ya funciona en casa. ¿Qué paso representa?",
         "options": {
-            "A": "El artículo 127 regula exclusivamente la constitución de las asociaciones de alumnado y el artículo 119 establece los horarios de atención tutorial.",
-            "B": "El artículo 127 asigna la tutoría individual al profesorado especialista y el artículo 119 deroga los reglamentos de convivencia anteriores.",
-            "C": "El artículo 127 regula las funciones del Consejo Escolar en la aprobación y evaluación de proyectos, normas y programación general anual, mientras que el artículo 119 regula la participación mediante el Consejo Escolar y las asociaciones de madres y padres.",
-            "D": "El artículo 127 define las competencias de la inspección educativa y el artículo 119 fija las pruebas de evaluación externa."
+            "A": "Traducir la jerga escolar",
+            "B": "Considerarla una vía habitual",
+            "C": "Acoger y escuchar sin reproches",
+            "D": "Proponer soluciones consensuadas y graduales"
         },
-        "correct": "C",
-        "justification": "Según la precisión normativa del material, el artículo 119 de la LOE regula la participación de la comunidad educativa mediante el Consejo Escolar y las asociaciones de madres y padres, mientras que el artículo 127 atribuye al Consejo Escolar funciones de aprobación y evaluación de proyectos, normas y programación general anual."
+        "correct": "D",
+        "justification": "Proponer soluciones consensuadas y graduales consiste en valorar lo que ya funciona tanto en el hogar como en el centro e introducir los cambios progresivamente."
     },
     {
         "id": "SFE-T5-20",
         "num": 20,
-        "question": "¿Qué precisión normativa recoge el material respecto a la vigencia de la LOMCE (Ley Orgánica 8/2013)?",
+        "question": "Sobre las funciones periódicas del tutor en relación con las familias, marca la INCORRECTA:",
         "options": {
-            "A": "Continúa vigente en todo lo relativo a la organización de las tutorías y las escuelas de familias.",
-            "B": "Amplió el texto consolidado de la LOE incorporando las seis claves familiares de Marchesi y Martín.",
-            "C": "Sustituyó íntegramente a la Ley Orgánica 2/2006 (LOE) manteniendo su vigencia hasta 2024.",
-            "D": "Fue derogada con efectos de 19 de enero de 2021 por la Ley Orgánica 3/2020 (LOMLOE)."
+            "A": "Elaborar un informe escrito cada trimestre.",
+            "B": "Atender a las familias solo mediante cita anual.",
+            "C": "Dedicar una hora semanal a atender familias.",
+            "D": "Realizar una reunión general por trimestre."
+        },
+        "correct": "B",
+        "justification": "El tutor debe elaborar un informe escrito trimestral, convocar al menos una reunión general y una individual por trimestre, y disponer de una hora semanal en su horario para atender a las familias."
+    },
+    {
+        "id": "SFE-T5-21",
+        "num": 21,
+        "question": "Un alumno presenta descenso de notas, cansancio y escaso contacto familiar con el centro. Desde una perspectiva educativa inclusiva, ¿cómo debe actuar la escuela?",
+        "options": {
+            "A": "Esperar a que la familia solicite tutoría.",
+            "B": "Detectar necesidades con recursos realistas sin culpabilizar.",
+            "C": "Reprochar a los padres su falta de interés.",
+            "D": "Ignorar la situación por ser ámbito privado."
+        },
+        "correct": "B",
+        "justification": "Ante el caso de un 'alumno invisible' con escaso apoyo familiar, la escuela debe detectar y atender sus necesidades con posibilidades, límites y recursos realistas, sin culpabilizar al estudiante ni a sus familiares."
+    },
+    {
+        "id": "SFE-T5-22",
+        "num": 22,
+        "question": "¿Cuál de las siguientes situaciones constituye una barrera para la participación familiar en el centro escolar?",
+        "options": {
+            "A": "Traducción de la jerga educativa",
+            "B": "Reuniones grupales trimestrales",
+            "C": "Comunicación mediante notas personales",
+            "D": "Incompatibilidad de horarios laborales"
         },
         "correct": "D",
-        "justification": "La actualización normativa del material precisa que la LOMCE (Ley Orgánica 8/2013) fue derogada con efectos de 19 de enero de 2021 por la Ley Orgánica 3/2020 (LOMLOE)."
+        "justification": "Entre las barreras de participación se encuentran la falta de información, las normas, la delegación, el tiempo, la tradición participativa y los horarios incompatibles. Las demás opciones son buenas prácticas que fomentan la implicación."
+    },
+    {
+        "id": "SFE-T5-23",
+        "num": 23,
+        "question": "Una docente prepara una reunión explicando qué significan las abreviaturas de los informes y evitando tecnicismos pedagógicos innecesarios. ¿Qué buena práctica de comunicación aplica?",
+        "options": {
+            "A": "Traducir la jerga escolar",
+            "B": "Establecer compromisos de convivencia",
+            "C": "Delegar la función orientadora",
+            "D": "Evaluar la promoción escolar"
+        },
+        "correct": "A",
+        "justification": "Traducir la jerga escolar de reuniones e informes y explicar las abreviaturas forma parte de las buenas prácticas de comunicación para que las familias comprendan la información y puedan participar con conocimiento."
+    },
+    {
+        "id": "SFE-T5-24",
+        "num": 24,
+        "question": "Respecto a las buenas prácticas de comunicación con las familias, marca la CORRECTA:",
+        "options": {
+            "A": "Se deben reconocer también los aspectos positivos del hijo.",
+            "B": "Es preferible usar lenguaje técnico para mostrar rigor.",
+            "C": "Conviene centrarse exclusivamente en las dificultades académicas.",
+            "D": "Resulta innecesario enviar información sobre horarios de visita."
+        },
+        "correct": "A",
+        "justification": "Las buenas prácticas de comunicación incluyen enviar información práctica (horarios, teléfonos), traducir la jerga escolar, considerar la diversidad familiar y reconocer también los aspectos positivos de los hijos."
+    },
+    {
+        "id": "SFE-T5-25",
+        "num": 25,
+        "question": "Cuando un alumno muestra conductas que alteran seriamente el desarrollo de la enseñanza, ¿qué actuación corresponde al ámbito de la convivencia en la tutoría?",
+        "options": {
+            "A": "Organizar unas jornadas de puertas abiertas",
+            "B": "Suscribir compromisos de convivencia con la familia",
+            "C": "Invitar a la familia a charlas profesionales",
+            "D": "Publicar las incidencias en el tablón"
+        },
+        "correct": "B",
+        "justification": "En el ámbito de la convivencia, el tutor debe comunicar y registrar las conductas que alteren gravemente la enseñanza y suscribir compromisos de convivencia con las familias cuando existan problemas de conducta."
+    },
+    {
+        "id": "SFE-T5-26",
+        "num": 26,
+        "question": "¿Cuál de las siguientes actuaciones corresponde al ámbito de 'Conocimiento del contexto' del tutor?",
+        "options": {
+            "A": "Entregar el boletín de evaluación trimestral",
+            "B": "Recoger información sobre hábitos de descanso y estudio",
+            "C": "Convocar elecciones al Consejo Escolar",
+            "D": "Impartir una charla sobre prevención y salud"
+        },
+        "correct": "B",
+        "justification": "El conocimiento del contexto implica recoger información familiar y contrastarla con la observación docente para conocer, sin estereotipar, hábitos de estudio, organización, descanso, actividades y expectativas."
+    },
+    {
+        "id": "SFE-T5-27",
+        "num": 27,
+        "question": "Un centro escolar organiza una 'Escuela de Padres y Madres' con charlas sobre etapas evolutivas y prevención de la salud. ¿En qué tipo de actividad participativa se enmarca?",
+        "options": {
+            "A": "Formación de familias",
+            "B": "Participación institucional",
+            "C": "Orientación académica y profesional",
+            "D": "Encuentro y convivencia"
+        },
+        "correct": "A",
+        "justification": "La 'Escuela de Padres y Madres' y las charlas sobre desarrollo, hábitos higiénicos, prevención y salud son ejemplos propios de la formación de familias."
+    },
+    {
+        "id": "SFE-T5-28",
+        "num": 28,
+        "question": "Invitar a las familias al centro para que compartan su experiencia laboral y ayuden al alumnado a valorar distintos itinerarios corresponde a:",
+        "options": {
+            "A": "Participación en la vida escolar",
+            "B": "Orientación académica y profesional",
+            "C": "Apoyo al aprendizaje",
+            "D": "Formación de familias"
+        },
+        "correct": "B",
+        "justification": "La orientación académica y profesional se impulsa invitando a las familias a compartir su experiencia laboral para ayudar a los hijos a valorar itinerarios y ocupaciones."
+    },
+    {
+        "id": "SFE-T5-29",
+        "num": 29,
+        "question": "¿Cuál de los siguientes canales forma parte de la 'Participación institucional y comunicación' en el centro educativo?",
+        "options": {
+            "A": "Talleres de teatro con el alumnado",
+            "B": "Buzón de sugerencias y Consejo Escolar",
+            "C": "Acompañamiento en visitas culturales",
+            "D": "Programas de ayuda al estudio"
+        },
+        "correct": "B",
+        "justification": "La participación institucional y comunicación incluye órganos y canales como el Consejo Escolar, el AMPA, el buzón de sugerencias, el portal interactivo, la revista escolar y las circulares informativas."
+    },
+    {
+        "id": "SFE-T5-30",
+        "num": 30,
+        "question": "Según la normativa educativa vigente consolidada (LOE), ¿qué órgano aprueba y evalúa los proyectos, normas y la programación general anual del centro?",
+        "options": {
+            "A": "El departamento de orientación",
+            "B": "El equipo de tutores",
+            "C": "El Consejo Escolar",
+            "D": "La junta de delegados"
+        },
+        "correct": "C",
+        "justification": "El artículo 127 de la LOE atribuye al Consejo Escolar funciones de aprobación y evaluación de proyectos, normas y la programación general anual, mientras que el artículo 91 regula la función docente de tutoría y orientación."
     }
 ]

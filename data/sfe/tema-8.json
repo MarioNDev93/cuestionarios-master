@@ -2,261 +2,391 @@
     {
         "id": "SFE-T8-01",
         "num": 1,
-        "question": "Según la distinción establecida por Rojas (1999), ¿qué diferencia a la «competencia social» de las «habilidades sociales»?",
+        "question": "¿Cuál es la diferencia principal entre competencia social y habilidades sociales?",
         "options": {
-            "A": "La competencia social comprende exclusivamente los componentes emocionales innatos, mientras que las habilidades sociales abarcan solo destrezas motoras observables.",
-            "B": "La competencia social es un constructo global, teórico y multidimensional para valorar el desempeño, mientras que las habilidades sociales son conductas concretas que la sustentan.",
-            "C": "La competencia social se adquiere en el grupo de iguales durante la adolescencia, mientras que las habilidades sociales se desarrollan únicamente en la formación inicial docente.",
-            "D": "La competencia social mide el dominio disciplinar del profesorado y las habilidades sociales evalúan la participación administrativa de las familias."
+            "A": "Las habilidades son rasgos innatos y la competencia es una técnica escolar.",
+            "B": "La competencia es un constructo global y las habilidades son conductas concretas.",
+            "C": "La competencia solo mide emociones y las habilidades solo miden conductas verbales.",
+            "D": "Las habilidades se aprenden en casa y la competencia se evalúa solo en adultos."
         },
         "correct": "B",
-        "justification": "Según Rojas (1999), la competencia social es un constructo global, teórico y multidimensional que permite valorar el desempeño, mientras que las habilidades sociales son conductas concretas que, en conjunto, sustentan esa competencia."
+        "justification": "La competencia social se define como un constructo global, teórico y multidimensional que permite valorar el desempeño, mientras que las habilidades sociales son conductas concretas y aprendidas que, en conjunto, sustentan esa competencia."
     },
     {
         "id": "SFE-T8-02",
         "num": 2,
-        "question": "¿Cuál de las siguientes aportaciones sobre el concepto de habilidades sociales corresponde específicamente a Monjas (1999)?",
+        "question": "Si una persona percibe sus propios deseos, anticipa consecuencias de sus actos y usa el autorrefuerzo para regularse, ¿qué tipo de habilidades sociales está empleando?",
         "options": {
-            "A": "Son rasgos temperamentales estables que determinan el equilibrio psicológico del docente con independencia de su contexto cultural.",
-            "B": "Son un proceso continuo y permanente que desarrolla competencias emocionales con el objetivo exclusivo de prevenir conflictos legales en el centro.",
-            "C": "Son destrezas específicas para realizar de forma competente una tarea interpersonal que forman repertorios complejos adquiridos mediante el aprendizaje y, por tanto, pueden enseñarse y mejorarse.",
-            "D": "Son técnicas de comunicación unilateral destinadas a persuadir a las familias para que acepten las normas disciplinarias del aula."
+            "A": "Cognitivas",
+            "B": "Instrumentales",
+            "C": "Emocionales",
+            "D": "Paraverbales"
         },
-        "correct": "C",
-        "justification": "Monjas (1999) define las habilidades sociales como destrezas específicas para realizar de forma competente una tarea interpersonal, formando repertorios de conductas complejas adquiridas mediante el aprendizaje que pueden enseñarse y mejorarse."
+        "correct": "A",
+        "justification": "Las habilidades cognitivas (pensar) comprenden distinguir conductas socialmente deseables, detectar necesidades y estados de ánimo propios y ajenos, resolver problemas mediante el pensamiento alternativo y relacional, y autorregularse mediante el autorrefuerzo y el autocastigo."
     },
     {
         "id": "SFE-T8-03",
         "num": 3,
-        "question": "En el ámbito de la importancia de las habilidades socioeducativas para el proceso docente, ¿qué papel atribuyen Roche y Marsh (2000) al autoconcepto del profesorado?",
+        "question": "¿A qué tipo de destreza social corresponde mantener una postura erguida, regular el tono de voz y negociar un conflicto para evitar la agresión?",
         "options": {
-            "A": "Sostienen que un autoconcepto positivo sustituye la necesidad de formación inicial en competencias sociales y personales.",
-            "B": "Lo consideran una variable irrelevante una vez que el docente domina los contenidos científicos de su especialidad.",
-            "C": "Lo restringen exclusivamente a la valoración académica que el alumnado realiza sobre las pruebas de evaluación.",
-            "D": "Señalan su posible efecto mediador en la enseñanza, vinculándolo con el rendimiento docente, su equilibrio psicológico y su manera de relacionarse."
+            "A": "Habilidad instrumental",
+            "B": "Habilidad cognitiva",
+            "C": "Habilidad emocional",
+            "D": "Habilidad preventiva"
         },
-        "correct": "D",
-        "justification": "El material vincula la percepción y valoración que el profesorado tiene de sí mismo con su rendimiento, equilibrio psicológico y forma de relacionarse, destacando que Roche y Marsh (2000) señalan el posible efecto mediador del autoconcepto en la enseñanza."
+        "correct": "A",
+        "justification": "Las habilidades instrumentales (actuar) incluyen conductas verbales, alternativas a la agresión (como negociar conflictos) y conductas no verbales (postura, tono, intensidad, ritmo, gestos y contacto visual)."
     },
     {
         "id": "SFE-T8-04",
         "num": 4,
-        "question": "De acuerdo con Curran (1985, citado por Luca de Tena, Rodríguez y Sureda, 2001), ¿cuál de las siguientes ideas sintetiza la relación entre habilidades interpersonales y funcionamiento psicológico?",
+        "question": "En las 7 C de la comunicación eficaz, ¿en qué consiste la «Competencia»?",
         "options": {
-            "A": "La falta de armonía interpersonal en el aula estimula el pensamiento alternativo y fortalece automáticamente el clima escolar.",
-            "B": "El funcionamiento psicológico determina de forma unilateral la competencia social sin que el aprendizaje de estrategias modifique el desempeño.",
-            "C": "Las relaciones son clave para el desarrollo psicológico, la falta de armonía interpersonal puede alterarlo y aprender estrategias mejora la competencia y favorece dicho funcionamiento.",
-            "D": "Las estrategias de relación interpersonal resultan eficaces únicamente cuando se aplican de forma homogénea sin atender al marco cultural."
+            "A": "Exponer los argumentos de forma breve y concreta.",
+            "B": "Mantener la serenidad para favorecerla en el interlocutor.",
+            "C": "Dominar el tema y respaldar lo dicho con hechos.",
+            "D": "Cuidar el lenguaje corporal, el ritmo y el tono."
         },
         "correct": "C",
-        "justification": "Curran (1985) destaca cuatro ideas: las relaciones son clave para el desarrollo y funcionamiento psicológico, la falta de armonía interpersonal puede alterarlo, aprender estrategias mejora la competencia en situaciones concretas y una mayor competencia interpersonal favorece el funcionamiento psicológico."
+        "justification": "La Competencia implica dominar el tema y respaldar lo que se dice con hechos o información. La brevedad corresponde a Concisión, la serenidad a Calma y el lenguaje corporal a Control."
     },
     {
         "id": "SFE-T8-05",
         "num": 5,
-        "question": "En la clasificación de las habilidades sociales en tres tipos de destrezas (pensar, sentir y actuar), ¿qué elementos comprende el tipo «cognitivas (pensar)»?",
+        "question": "Un docente se expresa de forma directa, comprensible y evitando rodeos al dar una indicación a una familia. ¿Qué clave de las 7 C aplica principalmente?",
         "options": {
-            "A": "Expresar y manifestar emociones como la ira, el enfado, la alegría, la tristeza, el asco o la vergüenza ante un interlocutor.",
-            "B": "Iniciar y mantener conversaciones, formular preguntas, negociar conflictos y rechazar provocaciones sin recurrir a la agresión.",
-            "C": "Distinguir conductas socialmente deseables, detectar estados propios y ajenos, resolver problemas mediante pensamiento alternativo y relacional y autorregularse con autorrefuerzo y autocastigo.",
-            "D": "Regular la postura corporal, la intensidad vocal, el ritmo del habla, los gestos y el contacto visual durante una entrevista."
+            "A": "Claridad",
+            "B": "Confianza",
+            "C": "Conversación",
+            "D": "Calma"
         },
-        "correct": "C",
-        "justification": "Las habilidades cognitivas (pensar) comprenden distinguir conductas socialmente deseables, detectar necesidades, gustos y estados de ánimo propios y ajenos, resolver problemas mediante pensamiento alternativo y relacional y autorregularse mediante autorrefuerzo y autocastigo."
+        "correct": "A",
+        "justification": "La Claridad consiste en expresarse de forma directa y comprensible. La Confianza busca reducir la confrontación, la Conversación implica saber hablar y escuchar, y la Calma consiste en mantener la serenidad."
     },
     {
         "id": "SFE-T8-06",
         "num": 6,
-        "question": "Según la Regla de Mehrabian presentada en el material para la comunicación de emociones y sentimientos, ¿qué porcentaje corresponde respectivamente al lenguaje oral, al paraverbal y al corporal?",
+        "question": "Según la clasificación en seis grupos de habilidades sociales, ¿a qué grupo pertenece «hacer cumplidos sinceros y afectuosos»?",
         "options": {
-            "A": "15 % oral, 35 % paraverbal y 50 % corporal.",
-            "B": "38 % oral, 55 % paraverbal y 7 % corporal.",
-            "C": "55 % oral, 7 % paraverbal y 38 % corporal.",
-            "D": "7 % oral, 38 % paraverbal y 55 % corporal."
+            "A": "De planificación",
+            "B": "Avanzadas",
+            "C": "Relacionadas con los sentimientos",
+            "D": "Primeras o elementales"
         },
         "correct": "D",
-        "justification": "La diapositiva del material asigna al comunicar emociones y sentimientos un 7 % al lenguaje oral, un 38 % al paraverbal (entonación, pausas y ritmo) y un 55 % al corporal (gestos, posturas y mirada), precisándose en la ampliación que en la obra de Mehrabian (1971) ese 55 % corresponde a la expresión facial."
+        "justification": "El grupo I (Primeras o elementales) incluye escuchar y comprender, iniciar y mantener una conversación, formular preguntas, dar las gracias, presentarse adecuadamente y hacer cumplidos sinceros y afectuosos."
     },
     {
         "id": "SFE-T8-07",
         "num": 7,
-        "question": "Dentro de «Las 7 C» de la comunicación eficaz recogidas en el temario, ¿qué diferencia a la «Calma» del «Control»?",
+        "question": "¿Cuál de las siguientes habilidades sociales pertenece al grupo de habilidades «Avanzadas»?",
         "options": {
-            "A": "La calma consiste en mantener la serenidad para favorecerla también en el interlocutor, mientras que el control implica regularse y cuidar el lenguaje corporal, el ritmo y el tono.",
-            "B": "La calma consiste en exponer los argumentos de forma breve y concreta, mientras que el control supone respaldar lo dicho con hechos verificables.",
-            "C": "La calma equivale a saber escuchar sin interrumpir, mientras que el control consiste en expresar los mensajes de forma directa y comprensible.",
-            "D": "La calma se aplica únicamente en reuniones grupales, mientras que el control se reserva para las entrevistas individuales con familias."
+            "A": "Afrontar situaciones de miedo",
+            "B": "Tomar iniciativas y fijar objetivos",
+            "C": "Defender los propios derechos",
+            "D": "Pedir ayuda y disculparse"
         },
-        "correct": "A",
-        "justification": "En el cuadro de Las 7 C, «Calma» se aplica manteniendo la serenidad para favorecerla también en el interlocutor, mientras que «Control» se refiere a autorregularse y cuidar el lenguaje corporal, el ritmo y el tono."
+        "correct": "D",
+        "justification": "El grupo II (Avanzadas) comprende pedir ayuda, dar y seguir instrucciones, disculparse y convencer o persuadir. El miedo corresponde al grupo III, defender derechos al IV y fijar objetivos al V."
     },
     {
         "id": "SFE-T8-08",
         "num": 8,
-        "question": "En la clasificación de seis grupos de habilidades sociales del material, ¿a qué grupo pertenecen «pedir ayuda, dar y seguir instrucciones, disculparse y convencer o persuadir»?",
+        "question": "Si un estudiante recurre al autocontrol y negocia un acuerdo con sus compañeros para evitar una pelea, ¿qué grupo de habilidades sociales está poniendo en práctica?",
         "options": {
-            "A": "Grupo II. Avanzadas",
-            "B": "Grupo I. Primeras o elementales",
-            "C": "Grupo IV. Alternativas a la agresión",
-            "D": "Grupo V. De planificación"
+            "A": "Primeras o elementales",
+            "B": "Alternativas a la agresión",
+            "C": "Relacionadas con los sentimientos",
+            "D": "De planificación"
         },
-        "correct": "A",
-        "justification": "El Grupo II (Habilidades avanzadas) incluye pedir ayuda, dar y seguir instrucciones, disculparse y convencer o persuadir."
+        "correct": "B",
+        "justification": "El grupo IV (Alternativas a la agresión) abarca pedir permiso, compartir, ayudar, negociar, consensuar y llegar a acuerdos, recurrir al autocontrol, defender los propios derechos, responder a bromas y evitar problemas."
     },
     {
         "id": "SFE-T8-09",
         "num": 9,
-        "question": "Al analizar los estilos de relación deficitarios por niveles, ¿qué manifestaciones caracterizan al estilo «pasivo» en el nivel emocional y en el nivel instrumental?",
+        "question": "Marca la INCORRECTA respecto a los seis grupos de habilidades sociales:",
         "options": {
-            "A": "En el nivel emocional presenta ira, rabia o rencor, y en el instrumental gritos, ironía, burlas y daños materiales.",
-            "B": "En el nivel emocional presenta culpa, vergüenza, temor o ansiedad, y en el instrumental hablar poco o despacio, sumisión, timidez y aislamiento.",
-            "C": "En el nivel emocional presenta serenidad y empatía, y en el instrumental tono conversacional firme y expresión en primera persona.",
-            "D": "En el nivel emocional presenta ausencia de ansiedad condicionada, y en el instrumental facilidad para iniciar y mantener conversaciones."
+            "A": "Identificar la causa del problema y tomar decisiones son habilidades de planificación.",
+            "B": "Iniciar una conversación y dar las gracias son habilidades avanzadas.",
+            "C": "Resistir la presión de grupo y responder al fracaso están en el grupo de otras habilidades.",
+            "D": "Gestionar el enfado del interlocutor pertenece al grupo de sentimientos."
         },
         "correct": "B",
-        "justification": "En el cuadro de agresión y pasividad por niveles, la pasividad se manifiesta en el nivel emocional mediante culpa, vergüenza, temor, ansiedad o hipersensibilidad, y en el instrumental mediante hablar poco, bajo o despacio, escasa autoafirmación, quejas, sumisión, timidez, aislamiento y dificultad para conversar."
+        "justification": "Iniciar una conversación y dar las gracias pertenecen al grupo I (Primeras o elementales), no al grupo II (Avanzadas). Las demás asociaciones sí coinciden con la clasificación del tema."
     },
     {
         "id": "SFE-T8-10",
         "num": 10,
-        "question": "Un estudiante difunde en redes sociales un rumor falso sobre un compañero de clase sin enfrentarse a él cara a cara. Según la tipología de la agresión del material, ¿cómo se clasifica esta conducta?",
+        "question": "Un alumno cede siempre ante los deseos de sus compañeros y evita opinar en clase porque siente culpa y teme molestar. ¿Qué estilo de relación presenta?",
         "options": {
-            "A": "Estilo pasivo instrumental, porque evita la confrontación presencial y la expresión honesta de opiniones.",
-            "B": "Agresión física y directa, porque produce un perjuicio observable en la convivencia del grupo de iguales.",
-            "C": "Agresión verbal e indirecta, porque la persona afectada sufre las consecuencias de una acción (como una calumnia) que no recibe directamente.",
-            "D": "Agresión verbal y directa, porque se transmite mediante mensajes escritos dirigidos a la comunidad escolar."
+            "A": "Estilo asertivo",
+            "B": "Estilo paradójico",
+            "C": "Estilo agresivo",
+            "D": "Estilo pasivo"
         },
-        "correct": "C",
-        "justification": "Según el material, la agresión es verbal cuando emplea palabras (insultos, calumnias) y es indirecta cuando la persona afectada sufre las consecuencias de una acción que no recibe directamente cara a cara, citando explícitamente la calumnia o la vulneración de la intimidad."
+        "correct": "D",
+        "justification": "El estilo pasivo se caracteriza por evitar el intercambio o ceder los propios derechos porque cuesta expresar con honestidad lo que se siente, piensa u opina, acompañándose a nivel emocional de culpa, vergüenza, temor o ansiedad."
     },
     {
         "id": "SFE-T8-11",
         "num": 11,
-        "question": "En el desarrollo de la respuesta asertiva, ¿qué diferencia al «pensamiento consecuencial» del «pensamiento de perspectiva»?",
+        "question": "¿Cuál de las siguientes afirmaciones sobre el estilo asertivo es CORRECTA?",
         "options": {
-            "A": "El pensamiento consecuencial consiste en anticipar qué ocurriría con cada opción, mientras que el pensamiento de perspectiva consiste en ponerse en el lugar de la otra persona.",
-            "B": "El pensamiento consecuencial consiste en buscar múltiples opciones de conducta, mientras que el pensamiento de perspectiva consiste en aplicar el autorrefuerzo.",
-            "C": "El pensamiento consecuencial se adquiere exclusivamente por observación simbólica, mientras que el de perspectiva depende solo de la instrucción formal.",
-            "D": "El pensamiento consecuencial evalúa la madurez moral del interlocutor, mientras que el de perspectiva mide la intensidad vocal de la respuesta."
+            "A": "Busca dañar o perjudicar al interlocutor mediante órdenes.",
+            "B": "Cede los propios derechos para evitar cualquier desacuerdo.",
+            "C": "Expresa lo propio de forma apropiada y respetando a los demás.",
+            "D": "Oculta las emociones negativas para no generar ansiedad."
         },
-        "correct": "A",
-        "justification": "El documento define el pensamiento alternativo como buscar opciones, el pensamiento consecuencial como anticipar qué ocurriría con cada opción y el pensamiento de perspectiva como ponerse en el lugar de la otra persona."
+        "correct": "C",
+        "justification": "El estilo asertivo permite expresar lo que se piensa, siente y cree de forma apropiada a la situación, sin ansiedad y respetando a los demás. La opción A describe el estilo agresivo y la B el pasivo."
     },
     {
         "id": "SFE-T8-12",
         "num": 12,
-        "question": "Un docente en prácticas observa que su tutor de instituto maneja con serenidad y firmeza una queja de una familia, recibe elogios del equipo directivo por su mediación y decide imitar esa forma de actuar en su propia tutoría. ¿Qué vía de aprendizaje de las habilidades sociales ilustra este caso?",
+        "question": "En el análisis por niveles de la agresividad y la pasividad, ¿a qué nivel corresponden la inseguridad, la baja percepción de valía y la sensación de incapacidad?",
         "options": {
-            "A": "Aprendizaje verbal o instruccional mediante incitaciones explícitas en el aula.",
-            "B": "Aprendizaje por experiencia directa mediante extinción de una conducta previamente reforzada.",
-            "C": "Aprendizaje por observación, al ver a un modelo significativo y las consecuencias positivas que obtiene.",
-            "D": "Aprendizaje por retroalimentación interpersonal recibida simultáneamente de su propio interlocutor."
+            "A": "Nivel cognitivo de la agresividad",
+            "B": "Nivel emocional de la pasividad",
+            "C": "Nivel instrumental de la pasividad",
+            "D": "Nivel cognitivo de la pasividad"
         },
-        "correct": "C",
-        "justification": "El aprendizaje por observación se produce al ver modelos significativos (como docentes, familia o amistades) o simbólicos y comprobar las consecuencias de su conducta (por ejemplo, ver que reciben reconocimiento o felicitación), lo que lleva a imitarla."
+        "correct": "D",
+        "justification": "En la pasividad, el nivel cognitivo incluye inseguridad, baja percepción de valía y sensación de incapacidad para lograr metas. El emocional abarca culpa, vergüenza, temor o ansiedad, y el instrumental conductas como hablar poco o aislarse."
     },
     {
         "id": "SFE-T8-13",
         "num": 13,
-        "question": "¿Por qué puede fallar la respuesta asertiva de una persona incluso cuando ya ha aprendido previamente dicha habilidad?",
+        "question": "Si una alumna difunde una calumnia sobre una compañera sin decírselo cara a cara, ¿qué tipo de agresión ejerce según cómo llega a la persona afectada?",
         "options": {
-            "A": "Únicamente por la falta de oportunidades o modelos previos durante la socialización primaria en la familia.",
-            "B": "Por el castigo o el temor al castigo que inhiben la conducta aprendida, o por cogniciones inadecuadas como creencias irracionales o valoraciones desadaptadas.",
-            "C": "Porque el aprendizaje mediante instrucción verbal en la escuela anula el refuerzo obtenido en el grupo de iguales.",
-            "D": "Porque las habilidades instrumentales de actuación impiden activar simultáneamente la regulación emocional."
+            "A": "Agresión indirecta",
+            "B": "Agresión física",
+            "C": "Agresión directa",
+            "D": "Agresión instrumental pasiva"
         },
-        "correct": "B",
-        "justification": "Entre las causas por las que falla la asertividad, el material distingue la falta de aprendizaje y el aprendizaje inadecuado frente al castigo (o temor al castigo), que puede inhibir una respuesta asertiva ya aprendida, y las cogniciones inadecuadas (creencias irracionales o valoraciones desadaptadas)."
+        "correct": "A",
+        "justification": "Según cómo llega a la persona afectada, la agresión es indirecta cuando la víctima sufre las consecuencias de una acción que no recibe directamente, como una calumnia o una vulneración de su intimidad."
     },
     {
         "id": "SFE-T8-14",
         "num": 14,
-        "question": "Durante una entrevista tutorial, un familiar insiste repetidamente en que el profesor modifique la calificación de un examen sin aportar criterios objetivos, intentando hacerle sentir culpable por el suspenso. El docente responde: «Entiendo que le preocupe mucho el resultado de su hijo este trimestre, pero la calificación responde a los criterios evaluados y no voy a modificarla». ¿Qué técnica asertiva está empleando?",
+        "question": "Cuando una persona anticipa qué ocurriría con cada una de las opciones posibles antes de responder asertivamente, ¿qué tipo de pensamiento emplea?",
         "options": {
-            "A": "Interrogación negativa",
-            "B": "Banco de niebla",
-            "C": "Aplazar la respuesta",
-            "D": "Aserción negativa"
+            "A": "Pensamiento alternativo",
+            "B": "Pensamiento de perspectiva",
+            "C": "Pensamiento consecuencial",
+            "D": "Pensamiento paradójico"
         },
-        "correct": "B",
-        "justification": "La técnica del «banco de niebla» consiste en reconocer lo admisible o comprensible de lo que dice el interlocutor ante una presión o crítica manipuladora y retomar el propio argumento o límite (disco rayado) sin ceder."
+        "correct": "C",
+        "justification": "El pensamiento consecuencial consiste en anticipar qué ocurriría con cada opción. El alternativo busca opciones distintas y el de perspectiva consiste en ponerse en el lugar de la otra persona."
     },
     {
         "id": "SFE-T8-15",
         "num": 15,
-        "question": "Dentro de las técnicas para mejorar las habilidades sociales y afrontar críticas, ¿en qué consiste la «interrogación negativa»?",
+        "question": "Un niño aprende a dar las gracias porque ve que la maestra felicita públicamente a una compañera cada vez que lo hace. ¿Qué vía de aprendizaje interviene?",
         "options": {
-            "A": "En demorar la contestación a una petición a la que no se accederá para evitar herir al otro.",
-            "B": "En aceptar una crítica justa sin dar excusas ni justificarse en exceso.",
-            "C": "En comunicar expresamente que se desea dar por terminado el tema de conversación.",
-            "D": "En pedir al interlocutor que concrete la crítica para entender mejor sus ideas o sentimientos."
+            "A": "Experiencia directa",
+            "B": "Instrucción verbal",
+            "C": "Observación",
+            "D": "Retroalimentación interpersonal"
         },
-        "correct": "D",
-        "justification": "La interrogación negativa consiste en pedir que se concrete la crítica formulada con el fin de comprender mejor las ideas o los sentimientos de quien la emite, diferenciándose de la aserción negativa (aceptar una crítica justa sin excusas)."
+        "correct": "C",
+        "justification": "En el aprendizaje por observación se aprende viendo modelos significativos o simbólicos. Ver que felicitan a una compañera por una conducta puede llevar a imitarla."
     },
     {
         "id": "SFE-T8-16",
         "num": 16,
-        "question": "En el marco de la relación entre familia y escuela, ¿qué plantean Hernández-Aristu y Hernández-Van-Waes (2016) respecto al asesoramiento o «coaching» educativo?",
+        "question": "Marca la INCORRECTA sobre las vías de aprendizaje de las habilidades sociales:",
         "options": {
-            "A": "Que exige separar estrictamente la función afectiva del hogar de la función instructiva del centro educativo para evitar solapamientos.",
-            "B": "Que debe centrarse en sustituir el proyecto educativo familiar por directrices técnicas unilaterales fijadas por el departamento de orientación.",
-            "C": "Que limita la intervención tutorial a la entrega trimestral de calificaciones sin abordar las expectativas ni la comunicación intrafamiliar.",
-            "D": "Que se apoya en el diálogo, la confianza y la cooperación, proponiendo un proyecto familiar consensuado con valores, misión y visión concretado en tiempo de calidad, exigencia y cariño."
+            "A": "La instrucción verbal familiar suele ser más sistemática que la escolar.",
+            "B": "En la experiencia directa, dejar de recibir refuerzo puede extinguir la conducta.",
+            "C": "La retroalimentación interpersonal permite ajustar la conducta durante la interacción.",
+            "D": "El castigo puede provocar ansiedad condicionada que dificulte aprender otras conductas."
         },
-        "correct": "D",
-        "justification": "Hernández-Aristu y Hernández-Van-Waes (2016) sostienen que el asesoramiento o coaching educativo se basa en el diálogo, la confianza y la cooperación, promoviendo un proyecto familiar consensuado (valores, actitudes, expectativas, misión y visión) concretado en tiempo compartido de calidad, comunicación, exigencia y cariño, planes conjuntos y apertura al apoyo del centro."
+        "correct": "A",
+        "justification": "La instrucción familiar suele ser informal, mientras que la instrucción escolar es más sistemática y explícita. Las demás afirmaciones describen correctamente las vías de aprendizaje del tema."
     },
     {
         "id": "SFE-T8-17",
         "num": 17,
-        "question": "Dentro de las cinco tareas del liderazgo positivo atribuido en el material a Kouzes y Posner (2003), ¿qué implica la tarea denominada «Marcar el camino»?",
+        "question": "¿Por qué puede fallar una respuesta asertiva ya aprendida si la persona anticipa consecuencias negativas o sufre temor?",
         "options": {
-            "A": "Dar ejemplo y actuar con transparencia y coherencia con los propios valores.",
-            "B": "Innovar, experimentar, asumir riesgos y aceptar ideas nuevas en un clima estable.",
-            "C": "Alentar, reforzar y reconocer aportaciones y avances respetando ritmos y necesidades.",
-            "D": "Ayudar a visualizar los objetivos futuros aprovechando los puntos fuertes de cada persona."
+            "A": "Por falta de aprendizaje previo",
+            "B": "Por ausencia de instrucción escolar",
+            "C": "Por inhibición debida al castigo o su temor",
+            "D": "Por exceso de retroalimentación positiva"
         },
-        "correct": "A",
-        "justification": "En el modelo de cinco tareas del liderazgo positivo recogido en el tema, «Marcar el camino» consiste en dar ejemplo y actuar con transparencia y coherencia con los propios valores."
+        "correct": "C",
+        "justification": "El castigo o el temor a recibirlo pueden inhibir una respuesta asertiva que la persona ya había aprendido. La falta de aprendizaje se refiere a carecer de oportunidades, modelos o refuerzo iniciales."
     },
     {
         "id": "SFE-T8-18",
         "num": 18,
-        "question": "¿Qué diferencia la finalidad de la «tutoría como asesoramiento individual» frente a la «escuela de familias»?",
+        "question": "Ante la insistencia de un alumno para entregar un trabajo fuera de plazo, el docente repite varias veces con calma y sin excusas: «El plazo cerró ayer y no puedo recogerlo hoy». ¿Qué técnica asertiva usa?",
         "options": {
-            "A": "La tutoría personaliza el seguimiento mediante un intercambio bidireccional entre docente, estudiante y familia, mientras que la escuela de familias es un espacio grupal de información, formación y reflexión preventiva sobre la función parental.",
-            "B": "La tutoría aborda exclusivamente el rendimiento académico de cada asignatura, mientras que la escuela de familias sustituye al Consejo Escolar en la aprobación de normas.",
-            "C": "La tutoría se dirige únicamente a familias en situación de riesgo social, mientras que la escuela de familias es obligatoria al inicio de cada trimestre para todo el alumnado.",
-            "D": "La tutoría consiste en exposiciones magistrales del departamento de orientación, mientras que la escuela de familias evalúa individualmente la conducta de cada estudiante."
+            "A": "Banco de niebla",
+            "B": "Interrogación negativa",
+            "C": "Aserción negativa",
+            "D": "Disco rayado"
         },
-        "correct": "A",
-        "justification": "La tutoría individual personaliza el seguimiento y permite un intercambio bidireccional entre docente, estudiante y familia, mientras que la escuela de familias constituye un espacio grupal de información, formación y reflexión sobre la función parental que Fresnillo Poza et al. (2000) definen como recurso preventivo."
+        "correct": "D",
+        "justification": "La técnica del disco rayado consiste en repetir una negativa o el argumento de forma clara, firme, respetuosa y sin excusas, manteniendo la calma y el propio objetivo."
     },
     {
         "id": "SFE-T8-19",
         "num": 19,
-        "question": "Al diseñar un plan de acción socioeducativo con un adolescente y su familia, ¿qué cuestión específica resuelve el elemento «Motivación» dentro de los cinco elementos propuestos en el temario?",
+        "question": "Un padre critica duramente a un profesor con un comentario manipulador. El docente reconoce la parte admisible de lo que dice, pero mantiene su límite con firmeza. ¿Qué técnica emplea?",
         "options": {
-            "A": "¿Con qué recursos concretos se trabajará?, seleccionando herramientas como una guía de estudio o tabla de autorregulación.",
-            "B": "¿Por qué le merece la pena implicarse al adolescente?, buscando motivación intrínseca, participación voluntaria y compromiso.",
-            "C": "¿En qué plazos y sesiones se desarrollará la intervención?, asumiendo que ciertos cambios requieren varios meses.",
-            "D": "¿Cómo avanza y qué ha conseguido?, evaluando el proceso mediante observación y conversaciones informales."
+            "A": "Banco de niebla",
+            "B": "Cortar",
+            "C": "Aplazar la respuesta",
+            "D": "Aserción negativa"
         },
-        "correct": "B",
-        "justification": "Dentro de los cinco elementos de un plan de acción (objetivo, medios, motivación, temporalización y control o seguimiento), la «Motivación» responde a «¿Por qué le merece la pena implicarse al adolescente?», buscando motivación intrínseca, participación voluntaria y compromiso."
+        "correct": "A",
+        "justification": "El banco de niebla consiste en reconocer lo admisible de una crítica manipuladora o presión y retomar el disco rayado para mantener el límite."
     },
     {
         "id": "SFE-T8-20",
         "num": 20,
-        "question": "Según Palomero-Fernández (2009), ¿qué cualidad docente consiste en percibir los propios pensamientos, emociones y conductas para desarrollar la competencia socioemocional?",
+        "question": "Si una compañera le dice a un docente «Tu explicación fue muy confusa» y este responde «Sí, es cierto que fui muy rápido en ese apartado», sin dar excusas, ¿qué técnica asertiva utiliza?",
         "options": {
-            "A": "El pensamiento consecuencial",
-            "B": "La inteligencia distribuida",
-            "C": "La equifinalidad motivacional",
-            "D": "La disposición fenomenológica"
+            "A": "Aserción negativa",
+            "B": "Interrogación negativa",
+            "C": "Disco rayado",
+            "D": "Cortar"
+        },
+        "correct": "A",
+        "justification": "La aserción negativa consiste en aceptar una crítica justa sin dar excusas ni justificarse en exceso. En cambio, la interrogación negativa busca que el interlocutor concrete la crítica."
+    },
+    {
+        "id": "SFE-T8-21",
+        "num": 21,
+        "question": "¿En qué consiste la técnica asertiva de la «interrogación negativa»?",
+        "options": {
+            "A": "Comunicar expresamente que se quiere dar por terminado el tema.",
+            "B": "Pedir que se concrete la crítica para entender al interlocutor.",
+            "C": "Demorar la contestación a una petición para evitar herir al otro.",
+            "D": "Devolver lo que la persona expresa sin estar de acuerdo."
+        },
+        "correct": "B",
+        "justification": "La interrogación negativa pide que se concrete la crítica para entender las ideas o sentimientos de quien la formula. Las otras opciones corresponden a cortar, aplazar la respuesta y repetir lo que siente la otra persona."
+    },
+    {
+        "id": "SFE-T8-22",
+        "num": 22,
+        "question": "Marca la INCORRECTA respecto a las técnicas para mejorar las habilidades sociales:",
+        "options": {
+            "A": "Aplazar la respuesta demora la contestación para evitar herir al interlocutor.",
+            "B": "Cortar consiste en comunicar expresamente que se da por terminado el tema.",
+            "C": "Reconocer una parte de verdad obliga a renunciar a la propia postura.",
+            "D": "Información mutua implica escuchar, comprender y aportar información propia."
+        },
+        "correct": "C",
+        "justification": "La técnica de reconocer una parte de verdad consiste en admitir lo cierto del comentario manteniendo la propia postura, no renunciando a ella."
+    },
+    {
+        "id": "SFE-T8-23",
+        "num": 23,
+        "question": "En el asesoramiento educativo-familiar, ¿cuál es la función principal del tutor?",
+        "options": {
+            "A": "Sustituir a la familia en la crianza y socialización inicial.",
+            "B": "Conectar al centro, al estudiante y a la familia.",
+            "C": "Formar en exclusiva al profesorado en psicología clínica.",
+            "D": "Evaluar de forma punitiva las pautas educativas del hogar."
+        },
+        "correct": "B",
+        "justification": "El tutor conecta al centro, al estudiante y a la familia, acompañando a esta en su proyecto educativo y en los planes de acción. La familia inicia la socialización y la escuela da continuidad a la labor educativa."
+    },
+    {
+        "id": "SFE-T8-24",
+        "num": 24,
+        "question": "¿Cuál de las siguientes afirmaciones sobre la colaboración familia-escuela es CORRECTA?",
+        "options": {
+            "A": "Elimina la necesidad de que el centro planifique el asesoramiento.",
+            "B": "Permite acordar límites y pautas coherentes entre hogar y centro.",
+            "C": "Asigna a la escuela toda la responsabilidad sobre la crianza.",
+            "D": "Limita la comunicación al intercambio unidireccional de notas."
+        },
+        "correct": "B",
+        "justification": "La colaboración permite acordar cómo poner límites y dar continuidad al trabajo escolar en casa con pautas coherentes, además de reforzar el vínculo y conocer cómo se aprenden las habilidades sociales en la familia."
+    },
+    {
+        "id": "SFE-T8-25",
+        "num": 25,
+        "question": "¿Qué rasgo distingue a la tutoría entendida como asesoramiento individual?",
+        "options": {
+            "A": "Permite un intercambio bidireccional entre docente, estudiante y familia.",
+            "B": "Es un espacio exclusivamente informativo para dar la bienvenida al curso.",
+            "C": "Sustituye por completo las reuniones grupales del aula.",
+            "D": "Se centra únicamente en el rendimiento académico del alumnado."
+        },
+        "correct": "A",
+        "justification": "La tutoría personaliza el seguimiento mediante un intercambio bidireccional entre docente, estudiante y familia, abarcando el desarrollo intelectual, afectivo, social y moral en los ámbitos personal, académico y profesional."
+    },
+    {
+        "id": "SFE-T8-26",
+        "num": 26,
+        "question": "Un centro organiza un espacio grupal periódico donde madres y padres reciben formación, reflexionan sobre la función parental e intercambian experiencias para prevenir riesgos. ¿Qué recurso es?",
+        "options": {
+            "A": "Tutoría individualizada",
+            "B": "Departamento de inspección",
+            "C": "Escuela de familias",
+            "D": "Evaluación por competencias"
+        },
+        "correct": "C",
+        "justification": "La escuela de familias es un espacio grupal de información, formación y reflexión sobre la función parental, concebido como recurso preventivo para apoyar la educación, la socialización y la adquisición de pautas familiares saludables."
+    },
+    {
+        "id": "SFE-T8-27",
+        "num": 27,
+        "question": "Marca la INCORRECTA sobre la competencia socioemocional en la familia y la escuela:",
+        "options": {
+            "A": "La asertividad y la expresión emocional en casa favorecen la calidad de vida.",
+            "B": "El autoconcepto docente carece de relación con el rendimiento del alumnado.",
+            "C": "La buena relación familia-profesorado mejora el clima del centro y el aprendizaje.",
+            "D": "Familias y docentes actúan como modelos del desarrollo socioemocional."
+        },
+        "correct": "B",
+        "justification": "El tema vincula expresamente el autoconcepto positivo del docente con su eficacia profesional y con el desarrollo y rendimiento del alumnado, además de señalar que familias y docentes son modelos socioemocionales."
+    },
+    {
+        "id": "SFE-T8-28",
+        "num": 28,
+        "question": "¿Qué implica la «disposición fenomenológica» recomendada para el desarrollo socioemocional del profesorado?",
+        "options": {
+            "A": "Evitar mostrar cualquier emoción ante el alumnado.",
+            "B": "Aplicar siempre la misma técnica en todas las entrevistas.",
+            "C": "Delegar la resolución de conflictos en la familia.",
+            "D": "Percibir los propios pensamientos, emociones y conductas."
         },
         "correct": "D",
-        "justification": "Palomero-Fernández (2009) propone cultivar cuatro cualidades para desarrollar la competencia socioemocional docente: la disposición fenomenológica (definida como percibir los propios pensamientos, emociones y conductas), la autonomía y responsabilidad, la independencia de criterio para construir la identidad profesional y la disposición cooperadora."
+        "justification": "La disposición fenomenológica consiste en percibir los propios pensamientos, emociones y conductas, junto con la autonomía, la responsabilidad, la independencia de criterio y la disposición cooperadora."
+    },
+    {
+        "id": "SFE-T8-29",
+        "num": 29,
+        "question": "¿Qué elemento NO forma parte de los componentes de un plan de acción recogidos en el glosario de habilidades socioeducativas?",
+        "options": {
+            "A": "Objetivo y medios",
+            "B": "Motivación y temporalización",
+            "C": "Seguimiento",
+            "D": "Calificación numérica final"
+        },
+        "correct": "D",
+        "justification": "En el glosario rápido del tema, el plan de acción comprende objetivo, medios, motivación, temporalización y seguimiento, sin incluir una calificación numérica final."
+    },
+    {
+        "id": "SFE-T8-30",
+        "num": 30,
+        "question": "¿Cuál de las siguientes afirmaciones sobre la educación emocional es CORRECTA?",
+        "options": {
+            "A": "Se limita a memorizar las normas de convivencia del centro.",
+            "B": "Es una intervención puntual dirigida únicamente al alumnado agresivo.",
+            "C": "Es un proceso continuo orientado al desarrollo integral y al bienestar.",
+            "D": "Sustituye a las habilidades instrumentales en la etapa escolar."
+        },
+        "correct": "C",
+        "justification": "La educación emocional se define como un proceso continuo y permanente que desarrolla competencias emocionales para el desarrollo integral y la vida, con el fin de aumentar el bienestar personal y social."
     }
 ]

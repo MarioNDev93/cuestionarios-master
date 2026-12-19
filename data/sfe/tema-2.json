@@ -2,261 +2,391 @@
     {
         "id": "SFE-T2-01",
         "num": 1,
-        "question": "¿De qué factores depende que en la escuela predomine la función de reproducción del orden social existente o la de contribución a su transformación?",
+        "question": "Si una escuela forma al alumnado en valores comunes y normas de convivencia para que aprenda a autorregularse sin vigilancia constante, ¿qué función social cumple?",
         "options": {
-            "A": "Exclusivamente de los criterios cognitivos y morales establecidos por el profesorado en el aula.",
-            "B": "Únicamente del nivel de cohesión religiosa alcanzado en las sociedades modernas.",
-            "C": "De la ausencia de reformas educativas frecuentes impulsadas por los distintos gobiernos.",
-            "D": "De los agentes sociales, de las relaciones de poder y del momento histórico concreto."
+            "A": "Formación para el trabajo",
+            "B": "Integración y control social",
+            "C": "Distribución de posiciones",
+            "D": "Formación política ciudadana"
         },
-        "correct": "D",
-        "justification": "El predominio de la reproducción o de la transformación social depende de los agentes sociales, las relaciones de poder y el momento histórico."
+        "correct": "B",
+        "justification": "La función de integración y control social consiste en transmitir normas, valores y pautas de conducta para facilitar la adaptación e interiorizar formas de autocontrol, sustituyendo el control externo por disposiciones interiorizadas. En cambio, la formación política se centra en actitudes políticas e identidades nacionales."
     },
     {
         "id": "SFE-T2-02",
         "num": 2,
-        "question": "Según Émile Durkheim, ¿qué concepto designa la ausencia de una moralidad común que oriente la conducta y debilita la cohesión social, la cual la escuela ayuda a prevenir en las sociedades modernas?",
+        "question": "¿Qué diferencia a las funciones manifiestas de las funciones latentes de la escuela?",
         "options": {
-            "A": "Anomia.",
-            "B": "Diferenciación social.",
-            "C": "Dimensión expresiva.",
-            "D": "Homogeneización cultural."
+            "A": "Las manifiestas son declaradas y las latentes indirectas",
+            "B": "Las manifiestas son económicas y las latentes políticas",
+            "C": "Las manifiestas son informales y las latentes legales",
+            "D": "Las manifiestas reproducen y las latentes transforman"
         },
         "correct": "A",
-        "justification": "La anomia es la ausencia de una moralidad común que oriente la conducta y debilita la cohesión social."
+        "justification": "Las funciones manifiestas son los fines declarados y reconocibles en los objetivos oficiales, mientras que las latentes son efectos indirectos o no declarados. Esta distinción se relaciona directamente con el currículo oficial y el currículo oculto."
     },
     {
         "id": "SFE-T2-03",
         "num": 3,
-        "question": "En el planteamiento funcionalista sobre la escuela, ¿cómo se distinguen la dimensión instrumental y la dimensión expresiva?",
+        "question": "Según la clasificación de las funciones sociales de la escuela, marca la INCORRECTA:",
         "options": {
-            "A": "La instrumental se centra en la disciplina y el comportamiento hacia los compañeros, mientras que la expresiva mide los resultados en el aprendizaje de contenidos curriculares.",
-            "B": "La instrumental se refiere a la adquisición de habilidades y capacidades cognitivas para la vida adulta, mientras que la expresiva alude a la interiorización de valores sociales para integrarse en la sociedad.",
-            "C": "La instrumental corresponde a la transmisión de una moralidad común para evitar la anomia, mientras que la expresiva orienta hacia posiciones distintas en la división del trabajo.",
-            "D": "La instrumental abarca los efectos latentes no declarados en el centro educativo, mientras que la expresiva recoge los objetivos manifiestos de las leyes educativas."
+            "A": "La preparación para el trabajo forma parte de la selección social",
+            "B": "La distribución de posiciones se legitima mediante la meritocracia",
+            "C": "La formación de ciudadanía pertenece al grupo de socialización",
+            "D": "La integración y control social pertenece a la selección social"
         },
-        "correct": "B",
-        "justification": "La dimensión instrumental se vincula a las habilidades y capacidades cognitivas para la vida adulta, y la expresiva a la interiorización de valores sociales para la integración."
+        "correct": "D",
+        "justification": "La integración y el control social, junto con la formación de la ciudadanía, pertenecen al bloque de la socialización. El bloque de selección social agrupa la preparación para el trabajo y la distribución de posiciones sociales."
     },
     {
         "id": "SFE-T2-04",
         "num": 4,
-        "question": "De acuerdo con Talcott Parsons, ¿qué dos tipos de criterios utiliza la escuela para clasificar y diferenciar al alumnado en relación con la futura distribución del trabajo?",
+        "question": "¿Qué es la anomia en el contexto sociológico del tema?",
         "options": {
-            "A": "Criterios ideológicos y criterios de resistencia cultural.",
-            "B": "Criterios instrumentales y criterios de capital familiar.",
-            "C": "Criterios cognitivos y criterios morales o de conducta.",
-            "D": "Criterios de polivalencia y criterios de acreditación formal."
+            "A": "Exceso de normas que impide la innovación educativa",
+            "B": "Capacidad de adaptación a distintos entornos laborales",
+            "C": "Ausencia de una moralidad común que debilita la cohesión",
+            "D": "Transmisión implícita de expectativas en el aula"
         },
         "correct": "C",
-        "justification": "Parsons señala criterios cognitivos (resultados de aprendizaje) y criterios morales o de conducta (responsabilidad, disciplina y comportamiento)."
+        "justification": "La anomia se define como la ausencia de una moralidad común que oriente la conducta y debilita la cohesión social. La capacidad de adaptación laboral corresponde a la polivalencia, y la transmisión implícita al currículo oculto."
     },
     {
         "id": "SFE-T2-05",
         "num": 5,
-        "question": "Según Bourdieu y Passeron, ¿por qué la aparente neutralidad de la escuela puede agravar las desigualdades sociales de partida?",
+        "question": "Una institución escolar busca que todo su alumnado comparta los mismos valores cívicos y culturales básicos. ¿Qué proceso está promoviendo?",
         "options": {
-            "A": "Porque aplica normas distintas según el origen socioeconómico para compensar las carencias del entorno familiar.",
-            "B": "Porque sustituye el control externo de la conducta por mecanismos explícitos de evaluación meritocrática.",
-            "C": "Porque elimina los contenidos intelectuales en favor de una formación exclusivamente orientada al mercado laboral.",
-            "D": "Porque aplica reglas formalmente iguales que favorecen a quienes ya dominan los conocimientos, el lenguaje y los códigos culturales valorados por la institución."
+            "A": "Diferenciación social",
+            "B": "Homogeneización cultural",
+            "C": "Selección meritocrática",
+            "D": "Doble red escolar"
         },
-        "correct": "D",
-        "justification": "Para Bourdieu y Passeron, aplicar reglas formalmente iguales ignora las diferencias de capital cultural de partida y favorece a quienes ya dominan los códigos valorados por la escuela."
+        "correct": "B",
+        "justification": "La homogeneización cultural consiste en la transmisión de valores comunes compartidos por los miembros de la sociedad. Por el contrario, la diferenciación social forma capacidades distintas para ocupar posiciones diversas en la división del trabajo."
     },
     {
         "id": "SFE-T2-06",
         "num": 6,
-        "question": "Un equipo directivo diseña los horarios del instituto con timbres estrictos, filas ordenadas para entrar al aula y un sistema de puntos por obediencia y puntualidad que replica la disciplina laboral. ¿Con qué planteamiento teórico del tema se corresponde directamente esta situación?",
+        "question": "Cuando el sistema educativo orienta a unas personas hacia puestos técnicos y a otras hacia la dirección empresarial según su rendimiento académico, ¿qué mecanismo está operando?",
         "options": {
-            "A": "La pedagogía invisible de Bernstein, basada en la transmisión implícita mediante códigos lingüísticos que favorecen a determinados grupos.",
-            "B": "El principio de correspondencia de Bowles y Gintis, según el cual la organización escolar reproduce jerarquías, control y relaciones disciplinarias del mundo laboral.",
-            "C": "La función de homogeneización cultural de Durkheim, orientada a sustituir el papel integrador que antes ejercía la religión.",
-            "D": "El concepto de currículo nulo de Eisner, referido a los contenidos relevantes que quedan excluidos de la enseñanza oficial."
+            "A": "Homogeneización cultural",
+            "B": "Selección social",
+            "C": "Currículo nulo",
+            "D": "Pedagogía invisible"
         },
         "correct": "B",
-        "justification": "El principio de correspondencia de Bowles y Gintis explica cómo la organización escolar reproduce jerarquías de autoridad, control y relaciones disciplinarias del trabajo."
+        "justification": "La selección social es el proceso por el que la escuela clasifica, orienta y distribuye al alumnado hacia posiciones educativas y laborales distintas. Frecuentemente se legitima mediante la meritocracia."
     },
     {
         "id": "SFE-T2-07",
         "num": 7,
-        "question": "En la clasificación de las cuatro funciones sociales principales de la escuela hoy, ¿qué funciones se agrupan bajo el eje de la «selección social» y cuáles bajo el de la «socialización»?",
+        "question": "En relación con la escuela entre la reproducción y la transformación social, marca la CORRECTA:",
         "options": {
-            "A": "La selección social abarca la integración y el control social; la socialización comprende la preparación para el trabajo y la formación ciudadana.",
-            "B": "La selección social comprende la preparación para el trabajo y la distribución de posiciones sociales; la socialización abarca la integración/control social y la formación política de la ciudadanía.",
-            "C": "La selección social integra la homogeneización cultural y la meritocracia; la socialización reúne la diferenciación social y la capacitación profesional.",
-            "D": "La selección social incluye la formación ciudadana y la distribución de posiciones; la socialización agrupa la preparación laboral y el control social."
+            "A": "Su función predominante es siempre la transformación",
+            "B": "La escuela solo cumple funciones sociales manifiestas",
+            "C": "Las reformas educativas eliminan el debate político",
+            "D": "La función que predomina depende del contexto histórico"
         },
-        "correct": "B",
-        "justification": "La selección social integra la preparación para el trabajo y la distribución de posiciones sociales; la socialización comprende la integración/control social y la formación política de la ciudadanía."
+        "correct": "D",
+        "justification": "La escuela puede reproducir el orden social o transformarlo, y la función que predomina depende de los agentes sociales, las relaciones de poder y el momento histórico. Por eso es un campo de debate político y social."
     },
     {
         "id": "SFE-T2-08",
         "num": 8,
-        "question": "Cuando un estudiante deja de necesitar que el docente le recuerde constantemente las normas de convivencia porque ha asumido como propias las pautas de comportamiento y se autorregula en el aula, ¿qué proceso descrito en el tema se está produciendo?",
+        "question": "¿En qué consiste la diferenciación social dentro de las funciones escolares?",
         "options": {
-            "A": "La función de integración y control social mediante la sustitución progresiva del control externo por disposiciones interiorizadas.",
-            "B": "La transición desde una pedagogía invisible hacia una pedagogía visible de objetivos explícitos.",
-            "C": "La legitimación meritocrática de la distribución de posiciones sociales en la estructura ocupacional.",
-            "D": "La consolidación de la red primaria-profesional frente a la red secundaria-superior de escolarización."
+            "A": "Eliminar las desigualdades de origen mediante becas",
+            "B": "Transmitir normas comunes a toda la población escolar",
+            "C": "Formar capacidades distintas para la división del trabajo",
+            "D": "Promover el autocontrol individual sin normas externas"
         },
-        "correct": "A",
-        "justification": "La integración y el control social sustituyen progresivamente el control externo de la conducta por disposiciones interiorizadas de autorregulación."
+        "correct": "C",
+        "justification": "La diferenciación social consiste en la formación de capacidades distintas para ocupar posiciones diferentes en la división del trabajo. Se opone conceptualmente a la homogeneización cultural, que transmite valores comunes."
     },
     {
         "id": "SFE-T2-09",
         "num": 9,
-        "question": "Durante una clase de 4.º de ESO, el docente tiene programado explicar en 50 minutos un tema teórico, pero al detectar las dudas y el interés del grupo tras una experiencia local reciente, decide reorganizar la sesión para dedicar más tiempo a debatir esa situación. ¿Qué dimensión del currículo ilustra principalmente esta actuación?",
+        "question": "Si en un centro se justifica que un estudiante acceda a estudios superiores por sus calificaciones, sin atender a sus recursos familiares, ¿qué principio se aplica?",
         "options": {
-            "A": "El currículo formal, formulado oficialmente en leyes, decretos y unidades didácticas como saber cultural previsto.",
-            "B": "El currículo oculto, definido como los valores y normas que se transmiten de forma inconsciente sin figurar en ningún documento escrito.",
-            "C": "El currículo nulo, constituido por las perspectivas relevantes que quedan excluidas de la programación didáctica oficial.",
-            "D": "El currículo real, entendido como la puesta en práctica del currículo formal y su negociación y adaptación a las circunstancias e intereses del aula."
+            "A": "Anomia",
+            "B": "Meritocracia",
+            "C": "Doble red",
+            "D": "Polivalencia"
         },
-        "correct": "D",
-        "justification": "El currículo real es la puesta en práctica del currículo formal y supone una negociación y adaptación al grupo, al tiempo, a los intereses y a las circunstancias del aula."
+        "correct": "B",
+        "justification": "La meritocracia es la legitimación de la distribución de posiciones sociales en función de los méritos y resultados individuales. Las teorías de la reproducción cuestionan esta idea señalando el peso del origen familiar y el capital cultural."
     },
     {
         "id": "SFE-T2-10",
         "num": 10,
-        "question": "¿A qué autor se atribuye en el material docente el concepto de «currículo nulo» y cómo se diferencia del «currículo oculto»?",
+        "question": "Un alumno domina el vocabulario académico y las normas de cortesía que el profesorado valora positivamente desde el primer día. ¿Qué ventaja posee según las teorías de la reproducción?",
         "options": {
-            "A": "A E. W. Eisner (1979); el nulo es aquello que queda fuera de la enseñanza aunque sea relevante, mientras que el oculto es lo que se transmite implícitamente.",
-            "B": "A Stenhouse (1981/2003); el nulo se refiere a los objetivos cerrados de la programación y el oculto a la negociación en el aula.",
-            "C": "A Bernstein (1990/2001); el nulo corresponde a las prácticas explícitas y el oculto a los códigos lingüísticos de cada grupo social.",
-            "D": "A Feito (2020); el nulo engloba los contenidos excesivos y desfasados, mientras que el oculto refleja la jerarquización de las materias."
+            "A": "Capital cultural",
+            "B": "Currículo formal",
+            "C": "Pedagogía visible",
+            "D": "Marketing educativo"
         },
         "correct": "A",
-        "justification": "El currículo nulo se atribuye a E. W. Eisner (1979) y designa los contenidos o perspectivas que quedan fuera de la enseñanza, a diferencia del oculto que se transmite implícitamente."
+        "justification": "El capital cultural comprende los recursos culturales y formas de expresión o conducta valoradas por la escuela, distribuidas desigualmente entre grupos sociales. Según Bourdieu y Passeron, este factor permite que la escuela reproduzca desigualdades de origen."
     },
     {
         "id": "SFE-T2-11",
         "num": 11,
-        "question": "En un aula, el docente concede sistemáticamente el turno de palabra al primer estudiante que levanta la mano, sin dejar margen de espera a quienes reflexionan más despacio antes de intervenir. Según los ejemplos del tema, ¿qué efecto curricular produce esta práctica cotidiana?",
+        "question": "Respecto al enfoque funcionalista de Durkheim, marca la INCORRECTA:",
         "options": {
-            "A": "Desarrolla el currículo formal al fomentar la participación oral prevista en la programación didáctica.",
-            "B": "Activa el currículo oculto al transmitir implícitamente que la rapidez y la visibilidad valen más que tomarse tiempo para pensar.",
-            "C": "Configura una pedagogía visible al explicitar los criterios cognitivos de evaluación del aprendizaje.",
-            "D": "Genera currículo nulo al omitir contenidos relevantes sobre las normas de cortesía en el debate."
+            "A": "Es precursor del funcionalismo en sociología de la educación",
+            "B": "Considera la escuela fundamental para el orden social",
+            "C": "Destaca la cohesión social y la socialización escolar",
+            "D": "Garantiza siempre la integración sin situaciones patológicas"
         },
-        "correct": "B",
-        "justification": "Dar la palabra siempre a quien levanta la mano más rápido transmite implícitamente (currículo oculto) que la rapidez y la visibilidad valen más que tomarse tiempo para pensar."
+        "correct": "D",
+        "justification": "Durkheim considera fundamental la escuela para mantener el orden social y la integración, pero advierte que no siempre lo consigue y que pueden aparecer situaciones que califica como «patológicas»."
     },
     {
         "id": "SFE-T2-12",
         "num": 12,
-        "question": "Desde la mirada sociológica sobre el currículo desarrollada por Bernstein, ¿qué diferencia a la pedagogía visible de la pedagogía invisible?",
+        "question": "¿Por qué la formación política de la ciudadanía suele generar reformas educativas cuando cambian los gobiernos?",
         "options": {
-            "A": "En la pedagogía visible los objetivos y la estructura de las prácticas son explícitos, mientras que en la invisible la transmisión se regula mediante aspectos implícitos y códigos lingüísticos que pueden generar desigualdad.",
-            "B": "La pedagogía visible excluye los contenidos ideológicos del currículo y la invisible los incorpora de manera declarada en las leyes.",
-            "C": "La pedagogía visible se aplica únicamente en la red secundaria-superior y la invisible en la red primaria-profesional.",
-            "D": "En la pedagogía visible predomina la negociación entre docentes y estudiantes y en la invisible se ejecuta mecánicamente la programación oficial."
+            "A": "Porque elimina la necesidad del currículo formal",
+            "B": "Porque carece de relación con el entorno escolar",
+            "C": "Porque sustituye la preparación técnica para el empleo",
+            "D": "Porque implica valores e identidades nacionales en disputa"
         },
-        "correct": "A",
-        "justification": "Según Bernstein, la pedagogía visible explicita objetivos y estructura, mientras que la invisible regula la transmisión mediante aspectos implícitos y códigos que afectan de forma desigual según los recursos lingüísticos."
+        "correct": "D",
+        "justification": "La formación de ciudadanía tiene una dimensión política que transmite conocimientos, valores y actitudes e influye en la construcción o reproducción de identidades nacionales, por lo que suele ser objeto de disputas y reformas al cambiar los gobiernos."
     },
     {
         "id": "SFE-T2-13",
         "num": 13,
-        "question": "¿Qué caracteriza a las dos redes de escolarización propuestas por Baudelot y Establet bajo la idea de «doble currículo»?",
+        "question": "Un profesor adapta en clase una programación oficial modificando el orden de los temas y el tiempo dedicado a cada actividad según su grupo. ¿A qué dimensión curricular corresponde lo que finalmente ocurre en el aula?",
         "options": {
-            "A": "La red primaria-profesional se basa en una pedagogía invisible y la red secundaria-superior se organiza mediante una pedagogía visible.",
-            "B": "La red primaria-profesional corresponde a la educación obligatoria común, y la red secundaria-superior engloba exclusivamente los estudios universitarios de posgrado.",
-            "C": "La red primaria-profesional se orienta a la preparación laboral con una escolaridad más corta, y la red secundaria-superior se orienta a la formación intelectual con una escolaridad más larga reservada a una minoría.",
-            "D": "La red primaria-profesional desarrolla la dimensión expresiva de la socialización y la red secundaria-superior cubre la dimensión instrumental."
+            "A": "Currículo formal",
+            "B": "Currículo oculto",
+            "C": "Currículo real",
+            "D": "Currículo nulo"
         },
         "correct": "C",
-        "justification": "Baudelot y Establet distinguen la red primaria-profesional (orientación laboral y escolaridad más corta) y la red secundaria-superior (formación intelectual y escolaridad más larga reservada a una minoría)."
+        "justification": "El currículo real es lo que se enseña, aprende y vive efectivamente en el aula tras adaptar lo planificado. El currículo formal es únicamente lo que está oficialmente previsto enseñar y aprender."
     },
     {
         "id": "SFE-T2-14",
         "num": 14,
-        "question": "Según la síntesis de autores recogida en el tema, ¿qué cinco problemas identifica Feito (2020) en los contenidos curriculares?",
+        "question": "En un centro nunca se imparten contenidos sobre la historia de las minorías culturales ni se incluyen en los exámenes. ¿De qué tipo de currículo se trata?",
         "options": {
-            "A": "Ideológicos, mercantilizados, individualistas, homogéneos y excluyentes.",
-            "B": "Ocultos, nulos, burocráticos, descontextualizados y meritocráticos.",
-            "C": "Excesivos, arbitrarios, jerarquizados, fragmentarios y desfasados.",
-            "D": "Teóricos, abstractos, elitistas, rígidos y desiguales."
+            "A": "Currículo oculto",
+            "B": "Currículo real",
+            "C": "Currículo formal",
+            "D": "Currículo nulo"
         },
-        "correct": "C",
-        "justification": "Feito (2020) señala cinco problemas en los contenidos curriculares: excesivos, arbitrarios, jerarquizados, fragmentarios y desfasados."
+        "correct": "D",
+        "justification": "El currículo nulo abarca los contenidos y perspectivas que quedan fuera de la enseñanza. Se distingue del currículo oculto, que sí se transmite en el aula pero de manera implícita y no oficial."
     },
     {
         "id": "SFE-T2-15",
         "num": 15,
-        "question": "¿En qué se diferencia la situación contemporánea de transición escuela-trabajo respecto al modelo tradicional descrito en el tema?",
+        "question": "Sin que figure en ninguna normativa, el alumnado aprende que debe levantar la mano para hablar y competir por obtener mejores notas que sus compañeros. ¿Qué dimensión del currículo está operando?",
         "options": {
-            "A": "En la actualidad se ha consolidado el acceso inmediato a un empleo estable tras finalizar los estudios, desapareciendo la necesidad de formación posterior.",
-            "B": "Actualmente las acreditaciones académicas garantizan por sí solas una posición ocupacional fija sin verse afectadas por las condiciones familiares.",
-            "C": "En el modelo tradicional predominaban las entradas y salidas constantes del mercado laboral, mientras que hoy existen empleos para toda la vida.",
-            "D": "Hoy la formación y el empleo se alternan sin un momento único en que se deje de estudiar ni garantía de estabilidad, predominando trayectorias flexibles, discontinuas e inciertas."
+            "A": "Currículo oculto",
+            "B": "Currículo formal",
+            "C": "Currículo nulo",
+            "D": "Currículo visible"
         },
-        "correct": "D",
-        "justification": "En la situación contemporánea la formación y el empleo se alternan sin garantía de estabilidad, dando lugar a trayectorias flexibles, discontinuas e inciertas."
+        "correct": "A",
+        "justification": "El currículo oculto engloba los aprendizajes implícitos de valores, normas y expectativas que se transmiten en la escuela sin formularse oficialmente en los documentos curriculares."
     },
     {
         "id": "SFE-T2-16",
         "num": 16,
-        "question": "En el contexto de la adaptación escolar y laboral a entornos cambiantes, ¿cómo define el glosario del tema el concepto de «polivalencia»?",
+        "question": "Sobre el análisis sociológico del currículo, marca la CORRECTA:",
         "options": {
-            "A": "Oferta y promoción de servicios formativos como inversión para mejorar el acceso y la permanencia en el empleo.",
-            "B": "Legitimación de la distribución de posiciones sociales en función de los méritos y resultados individuales.",
-            "C": "Capacidad para responder a tareas y situaciones laborales distintas y cambiantes.",
-            "D": "Proceso por el cual el alumnado interioriza normas sociales para autorregular su conducta en el trabajo."
+            "A": "La selección de contenidos es una decisión siempre neutral",
+            "B": "Se limita exclusivamente al estudio de su formulación legal",
+            "C": "Su apariencia neutral puede ocultar intereses e ideologías",
+            "D": "No guarda relación con la organización del tiempo escolar"
         },
         "correct": "C",
-        "justification": "La polivalencia se define como la capacidad para responder a tareas y situaciones laborales distintas y cambiantes."
+        "justification": "El currículo no es neutral: la selección de contenidos, el tiempo, los recursos y los códigos de transmisión responden a decisiones sociales y políticas que pueden ocultar preferencias, intereses e ideologías."
     },
     {
         "id": "SFE-T2-17",
         "num": 17,
-        "question": "Ante el desarrollo del capitalismo informacional y las demandas de la economía hacia el sistema educativo, ¿qué postura mantiene el tema respecto a la relación entre currículo y mercado laboral?",
+        "question": "Una docente explica de forma explícita y detallada los criterios de evaluación, los objetivos de la unidad y la secuencia exacta de actividades. Según Bernstein, ¿qué tipo de pedagogía emplea?",
         "options": {
-            "A": "Sostiene que la función exclusiva de la escuela contemporánea es ajustarse sin reservas a las necesidades productivas inmediatas.",
-            "B": "Cuestiona que se dé por resuelto el debate otorgando al mercado toda la capacidad de decidir qué debe enseñarse en la escuela.",
-            "C": "Afirma que las dinámicas productivas actuales han eliminado la presión económica sobre la selección de contenidos escolares.",
-            "D": "Defiende que los títulos educativos han perdido todo valor como inversión en las sociedades globalizadas."
+            "A": "Pedagogía invisible",
+            "B": "Pedagogía visible",
+            "C": "Pedagogía nula",
+            "D": "Pedagogía crítica"
         },
         "correct": "B",
-        "justification": "El tema cuestiona que el debate sobre el currículo y el capitalismo informacional se resuelva otorgando al mercado toda la capacidad de decidir qué debe enseñarse."
+        "justification": "La pedagogía visible se caracteriza por prácticas y objetivos curriculares expresados de forma explícita. En cambio, la pedagogía invisible opera mediante transmisión y regulación implícitas que pueden favorecer desigualmente al alumnado."
     },
     {
         "id": "SFE-T2-18",
         "num": 18,
-        "question": "Una persona graduada encadena contratos temporales mientras cursa continuamente formación por su cuenta por temor a que sus competencias queden obsoletas, asumiendo que su falta de estabilidad laboral depende únicamente de su esfuerzo individual. ¿Qué lógica analizada en el tema refleja este caso?",
+        "question": "¿Qué riesgo señala Bernstein respecto a la pedagogía invisible?",
         "options": {
-            "A": "La homogeneización cultural mediante la transmisión de valores cívicos comunes.",
-            "B": "La pedagogía visible centrada en la explicitación de los objetivos curriculares.",
-            "C": "La persona trabajadora como «empresa para sí misma», que intenta evitar la depreciación de sus competencias y se considera responsable individual de su destino en condiciones desiguales.",
-            "D": "La función manifiesta de la escuela como aparato ideológico del Estado."
+            "A": "Impide cualquier tipo de creatividad en el aula",
+            "B": "Exige demasiada memorización de objetivos oficiales",
+            "C": "Elimina la relación entre escuela y mercado laboral",
+            "D": "Puede favorecer de forma desigual según los códigos"
         },
-        "correct": "C",
-        "justification": "La lógica de la persona trabajadora como «empresa para sí misma» exige actualizar continuamente el atractivo profesional para evitar la depreciación de competencias y responsabiliza al individuo de su destino pese a la desigualdad."
+        "correct": "D",
+        "justification": "En la pedagogía invisible, la transmisión y regulación se realizan de forma implícita mediante códigos lingüísticos y culturales, lo que puede favorecer de forma desigual a distintos grupos de alumnado."
     },
     {
         "id": "SFE-T2-19",
         "num": 19,
-        "question": "¿Qué fenómeno designa el concepto de «marketing educativo» (asociado en el tema a Santos, Montalbá y Moldes, 2004)?",
+        "question": "¿Qué caracteriza a la red primaria-profesional dentro del modelo de doble red de escolarización?",
         "options": {
-            "A": "La oferta y promoción de formación presentada como una inversión para mejorar el acceso y la permanencia en el empleo.",
-            "B": "La sustitución de la educación pública por redes privadas de escolarización primaria-profesional.",
-            "C": "La selección de contenidos escolares realizada mediante criterios estrictamente cognitivos y neutrales.",
-            "D": "La crítica a la imposición de la lógica del mercado como única razón social en el ámbito pedagógico."
+            "A": "Formación intelectual y escolaridad más larga",
+            "B": "Preparación laboral y escolaridad más corta",
+            "C": "Acceso exclusivo para una minoría social",
+            "D": "Ausencia de competencias ligadas al trabajo"
         },
-        "correct": "A",
-        "justification": "El marketing educativo consiste en la oferta y promoción de formación como inversión para mejorar el acceso y la permanencia en el empleo."
+        "correct": "B",
+        "justification": "Según Baudelot y Establet, la red primaria-profesional está ligada a la preparación para el trabajo, a las competencias laborales y a una escolaridad más corta, frente a la red secundaria-superior de orientación intelectual y más larga."
     },
     {
         "id": "SFE-T2-20",
         "num": 20,
-        "question": "Según la visión global del tema sobre cómo conectar el bloque de educación y empleo con el resto de la unidad, ¿por qué resulta insuficiente analizar la relación educación-empleo como una simple correspondencia entre títulos y puestos de trabajo?",
+        "question": "Respecto a los planteamientos sociológicos sobre el currículo, marca la INCORRECTA:",
         "options": {
-            "A": "Porque la institución escolar ha dejado de emitir credenciales y de transmitir competencias profesionales útiles.",
-            "B": "Porque el mercado laboral actual garantiza la igualdad de oportunidades independientemente del origen familiar.",
-            "C": "Porque los itinerarios formativos contemporáneos son lineales y culminan siempre con un empleo estable para toda la vida.",
-            "D": "Porque la escuela también socializa en normas laborales, selecciona y distribuye oportunidades, y en las transiciones influyen las condiciones familiares, las desigualdades de partida y los cambios del mercado."
+            "A": "Baudelot y Establet defienden un único itinerario escolar",
+            "B": "Stenhouse cuestiona reducir el currículo a objetivos previos",
+            "C": "Bernstein vincula el currículo con los códigos lingüísticos",
+            "D": "Giroux y Apple atienden a posibles prácticas de resistencia"
+        },
+        "correct": "A",
+        "justification": "Baudelot y Establet plantean la existencia de una doble red de escolarización (una escolaridad corta y profesional para la mayoría y otra larga e intelectual para una minoría), criticando que distribuye oportunidades de forma desigual."
+    },
+    {
+        "id": "SFE-T2-21",
+        "num": 21,
+        "question": "Un docente aplica en el aula una reforma educativa que reduce horas de ciertas materias y prioriza otras nuevas por cambios económicos. ¿Qué refleja esta situación?",
+        "options": {
+            "A": "Que el currículo es estático e independiente del entorno",
+            "B": "Que la pedagogía visible ha quedado obsoleta",
+            "C": "Que el currículo oculto ha sustituido al formal",
+            "D": "Que las prioridades curriculares cambian con la sociedad"
         },
         "correct": "D",
-        "justification": "La relación educación-empleo excede la correspondencia entre títulos y puestos porque la escuela socializa en normas laborales, selecciona y distribuye oportunidades, interviniendo también las condiciones familiares, las desigualdades de partida y los cambios del mercado."
+        "justification": "Las prioridades curriculares cambian con las transformaciones sociales y económicas. Las reformas no solo actualizan contenidos, sino que modifican qué conocimientos son prioritarios, cuánto tiempo reciben y qué competencias se exigen."
+    },
+    {
+        "id": "SFE-T2-22",
+        "num": 22,
+        "question": "Según la crítica de Stenhouse al modelo curricular, ¿qué problema presenta un currículo centrado únicamente en objetivos fijados de antemano?",
+        "options": {
+            "A": "Elimina la diferencia entre currículo real y nulo",
+            "B": "Impide el control administrativo de las horas",
+            "C": "Desatiende el conocimiento y el papel del docente",
+            "D": "Fomenta en exceso la ideología de las familias"
+        },
+        "correct": "C",
+        "justification": "Stenhouse cuestiona reducir el currículo a objetivos previamente fijados cuando no considera suficientemente el conocimiento ni el papel del docente, señalando la distancia entre las aspiraciones educativas y su puesta en práctica."
+    },
+    {
+        "id": "SFE-T2-23",
+        "num": 23,
+        "question": "Un joven encadena contratos temporales, cursos de actualización y periodos de desempleo sin un paso definitivo desde el estudio al trabajo. ¿Qué rasgo define la transición escuela-trabajo actual?",
+        "options": {
+            "A": "Flexible, incierta y cada vez más discontinua",
+            "B": "Lineal y definitiva hacia un puesto estable",
+            "C": "Exclusiva de la red secundaria-superior",
+            "D": "Independiente de la formación a lo largo de la vida"
+        },
+        "correct": "A",
+        "justification": "La transición escuela-trabajo ha dejado de ser un paso único y definitivo hacia la vida adulta. Actualmente predominan trayectorias más flexibles, inciertas y discontinuas, acompañadas de la exigencia de formación continua."
+    },
+    {
+        "id": "SFE-T2-24",
+        "num": 24,
+        "question": "¿Qué significa que una persona trabajadora sea polivalente en el mercado laboral actual?",
+        "options": {
+            "A": "Poseer un título universitario de larga duración",
+            "B": "Rechazar la formación continua tras ser contratada",
+            "C": "Mantener un único empleo estable toda la vida",
+            "D": "Responder a tareas laborales distintas y cambiantes"
+        },
+        "correct": "D",
+        "justification": "La polivalencia se define como la capacidad para responder a tareas y situaciones laborales distintas y cambiantes, una exigencia habitual en los mercados laborales flexibles."
+    },
+    {
+        "id": "SFE-T2-25",
+        "num": 25,
+        "question": "Una academia promociona un máster asegurando que es la mejor inversión para conseguir empleo rápidamente y no quedarse atrás profesionalmente. ¿Qué concepto ilustra?",
+        "options": {
+            "A": "Homogeneización cultural",
+            "B": "Marketing educativo",
+            "C": "Integración social",
+            "D": "Currículo formal"
+        },
+        "correct": "B",
+        "justification": "El marketing educativo consiste en la oferta y promoción de formación como una inversión para mejorar el acceso y la permanencia en el empleo."
+    },
+    {
+        "id": "SFE-T2-26",
+        "num": 26,
+        "question": "En la lógica de la persona trabajadora como «empresa para sí misma», marca la CORRECTA:",
+        "options": {
+            "A": "Los vínculos con los empleadores suelen ser vitalicios",
+            "B": "La empresa asume siempre el coste de evitar la depreciación",
+            "C": "El individuo se considera responsable de actualizar su atractivo",
+            "D": "La igualdad de partida garantiza el éxito del esfuerzo"
+        },
+        "correct": "C",
+        "justification": "Bajo esta lógica, cada persona debe construir y actualizar continuamente su atractivo profesional para evitar la depreciación de sus competencias, considerándose responsable individual de su destino incluso en condiciones de desigualdad."
+    },
+    {
+        "id": "SFE-T2-27",
+        "num": 27,
+        "question": "Respecto a la relación entre educación y empleo en el capitalismo informacional, marca la INCORRECTA:",
+        "options": {
+            "A": "El éxito depende únicamente del esfuerzo individual",
+            "B": "Cuesta distinguir cuándo se es estudiante o trabajador",
+            "C": "Los títulos se perciben como una inversión futura",
+            "D": "El sistema educativo recibe presiones del mercado laboral"
+        },
+        "correct": "A",
+        "justification": "Aunque se exige adaptación y formación continua a cada individuo, las oportunidades no dependen únicamente del esfuerzo personal, pues influyen las condiciones familiares, las desigualdades de partida y los cambios del mercado laboral."
+    },
+    {
+        "id": "SFE-T2-28",
+        "num": 28,
+        "question": "¿Por qué no debe entenderse la relación educación-empleo como una simple correspondencia entre títulos y puestos de trabajo?",
+        "options": {
+            "A": "Porque la escuela también socializa, selecciona y filtra",
+            "B": "Porque los títulos carecen de valor en el mercado",
+            "C": "Porque las empresas prohíben la formación continua",
+            "D": "Porque las familias no influyen en las transiciones"
+        },
+        "correct": "A",
+        "justification": "Además de transmitir competencias y credenciales, la escuela socializa en normas laborales, selecciona y distribuye oportunidades; al mismo tiempo, el origen familiar y los cambios del mercado condicionan las transiciones."
+    },
+    {
+        "id": "SFE-T2-29",
+        "num": 29,
+        "question": "Una persona asiste a cursos de reciclaje digital por las tardes mientras encadena trabajos precarios para no perder opciones de contratación. ¿Qué estrategia desarrolla?",
+        "options": {
+            "A": "Reforzar la red primaria-profesional",
+            "B": "Promover la anomia en el entorno laboral",
+            "C": "Evitar la depreciación de sus competencias",
+            "D": "Aplicar la pedagogía visible en el empleo"
+        },
+        "correct": "C",
+        "justification": "En un mercado laboral globalizado y con vínculos temporales, la persona desarrolla estrategias de formación continua para evitar la «depreciación» de sus competencias y resultar interesante para el mercado."
+    },
+    {
+        "id": "SFE-T2-30",
+        "num": 30,
+        "question": "Sobre las demandas actuales contradictorias hacia la escuela, marca la CORRECTA:",
+        "options": {
+            "A": "Se le pide atender individualmente sin criterios comunes",
+            "B": "Se le pide conservar el orden sin pensamiento crítico",
+            "C": "Se le pide incluir a todos, aunque también selecciona",
+            "D": "Se le pide formar ciudadanía al margen de la política"
+        },
+        "correct": "C",
+        "justification": "La escuela afronta demandas contradictorias: se le pide conservar el orden y fomentar el pensamiento crítico, promover la inclusión aunque también selecciona, y atender individualmente aplicando criterios comunes."
     }
 ]

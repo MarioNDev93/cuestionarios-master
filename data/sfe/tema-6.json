@@ -2,261 +2,391 @@
     {
         "id": "SFE-T6-01",
         "num": 1,
-        "question": "Según el planteamiento de Cobo (2016) recogido en el material, ¿qué se requiere además de dotar de tecnología a los centros para asegurar mejoras educativas?",
+        "question": "Si un estudiante accede a muchos artículos en internet, pero no los comprende ni los aplica a su tarea, ¿qué tiene realmente?",
         "options": {
-            "A": "Liderazgo docente y un cambio organizativo que abarque ámbitos como la formación, la evaluación y la reorganización de tiempos y espacios.",
-            "B": "Sustituir progresivamente los libros de texto impresos por dispositivos individuales en todas las materias del currículo.",
-            "C": "Adoptar una postura tecnófila optimista que delegue la gestión del aprendizaje en plataformas digitales automatizadas.",
-            "D": "Centralizar las decisiones pedagógicas en la administración educativa para homogeneizar el uso de herramientas digitales."
+            "A": "Conocimiento",
+            "B": "Alfabetización",
+            "C": "Competencia",
+            "D": "Información"
         },
-        "correct": "A",
-        "justification": "Según Cobo (2016), dotar de tecnología no asegura mejoras educativas; se requiere liderazgo docente y un cambio organizativo concretado en siete ámbitos, entre los que figuran la formación de educadores, la descentralización de decisiones, la revisión de la evaluación y la reorganización de tiempos y espacios."
+        "correct": "D",
+        "justification": "La información consiste en datos y contenidos accesibles, mientras que el conocimiento implica información seleccionada, comprendida y utilizada significativamente. Tener acceso a datos sin procesarlos no equivale a aprender ni a adquirir conocimiento."
     },
     {
         "id": "SFE-T6-02",
         "num": 2,
-        "question": "¿Cómo se clasifican en el documento autores como Roszak (1986), Bloom (1989), Postman (1994) y Stoll (1996) respecto a su postura ante la tecnología?",
+        "question": "¿Qué caracteriza a la sociedad de la información según los contenidos estudiados?",
         "options": {
-            "A": "Dentro de la postura pesimista, al sostener que la tecnología puede introducir más problemas que soluciones.",
-            "B": "Dentro de la postura optimista, al defender que la tecnología resuelve por sí sola los problemas educativos.",
-            "C": "Como fundadores del modelo TPACK de integración curricular contextualizada.",
-            "D": "Como impulsores de la segunda transición digital vinculada al aprendizaje permanente."
+            "A": "Estabilidad tecnológica y aprendizaje solo escolar",
+            "B": "Cambio pausado y acceso uniforme a las redes",
+            "C": "Escasez de datos y ausencia de brecha digital",
+            "D": "Sobreabundancia informativa y aprendizaje permanente"
         },
-        "correct": "A",
-        "justification": "El material agrupa a Roszak (1986), Bloom (1989), Postman (1994) y Stoll (1996) en la postura pesimista ante la tecnología, caracterizada por defender que esta puede introducir más problemas que soluciones."
+        "correct": "D",
+        "justification": "La sociedad de la información se define por la globalización, el cambio acelerado, la sobreabundancia informativa, el aprendizaje permanente y la brecha digital. Las demás opciones niegan rasgos centrales de este contexto."
     },
     {
         "id": "SFE-T6-03",
         "num": 3,
-        "question": "De acuerdo con la distinción conceptual establecida en el material, ¿qué diferencia a la «información» del «conocimiento»?",
+        "question": "Un centro escolar compra tabletas para todas las aulas, pero no forma al profesorado ni cambia su organización. ¿Qué ocurre según Cobo?",
         "options": {
-            "A": "La información se transmite de forma síncrona y el conocimiento se construye únicamente mediante comunicación asíncrona.",
-            "B": "La información son datos y contenidos accesibles, mientras que el conocimiento es información seleccionada, comprendida y utilizada significativamente.",
-            "C": "La información pertenece al ámbito de las TAC y el conocimiento corresponde exclusivamente al dominio instrumental de las TIC.",
-            "D": "La información requiere validación científica previa y el conocimiento surge automáticamente al acceder a redes digitales."
+            "A": "El equipamiento no asegura mejoras sin liderazgo",
+            "B": "La tecnología garantiza la mejora educativa",
+            "C": "La brecha digital desaparece de forma automática",
+            "D": "El alumnado aprende sin mediación pedagógica"
         },
-        "correct": "B",
-        "justification": "El documento establece como distinción esencial que la información equivale a datos y contenidos accesibles, mientras que el conocimiento es información seleccionada, comprendida y utilizada significativamente, por lo que tener acceso a información no equivale a aprender."
+        "correct": "A",
+        "justification": "Cobo (2016) señala que dotar de tecnología no asegura mejoras educativas por sí solo; hacen falta liderazgo docente y un cambio organizativo que abarque formación, evaluación, tiempos, espacios y descentralización de decisiones."
     },
     {
         "id": "SFE-T6-04",
         "num": 4,
-        "question": "Un docente de Educación Secundaria propone un debate en un foro virtual de la plataforma del centro para que el alumnado intervenga desde casa a lo largo de la semana antes de la siguiente sesión presencial. ¿Qué tipo de comunicación educativa está empleando?",
+        "question": "Marca la INCORRECTA sobre los ámbitos de cambio organizativo propuestos para integrar la tecnología en la escuela:",
         "options": {
-            "A": "Comunicación síncrona, porque todos los participantes comparten un mismo entorno virtual oficial.",
-            "B": "Comunicación unidireccional de transmisión, propia de las tecnologías expositivas tradicionales.",
-            "C": "Comunicación asíncrona, porque la interacción ocurre en momentos distintos y existe demora entre mensajes.",
-            "D": "Comunicación instrumental directa, definida por la simultaneidad de emisión y recepción."
+            "A": "Centralización estricta del currículo",
+            "B": "Descentralización de las decisiones",
+            "C": "Reorganización de tiempos y espacios",
+            "D": "Formación de educadores y responsables"
         },
-        "correct": "C",
-        "justification": "La comunicación asíncrona se define como aquella interacción que tiene lugar en momentos distintos existiendo demora entre los mensajes, siendo el foro y el correo electrónico ejemplos explícitos del material."
+        "correct": "A",
+        "justification": "Entre los siete ámbitos concretados se incluyen la formación de educadores, la descentralización de decisiones (no su centralización estricta), la valoración de habilidades locales, las destrezas transdisciplinares, la revisión de la evaluación, la redefinición de la escuela y la reorganización de tiempos y espacios."
     },
     {
         "id": "SFE-T6-05",
         "num": 5,
-        "question": "Dentro de las nueve características de la sociedad de la información descritas por Cabero (2007), ¿a qué hace referencia la «inteligencia distribuida»?",
+        "question": "¿Cuál es la diferencia entre «comunicar» y «comunicarse» según Kaplún?",
         "options": {
-            "A": "A la desigualdad entre territorios y hogares en las oportunidades de acceso a Internet.",
-            "B": "A la necesidad de aprender fuera de las instituciones formales durante toda la vida.",
-            "C": "A la rapidez con la que las herramientas digitales quedan obsoletas y son sustituidas.",
-            "D": "A que el conocimiento se crea y comparte colectivamente con el apoyo de instrumentos tecnológicos."
+            "A": "Comunicar es dialogar; comunicarse es transmitir",
+            "B": "Comunicar es transmitir; comunicarse es dialogar",
+            "C": "Comunicar es cooperar; comunicarse es informar",
+            "D": "Comunicar es aprender; comunicarse es evaluar"
         },
-        "correct": "D",
-        "justification": "En la clasificación de Cabero (2007), la inteligencia distribuida implica que el conocimiento se crea y se comparte colectivamente con el apoyo de instrumentos tecnológicos."
+        "correct": "B",
+        "justification": "Kaplún (1998) distingue entre «comunicar» como transmitir información de forma unidireccional y «comunicarse» como dialogar y compartir. Por su parte, Pasquali (1979) vincula la comunicación a la reciprocidad y la cooperación."
     },
     {
         "id": "SFE-T6-06",
         "num": 6,
-        "question": "Según los resultados de PISA 2025 (OCDE, 2026) citados en el desarrollo teórico, ¿qué relación se observa entre el uso de dispositivos digitales en el centro escolar y el rendimiento en ciencias?",
+        "question": "Un alumno sabe abrir una base de datos académica y utilizar sus filtros para encontrar artículos. ¿Qué dimensión de la competencia digital aplica?",
         "options": {
-            "A": "El uso muy elevado de dispositivos en el aula produce causalmente los mejores resultados en ciencias.",
-            "B": "El uso limitado o moderado para aprender se asocia con mejor rendimiento que el no uso o el uso muy elevado.",
-            "C": "El uso recreativo durante la jornada escolar mejora el rendimiento siempre que no supere las tres horas diarias.",
-            "D": "No existe ninguna asociación estadística entre la intensidad de uso de dispositivos y el rendimiento académico."
+            "A": "Instrumental",
+            "B": "Cognitiva",
+            "C": "Axiológica",
+            "D": "Emocional"
         },
-        "correct": "B",
-        "justification": "El material indica que, según PISA 2025 (OCDE, 2026), el uso limitado o moderado de dispositivos para aprender en el centro se asocia con mejor rendimiento en ciencias que el no uso o el uso muy elevado, y que el uso recreativo se asocia con peores resultados al superar aproximadamente una hora diaria (siendo asociaciones y no relaciones causales)."
+        "correct": "A",
+        "justification": "La dimensión instrumental de Área y Pessoa (2012) consiste en manejar medios y herramientas digitales para acceder y buscar información en bases de datos, medios o bibliotecas. La cognitiva implicaría seleccionar, comparar e interpretar esa información."
     },
     {
         "id": "SFE-T6-07",
         "num": 7,
-        "question": "¿Cuál es la secuencia correcta de decisión docente para integrar las TIC con sentido pedagógico según el material?",
+        "question": "Si una estudiante compara varias fuentes digitales, descarta las poco fiables y sintetiza las ideas clave para su proyecto, ¿qué dimensión predomina?",
         "options": {
-            "A": "Definir qué se pretende aprender, elegir cómo se aprenderá y evaluará, y decidir si las TIC aportan valor y cómo utilizarlas.",
-            "B": "Seleccionar la herramienta digital disponible, diseñar una actividad motivadora y definir posteriormente los criterios de evaluación.",
-            "C": "Evaluar el nivel instrumental del alumnado, asignar dispositivos según sus habilidades y adaptar los objetivos al software.",
-            "D": "Sustituir los materiales impresos por recursos multimedia, fomentar el trabajo autónomo y comprobar la conectividad del aula."
+            "A": "Instrumental",
+            "B": "Comunicativa",
+            "C": "Axiológica",
+            "D": "Cognitiva"
         },
-        "correct": "A",
-        "justification": "El objetivo didáctico precede a la herramienta: la secuencia de decisión docente consiste en (1) definir qué se pretende aprender, (2) elegir cómo se aprenderá y evaluará, y (3) decidir si las TIC aportan valor y cómo utilizarlas."
+        "correct": "D",
+        "justification": "La dimensión cognitiva supone seleccionar, analizar, comparar, interpretar y aplicar la información para convertirla en conocimiento. La comunicativa se centra en expresarse y crear contenidos con lenguajes digitales."
     },
     {
         "id": "SFE-T6-08",
         "num": 8,
-        "question": "Respecto a la distinción entre «nativos digitales» e «inmigrantes digitales» acuñada por Marc Prensky (2001), ¿qué precisión crítica realiza el material?",
+        "question": "Un grupo de secundaria edita un pódcast y un vídeo interactivo para presentar sus conclusiones en clase. ¿Qué dimensión digital están desarrollando?",
         "options": {
-            "A": "Son etiquetas generacionales que no garantizan competencias digitales como contrastar información o producir contenidos de calidad.",
-            "B": "Los nacidos a partir de 1990 poseen de manera innata la capacidad de contrastar información y proteger su privacidad.",
-            "C": "Los inmigrantes digitales presentan mayor competencia cognitiva y emocional en redes sociales que los nativos digitales.",
-            "D": "La brecha entre ambas generaciones desaparece automáticamente mediante el acceso temprano a teléfonos inteligentes."
+            "A": "Comunicativa",
+            "B": "Instrumental",
+            "C": "Emocional",
+            "D": "Axiológica"
         },
         "correct": "A",
-        "justification": "El material sitúa el corte generacional de Prensky (2001) en 1990 y advierte que estas etiquetas describen una clasificación generacional propuesta, pero no garantizan competencias: usar redes con frecuencia no implica saber contrastar información, proteger la privacidad o crear contenidos de calidad."
+        "justification": "La dimensión comunicativa implica expresarse y comunicarse mediante lenguajes y formatos digitales, creando textos, hipertextos y contenidos audiovisuales."
     },
     {
         "id": "SFE-T6-09",
         "num": 9,
-        "question": "En el modelo de cinco dimensiones de la competencia informacional y digital de Área y Pessoa (2012), ¿qué dimensión se define por saber seleccionar, analizar, comparar, interpretar y aplicar información para convertirla en conocimiento?",
+        "question": "¿Qué dimensión de la competencia digital se trabaja cuando el alumnado cita las fuentes y actúa de forma democrática en un foro?",
         "options": {
-            "A": "Dimensión instrumental",
-            "B": "Dimensión comunicativa",
-            "C": "Dimensión cognitiva",
-            "D": "Dimensión axiológica"
+            "A": "Cognitiva",
+            "B": "Emocional",
+            "C": "Axiológica",
+            "D": "Instrumental"
         },
         "correct": "C",
-        "justification": "Área y Pessoa (2012) definen la dimensión cognitiva como la capacidad de seleccionar, analizar, comparar, interpretar y aplicar información para convertirla en conocimiento, diferenciándola de la instrumental (manejar medios y buscar) y la axiológica (actuar ética y democráticamente)."
+        "justification": "La dimensión axiológica se refiere a actuar de forma ética y democrática en el uso y la comunicación de la información, asumiendo valores en los entornos digitales."
     },
     {
         "id": "SFE-T6-10",
         "num": 10,
-        "question": "Un estudiante participa en un foro de clase manteniendo una actitud empática, gestionando adecuadamente su frustración ante una crítica y evitando conductas impulsivas u ofensivas. ¿Qué dimensión de la competencia digital de Área y Pessoa (2012) está poniendo en práctica?",
+        "question": "Una alumna gestiona su frustración ante un comentario molesto en un grupo escolar y responde con empatía y calma. ¿Qué dimensión refleja?",
         "options": {
-            "A": "Dimensión tecnológica",
-            "B": "Dimensión instrumental",
-            "C": "Dimensión cognitiva",
-            "D": "Dimensión emocional"
+            "A": "Axiológica",
+            "B": "Comunicativa",
+            "C": "Cognitiva",
+            "D": "Emocional"
         },
         "correct": "D",
-        "justification": "La dimensión emocional de Área y Pessoa (2012) supone regular emociones y conductas en espacios digitales, mantener el equilibrio y la empatía y evitar conductas problemáticas."
+        "justification": "La dimensión emocional de la competencia digital supone regular emociones y conductas en espacios digitales, mantener el equilibrio, mostrar empatía y evitar conductas problemáticas."
     },
     {
         "id": "SFE-T6-11",
         "num": 11,
-        "question": "En las transformaciones educativas necesarias para la sociedad de la información, ¿cómo cambia el rol del profesorado y del alumnado en el aula?",
+        "question": "En la transformación educativa hacia la sociedad de la información, ¿qué nuevo rol asume principalmente el profesorado?",
         "options": {
-            "A": "El profesorado transmite contenidos estructurados y el alumnado memoriza la información seleccionada por el centro.",
-            "B": "El profesorado elabora materiales estáticos unidireccionales y el alumnado reproduce los procedimientos en entornos virtuales.",
-            "C": "El profesorado limita su intervención al soporte técnico instrumental y el alumnado autoevalúa sus aprendizajes sin mediación.",
-            "D": "El profesorado diseña, orienta, acompaña y evalúa experiencias, mientras el alumnado busca, selecciona, procesa y transforma información en conocimiento."
+            "A": "Transmisor único de contenidos cerrados",
+            "B": "Receptor pasivo de decisiones curriculares",
+            "C": "Técnico encargado solo del hardware escolar",
+            "D": "Asesor, orientador y mediador del aprendizaje"
         },
         "correct": "D",
-        "justification": "Según el material, el alumnado pasa de recibir contenidos a buscar, seleccionar, procesar, evaluar y transformar información en conocimiento, y el profesorado pasa de transmitir a diseñar, orientar, acompañar y evaluar experiencias como asesor, orientador y mediador."
+        "justification": "En las transformaciones pedagógicas necesarias, el profesorado pasa de transmitir contenidos a diseñar, orientar, acompañar y evaluar experiencias, actuando como asesor, orientador y mediador."
     },
     {
         "id": "SFE-T6-12",
         "num": 12,
-        "question": "¿Cómo se estructura el marco europeo DigComp 2.0 (2016) recogido en el temario?",
+        "question": "Marca la CORRECTA sobre las transformaciones educativas en la era digital:",
         "options": {
-            "A": "En 4 dimensiones transversales y 16 indicadores de desempeño docente.",
-            "B": "En 7 conocimientos articulados en torno al contexto educativo.",
-            "C": "En 5 áreas y 21 competencias digitales.",
-            "D": "En 9 ámbitos de participación ética y seguridad en la red."
+            "A": "Los contenidos didácticos se vuelven estáticos y solo escritos",
+            "B": "El alumnado se limita a memorizar información transmitida",
+            "C": "La alfabetización incluye acceder, comprender y usar información digital",
+            "D": "El aprendizaje queda restringido al aula y a la etapa escolar"
         },
         "correct": "C",
-        "justification": "El marco DigComp, iniciado en 2012 y actualizado como DigComp 2.0 en 2016, se organiza en 5 áreas (Información, Comunicación, Creación de contenidos, Seguridad y Resolución de problemas) y 21 competencias."
+        "justification": "El objeto de la enseñanza cambia: alfabetizar hoy significa también saber acceder, comprender y utilizar información digital (aprender a aprender). Las demás opciones contradicen el enfoque de aprendizaje a lo largo de la vida y contenidos multimodales."
     },
     {
         "id": "SFE-T6-13",
         "num": 13,
-        "question": "Dentro del modelo TPACK de Mishra y Koehler (2006–2009), ¿qué componente representa el saber cómo una herramienta tecnológica modifica las posibilidades de enseñar y aprender?",
+        "question": "En el marco DigComp, ¿en qué área se incluye la competencia de gestionar la identidad digital y la netiqueta?",
         "options": {
-            "A": "TCK (Technological Content Knowledge)",
-            "B": "PCK (Pedagogical Content Knowledge)",
-            "C": "TPK (Technological Pedagogical Knowledge)",
-            "D": "CK (Content Knowledge)"
+            "A": "Información",
+            "B": "Comunicación",
+            "C": "Seguridad",
+            "D": "Creación de contenidos"
         },
-        "correct": "C",
-        "justification": "En el modelo TPACK, el TPK (Technological Pedagogical Knowledge) consiste en entender cómo una herramienta tecnológica modifica las posibilidades de enseñar y aprender, mientras que el TCK se refiere a cómo tecnología y contenido se potencian o limitan mutuamente."
+        "correct": "B",
+        "justification": "Dentro del área de Comunicación de DigComp se agrupan interactuar, intercambiar información, participar en ciudadanía digital, colaborar mediante canales digitales, netiqueta y gestionar la identidad digital."
     },
     {
         "id": "SFE-T6-14",
         "num": 14,
-        "question": "Una profesora de Historia analiza cómo el uso de mapas digitales interactivos permite representar procesos migratorios de forma dinámica (relación tecnología-contenido) y selecciona una metodología cooperativa adecuada a la conectividad limitada de su instituto. ¿Qué principio esencial del modelo TPACK ilustra esta actuación?",
+        "question": "Un docente enseña a su clase a respetar el copyright y las licencias Creative Commons al reutilizar imágenes. ¿Qué área de DigComp trabaja?",
         "options": {
-            "A": "Que el dominio técnico de la herramienta (TK) basta para garantizar el aprendizaje disciplinar.",
-            "B": "Que el TPACK no es la suma aislada de tres saberes, sino su interacción ajustada al contexto educativo.",
-            "C": "Que el conocimiento pedagógico (PK) debe aplicarse con independencia de la materia impartida.",
-            "D": "Que la integración tecnológica exige disponer siempre de equipamiento avanzado en todos los hogares."
+            "A": "Información",
+            "B": "Resolución de problemas",
+            "C": "Creación de contenidos",
+            "D": "Seguridad"
         },
-        "correct": "B",
-        "justification": "El modelo TPACK subraya que no basta con sumar tres conocimientos aislados (contenido, pedagogía y tecnología), sino que resulta fundamental su interacción considerando el contexto educativo concreto, el cual condiciona qué combinación es adecuada."
+        "correct": "C",
+        "justification": "El área de Creación de contenidos de DigComp abarca desarrollar contenidos, integrar y reelaborar contenidos, copyright y licencias, y programar."
     },
     {
         "id": "SFE-T6-15",
         "num": 15,
-        "question": "Según Lozano (2011), ¿qué diferencia fundamental define el paso de las TIC a las TAC?",
+        "question": "Marca la INCORRECTA sobre las áreas y competencias del marco europeo DigComp:",
         "options": {
-            "A": "Las TIC se utilizan únicamente en educación superior y las TAC se reservan para la educación obligatoria.",
-            "B": "Las TIC se centran en el manejo y acceso a la información («¿qué herramienta usamos?»), mientras las TAC orientan las tecnologías al aprendizaje y la construcción de conocimiento («¿qué y cómo aprenderemos mejor con ella?»).",
-            "C": "Las TIC abarcan exclusivamente el hardware escolar y las TAC designan únicamente las redes sociales abiertas.",
-            "D": "Las TIC garantizan la reducción automática de la brecha digital y las TAC se ocupan solo de la ciberseguridad."
+            "A": "Información incluye navegar, evaluar y almacenar datos",
+            "B": "Seguridad abarca proteger dispositivos, datos, salud y medioambiente",
+            "C": "Comunicación incluye programar y gestionar licencias de uso",
+            "D": "Resolución de problemas incluye identificar lagunas digitales"
         },
-        "correct": "B",
-        "justification": "Según Lozano (2011), las TAC (Tecnologías del Aprendizaje y del Conocimiento) van más allá del mero manejo instrumental de las TIC y orientan las herramientas tecnológicas hacia el aprendizaje y la adquisición de conocimiento, desplazando el foco de «¿qué herramienta usamos?» a «¿qué y cómo aprenderemos mejor con ella?»."
+        "correct": "C",
+        "justification": "Programar y gestionar copyright y licencias pertenecen al área de Creación de contenidos, no a la de Comunicación. Las otras tres afirmaciones reflejan fielmente las áreas de DigComp."
     },
     {
         "id": "SFE-T6-16",
         "num": 16,
-        "question": "En las nueve áreas de la ciudadanía digital recogidas por Serrano, Román, González y Prendes (2016) a partir de Ribble, Bailey y Ross (2004), ¿qué área aborda el uso apropiado de la información en relación con la autoría, el plagio y los deberes?",
+        "question": "Si una profesora domina muy bien la biología y sabe cómo adaptarla para que sus alumnos la comprendan sin usar tecnología, ¿qué componente del modelo TPACK aplica?",
         "options": {
-            "A": "Etiqueta",
-            "B": "Comercio",
-            "C": "Acceso",
-            "D": "Responsabilidad"
+            "A": "TCK",
+            "B": "PCK",
+            "C": "TPK",
+            "D": "TK"
         },
-        "correct": "D",
-        "justification": "En la clasificación de las nueve áreas de ciudadanía digital recogida en el material, el área de «Responsabilidad» se refiere al uso apropiado de la información, incluyendo cuestiones de autoría, plagio y deberes."
+        "correct": "B",
+        "justification": "El PCK (Pedagogical Content Knowledge) consiste en saber transformar un contenido específico para que el alumnado pueda comprenderlo y aprenderlo, combinando dominio disciplinar y pedagógico."
     },
     {
         "id": "SFE-T6-17",
         "num": 17,
-        "question": "Dentro de los riesgos de Internet descritos en el material según Serrano y cols. (2016), ¿cómo se define el «grooming»?",
+        "question": "Un docente comprende cómo un simulador virtual permite representar fenómenos físicos que en la pizarra quedan limitados. ¿Qué componente del modelo TPACK es?",
         "options": {
-            "A": "Como la acción de un adulto que engaña y manipula a un menor por medios digitales con finalidad sexual, pudiendo recurrir a la coacción.",
-            "B": "Como el hostigamiento, humillación o exclusión repetida entre iguales a través de medios electrónicos.",
-            "C": "Como el envío o intercambio digital voluntario de imágenes íntimas entre adolescentes sin intervención adulta.",
-            "D": "Como el uso nocturno de dispositivos tecnológicos que desplaza las horas de descanso y el rendimiento escolar."
+            "A": "PK",
+            "B": "TCK",
+            "C": "TPK",
+            "D": "PCK"
         },
-        "correct": "A",
-        "justification": "El material define el grooming como la conducta en la que un adulto engaña y manipula a un menor por medios digitales con finalidad sexual, pudiendo recurrir a la coacción, diferenciándolo del ciberacoso (hostigamiento entre iguales)."
+        "correct": "B",
+        "justification": "El TCK (Technological Content Knowledge) implica entender cómo las tecnologías y el contenido de la materia se potencian o limitan mutuamente. El TPK se centra en cómo la herramienta cambia la forma de enseñar y aprender en general."
     },
     {
         "id": "SFE-T6-18",
         "num": 18,
-        "question": "¿Cuál es la respuesta educativa que debe asumir el profesorado ante situaciones de ciberacoso y violencia online u offline según el temario?",
+        "question": "¿Qué evalúa el componente TPK en el modelo TPACK?",
         "options": {
-            "A": "Inhibirse cuando los hechos ocurran fuera del horario lectivo o en redes sociales privadas.",
-            "B": "Delegar íntegramente la detección y el seguimiento en las plataformas digitales donde ocurre el acoso.",
-            "C": "Limitarse a retirar los dispositivos móviles del aula sin intervenir en la convivencia del grupo.",
-            "D": "Prevenir, reconocer y actuar ante estas situaciones siguiendo el protocolo vigente correspondiente."
+            "A": "Dominar los contenidos científicos de una materia",
+            "B": "Manejar técnicamente los dispositivos del aula",
+            "C": "Entender cómo una herramienta modifica la enseñanza",
+            "D": "Transformar un tema sin apoyos tecnológicos"
         },
-        "correct": "D",
-        "justification": "El material establece que la respuesta educativa del profesorado ante la violencia online y offline consiste en prevenir, reconocer y actuar, comprobando además cuál es el procedimiento o protocolo vigente aplicable."
+        "correct": "C",
+        "justification": "El TPK (Technological Pedagogical Knowledge) consiste en comprender cómo una herramienta tecnológica modifica las posibilidades de enseñar y aprender, independientemente del contenido concreto."
     },
     {
         "id": "SFE-T6-19",
         "num": 19,
-        "question": "Según la definición de la OCDE citada en el documento, ¿qué abarca la «brecha digital»?",
+        "question": "Un profesor selecciona una aplicación colaborativa tras definir primero sus objetivos didácticos y el modo de evaluar el aprendizaje. ¿Qué enfoque aplica?",
         "options": {
-            "A": "Únicamente la falta de ordenadores en las aulas de centros públicos frente a los privados.",
-            "B": "La diferencia de edad entre el profesorado veterano y el alumnado nacido después del año 2000.",
-            "C": "La desigualdad entre personas, hogares y territorios en las oportunidades de acceso a las TIC y de uso de Internet en diferentes actividades.",
-            "D": "El retraso temporal entre la aparición de una innovación tecnológica y su inclusión en los libros de texto."
+            "A": "Enfoque TIC",
+            "B": "Nativo digital",
+            "C": "Brecha digital",
+            "D": "Enfoque TAC"
         },
-        "correct": "C",
-        "justification": "La OCDE describe la brecha digital como la desigualdad entre personas, hogares y territorios en las oportunidades de acceso a las TIC y de uso de Internet en diferentes actividades."
+        "correct": "D",
+        "justification": "El enfoque TAC (Tecnologías del Aprendizaje y el Conocimiento) prioriza la pregunta «¿qué y cómo aprenderemos mejor con ella?», poniendo el objetivo pedagógico por delante de la herramienta. El enfoque TIC se centra en el manejo y la pregunta «¿qué herramienta usamos?»."
     },
     {
         "id": "SFE-T6-20",
         "num": 20,
-        "question": "¿Qué postura defienden Kaplún (1998) y Pasquali (1979) respecto al concepto de comunicación en el ámbito educativo?",
+        "question": "Marca la CORRECTA sobre las TAC en la práctica educativa:",
         "options": {
-            "A": "Identifican comunicar con la mera transmisión unidireccional de datos desde el emisor hasta el receptor.",
-            "B": "Vinculan la comunicación con el diálogo, el compartir, la reciprocidad y la cooperación, frente a la simple transmisión.",
-            "C": "Sostienen que la comunicación educativa solo es eficaz cuando se realiza de forma síncrona y presencial.",
-            "D": "Reducen la comunicación digital a la competencia técnica para operar plataformas virtuales."
+            "A": "Sustituyen la labor orientadora del profesorado en el aula",
+            "B": "Se centran solo en el manejo técnico de los dispositivos",
+            "C": "Garantizan la motivación del alumnado en cualquier caso",
+            "D": "Orientan las tecnologías a construir y aplicar conocimiento"
+        },
+        "correct": "D",
+        "justification": "Las TAC representan el uso educativo y pedagógico de las TIC para comprender, construir y aplicar conocimientos. Sus beneficios son potenciales y dependen de cómo se apliquen, por lo que no garantizan resultados por sí mismas ni sustituyen al docente."
+    },
+    {
+        "id": "SFE-T6-21",
+        "num": 21,
+        "question": "¿Cuál de las siguientes NO es una ventaja potencial atribuida a una integración adecuada de las TAC?",
+        "options": {
+            "A": "Eliminación de la necesidad de evaluar",
+            "B": "Mayor autonomía e individualización",
+            "C": "Reducción de la brecha digital",
+            "D": "Refuerzo del aprender a aprender"
+        },
+        "correct": "A",
+        "justification": "Entre las ventajas potenciales de las TAC figuran reducir la brecha digital, desarrollar la competencia digital, apoyar la enseñanza-aprendizaje, fomentar autonomía, individualización y creatividad, y reforzar aprender a aprender. Nunca eliminan la necesidad de evaluar."
+    },
+    {
+        "id": "SFE-T6-22",
+        "num": 22,
+        "question": "¿Qué se entiende por ciudadanía digital?",
+        "options": {
+            "A": "Disponer de conexión rápida en el entorno doméstico",
+            "B": "Participar en espacios digitales de forma ética y crítica",
+            "C": "Evitar cualquier interacción social en la red",
+            "D": "Utilizar redes sociales solo para el ocio personal"
         },
         "correct": "B",
-        "justification": "En el apartado sobre comunicación, Kaplún (1998) distingue entre comunicar como transmitir y comunicarse como dialogar y compartir, mientras que Pasquali (1979) define la comunicación desde la reciprocidad y la cooperación."
+        "justification": "La ciudadanía digital implica participar en espacios digitales de forma crítica, ética, eficaz y responsable, accediendo, comprendiendo, evaluando, creando y compartiendo información."
+    },
+    {
+        "id": "SFE-T6-23",
+        "num": 23,
+        "question": "Si un estudiante copia un trabajo de internet sin citar al autor y lo entrega como propio, ¿qué área de la ciudadanía digital incumple?",
+        "options": {
+            "A": "Comercio",
+            "B": "Acceso",
+            "C": "Responsabilidad",
+            "D": "Etiqueta"
+        },
+        "correct": "C",
+        "justification": "El área de responsabilidad en la ciudadanía digital se refiere al uso apropiado de la información, incluyendo el respeto a la autoría, la prevención del plagio y el cumplimiento de deberes digitales."
+    },
+    {
+        "id": "SFE-T6-24",
+        "num": 24,
+        "question": "Marca la INCORRECTA sobre las áreas de la ciudadanía digital:",
+        "options": {
+            "A": "La educación se limita a comprar dispositivos más modernos",
+            "B": "La etiqueta reúne normas de conducta y respeto en la red",
+            "C": "El comercio regula la compraventa de bienes por internet",
+            "D": "El acceso busca igualdad de oportunidades para usar tecnologías"
+        },
+        "correct": "A",
+        "justification": "En el marco de la ciudadanía digital, el área de educación alude al conocimiento y uso consciente y completo de la tecnología, no a la mera adquisición de dispositivos."
+    },
+    {
+        "id": "SFE-T6-25",
+        "num": 25,
+        "question": "Un adulto contacta por chat con una menor usando una identidad falsa para manipularla con fines sexuales. ¿Qué riesgo digital se produce?",
+        "options": {
+            "A": "Ciberacoso",
+            "B": "Grooming",
+            "C": "Malware",
+            "D": "Fraude económico"
+        },
+        "correct": "B",
+        "justification": "El grooming ocurre cuando un adulto engaña y manipula a un menor por medios digitales con finalidad sexual, pudiendo recurrir a la coacción. El ciberacoso, en cambio, es un hostigamiento entre iguales."
+    },
+    {
+        "id": "SFE-T6-26",
+        "num": 26,
+        "question": "Un alumno recibe de forma repetida burlas, amenazas y exclusión por parte de sus compañeros en un grupo de mensajería. ¿Qué fenómeno es?",
+        "options": {
+            "A": "Grooming",
+            "B": "Ciberacoso",
+            "C": "Uso abusivo",
+            "D": "Brecha digital"
+        },
+        "correct": "B",
+        "justification": "El ciberacoso consiste en conductas de hostigamiento, amenaza, humillación o exclusión entre iguales a través de medios digitales, de forma repetida o con difusión persistente."
+    },
+    {
+        "id": "SFE-T6-27",
+        "num": 27,
+        "question": "Una adolescente pasa tantas horas jugando en línea que deja de dormir, abandona sus aficiones y se aísla de sus amigos. ¿Qué riesgo ilustra?",
+        "options": {
+            "A": "Uso excesivo o abusivo",
+            "B": "Amenazas técnicas",
+            "C": "Contenidos inapropiados",
+            "D": "Fraudes económicos"
+        },
+        "correct": "A",
+        "justification": "El uso excesivo o abusivo es un uso difícil de controlar que desplaza actividades y necesidades sociales o personales del individuo."
+    },
+    {
+        "id": "SFE-T6-28",
+        "num": 28,
+        "question": "Si un estudiante descarga un archivo pirata que bloquea su ordenador y roba sus contraseñas, ¿ante qué riesgo de internet se encuentra?",
+        "options": {
+            "A": "Contenidos inapropiados",
+            "B": "Ciberacoso entre iguales",
+            "C": "Malware o amenaza técnica",
+            "D": "Riesgo económico por apuestas"
+        },
+        "correct": "C",
+        "justification": "Las amenazas técnicas o malware son programas maliciosos que pueden provocar fallos, robo o pérdida de datos y el control no autorizado del dispositivo."
+    },
+    {
+        "id": "SFE-T6-29",
+        "num": 29,
+        "question": "Marca la CORRECTA sobre los obstáculos para integrar las TIC en la enseñanza:",
+        "options": {
+            "A": "El único obstáculo existente es la falta de motivación estudiantil",
+            "B": "Influyen la desigualdad de infraestructuras y el uso inadecuado",
+            "C": "Tener dispositivos en el aula elimina por completo la brecha digital",
+            "D": "Los recursos digitales siempre se usan bien si hay conexión rápida"
+        },
+        "correct": "B",
+        "justification": "Los dos principales obstáculos para integrar pedagógicamente las TIC son la desigualdad de infraestructuras y el uso poco adecuado de los recursos, incluso cuando existen dispositivos disponibles."
+    },
+    {
+        "id": "SFE-T6-30",
+        "num": 30,
+        "question": "Según la distinción entre nativos e inmigrantes digitales, ¿qué planteamiento es correcto?",
+        "options": {
+            "A": "Los nativos digitales no necesitan formación en competencia digital",
+            "B": "Solo el alumnado mayor de edad debe aprender a proteger su privacidad",
+            "C": "La escuela debe formar en un uso crítico y seguro desde edades tempranas",
+            "D": "La competencia digital es exclusiva de las asignaturas de informática"
+        },
+        "correct": "C",
+        "justification": "La competencia digital es una prioridad del aprendizaje permanente y la escuela debe desarrollarla para todos desde edades tempranas, promoviendo un uso crítico, creativo, seguro y respetuoso de la privacidad."
     }
 ]
