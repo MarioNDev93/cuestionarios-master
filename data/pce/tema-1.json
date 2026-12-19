@@ -2,261 +2,391 @@
     {
         "id": "PCE-T1-01",
         "num": 1,
-        "question": "¿Cómo se define el sistema educativo según el material de estudio?",
+        "question": "¿Cómo se define el sistema educativo?",
         "options": {
-            "A": "Reorganización profunda de las estructuras curriculares que ordenan qué y cómo se aprende.",
-            "B": "Selección y organización de aquello que se considera enseñable y aprendible en un contexto educativo.",
-            "C": "Conjunto de estructuras, normas, instituciones y relaciones que organizan la educación.",
-            "D": "Secuencia de situaciones de aprendizaje diseñadas para desarrollar las competencias clave."
+            "A": "Conjunto de estructuras, normas, instituciones y relaciones que organizan la educación.",
+            "B": "Selección y organización de aquello que se considera enseñable y aprendible.",
+            "C": "Reorganización profunda de las estructuras que sostienen una concepción curricular.",
+            "D": "Proceso de renovación del currículo para mejorar la enseñanza-aprendizaje."
         },
-        "correct": "C",
-        "justification": "El sistema educativo se define como el conjunto de estructuras, normas, instituciones y relaciones que organizan la educación, cuyo marco jurídico define su estructura y ordenamiento."
+        "correct": "A",
+        "justification": "El sistema educativo es el conjunto de estructuras, normas, instituciones y relaciones que organizan la educación, cuyo marco jurídico define su estructura y ordenamiento. La opción B corresponde a la definición de currículo, la C a cambio curricular y la D a innovación educativa."
     },
     {
         "id": "PCE-T1-02",
         "num": 2,
-        "question": "¿Qué determina el marco jurídico dentro de un sistema educativo?",
+        "question": "Si una nueva ley modifica el ordenamiento y las reglas del sistema educativo para reajustarlo, ¿qué tipo de cambio se produce?",
         "options": {
-            "A": "La selección de los saberes básicos de cada materia.",
-            "B": "La estructura y el ordenamiento del sistema.",
-            "C": "Las situaciones de aprendizaje que se aplican en el aula.",
-            "D": "La evaluación de las programaciones didácticas del departamento."
+            "A": "Reforma educativa",
+            "B": "Innovación educativa",
+            "C": "Cambio curricular",
+            "D": "Diseño curricular"
         },
-        "correct": "B",
-        "justification": "Según los apuntes, el marco jurídico del sistema educativo es el encargado de definir su estructura y su ordenamiento."
+        "correct": "A",
+        "justification": "La reforma educativa plasma el reajuste del sistema en forma de normativa (un cambio regulado por una norma). En cambio, la innovación educativa busca renovar el currículo para mejorar la práctica, y el cambio curricular supone una reorganización profunda de las estructuras que sostienen una concepción curricular."
     },
     {
         "id": "PCE-T1-03",
         "num": 3,
-        "question": "¿Con qué tres interrogantes fundamentales se relaciona el concepto de currículo?",
+        "question": "El profesorado de un centro renueva sus métodos y materiales para mejorar el proceso de enseñanza y aprendizaje en el aula. ¿A qué concepto corresponde esta acción?",
         "options": {
-            "A": "Qué, dónde y con qué presupuesto financiar.",
-            "B": "Quién, cuándo y dónde evaluar.",
-            "C": "Por qué, cuánto y a quién legislar.",
-            "D": "Qué, para qué y cómo enseñar."
+            "A": "Reforma educativa",
+            "B": "Innovación educativa",
+            "C": "Cambio curricular",
+            "D": "Línea pedagógica"
         },
-        "correct": "D",
-        "justification": "El currículo es la selección y organización de lo que se considera enseñable y aprendible, y se relaciona directamente con qué, para qué y cómo enseñar."
+        "correct": "B",
+        "justification": "La innovación educativa es el proceso de renovación del currículo orientado a mejorar los procesos de enseñanza-aprendizaje. A diferencia de la reforma educativa, no requiere un cambio normativo general, ni implica necesariamente la reorganización profunda del cambio curricular."
     },
     {
         "id": "PCE-T1-04",
         "num": 4,
-        "question": "Según la referencia a Carbonell (1996), ¿cómo se caracteriza la reforma educativa frente a otros procesos de transformación?",
+        "question": "¿Qué se entiende por cambio curricular?",
         "options": {
-            "A": "Es un reajuste que queda reflejado en la normativa.",
-            "B": "Es una reorganización profunda de las estructuras curriculares.",
-            "C": "Es una renovación del currículo centrada únicamente en las programaciones de aula.",
-            "D": "Es la sustitución de las enseñanzas por niveles educativos."
+            "A": "Reajuste normativo del sistema educativo mediante una nueva ley.",
+            "B": "Renovación puntual del currículo para mejorar la práctica docente.",
+            "C": "Reorganización profunda de las estructuras que sostienen una concepción curricular.",
+            "D": "Aprobación anual de las programaciones de aula por el claustro."
         },
-        "correct": "A",
-        "justification": "En el glosario basado en Carbonell (1996), la reforma educativa se define como un reajuste reflejado en la normativa, diferenciándose de la innovación y del cambio curricular."
+        "correct": "C",
+        "justification": "El cambio curricular implica una transformación estructural: una reorganización profunda de las estructuras que sostienen una determinada concepción curricular. No debe confundirse con la reforma educativa (reajuste en forma de normativa) ni con la innovación educativa (renovación para mejorar el aprendizaje)."
     },
     {
         "id": "PCE-T1-05",
         "num": 5,
-        "question": "¿Qué diferencia establece Carbonell (1996) entre innovación educativa y cambio curricular?",
+        "question": "En relación con el currículo y el diseño curricular, marca la INCORRECTA:",
         "options": {
-            "A": "La innovación afecta exclusivamente a las leyes orgánicas, mientras que el cambio curricular se limita al perfil de salida.",
-            "B": "La innovación es un reajuste normativo estatal, mientras que el cambio curricular es la elaboración anual de la programación de aula.",
-            "C": "La innovación es una renovación del currículo para mejorar la enseñanza-aprendizaje, mientras que el cambio curricular es una reorganización profunda de las estructuras curriculares.",
-            "D": "La innovación reorganiza las etapas educativas obligatorias, mientras que el cambio curricular modifica los criterios de evaluación."
+            "A": "El diseño curricular refleja una relación entre escuela y sociedad.",
+            "B": "El currículo es neutral y permanece fijo a lo largo de la historia.",
+            "C": "El currículo se relaciona con qué, para qué y cómo enseñar.",
+            "D": "El diseño curricular se apoya en diferentes teorías curriculares."
         },
-        "correct": "C",
-        "justification": "De acuerdo con Carbonell (1996), la innovación educativa consiste en la renovación del currículo para mejorar el proceso de enseñanza-aprendizaje, mientras que el cambio curricular supone una reorganización profunda de las estructuras curriculares."
+        "correct": "B",
+        "justification": "El currículo no es neutral ni permanece fijo; al contrario, se diseña según el momento histórico y social y según la concepción educativa que lo sostiene. Las otras tres afirmaciones describen correctamente el currículo y su diseño."
     },
     {
         "id": "PCE-T1-06",
         "num": 6,
-        "question": "¿Qué advierte J. Meyer respecto a los procesos de transformación educativa?",
+        "question": "Un centro organiza un plan de estudios que determina objetivos, competencias, saberes básicos, métodos y criterios de evaluación. ¿Qué elemento está definiendo?",
         "options": {
-            "A": "Señala el límite existente entre el proyecto reformador y su realización práctica.",
-            "B": "Afirma que toda reforma normativa garantiza automáticamente una mejora en el aula.",
-            "C": "Sostiene que el cambio educativo depende exclusivamente de la estructura jurídica del Estado.",
-            "D": "Defiende que las competencias específicas deben sustituir a los objetivos de etapa."
+            "A": "El sistema educativo",
+            "B": "La innovación educativa",
+            "C": "La reforma educativa",
+            "D": "El currículo"
         },
-        "correct": "A",
-        "justification": "En los autores destacados sobre el cambio educativo, J. Meyer advierte precisamente del límite entre el proyecto reformador y su realización práctica."
+        "correct": "D",
+        "justification": "El currículo consiste en la selección y organización de aquello que se considera enseñable y aprendible, e incluye objetivos, competencias, saberes básicos, métodos pedagógicos y criterios de evaluación."
     },
     {
         "id": "PCE-T1-07",
         "num": 7,
-        "question": "¿De qué depende en gran medida el cambio educativo según M. Fullan?",
+        "question": "¿Cuál de las siguientes leyes supone la primera gran ordenación general de la instrucción pública en España en 1857?",
         "options": {
-            "A": "De lo que el profesorado hace y piensa.",
-            "B": "De la frecuencia con la que se aprueban nuevas leyes orgánicas.",
-            "C": "De la agrupación de las enseñanzas en niveles educativos.",
-            "D": "De la extensión de los decretos autonómicos de currículo."
+            "A": "Ley Moyano",
+            "B": "Ley General de Educación",
+            "C": "Institución Libre de Enseñanza",
+            "D": "Ley Orgánica de Educación"
         },
         "correct": "A",
-        "justification": "El material recoge que M. Fullan subraya que el cambio educativo depende, en gran medida, de lo que el profesorado hace y piensa."
+        "justification": "La Ley de Instrucción Pública de 1857, conocida como Ley Moyano, constituye el antecedente y la primera gran ordenación general del sistema educativo en España. La ILE (1876) fue un movimiento de renovación pedagógica, y la LGE es de 1970."
     },
     {
         "id": "PCE-T1-08",
         "num": 8,
-        "question": "Un equipo directivo observa que, tras aprobarse una nueva ley educativa, las prácticas docentes en las aulas siguen siendo idénticas a las anteriores. ¿Qué idea de los autores estudiados explica directamente esta situación?",
+        "question": "¿Qué movimiento de renovación pedagógica nació en España en 1876?",
         "options": {
-            "A": "La definición de currículo como elemento exclusivamente administrativo y jurídico.",
-            "B": "La advertencia de J. Meyer sobre el límite entre el proyecto reformador y su realización práctica.",
-            "C": "La identificación del perfil de salida como el primer nivel de concreción curricular.",
-            "D": "La consideración de la Ley Moyano como norma reguladora de la autonomía docente."
+            "A": "Institución Libre de Enseñanza",
+            "B": "Ley Moyano",
+            "C": "Programas renovados",
+            "D": "Ley General de Educación"
         },
-        "correct": "B",
-        "justification": "La situación ejemplifica la advertencia de J. Meyer sobre la distancia o límite entre el proyecto reformador (la ley) y su realización práctica efectiva en los centros."
+        "correct": "A",
+        "justification": "La Institución Libre de Enseñanza (ILE), fundada en 1876, se caracteriza como un movimiento de renovación pedagógica en la evolución histórica del sistema educativo español."
     },
     {
         "id": "PCE-T1-09",
         "num": 9,
-        "question": "¿Cuál es la diferencia conceptual entre enseñanzas y niveles educativos?",
+        "question": "Si un modelo educativo se caracteriza por un currículo cerrado, enseñanza mecánica y por objetivos, ¿a qué ley se asocia en la evolución histórica española?",
         "options": {
-            "A": "Las enseñanzas definen los criterios de evaluación, mientras que los niveles educativos establecen los saberes básicos.",
-            "B": "Las enseñanzas son exclusivas de la educación obligatoria, mientras que los niveles educativos corresponden solo a la educación superior.",
-            "C": "Las enseñanzas las aprueba el claustro de cada centro, mientras que los niveles educativos los diseña cada departamento didáctico.",
-            "D": "Las enseñanzas son las vías concretas de formación, mientras que los niveles educativos son la agrupación que ordena esas enseñanzas."
+            "A": "LOGSE (1990)",
+            "B": "LOMLOE (2020)",
+            "C": "LOE (2006)",
+            "D": "LGE (1970)"
         },
         "correct": "D",
-        "justification": "El texto distingue entre enseñanzas, que son las vías concretas de formación, y niveles educativos, que constituyen la agrupación que ordena dichas enseñanzas."
+        "justification": "La Ley General de Educación (LGE) de 1970 se asocia a un currículo más cerrado, enseñanza por objetivos y enseñanza mecánica, en contraste con la apertura y el constructivismo de la LOGSE (1990)."
     },
     {
         "id": "PCE-T1-10",
         "num": 10,
-        "question": "¿En qué niveles educativos está presente la Formación Profesional según el ejemplo del material?",
+        "question": "¿Qué ley de 1990 se caracteriza por la apertura y flexibilidad curricular, el aprendizaje constructivista, las metodologías activas y la evaluación continua?",
         "options": {
-            "A": "Exclusivamente en la educación superior universitaria y en las enseñanzas de régimen especial.",
-            "B": "Únicamente en la educación secundaria postobligatoria y en la formación de personas adultas.",
-            "C": "En la educación básica, la secundaria postobligatoria y la superior, según el grado.",
-            "D": "Solo en la educación básica obligatoria como alternativa a la Educación Primaria."
+            "A": "LODE",
+            "B": "LOPEG",
+            "C": "LOGSE",
+            "D": "LOCE"
         },
         "correct": "C",
-        "justification": "Para ilustrar la diferencia entre enseñanzas y niveles educativos, el documento indica que la Formación Profesional está presente en la educación básica, secundaria postobligatoria y superior, según el grado."
+        "justification": "La LOGSE (1990) introduce la apertura y flexibilidad curricular, el aprendizaje constructivista, las metodologías activas y la evaluación continua. La LODE (1985) reguló el derecho a la educación y la LOPEG (1995) la participación, evaluación y gobierno de los centros."
     },
     {
         "id": "PCE-T1-11",
         "num": 11,
-        "question": "En el orden lógico de los elementos curriculares, ¿cuál es la función del perfil de salida?",
+        "question": "En relación con la evolución normativa española, marca la CORRECTA:",
         "options": {
-            "A": "Definir los desafíos del siglo XXI previos a la formulación de competencias.",
-            "B": "Establecer los saberes básicos mínimos de cada asignatura de Bachillerato.",
-            "C": "Sustituir a los criterios de evaluación en las situaciones de aprendizaje.",
-            "D": "Concretar las competencias clave esperadas al acabar la educación básica."
+            "A": "La LODE de 1985 reguló la participación, evaluación y gobierno de los centros.",
+            "B": "La LOPEG de 1995 fue la primera ley que introdujo el enfoque competencial.",
+            "C": "La referencia normativa actual es la LOE de 2006 modificada por la LOMLOE de 2020.",
+            "D": "La LOMLOE de 2020 es una ley independiente que derogó íntegramente la LOE."
         },
-        "correct": "D",
-        "justification": "Dentro de la relación lógica entre los elementos curriculares, el perfil de salida tiene como función concretar las competencias clave esperadas al acabar la educación básica."
+        "correct": "C",
+        "justification": "La referencia normativa actual es la LOE (2006) en la redacción modificada por la LOMLOE (2020); la LOMLOE modifica la LOE en lugar de derogarla. La LODE reguló el derecho a la educación y la LOPEG la participación, evaluación y gobierno de los centros."
     },
     {
         "id": "PCE-T1-12",
         "num": 12,
-        "question": "¿Qué elemento curricular lleva las competencias clave a cada materia o ámbito mediante desempeños concretos?",
+        "question": "¿Qué reguló específicamente la Ley Orgánica de 1985 (LODE)?",
         "options": {
-            "A": "Los saberes básicos.",
-            "B": "Los objetivos de etapa.",
-            "C": "El perfil de salida.",
-            "D": "Las competencias específicas."
+            "A": "La evaluación de los centros docentes.",
+            "B": "La ordenación general del sistema.",
+            "C": "El enfoque curricular por competencias.",
+            "D": "El derecho a la educación."
         },
         "correct": "D",
-        "justification": "Según el esquema lógico de los elementos curriculares, las competencias específicas son las que llevan las competencias clave a cada materia o ámbito mediante desempeños concretos."
+        "justification": "La LODE es la Ley Orgánica reguladora del Derecho a la Educación (1985). La ordenación general corresponde a la LOGSE, y la participación, evaluación y gobierno de los centros a la LOPEG."
     },
     {
         "id": "PCE-T1-13",
         "num": 13,
-        "question": "¿Cómo se definen los saberes básicos en la relación lógica de los elementos del currículo?",
+        "question": "¿Cuál fue el objeto principal de la ley aprobada en 1995 (LOPEG)?",
         "options": {
-            "A": "Conocimientos, destrezas y actitudes que se necesitan para desarrollar los desempeños de las competencias específicas.",
-            "B": "Contextos y actividades en los que el alumnado moviliza lo aprendido en el aula.",
-            "C": "Logros generales expresados para todo el alumnado al finalizar una etapa educativa.",
-            "D": "Desempeños esenciales transversales que constituyen el punto de partida del sistema."
+            "A": "Implantar la educación obligatoria de seis a dieciséis años.",
+            "B": "Regular la participación, evaluación y gobierno de los centros docentes.",
+            "C": "Establecer un currículo cerrado basado en la enseñanza mecánica.",
+            "D": "Consolidar la primera ordenación general de la instrucción pública."
         },
-        "correct": "A",
-        "justification": "Los saberes básicos se definen como los conocimientos, destrezas y actitudes necesarios para desarrollar los desempeños previstos en las competencias específicas."
+        "correct": "B",
+        "justification": "La LOPEG (Ley Orgánica 9/1995) tuvo como objeto la participación, evaluación y gobierno de los centros docentes."
     },
     {
         "id": "PCE-T1-14",
         "num": 14,
-        "question": "¿Cuál es la relación funcional entre criterios de evaluación y situaciones de aprendizaje?",
+        "question": "Respecto a la LOCE de 2002, marca la CORRECTA:",
         "options": {
-            "A": "Los criterios de evaluación determinan el marco jurídico del centro, mientras que las situaciones de aprendizaje regulan las leyes orgánicas.",
-            "B": "Los criterios de evaluación diseñan los contextos de aula, mientras que las situaciones de aprendizaje fijan los objetivos generales de la etapa.",
-            "C": "Los criterios de evaluación concretan el perfil de salida al finalizar Primaria, mientras que las situaciones de aprendizaje sustituyen a los saberes básicos.",
-            "D": "Los criterios de evaluación permiten valorar el desempeño esperado en las situaciones de aprendizaje, que son contextos donde el alumnado moviliza lo aprendido."
+            "A": "Fue aprobada en 2002 y actualmente se registra como derogada por la LOE.",
+            "B": "Es la ley orgánica vigente en la actualidad junto con la LOMLOE.",
+            "C": "Sustituyó a la Ley Moyano para crear la Educación General Básica.",
+            "D": "Modificó la LOE de 2006 para introducir las situaciones de aprendizaje."
         },
-        "correct": "D",
-        "justification": "En el esquema curricular, los criterios de evaluación permiten valorar el desempeño esperado en las situaciones de aprendizaje, definidas estas como los contextos y actividades donde el alumnado moviliza lo aprendido y desarrolla competencias."
+        "correct": "A",
+        "justification": "La Ley Orgánica 10/2002, de Calidad de la Educación (LOCE), quedó derogada por la LOE de 2006."
     },
     {
         "id": "PCE-T1-15",
         "num": 15,
-        "question": "Un docente propone al alumnado comparar dos ofertas comerciales reales calculando porcentajes, justificando el procedimiento y comunicando su elección. ¿Qué enfoque curricular ilustra esta actividad?",
+        "question": "¿Qué ley de 2006 se relaciona con la introducción del enfoque competencial en el sistema educativo español?",
         "options": {
-            "A": "El primer nivel de concreción curricular, al definir la línea pedagógica general del claustro.",
-            "B": "El enfoque de reforma normativa, porque modifica los objetivos generales establecidos en la ley orgánica.",
-            "C": "El enfoque competencial, ya que integra conocimientos, destrezas y actitudes en una situación contextualizada.",
-            "D": "La ordenación por niveles educativos, al agrupar distintas vías formativas en un mismo grado."
+            "A": "LGE",
+            "B": "LOE",
+            "C": "LOGSE",
+            "D": "LODE"
         },
-        "correct": "C",
-        "justification": "La ampliación del tema utiliza este ejemplo para explicar el enfoque competencial: no basta con conocer una fórmula, sino que el alumnado debe aplicarla en una situación contextualizada combinando conocimientos, destrezas y actitudes."
+        "correct": "B",
+        "justification": "La Ley Orgánica de Educación (LOE) de 2006 es la norma que se relaciona con el enfoque competencial, posteriormente desarrollado en la LOMLOE."
     },
     {
         "id": "PCE-T1-16",
         "num": 16,
-        "question": "¿Qué órgano aprueba y evalúa el primer nivel de concreción curricular según la secuencia desarrollada en el material?",
+        "question": "¿En torno a qué elementos se articula el enfoque curricular actual de la LOE-LOMLOE?",
         "options": {
-            "A": "Cada departamento didáctico.",
-            "B": "El claustro.",
-            "C": "El docente individual de cada materia.",
-            "D": "La inspección educativa autonómica."
+            "A": "Objetivos operativos, lección magistral, memorización literal y calificación numérica exclusiva.",
+            "B": "Contenidos cerrados, exámenes finales, enseñanza mecánica y libros de texto únicos.",
+            "C": "Competencias, perfil de salida, saberes básicos, criterios de evaluación y situaciones de aprendizaje.",
+            "D": "Currículo rígido, evaluación sumativa única, itinerarios tempranos y repetición sistemática."
         },
-        "correct": "B",
-        "justification": "En los tres niveles de concreción descritos, el primer nivel es la concreción curricular, que aprueba y evalúa el claustro para desarrollar los principios, objetivos y línea pedagógica propia del centro."
+        "correct": "C",
+        "justification": "El enfoque curricular actual se articula alrededor de competencias, perfil de salida, saberes básicos, criterios de evaluación y situaciones de aprendizaje."
     },
     {
         "id": "PCE-T1-17",
         "num": 17,
-        "question": "¿Cuál es la función principal del segundo nivel de concreción curricular?",
+        "question": "Según la evolución histórica española, ¿qué cambio en la duración de la enseñanza básica obligatoria se produjo al pasar de la LGE (1970) a la LOGSE (1990)?",
         "options": {
-            "A": "Definir los principios y la línea pedagógica general de todo el centro educativo tras su aprobación por el claustro.",
-            "B": "Proyectar las intenciones educativas en el desarrollo de situaciones de aprendizaje adaptadas a cada estudiante en el aula.",
-            "C": "Conectar la línea de centro y la concreción curricular con los elementos curriculares y las particularidades de cada materia mediante las propuestas pedagógicas de los departamentos.",
-            "D": "Establecer el marco jurídico estatal que ordena las diferentes enseñanzas y etapas del sistema."
+            "A": "Se mantuvo la misma duración de ocho cursos obligatorios.",
+            "B": "Se pasó de diez años en EGB a ocho cursos de seis a catorce.",
+            "C": "Se redujo la enseñanza obligatoria a seis años en Primaria.",
+            "D": "Se pasó de ocho cursos en EGB a diez años de seis a dieciséis."
         },
-        "correct": "C",
-        "justification": "El segundo nivel corresponde a las propuestas pedagógicas de los departamentos, cuya función es conectar la línea de centro y la concreción curricular con los elementos curriculares y las particularidades de cada materia o ámbito."
+        "correct": "D",
+        "justification": "La LGE de 1970 estableció una Educación General Básica de ocho cursos, mientras que la LOGSE de 1990 fijó una enseñanza básica obligatoria y gratuita de diez años (de los seis a los dieciséis), integrando Primaria y ESO."
     },
     {
         "id": "PCE-T1-18",
         "num": 18,
-        "question": "Un profesor de Secundaria adapta la organización de sus situaciones de aprendizaje a las características, intereses y necesidades individuales de su grupo de 3.º de ESO. ¿En qué nivel de concreción curricular está trabajando?",
+        "question": "Si una institución escolar prioriza únicamente la transmisión y repetición del conocimiento existente sin cuestionar el entorno social, ¿qué modelo de escuela representa?",
         "options": {
-            "A": "En el primer nivel, correspondiente a la concreción curricular del claustro.",
-            "B": "En el tercer nivel, correspondiente a las programaciones de aula.",
-            "C": "En el segundo nivel, correspondiente a las propuestas pedagógicas de departamento.",
-            "D": "En el marco jurídico estatal, correspondiente al perfil de salida."
+            "A": "Modelo transformador",
+            "B": "Modelo constructivista",
+            "C": "Modelo reproductor",
+            "D": "Modelo inclusivo"
         },
-        "correct": "B",
-        "justification": "Las programaciones de aula constituyen el tercer nivel de concreción curricular, elaborado y evaluado por cada docente para proyectar las intenciones educativas en situaciones de aprendizaje adaptadas al grupo y a cada estudiante."
+        "correct": "C",
+        "justification": "El modelo de escuela se concibe como reproductor o como transformador según las funciones educativas y sociales que priorice; la orientación centrada en la transmisión y reproducción del conocimiento responde al modelo reproductor."
     },
     {
         "id": "PCE-T1-19",
         "num": 19,
-        "question": "¿Qué ley educativa de 1985 regula el Derecho a la Educación en la cronología normativa del sistema educativo español?",
+        "question": "¿Cuál es la diferencia fundamental entre «enseñanzas» y «niveles educativos» en la estructura del sistema educativo español?",
         "options": {
-            "A": "La LODE (Ley Orgánica 8/1985, de 3 de julio).",
-            "B": "La LOGSE (Ley Orgánica 1/1990, de 3 de octubre).",
-            "C": "La LGE (Ley 14/1970, de 4 de agosto).",
-            "D": "La LOPEG (Ley Orgánica 9/1995, de 20 de noviembre)."
+            "A": "Las enseñanzas son las vías concretas de formación y los niveles las agrupaciones que las ordenan.",
+            "B": "Los niveles son exclusivamente universitarios y las enseñanzas solo abarcan la etapa obligatoria.",
+            "C": "Las enseñanzas se ordenan por edades y los niveles únicamente por titularidad del centro.",
+            "D": "Los niveles definen los métodos pedagógicos y las enseñanzas los criterios de evaluación."
         },
         "correct": "A",
-        "justification": "Según el glosario normativo del tema, la LODE es la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación."
+        "justification": "Las enseñanzas son las vías concretas de formación (por ejemplo, FP o Bachillerato), mientras que los niveles educativos son la agrupación que ordena esas enseñanzas (educación básica, secundaria postobligatoria, superior, etc.)."
     },
     {
         "id": "PCE-T1-20",
         "num": 20,
-        "question": "¿Cuál es la relación normativa entre la LOE (2006), la LOMCE (2013) y la LOMLOE (2020) según el glosario del tema?",
+        "question": "Un estudiante cursa un ciclo formativo de grado básico. ¿Dentro de qué nivel educativo se integra esta enseñanza?",
         "options": {
-            "A": "La LOMCE derogó íntegramente la LOE y fue sustituida posteriormente por la LOCE en 2020.",
-            "B": "Tanto la LOMCE como la LOMLOE son leyes orgánicas que modificaron la LOE (Ley Orgánica 2/2006).",
-            "C": "La LOMLOE modificó exclusivamente la LOGSE de 1990 sin alterar la estructura de la LOE.",
-            "D": "La LOE derogó la Constitución de 1978 y fue reformada únicamente por el Decreto 106/2022."
+            "A": "Régimen especial",
+            "B": "Educación secundaria postobligatoria",
+            "C": "Educación superior",
+            "D": "Educación básica"
+        },
+        "correct": "D",
+        "justification": "La educación básica está integrada por Educación Primaria, ESO y los ciclos formativos de grado básico."
+    },
+    {
+        "id": "PCE-T1-21",
+        "num": 21,
+        "question": "¿Cuál de las siguientes enseñanzas NO pertenece al nivel de educación secundaria postobligatoria?",
+        "options": {
+            "A": "Bachillerato",
+            "B": "Ciclos formativos de grado básico",
+            "C": "Enseñanzas deportivas de grado medio",
+            "D": "Ciclos formativos de grado medio de FP"
         },
         "correct": "B",
-        "justification": "El glosario normativo especifica que la LOE es la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y que tanto la LOMCE (Ley Orgánica 8/2013) como la LOMLOE (Ley Orgánica 3/2020) la modificaron."
+        "justification": "Los ciclos formativos de grado básico pertenecen a la educación básica, no a la educación secundaria postobligatoria. En la postobligatoria se incluyen Bachillerato, FP de grado medio, enseñanzas artísticas profesionales de grado medio y deportivas de grado medio."
+    },
+    {
+        "id": "PCE-T1-22",
+        "num": 22,
+        "question": "Una alumna se matricula en un ciclo formativo de Formación Profesional de grado superior. ¿En qué nivel educativo se encuentra?",
+        "options": {
+            "A": "Educación básica",
+            "B": "Educación secundaria postobligatoria",
+            "C": "Educación de personas adultas",
+            "D": "Educación superior"
+        },
+        "correct": "D",
+        "justification": "La educación superior integra la enseñanza universitaria, la FP de grado superior, las enseñanzas artísticas superiores, los ciclos superiores de Artes Plásticas y Diseño y las enseñanzas deportivas de grado superior."
+    },
+    {
+        "id": "PCE-T1-23",
+        "num": 23,
+        "question": "Respecto a la clasificación de enseñanzas de régimen especial, marca la CORRECTA:",
+        "options": {
+            "A": "Incluye Educación Primaria, ESO y Bachillerato.",
+            "B": "Incluye enseñanzas de idiomas, artísticas y deportivas.",
+            "C": "Incluye únicamente la enseñanza universitaria y la FP.",
+            "D": "Incluye la Educación Infantil de primer y segundo ciclo."
+        },
+        "correct": "B",
+        "justification": "Las enseñanzas de régimen especial comprenden las enseñanzas de idiomas, las enseñanzas artísticas y las enseñanzas deportivas."
+    },
+    {
+        "id": "PCE-T1-24",
+        "num": 24,
+        "question": "¿Cómo se organiza la Educación Infantil según la clasificación por niveles?",
+        "options": {
+            "A": "En dos etapas obligatorias que forman parte de la educación básica.",
+            "B": "En un ciclo básico (0-2 años) y un ciclo superior (2-6 años).",
+            "C": "En un primer ciclo (0-3 años) y un segundo ciclo (3-6 años).",
+            "D": "En un único ciclo global de cero a seis años sin divisiones."
+        },
+        "correct": "C",
+        "justification": "La Educación Infantil se distingue en dos ciclos: primer ciclo (0-3 años) y segundo ciclo (3-6 años)."
+    },
+    {
+        "id": "PCE-T1-25",
+        "num": 25,
+        "question": "Sobre la Formación Profesional (FP) dentro de la estructura del sistema educativo, marca la INCORRECTA:",
+        "options": {
+            "A": "La totalidad de la Formación Profesional pertenece a la educación superior.",
+            "B": "Los ciclos formativos de grado medio forman parte de la secundaria postobligatoria.",
+            "C": "Los ciclos formativos de grado superior se incluyen en la educación superior.",
+            "D": "Los ciclos formativos de grado básico se integran en la educación básica."
+        },
+        "correct": "A",
+        "justification": "La FP está presente en distintos niveles según el grado: educación básica (grado básico), secundaria postobligatoria (grado medio) y educación superior (grado superior). No pertenece en su totalidad a la educación superior."
+    },
+    {
+        "id": "PCE-T1-26",
+        "num": 26,
+        "question": "¿Qué se entiende por «línea pedagógica» de un centro educativo?",
+        "options": {
+            "A": "Calendario de evaluaciones y pruebas extraordinarias fijado por la inspección educativa.",
+            "B": "Documento normativo estatal que establece las materias obligatorias en todo el país.",
+            "C": "Listado anual de libros de texto y materiales curriculares que compra el alumnado.",
+            "D": "Conjunto de estrategias, procedimientos, técnicas y acciones coordinadas para facilitar el aprendizaje competencial."
+        },
+        "correct": "D",
+        "justification": "La línea pedagógica es el conjunto de estrategias, procedimientos, técnicas y acciones organizadas, planificadas y coordinadas entre sí para facilitar el aprendizaje y el logro de competencias. Cada centro la define en su Proyecto Educativo de Centro (PEC)."
+    },
+    {
+        "id": "PCE-T1-27",
+        "num": 27,
+        "question": "¿Qué órgano es el encargado de aprobar y evaluar el primer nivel de concreción curricular (concreción curricular del centro)?",
+        "options": {
+            "A": "Los departamentos didácticos",
+            "B": "La comisión de familias",
+            "C": "Cada docente en su aula",
+            "D": "El claustro de profesorado"
+        },
+        "correct": "D",
+        "justification": "El primer nivel de concreción (concreción curricular) lo aprueba y evalúa el claustro para desarrollar los principios, objetivos y la línea pedagógica propia del centro."
+    },
+    {
+        "id": "PCE-T1-28",
+        "num": 28,
+        "question": "Un departamento didáctico adapta la línea pedagógica del centro a los elementos curriculares y particularidades de sus materias. ¿En qué nivel de concreción curricular se sitúa?",
+        "options": {
+            "A": "Primer nivel: concreción curricular del centro.",
+            "B": "Segundo nivel: propuestas pedagógicas de los departamentos.",
+            "C": "Tercer nivel: programaciones de aula.",
+            "D": "Nivel cero: normativa estatal básica."
+        },
+        "correct": "B",
+        "justification": "El segundo nivel de concreción corresponde a las propuestas pedagógicas de los departamentos, cuya función es conectar la línea de centro y la concreción curricular con los elementos curriculares y las particularidades de cada materia o ámbito."
+    },
+    {
+        "id": "PCE-T1-29",
+        "num": 29,
+        "question": "Respecto a las programaciones de aula (tercer nivel de concreción curricular), marca la INCORRECTA:",
+        "options": {
+            "A": "Cada docente las elabora y evalúa para las materias que imparte.",
+            "B": "Organizan situaciones de aprendizaje adaptadas al grupo y a cada estudiante.",
+            "C": "Consisten únicamente en enumerar los contenidos que se impartirán cada trimestre.",
+            "D": "Deben ser coherentes con la propuesta pedagógica de la materia."
+        },
+        "correct": "C",
+        "justification": "La programación de aula no consiste solo en enumerar contenidos: organiza experiencias y situaciones de aprendizaje para desarrollar competencias, adaptadas a las características, intereses y necesidades colectivas e individuales."
+    },
+    {
+        "id": "PCE-T1-30",
+        "num": 30,
+        "question": "Si una docente proporciona a un estudiante una ayuda temporal y ajustada que va retirando progresivamente conforme este gana autonomía, ¿qué concepto está aplicando?",
+        "options": {
+            "A": "Andamiaje",
+            "B": "Zona de desarrollo próximo",
+            "C": "Cambio curricular",
+            "D": "Reforma educativa"
+        },
+        "correct": "A",
+        "justification": "El andamiaje consiste en ofrecer una ayuda temporal y ajustada que se retira progresivamente. En cambio, la zona de desarrollo próximo (ZDP) define la distancia entre la resolución autónoma de una tarea y la resolución con ayuda."
     }
 ]

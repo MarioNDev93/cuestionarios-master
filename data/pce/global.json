@@ -2,1301 +2,1301 @@
     {
         "id": "PCE-global-01",
         "num": 1,
-        "question": "¿Cuál es la diferencia fundamental entre los conceptos de inteligencia emocional, competencia emocional y educación emocional?",
+        "question": "Si un centro educativo decide reorganizar en profundidad sus objetivos, saberes básicos y criterios de evaluación sin que haya un cambio previo de ley, ¿qué concepto refleja mejor ese proceso?",
         "options": {
-            "A": "La inteligencia emocional es la aplicación práctica, la competencia emocional es el proceso pedagógico y la educación emocional es la capacidad innata.",
-            "B": "La inteligencia emocional es una rama de la psicología positiva, la competencia emocional es un rasgo de personalidad y la educación emocional es una terapia clínica.",
-            "C": "La inteligencia emocional se limita al ámbito escolar, la competencia emocional al familiar y la educación emocional al desarrollo personal a lo largo de la vida.",
-            "D": "La inteligencia emocional es una capacidad, la competencia emocional es su aplicación práctica y la educación emocional es el proceso pedagógico que la desarrolla."
+            "A": "Reforma educativa",
+            "B": "Innovación educativa",
+            "C": "Cambio curricular",
+            "D": "Proyecto de gestión"
         },
-        "correct": "D",
-        "justification": "El material distingue claramente estos tres términos: la inteligencia emocional designa una capacidad, la competencia emocional su aplicación práctica y la educación emocional el proceso pedagógico encargado de desarrollarla."
+        "correct": "C",
+        "justification": "El cambio curricular implica una reorganización profunda de los elementos del currículo. La reforma educativa supone un cambio normativo y la innovación educativa se refiere a la renovación para mejorar la enseñanza y el aprendizaje."
     },
     {
         "id": "PCE-global-02",
         "num": 2,
-        "question": "Según la secuencia propuesta para llevar la evidencia científica al aula en el ámbito emocional, ¿cuál es el orden correcto de las fases?",
+        "question": "Un instituto aplica una renovación metodológica en segundo de la ESO para mejorar la participación y el aprendizaje del alumnado, manteniendo el mismo currículo oficial. ¿A qué concepto corresponde?",
         "options": {
-            "A": "Desarrollar competencias → investigar y evaluar → diseñar prácticas educativas.",
-            "B": "Investigar y evaluar → diseñar prácticas educativas → desarrollar competencias.",
-            "C": "Diseñar prácticas educativas → desarrollar competencias → investigar y evaluar.",
-            "D": "Investigar y evaluar → desarrollar competencias → diseñar prácticas educativas."
+            "A": "Cambio curricular",
+            "B": "Reforma educativa",
+            "C": "Innovación educativa",
+            "D": "Perfil de salida"
         },
-        "correct": "B",
-        "justification": "El paso de la evidencia al aula sigue la secuencia: investigar y evaluar → diseñar prácticas educativas → desarrollar competencias."
+        "correct": "C",
+        "justification": "La innovación educativa es una renovación orientada a mejorar los procesos de enseñanza-aprendizaje sin implicar necesariamente una reforma normativa ni una reorganización curricular profunda."
     },
     {
         "id": "PCE-global-03",
         "num": 3,
-        "question": "Un docente observa que un alumno siente simultáneamente ilusión por exponer un trabajo en clase y nerviosismo por cometer errores. Desde la perspectiva de la educación emocional, ¿cómo debe interpretarse esta situación?",
+        "question": "Cuando se aprueba una nueva ley orgánica estatal que modifica la estructura general de las etapas educativas, ¿de qué tipo de proceso se trata?",
         "options": {
-            "A": "Las emociones desagradables deben eliminarse en el aula porque carecen de valor adaptativo y social.",
-            "B": "La emoción desagradable anula a la agradable y bloquea necesariamente la función motivacional del aprendizaje.",
-            "C": "Se trata de un indicador de baja inteligencia emocional que requiere la aplicación de medidas disciplinarias leves.",
-            "D": "Las emociones agradables y desagradables pueden coexistir y todas cumplen funciones adaptativa, social y motivacional."
+            "A": "Cambio curricular",
+            "B": "Innovación educativa",
+            "C": "Concreción de aula",
+            "D": "Reforma educativa"
         },
         "correct": "D",
-        "justification": "El material establece que las emociones agradables y desagradables pueden coexistir y que todas cumplen funciones adaptativa, social y motivacional."
+        "justification": "Una reforma educativa se define como un cambio normativo que altera el marco jurídico o la estructura del sistema educativo."
     },
     {
         "id": "PCE-global-04",
         "num": 4,
-        "question": "De acuerdo con la revisión y metaanálisis de Vega et al. (2022) sobre agresividad en adolescentes, ¿qué componente de la inteligencia emocional presenta el vínculo más fuerte con una menor agresividad?",
+        "question": "¿Cuál de las siguientes afirmaciones sobre el currículo es INCORRECTA?",
         "options": {
-            "A": "La regulación emocional.",
-            "B": "La comprensión emocional.",
-            "C": "La percepción emocional.",
-            "D": "La conciencia social."
+            "A": "Selecciona y organiza lo enseñable y aprendible",
+            "B": "Se concreta solo en las leyes estatales",
+            "C": "Incluye saberes básicos y criterios de evaluación",
+            "D": "Responde a qué, para qué y cómo enseñar"
         },
-        "correct": "A",
-        "justification": "La revisión de Vega et al. (2022) concluye que a mayor inteligencia emocional hay menor agresión, siendo la regulación emocional el componente que presenta el vínculo más fuerte con una menor agresividad."
+        "correct": "B",
+        "justification": "El currículo no se concreta únicamente en la normativa estatal, sino que desciende progresivamente desde la ley hasta el centro, los departamentos y las programaciones de aula."
     },
     {
         "id": "PCE-global-05",
         "num": 5,
-        "question": "¿Por qué la escuela se considera un espacio privilegiado para el trabajo emocional?",
+        "question": "¿Qué ley histórica supuso la primera gran ordenación general del sistema educativo español en 1857?",
         "options": {
-            "A": "Porque la inteligencia emocional no puede mejorarse mediante entrenamiento y práctica fuera del horario lectivo.",
-            "B": "Porque sustituye por completo el papel educativo de la familia y garantiza un número mínimo exacto de sesiones eficaces.",
-            "C": "Porque permite intervenir temprano, llegar a gran parte del alumnado y colaborar con las familias para ampliar el impacto fuera del aula.",
-            "D": "Porque evita la necesidad de formación docente y de apoyo institucional cuando se aplica con psicología positiva."
+            "A": "Ley de Instrucción Pública",
+            "B": "Ley General de Educación",
+            "C": "Ley Orgánica de Educación",
+            "D": "Ley del Derecho a la Educación"
         },
-        "correct": "C",
-        "justification": "La escuela facilita el trabajo emocional por su alcance amplio, las posibilidades de prevención y promoción tempranas y el vínculo con las familias, aunque requiere formación, apoyo institucional y recursos."
+        "correct": "A",
+        "justification": "La Ley de Instrucción Pública de 1857, también conocida como Ley Moyano, es el antecedente y primera gran ordenación general del sistema educativo en España."
     },
     {
         "id": "PCE-global-06",
         "num": 6,
-        "question": "¿Qué disciplina estudia las fortalezas y el funcionamiento humano óptimo antes de que la educación emocional lleve ese conocimiento a la práctica docente?",
+        "question": "Si una práctica docente se basa en un currículo cerrado, objetivos muy definidos y la valoración de respuestas observables, ¿con qué enfoque pedagógico histórico se asocia?",
         "options": {
-            "A": "El modelo de rasgos y factores.",
-            "B": "La pedagogía directiva.",
-            "C": "La psicometría clínica.",
-            "D": "La psicología positiva."
+            "A": "Conductismo",
+            "B": "Socioconstructivismo",
+            "C": "Constructivismo",
+            "D": "Enfoque competencial"
         },
-        "correct": "D",
-        "justification": "La psicología positiva estudia las fortalezas, el bienestar y el funcionamiento humano óptimo, y la educación emocional traslada ese conocimiento a la práctica docente."
+        "correct": "A",
+        "justification": "El conductismo o pedagogía por objetivos, asociado a la LGE de 1970, organiza el aprendizaje mediante objetivos cerrados y prioriza las respuestas y resultados observables."
     },
     {
         "id": "PCE-global-07",
         "num": 7,
-        "question": "¿Qué afirma el material respecto al margen de mejora de la inteligencia emocional (IE) y su relación con otros constructos?",
+        "question": "¿Qué norma de 1990 introdujo la apertura y flexibilidad curricular, el aprendizaje constructivista y la evaluación continua?",
         "options": {
-            "A": "Es completamente independiente del cociente intelectual y de la personalidad, pero no puede modificarse.",
-            "B": "Determina de forma causal e idéntica el rendimiento académico en todos los contextos y medidas evaluadas.",
-            "C": "Se relaciona con el CI y la personalidad, y presenta margen de mejora mediante entrenamiento y práctica.",
-            "D": "Tiene un mínimo fijo y universal de sesiones eficaces comprobado por los metaanálisis sobre bienestar afectivo."
+            "A": "LGE",
+            "B": "LOGSE",
+            "C": "LODE",
+            "D": "LOCE"
         },
-        "correct": "C",
-        "justification": "El material señala que la IE se relaciona con el CI y la personalidad, pero destaca que tiene margen de mejora mediante entrenamiento y práctica."
+        "correct": "B",
+        "justification": "La LOGSE (1990) se asocia a la flexibilidad curricular, el enfoque constructivista, las metodologías activas y la evaluación continua, en contraste con la rigidez de la LGE (1970)."
     },
     {
         "id": "PCE-global-08",
         "num": 8,
-        "question": "Al interpretar resultados de investigaciones que vinculan la inteligencia emocional con el rendimiento, el bienestar y la convivencia, ¿qué precaución metodológica destaca el material?",
+        "question": "Respecto a la referencia normativa estatal vigente en España, marca la CORRECTA:",
         "options": {
-            "A": "Correlación y causalidad son preguntas distintas, y además se desconoce el mínimo de sesiones eficaces.",
-            "B": "Los resultados no varían según la medida ni el contexto educativo en el que se apliquen.",
-            "C": "El rendimiento académico depende exclusivamente de las pruebas de ejecución y no de la percepción emocional.",
-            "D": "Todas las intervenciones emocionales producen los mismos efectos causales sin importar la formación docente."
+            "A": "La LOMLOE deroga totalmente la LOE",
+            "B": "La LOMCE sustituye por completo a la LOMLOE",
+            "C": "La LOGSE es la ley actualmente en vigor",
+            "D": "La LOMLOE modifica el texto de la LOE"
         },
-        "correct": "A",
-        "justification": "Se advierte que los resultados sobre rendimiento, bienestar y convivencia varían con la medida y el contexto, que correlación y causalidad son preguntas distintas y que se desconoce el mínimo de sesiones eficaces."
+        "correct": "D",
+        "justification": "La referencia normativa actual es la LOE de 2006 en su redacción modificada por la LOMLOE de 2020; esta última no la deroga por completo, sino que la modifica."
     },
     {
         "id": "PCE-global-09",
         "num": 9,
-        "question": "Según la ampliación basada en Llamas-Díaz et al. (2022) sobre inteligencia emocional y bienestar subjetivo en adolescentes, ¿qué limitación metodológica se observó respecto al bienestar afectivo?",
+        "question": "Un estudiante resuelve un problema de su entorno aplicando conocimientos, destrezas y actitudes de varias materias. ¿Qué elemento curricular define esos desempeños imprescindibles para progresar en su itinerario?",
         "options": {
-            "A": "No se encontró ningún estudio publicado sobre inteligencia emocional en adolescentes.",
-            "B": "Los estudios incluidos solo evaluaban el contexto familiar y omitían por completo el ámbito escolar.",
-            "C": "Los 41 estudios reunidos fueron excluidos en su totalidad de los metaanálisis por falta de rigor.",
-            "D": "Para el bienestar afectivo solo se incluyó un estudio de IE medida mediante ejecución, lo que limita la comparación entre modelos."
+            "A": "Competencias clave",
+            "B": "Saberes básicos",
+            "C": "Criterios de evaluación",
+            "D": "Objetivos de etapa"
         },
-        "correct": "D",
-        "justification": "El artículo reunió 41 estudios e incorporó 37 a los metaanálisis, pero para el bienestar afectivo solo incluyó un estudio de IE medida mediante ejecución, lo que limita la comparación entre modelos."
+        "correct": "A",
+        "justification": "Las competencias clave son los desempeños imprescindibles para progresar con garantías en el itinerario formativo y afrontar retos globales y locales."
     },
     {
         "id": "PCE-global-10",
         "num": 10,
-        "question": "¿Por qué se afirma que la escuela funciona como un sistema abierto?",
+        "question": "¿Qué elemento curricular fija las competencias clave que el alumnado debe haber desarrollado al finalizar la educación básica y es común en todo el Estado?",
         "options": {
-            "A": "Porque sus elementos están conectados y se influyen mutuamente, interactuando con el entorno.",
-            "B": "Porque no requiere normas internas ni organización para responder a la incertidumbre.",
-            "C": "Porque sus puertas permanecen abiertas únicamente para actividades extracurriculares.",
-            "D": "Porque los contextos escolar, familiar y sociocultural actúan de forma totalmente aislada."
+            "A": "Objetivos de etapa",
+            "B": "Competencias específicas",
+            "C": "Situaciones de aprendizaje",
+            "D": "Perfil de salida"
         },
-        "correct": "A",
-        "justification": "La escuela se define como un sistema abierto en el que sus elementos están conectados y se influyen mutuamente, dentro de una relación constante con la familia y el entorno sociocultural."
+        "correct": "D",
+        "justification": "El perfil de salida es el referente último del desempeño competencial al terminar la educación básica y tiene carácter común para todo el territorio estatal."
     },
     {
         "id": "PCE-global-11",
         "num": 11,
-        "question": "¿En qué tres ámbitos relacionados se organizan los contextos que influyen directamente en el alumnado?",
+        "question": "En el diseño de una materia, el profesorado necesita conocer los desempeños que el alumnado debe desplegar al movilizar los saberes básicos de esa asignatura. ¿A qué elemento se refiere?",
         "options": {
-            "A": "Escolar, familiar y sociocultural.",
-            "B": "Político, económico y tecnológico.",
-            "C": "Clínico, psicométrico y vocacional.",
-            "D": "Formal, burocrático y administrativo."
+            "A": "Competencias específicas",
+            "B": "Criterios de evaluación",
+            "C": "Perfil de salida",
+            "D": "Situaciones de aprendizaje"
         },
         "correct": "A",
-        "justification": "Los contextos que influyen directamente en el alumnado se organizan en tres ámbitos interrelacionados que no actúan de forma aislada: escolar, familiar y sociocultural."
+        "justification": "Las competencias específicas conectan el perfil de salida con los saberes básicos y los criterios de evaluación de cada materia o ámbito mediante desempeños concretos."
     },
     {
         "id": "PCE-global-12",
         "num": 12,
-        "question": "¿Qué rasgo define principalmente al liderazgo para el aprendizaje en un centro educativo?",
+        "question": "¿Cuál es la definición de «criterios de evaluación» dentro del currículo actual?",
         "options": {
-            "A": "Centralizar todas las decisiones pedagógicas exclusivamente en la dirección del centro.",
-            "B": "Colocar la enseñanza y el progreso del alumnado en el centro y distribuir responsabilidades.",
-            "C": "Sustituir la colaboración profesional por el trabajo individual de cada docente en su aula.",
-            "D": "Evitar cualquier cambio o flexibilidad para eliminar la incertidumbre en el centro."
+            "A": "Actividades contextualizadas para movilizar lo aprendido",
+            "B": "Conocimientos, destrezas y actitudes de una materia",
+            "C": "Referentes del nivel de desempeño esperado en un momento",
+            "D": "Logros generales previstos al acabar una etapa educativa"
         },
-        "correct": "B",
-        "justification": "El liderazgo para el aprendizaje sitúa la enseñanza y el progreso del alumnado en el centro de su actuación y se caracteriza por distribuir responsabilidades."
+        "correct": "C",
+        "justification": "Los criterios de evaluación son los referentes que indican el nivel de desempeño esperado en un momento del aprendizaje en relación con las competencias específicas."
     },
     {
         "id": "PCE-global-13",
         "num": 13,
-        "question": "¿Cuál es la finalidad principal de las comunidades profesionales de aprendizaje dentro de un centro escolar?",
+        "question": "Una profesora diseña una actividad contextualizada en la que el grupo debe investigar un problema local y proponer soluciones usando lo aprendido. ¿Qué elemento curricular está elaborando?",
         "options": {
-            "A": "Evaluar de forma estandarizada al alumnado para clasificarlo según su rendimiento.",
-            "B": "Permitir que el profesorado aprenda y mejore en colaboración.",
-            "C": "Sustituir la intervención de los departamentos de orientación en secundaria.",
-            "D": "Elaborar únicamente los protocolos administrativos de convivencia."
+            "A": "Saberes básicos",
+            "B": "Perfil de salida",
+            "C": "Situación de aprendizaje",
+            "D": "Criterio de evaluación"
         },
-        "correct": "B",
-        "justification": "Las comunidades profesionales de aprendizaje tienen como propósito que el profesorado aprenda y mejore de forma colaborativa."
+        "correct": "C",
+        "justification": "Las situaciones de aprendizaje son actividades o contextos en los que el alumnado moviliza competencias clave y específicas y contribuye a desarrollarlas."
     },
     {
         "id": "PCE-global-14",
         "num": 14,
-        "question": "Cuando un docente tiene expectativas bajas sobre un grupo y eso acaba afectando negativamente al rendimiento de sus estudiantes, ¿qué elemento del contexto escolar está operando?",
+        "question": "¿Cuáles de los siguientes elementos forman parte de los «saberes básicos» de una materia?",
         "options": {
-            "A": "La evaluación formativa.",
-            "B": "El modelo de servicios.",
-            "C": "El diseño universal.",
-            "D": "El efecto Pigmalión."
+            "A": "Pruebas, notas y calificaciones",
+            "B": "Objetivos, competencias y criterios",
+            "C": "Métodos, recursos y horarios",
+            "D": "Conocimientos, destrezas y actitudes"
         },
         "correct": "D",
-        "justification": "Dentro de los elementos del contexto escolar se incluyen las expectativas del profesorado, conocidas como el efecto Pigmalión, que pueden favorecer o dificultar el aprendizaje."
+        "justification": "Los saberes básicos se definen como los conocimientos, destrezas y actitudes propios de una materia cuyo aprendizaje resulta necesario para adquirir las competencias específicas."
     },
     {
         "id": "PCE-global-15",
         "num": 15,
-        "question": "Antes de diseñar una intervención en el contexto escolar, ¿qué instrumentos recomienda utilizar el material para recoger información?",
+        "question": "¿Cuál de las siguientes NO es una de las ocho competencias clave del currículo actual?",
         "options": {
-            "A": "Únicamente entrevistas clínicas individuales con el alumnado derivado.",
-            "B": "Tests psicométricos de selección vocacional propios de comienzos del siglo XX.",
-            "C": "Exclusivamente las calificaciones finales del curso anterior sin atender al clima del aula.",
-            "D": "Cuestionarios, registros, pruebas estandarizadas, protocolos de la GVA cuando proceda e información sobre el clima del aula y el proceso de enseñanza."
+            "A": "Competencia digital",
+            "B": "Competencia memorística",
+            "C": "Competencia emprendedora",
+            "D": "Competencia plurilingüe"
         },
-        "correct": "D",
-        "justification": "Para conocer el clima del aula y el proceso de enseñanza antes de intervenir, el material recomienda utilizar cuestionarios y registros, pruebas estandarizadas, protocolos de la Generalitat Valenciana (GVA) cuando proceda e información sobre el clima y la enseñanza."
+        "correct": "B",
+        "justification": "Las ocho competencias clave incluyen comunicación lingüística, plurilingüe, STEM, digital, personal/social/aprender a aprender, ciudadana, emprendedora y conciencia/expresión culturales. La competencia memorística no figura entre ellas."
     },
     {
         "id": "PCE-global-16",
         "num": 16,
-        "question": "En relación con los diez factores de un ambiente de aprendizaje positivo y eficaz, ¿en qué consiste la evaluación formativa?",
+        "question": "Si una docente promueve el trabajo colaborativo, el diálogo y el lenguaje para que el alumnado construya significados en grupo, ¿en qué enfoque se apoya principalmente?",
         "options": {
-            "A": "En certificar la promoción del alumnado mediante una única prueba al final del curso.",
-            "B": "En ayudar al alumnado a reflexionar sobre su aprendizaje y al docente a ajustar la enseñanza.",
-            "C": "En comparar los resultados de un centro con los de otros del mismo sector educativo.",
-            "D": "En determinar si una falta cometida en el aula es leve o grave."
+            "A": "Socioconstructivismo",
+            "B": "Conductismo",
+            "C": "Pedagogía indiferenciada",
+            "D": "Enseñanza mecánica"
         },
-        "correct": "B",
-        "justification": "La evaluación formativa es un factor clave porque ayuda al alumnado a reflexionar sobre su propio aprendizaje y permite al docente ajustar su enseñanza."
+        "correct": "A",
+        "justification": "El socioconstructivismo destaca el papel fundamental de la interacción social, el lenguaje y la colaboración en la construcción del conocimiento."
     },
     {
         "id": "PCE-global-17",
         "num": 17,
-        "question": "Dentro de los factores de un ambiente de aprendizaje positivo y eficaz, ¿qué papel desempeñan las actividades extracurriculares como el deporte y el arte?",
+        "question": "En lugar de calificar únicamente con un examen final, un docente recoge información durante todo el trimestre para ajustar sus apoyos y mejorar el aprendizaje. ¿Qué tipo de evaluación realiza?",
         "options": {
-            "A": "Sustituyen los saberes básicos del currículo relevante en la educación obligatoria.",
-            "B": "Sirven únicamente para compensar faltas de asistencia justificadas.",
-            "C": "Contribuyen al desarrollo integral del alumnado.",
-            "D": "Son medidas extraordinarias destinadas solo a alumnado con necesidades educativas especiales."
+            "A": "Evaluación sumativa final",
+            "B": "Evaluación continua y formativa",
+            "C": "Evaluación psicométrica",
+            "D": "Evaluación normativa externa"
         },
-        "correct": "C",
-        "justification": "Los factores de un ambiente de aprendizaje positivo incluyen las actividades extracurriculares (como deporte y arte) porque contribuyen al desarrollo integral."
+        "correct": "B",
+        "justification": "La evaluación continua y formativa sigue el aprendizaje a lo largo del proceso y aporta información para mejorarlo, no solo para calificar el resultado final."
     },
     {
         "id": "PCE-global-18",
         "num": 18,
-        "question": "¿Cuál de las siguientes afirmaciones refleja correctamente la relación entre los contextos educativo-formales, no formales e informales?",
+        "question": "Marca la afirmación CORRECTA sobre el enfoque basado en competencias:",
         "options": {
-            "A": "Son excluyentes entre sí y solo el contexto formal influye en el alumnado.",
-            "B": "Se complementan entre sí en la influencia educativa sobre el alumnado.",
-            "C": "El contexto informal anula siempre los aprendizajes del contexto escolar.",
-            "D": "El contexto no formal solo existe dentro del currículo obligatorio de secundaria."
+            "A": "Prioriza recordar datos aislados frente a su aplicación",
+            "B": "Limita la función docente a transmitir información oral",
+            "C": "Se orienta a comprender, aplicar y transferir lo aprendido",
+            "D": "Rechaza el uso de metodologías activas en el aula"
         },
-        "correct": "B",
-        "justification": "Los contextos educativo-formales, informales y no formales se complementan y actúan en conjunto sobre el alumnado."
+        "correct": "C",
+        "justification": "El enfoque basado en competencias transforma la enseñanza para orientarla a comprender, aplicar y transferir lo aprendido, vinculándola al aprendizaje significativo y al protagonismo del estudiante."
     },
     {
         "id": "PCE-global-19",
         "num": 19,
-        "question": "Un centro educativo detecta necesidades de apoyo tras recoger información inicial. Según los principios de intervención contextual, ¿cuál debe ser el siguiente paso coherente?",
+        "question": "¿Cuál es el orden lógico de concreción curricular desde el centro hasta la clase?",
         "options": {
-            "A": "Actuar únicamente con recursos externos sin implicar al claustro docente.",
-            "B": "Esperar a que finalice el curso para registrar las incidencias en el informe anual.",
-            "C": "Aplicar el mismo programa cerrado en todos los centros sin considerar el entorno sociocultural.",
-            "D": "Coordinar recursos internos y externos ajustando las actuaciones a las necesidades detectadas y al contexto."
+            "A": "Programación de aula, departamento y concreción de centro",
+            "B": "Concreción de centro, propuestas departamentales y programación de aula",
+            "C": "Propuestas departamentales, concreción de centro y aula",
+            "D": "Programación de aula, concreción de centro y departamento"
         },
-        "correct": "D",
-        "justification": "La intervención debe partir de la recogida de información, detectar necesidades y coordinar recursos internos y externos, ajustándose a cada contexto."
+        "correct": "B",
+        "justification": "El currículo se concreta de forma descendente en tres niveles: concreción curricular del centro, propuestas pedagógicas de los departamentos y programaciones de aula."
     },
     {
         "id": "PCE-global-20",
         "num": 20,
-        "question": "¿Cómo se define el factor de 'currículo relevante' dentro de un ambiente de aprendizaje positivo y eficaz?",
+        "question": "Un centro educativo entiende que su labor no es solo transmitir la cultura vigente, sino también impulsar la equidad y el cambio social. ¿Qué modelo de escuela representa?",
         "options": {
-            "A": "Un currículo rígido y cerrado centrado exclusivamente en objetivos operativos.",
-            "B": "Un currículo significativo, inclusivo y ajustado a las necesidades y contextos del alumnado.",
-            "C": "Un currículo idéntico en contenidos y metodología para todos los centros sin posibilidad de concreción.",
-            "D": "Un currículo orientado únicamente a la selección profesional temprana."
+            "A": "Modelo reproductor",
+            "B": "Modelo transformador",
+            "C": "Modelo psicométrico",
+            "D": "Modelo indiferenciado"
         },
         "correct": "B",
-        "justification": "Un currículo relevante es aquel que resulta significativo, inclusivo y ajustado a las necesidades y contextos del alumnado."
+        "justification": "El modelo de escuela transformador prioriza funciones educativas y sociales orientadas a la mejora y la transformación, frente al modelo reproductor."
     },
     {
         "id": "PCE-global-21",
         "num": 21,
-        "question": "¿En qué contexto histórico y por qué motivos nació la orientación psicopedagógica?",
+        "question": "¿Qué característica define al centro educativo público desde el enfoque sistémico?",
         "options": {
-            "A": "A mediados del siglo XIX con la Ley Moyano para unificar los libros de texto.",
-            "B": "En 1990 con la promulgación de la LOGSE como herramienta de evaluación continua.",
-            "C": "A comienzos del siglo XX ligada a los cambios industriales y a la incorporación de la juventud al mundo laboral.",
-            "D": "En 2020 con la LOMLOE para implantar las situaciones de aprendizaje."
+            "A": "Es una institución cerrada e independiente del entorno",
+            "B": "Funciona mediante áreas aisladas sin relación mutua",
+            "C": "Es un sistema abierto, dinámico e interdependiente",
+            "D": "Depende exclusivamente del ámbito administrativo"
         },
         "correct": "C",
-        "justification": "La orientación psicopedagógica nace a comienzos del siglo XX ligada a los cambios industriales y a la incorporación de la juventud al mundo laboral, incorporando posteriormente dimensiones personales, académicas y sociales."
+        "justification": "Desde el enfoque sistémico, el centro es un sistema abierto e interdependiente cuyos ámbitos de gobierno, pedagógico, administrativo y de servicios interactúan de forma permanente."
     },
     {
         "id": "PCE-global-22",
         "num": 22,
-        "question": "¿Cuál es la secuencia de evolución de los modelos históricos de orientación psicopedagógica?",
+        "question": "En un instituto, la dirección, la jefatura de estudios y la secretaría conforman el órgano ejecutivo. ¿De qué tipo de órgano se trata?",
         "options": {
-            "A": "Modelo psicopedagógico actual → intervención clínica → diagnóstico psicométrico.",
-            "B": "Modelo de programas → modelo de servicios → diagnóstico psicométrico.",
-            "C": "Intervención clínica → modelo psicopedagógico actual → diagnóstico psicométrico.",
-            "D": "Diagnóstico psicométrico → intervención clínica → modelo psicopedagógico actual."
+            "A": "Unipersonal de gobierno",
+            "B": "Colegiado de gobierno",
+            "C": "Colegiado de coordinación",
+            "D": "Unipersonal de coordinación"
         },
-        "correct": "D",
-        "justification": "Los modelos históricos evolucionan desde el diagnóstico psicométrico y la intervención clínica hasta el modelo psicopedagógico actual, centrado en la prevención, el desarrollo integral y la inclusión."
+        "correct": "A",
+        "justification": "La dirección, vicedirección, jefatura de estudios y secretaría son órganos unipersonales de gobierno que integran el equipo directivo y ejercen funciones ejecutivas."
     },
     {
         "id": "PCE-global-23",
         "num": 23,
-        "question": "Un orientador asesora al profesorado de un curso y a las familias para que modifiquen sus estrategias en el aula y en casa, sin intervenir de forma directa con el alumno. ¿Qué modelo teórico de intervención está aplicando?",
+        "question": "¿Qué dos órganos tienen la consideración de colegiados de gobierno en un centro educativo?",
         "options": {
-            "A": "Modelo clínico o counseling.",
-            "B": "Modelo de rasgos y factores.",
-            "C": "Modelo de consulta o asesoramiento.",
-            "D": "Modelo psicométrico puro."
+            "A": "Equipo directivo y Claustro",
+            "B": "CCP y Consejo Escolar",
+            "C": "Consejo Escolar y Claustro",
+            "D": "Departamentos y equipos educativos"
         },
         "correct": "C",
-        "justification": "En el modelo de consulta o asesoramiento, el orientador trabaja indirectamente con el alumnado a través de docentes, familias o equipos directivos, lo que amplía el alcance y potencia la autonomía docente."
+        "justification": "Los órganos colegiados de gobierno son el Consejo Escolar (participación de la comunidad educativa) y el Claustro de profesorado (participación propia del profesorado)."
     },
     {
         "id": "PCE-global-24",
         "num": 24,
-        "question": "¿Cuál es la principal limitación del modelo clínico o counseling en el ámbito escolar?",
+        "question": "Una docente asume la tutoría de un grupo de 3.º de ESO y coordina su seguimiento educativo. ¿En qué categoría organizativa se encuadra su figura?",
         "options": {
-            "A": "Suele intervenir después de aparecer el problema, tiene un alcance reducido y menor carácter preventivo.",
-            "B": "No permite ofrecer una atención personalizada ni profunda.",
-            "C": "Depende exclusivamente de la planificación grupal para todo el centro.",
-            "D": "Solo puede aplicarse en centros de titularidad privada."
+            "A": "Órgano unipersonal de gobierno",
+            "B": "Órgano colegiado de gobierno",
+            "C": "Órgano unipersonal de coordinación docente",
+            "D": "Órgano colegiado de coordinación docente"
         },
-        "correct": "A",
-        "justification": "Aunque ofrece atención personalizada y profunda, el modelo clínico es remedial o terapéutico, suele actuar tras aparecer el problema y presenta un alcance reducido y menor prevención."
+        "correct": "C",
+        "justification": "La tutoría se clasifica como un órgano unipersonal de coordinación docente encargado del seguimiento individual y colectivo del grupo y la colaboración con las familias."
     },
     {
         "id": "PCE-global-25",
         "num": 25,
-        "question": "¿Qué característica define al modelo de intervención por programas?",
+        "question": "¿Cuál de los siguientes NO es un órgano colegiado de coordinación docente?",
         "options": {
-            "A": "Consiste en actuaciones planificadas, sistemáticas y evaluables dirigidas a grupos o a todo el centro.",
-            "B": "Se basa únicamente en la atención reactiva a los casos individuales derivados por el profesorado.",
-            "C": "Excluye cualquier forma de coordinación institucional para agilizar la respuesta.",
-            "D": "Se centra en la relación directa e individual entre el orientador y un alumno con un problema concreto."
+            "A": "Comisión de coordinación pedagógica",
+            "B": "Equipos educativos de grupo",
+            "C": "Departamento de orientación",
+            "D": "Consejo Escolar del centro"
         },
-        "correct": "A",
-        "justification": "El modelo de programas comprende actuaciones planificadas, sistemáticas y evaluables dirigidas a grupos o a todo el centro, destacando por su carácter preventivo y global."
+        "correct": "D",
+        "justification": "El Consejo Escolar es un órgano colegiado de gobierno, no de coordinación docente. Los demás sí pertenecen a la coordinación docente colegiada."
     },
     {
         "id": "PCE-global-26",
         "num": 26,
-        "question": "¿Qué diferencia al modelo de 'servicios actuando por programas' respecto al modelo tradicional de 'servicios'?",
+        "question": "¿Qué función principal cumple el Claustro de profesorado?",
         "options": {
-            "A": "Elimina la figura de los profesionales especialistas para delegar todo en las familias.",
-            "B": "Combina especialistas, programas preventivos, asesoramiento docente y atención individual cuando hace falta.",
-            "C": "Atiende exclusivamente casos individuales derivados desde el exterior sin planificar acciones preventivas.",
-            "D": "Solo puede implementarse en centros de Educación Infantil y Primaria."
+            "A": "Ejercer la dirección ejecutiva y económica del centro",
+            "B": "Planificar, coordinar y decidir sobre aspectos educativos",
+            "C": "Canalizar la participación de familias y ayuntamiento",
+            "D": "Gestionar directamente el mantenimiento de las aulas"
         },
         "correct": "B",
-        "justification": "Mientras el modelo de servicios puede resultar reactivo y centrado en casos individuales, el de servicios actuando por programas integra especialistas, prevención, asesoramiento y atención individual."
+        "justification": "El Claustro es el órgano propio de participación del profesorado y se encarga de planificar, coordinar, informar y decidir sobre aspectos educativos del centro."
     },
     {
         "id": "PCE-global-27",
         "num": 27,
-        "question": "¿En qué consiste el enfoque de rasgos y factores dentro de la historia de la orientación?",
+        "question": "¿Qué órgano se encarga de coordinar las actuaciones pedagógicas, los programas educativos y su evaluación en un instituto?",
         "options": {
-            "A": "Exploración, comprensión/personalización y acción en tres fases sucesivas.",
-            "B": "Relación de ayuda no directiva basada en empatía, aceptación incondicional y autenticidad.",
-            "C": "Autoanálisis del sujeto, análisis de opciones u ocupaciones y emparejamiento razonado.",
-            "D": "Intervención comunitaria centrada en la eliminación de barreras socioeducativas."
+            "A": "Secretaría",
+            "B": "Comisión de coordinación pedagógica",
+            "C": "Consejo Escolar",
+            "D": "Jefatura de estudios"
         },
-        "correct": "C",
-        "justification": "El enfoque de rasgos y factores se basa en el autoanálisis del sujeto, el análisis de las opciones u ocupaciones y el emparejamiento razonado entre ambos."
+        "correct": "B",
+        "justification": "La comisión de coordinación pedagógica (CCP) es el órgano colegiado encargado de coordinar las actuaciones pedagógicas, los programas educativos y su evaluación."
     },
     {
         "id": "PCE-global-28",
         "num": 28,
-        "question": "¿Qué tres fases componen el Helping Model propuesto por Carkhuff?",
+        "question": "Si un centro educativo necesita revisar sus reglas internas de convivencia, espacios y horarios de uso, ¿a qué dimensión de la autonomía pertenece el documento adecuado?",
         "options": {
-            "A": "Diagnóstico, tratamiento y evaluación final.",
-            "B": "Exploración, comprensión/personalización y acción.",
-            "C": "Percepción, comprensión y regulación.",
-            "D": "Acceso, participación y permanencia."
+            "A": "Dimensión organizativa",
+            "B": "Dimensión pedagógica",
+            "C": "Dimensión de gestión",
+            "D": "Dimensión curricular"
         },
-        "correct": "B",
-        "justification": "El Helping Model de Carkhuff se estructura en tres fases: exploración, comprensión/personalización y acción."
+        "correct": "A",
+        "justification": "Las Normas de Organización y Funcionamiento (NOF) pertenecen a la dimensión organizativa de la autonomía de los centros."
     },
     {
         "id": "PCE-global-29",
         "num": 29,
-        "question": "¿Cuáles son los tres pilares en los que se basa el counseling entendido como relación de ayuda no directiva centrada en el cliente?",
+        "question": "¿En qué dimensión de la autonomía de los centros se enmarca el Proyecto de Gestión y el régimen económico?",
         "options": {
-            "A": "Autoridad, objetividad y neutralidad afectiva.",
-            "B": "Empatía, aceptación incondicional y autenticidad.",
-            "C": "Diagnóstico, consejo prescriptivo y seguimiento.",
-            "D": "Prevención, inclusión y compensación."
+            "A": "Dimensión pedagógica",
+            "B": "Dimensión organizativa",
+            "C": "Dimensión tutorial",
+            "D": "Dimensión de gestión"
         },
-        "correct": "B",
-        "justification": "El counseling se define como una relación de ayuda no directiva, centrada en el cliente y basada en empatía, aceptación incondicional y autenticidad."
+        "correct": "D",
+        "justification": "La dimensión de gestión incluye el proyecto de gestión y el régimen económico, encargados de ordenar los recursos humanos y materiales del centro."
     },
     {
         "id": "PCE-global-30",
         "num": 30,
-        "question": "¿Cuál es la principal fortaleza y el principal límite de un sistema de orientación externo?",
+        "question": "¿Cuál de los siguientes documentos NO forma parte de la dimensión pedagógica de la autonomía del centro?",
         "options": {
-            "A": "Alta especialización, pero menor integración en la vida cotidiana del centro.",
-            "B": "Presencia permanente en el centro, pero menor especialización técnica.",
-            "C": "Facilita siempre la prevención diaria, pero carece de coordinación con la administración.",
-            "D": "Integración total en el claustro, pero imposibilidad de atender varios centros."
+            "A": "Proyecto de gestión económica",
+            "B": "Plan de actuación para la mejora (PAM)",
+            "C": "Programación general anual (PGA)",
+            "D": "Proyecto educativo de centro (PEC)"
         },
         "correct": "A",
-        "justification": "En el sistema externo, los equipos atienden varios centros sin formar parte estable de la plantilla; esto aporta alta especialización, pero conlleva menor integración en la vida cotidiana del centro."
+        "justification": "El proyecto de gestión económica pertenece a la dimensión de gestión. El PEC, el PAM, la PGA y la memoria se integran en la dimensión pedagógica."
     },
     {
         "id": "PCE-global-31",
         "num": 31,
-        "question": "Según la estructura valenciana de orientación basada en el Decreto 72/2021, ¿dónde actúan principalmente los Equipos de Orientación Educativa (EOE)?",
+        "question": "Un nuevo equipo directivo busca el documento vertebrador donde consten las prioridades del centro, el proyecto lingüístico y la concreción curricular. ¿Qué documento debe consultar?",
         "options": {
-            "A": "En centros de Educación Secundaria y centros integrados de Formación Profesional.",
-            "B": "Exclusivamente en las consejerías educativas de ámbito autonómico.",
-            "C": "En centros de Educación Infantil y Primaria.",
-            "D": "Solo en universidades y escuelas de adultos."
+            "A": "Proyecto de gestión",
+            "B": "Memoria anual",
+            "C": "Normas de funcionamiento",
+            "D": "Proyecto educativo de centro"
         },
-        "correct": "C",
-        "justification": "Los EOE actúan en centros de Educación Infantil y Primaria prestando apoyo y asesoramiento psicopedagógico a los centros y equipos docentes."
+        "correct": "D",
+        "justification": "El Proyecto Educativo de Centro (PEC) es el documento vertebrador que recoge las prioridades, el entorno, la concreción curricular y el proyecto lingüístico, entre otros."
     },
     {
         "id": "PCE-global-32",
         "num": 32,
-        "question": "¿Qué estructura de orientación de la Comunitat Valenciana realiza reuniones sistemáticas y periódicas entre el profesorado de orientación que atiende centros de la Generalitat adscritos a un mismo IES público para acordar criterios comunes?",
+        "question": "Al finalizar el curso, el centro realiza una autoevaluación de su funcionamiento, sus programas y los resultados obtenidos. ¿Qué documento recoge este análisis?",
         "options": {
-            "A": "Las Unidades Especializadas de Orientación (UEO).",
-            "B": "Las Agrupaciones de Orientación de Zona (AOZ).",
-            "C": "Los Departamentos de Orientación Educativa y Profesional (DOEP).",
-            "D": "Los equipos de Atención Temprana externos."
+            "A": "Memoria",
+            "B": "Plan de mejora",
+            "C": "Proyecto de gestión",
+            "D": "PEC"
         },
-        "correct": "B",
-        "justification": "Las AOZ agrupan al profesorado de Orientación Educativa de centros públicos adscritos a un mismo IES para celebrar reuniones sistemáticas y periódicas y acordar criterios comunes según el contexto socio-comunitario."
+        "correct": "A",
+        "justification": "La memoria es el documento encargado de recoger la autoevaluación del funcionamiento, de los programas, de los procesos de enseñanza-aprendizaje y de los resultados."
     },
     {
         "id": "PCE-global-33",
         "num": 33,
-        "question": "Un centro educativo necesita asesoramiento, recursos e intervención directa altamente especializada porque la situación supera los apoyos de proximidad del EOE o del DOEP. ¿Qué estructura del Decreto 72/2021 interviene?",
+        "question": "¿Qué documento concreta anualmente las intervenciones de mejora del centro junto con su seguimiento y evaluación?",
         "options": {
-            "A": "La tutoría del grupo.",
-            "B": "El consejo escolar de centro.",
-            "C": "La comisión de actividades extracurriculares.",
-            "D": "Las Unidades Especializadas de Orientación (UEO)."
+            "A": "NOF",
+            "B": "PGA",
+            "C": "PEC",
+            "D": "PAM"
         },
         "correct": "D",
-        "justification": "Las UEO son equipos interprofesionales destinados a situaciones que exigen más especialización, ofreciendo asesoramiento, recursos e intervención directa especializada como complemento a EOE y DOEP."
+        "justification": "El PAM (Plan de Actuación para la Mejora) concreta las intervenciones de mejora del curso escolar con su seguimiento y evaluación."
     },
     {
         "id": "PCE-global-34",
         "num": 34,
-        "question": "¿Qué institución española de 1927 es presentada en el material como la primera normativa oficial de institucionalización de la orientación en España?",
+        "question": "Un equipo educativo de 1.º de ESO se reúne para evaluar el progreso del grupo. ¿Quién se encarga de coordinar dicho equipo?",
         "options": {
-            "A": "El Real Decreto de 31 de octubre: Estatuto de Enseñanza Industrial.",
-            "B": "El Museo Pedagógico Nacional.",
-            "C": "La Ley General de Educación (LGE).",
-            "D": "El Instituto de Orientación y Selección Profesional de Madrid."
+            "A": "La secretaría del centro",
+            "B": "El departamento didáctico",
+            "C": "El Consejo Escolar",
+            "D": "La persona tutora del grupo"
         },
-        "correct": "A",
-        "justification": "El Real Decreto de 31 de octubre de 1927 (Estatuto de Enseñanza Industrial) aparece destacado como la primera normativa oficial de institucionalización de la orientación en España."
+        "correct": "D",
+        "justification": "Cada grupo de ESO y Bachillerato cuenta con un equipo educativo que es coordinado por la tutoría."
     },
     {
         "id": "PCE-global-35",
         "num": 35,
-        "question": "¿Qué ley educativa española de 1970 integró la orientación y la tutoría en el sistema educativo?",
+        "question": "¿Qué tipo de liderazgo es aquel capaz de movilizar a la comunidad educativa hacia objetivos compartidos?",
         "options": {
-            "A": "La Ley Moyano.",
-            "B": "La LOPEG.",
-            "C": "La LODE.",
-            "D": "La Ley General de Educación (LGE)."
+            "A": "Liderazgo positivo",
+            "B": "Liderazgo autoritario",
+            "C": "Liderazgo burocrático",
+            "D": "Liderazgo pasivo"
         },
-        "correct": "D",
-        "justification": "La LGE de 1970 supuso la integración de la orientación y la tutoría en el sistema educativo español."
+        "correct": "A",
+        "justification": "El liderazgo positivo se define como aquel que moviliza a toda la comunidad educativa hacia objetivos comunes y compartidos."
     },
     {
         "id": "PCE-global-36",
         "num": 36,
-        "question": "¿Qué normativa autonómica valenciana desarrolla los principios de equidad y de inclusión para garantizar el acceso, la participación, la permanencia y el progreso de todo el alumnado?",
+        "question": "Marca la afirmación INCORRECTA sobre el contenido mínimo del Proyecto Educativo de Centro (PEC):",
         "options": {
-            "A": "La Orden 10/2023.",
-            "B": "El Decreto 104/2018.",
-            "C": "El Real Decreto 217/2022.",
-            "D": "La Ley Orgánica 8/1985."
+            "A": "Recoge los objetivos y prioridades de actuación",
+            "B": "Describe las características del entorno sociocultural",
+            "C": "Incluye el proyecto lingüístico del centro",
+            "D": "Detalla el inventario individual de facturas anuales"
         },
-        "correct": "B",
-        "justification": "El Decreto 104/2018, de 27 de julio, del Consell, desarrolla los principios de equidad e inclusión en el sistema educativo valenciano."
+        "correct": "D",
+        "justification": "La gestión económica corresponde al proyecto de gestión, no al contenido mínimo del PEC, que incluye objetivos, entorno, concreción curricular, proyecto lingüístico y planes."
     },
     {
         "id": "PCE-global-37",
         "num": 37,
-        "question": "¿Qué artículo de la LOE (en su redacción vigente modificada por la LOMLOE) regula las Necesidades Específicas de Apoyo Educativo (NEAE)?",
+        "question": "¿Qué norma autonómica valenciana regula la organización y funcionamiento de los centros públicos que imparten ESO, Bachillerato y FP?",
         "options": {
-            "A": "El artículo 91.1.c-d.",
-            "B": "El artículo 73.1.",
-            "C": "El artículo 71.2.",
-            "D": "El artículo 1.f)."
+            "A": "Decreto 104/2018",
+            "B": "Ley Orgánica 2/2006",
+            "C": "Decreto 193/2025",
+            "D": "Decreto 252/2019"
         },
-        "correct": "C",
-        "justification": "El artículo 71.2 de la LOE define las Necesidades Específicas de Apoyo Educativo (NEAE), mientras que el 73.1 regula las NEE y el 91.1.c-d las funciones docentes de tutoría y orientación."
+        "correct": "D",
+        "justification": "El Decreto 252/2019, de 29 de noviembre, regula la organización y funcionamiento de los centros públicos valencianos de ESO, Bachillerato y FP. El 104/2018 versa sobre equidad e inclusión."
     },
     {
         "id": "PCE-global-38",
         "num": 38,
-        "question": "¿Con qué asocia el material el concepto de Necesidades de Compensación de Desigualdades (NCD)?",
+        "question": "Si un departamento quiere planificar y desarrollar la enseñanza de su materia o ámbito a lo largo del curso, ¿qué estructura colegiada lo lleva a cabo?",
         "options": {
-            "A": "Con altas capacidades intelectuales no diagnosticadas.",
-            "B": "Con el alumnado que solicita cambiar de itinerario en Formación Profesional.",
-            "C": "Exclusivamente con discapacidades físicas severas.",
-            "D": "Con situaciones de vulnerabilidad socioeducativa."
+            "A": "Equipo educativo",
+            "B": "Departamento didáctico",
+            "C": "Consejo Escolar",
+            "D": "Tutoría de grupo"
         },
-        "correct": "D",
-        "justification": "El material asocia el concepto de Necesidades de Compensación de Desigualdades (NCD) a situaciones de vulnerabilidad socioeducativa."
+        "correct": "B",
+        "justification": "Los departamentos didácticos (y de familia profesional en FP) son los encargados de organizar y desarrollar las enseñanzas de las materias, ámbitos o módulos."
     },
     {
         "id": "PCE-global-39",
         "num": 39,
-        "question": "Al resolver casos prácticos sobre los cuatro niveles de respuesta educativa en la Comunitat Valenciana, ¿en qué dos criterios conviene fijarse en orden?",
+        "question": "¿Cuál es la función específica del Departamento de Orientación en un instituto?",
         "options": {
-            "A": "Primero en la edad del alumno y después en la titularidad del centro.",
-            "B": "Primero en el presupuesto disponible y después en la calificación media del aula.",
-            "C": "Primero en a quién se dirige la medida (centro, grupo o persona) y después en si la respuesta es ordinaria o extraordinaria.",
-            "D": "Primero en la normativa estatal de 1970 y después en el reglamento de régimen interior."
+            "A": "Aprobar el presupuesto económico anual",
+            "B": "Articular orientación, tutoría y medidas educativas",
+            "C": "Sustituir las decisiones del equipo directivo",
+            "D": "Gestionar exclusivamente las faltas disciplinarias"
         },
-        "correct": "C",
-        "justification": "Para identificar el nivel de respuesta educativa correspondiente a una situación, hay que fijarse primero en a quién se dirige la medida (centro, grupo o persona) y después en si es ordinaria o extraordinaria."
+        "correct": "B",
+        "justification": "El departamento de orientación articula la orientación, la acción tutorial, la accesibilidad y las medidas de respuesta educativa."
     },
     {
         "id": "PCE-global-40",
         "num": 40,
-        "question": "¿Cuál es la posición que ocupan la tutoría y los equipos docentes dentro de la estructura de orientación valenciana?",
+        "question": "¿Qué documento establece la planificación anual de la organización y el funcionamiento general del centro?",
         "options": {
-            "A": "Una posición transversal, desarrollando la orientación en la práctica diaria y detectando barreras y necesidades.",
-            "B": "Una posición externa que solo interviene ante faltas graves.",
-            "C": "Una posición exclusivamente administrativa sin contacto con las familias.",
-            "D": "Una posición subsidiaria que actúa solo tras la intervención de las UEO."
+            "A": "Normas de organización (NOF)",
+            "B": "Proyecto educativo de centro (PEC)",
+            "C": "Memoria de fin de curso",
+            "D": "Programación general anual (PGA)"
         },
-        "correct": "A",
-        "justification": "Todos los docentes orientan y, junto con la tutoría, ocupan una posición transversal desarrollando la orientación en la práctica diaria, detectando barreras y cooperando con las familias."
+        "correct": "D",
+        "justification": "La Programación General Anual (PGA) es el plan anual de organización y funcionamiento del centro."
     },
     {
         "id": "PCE-global-41",
         "num": 41,
-        "question": "¿Qué diferencia conceptual existe entre 'reforma educativa', 'innovación educativa' y 'cambio curricular'?",
+        "question": "Un centro reúne en un documento las actividades para mejorar el clima escolar, los derechos y deberes y la resolución pacífica de conflictos. ¿De qué plan se trata?",
         "options": {
-            "A": "Son tres sinónimos exactos que designan cualquier modificación en el horario escolar.",
-            "B": "Reforma es un cambio normativo, innovación es una renovación para mejorar la enseñanza-aprendizaje y cambio curricular es una reorganización profunda.",
-            "C": "Reforma es una reorganización del mobiliario, innovación es un cambio legal y cambio curricular es la compra de ordenadores.",
-            "D": "Innovación es siempre impuesta por ley, mientras que reforma parte exclusivamente de la iniciativa de un docente."
+            "A": "Plan de acción tutorial",
+            "B": "Proyecto de gestión",
+            "C": "Plan de convivencia",
+            "D": "Memoria anual"
         },
-        "correct": "B",
-        "justification": "El material aclara que no son sinónimos: reforma educativa alude a un cambio normativo, innovación educativa a la renovación para mejorar la enseñanza-aprendizaje y cambio curricular a una reorganización profunda."
+        "correct": "C",
+        "justification": "El Plan de convivencia recoge las actividades para mejorar el clima escolar, derechos, deberes, medidas correctoras y actuaciones de resolución pacífica de conflictos."
     },
     {
         "id": "PCE-global-42",
         "num": 42,
-        "question": "¿Qué contraste pedagógico establece el material entre la LGE (1970) y la LOGSE (1990)?",
+        "question": "¿A qué documento se incorpora el Plan de convivencia según la normativa estatal básica?",
         "options": {
-            "A": "La LOGSE eliminó la evaluación continua que había sido creada por la Ley Moyano.",
-            "B": "La LGE introdujo el enfoque competencial actual y la LOGSE restableció la enseñanza mecánica.",
-            "C": "Ambas leyes mantuvieron exactamente el mismo currículo cerrado y sin metodologías activas.",
-            "D": "La LGE se asocia a un currículo más cerrado y enseñanza mecánica por objetivos, mientras que la LOGSE se asocia a flexibilidad curricular, constructivismo y evaluación continua."
+            "A": "Al expediente individual",
+            "B": "Al Proyecto de Gestión",
+            "C": "A la Memoria de Departamento",
+            "D": "A la Programación General Anual"
         },
         "correct": "D",
-        "justification": "El material contrapone el currículo más cerrado, la enseñanza mecánica y por objetivos de la LGE (1970) frente a la apertura, flexibilidad curricular, constructivismo, metodologías activas y evaluación continua de la LOGSE (1990)."
+        "justification": "El Plan de convivencia se incorpora a la Programación General Anual (PGA), mientras que el proyecto educativo también recoge el plan y las medidas de acción tutorial."
     },
     {
         "id": "PCE-global-43",
         "num": 43,
-        "question": "¿Qué norma constituye la referencia legal actual del sistema educativo español tras ser modificada por una ley de 2020?",
+        "question": "¿Qué título del Decreto 193/2025 del Consell sobre convivencia regula las faltas leves y graves?",
         "options": {
-            "A": "La LOCE de 2002 en la redacción de la LOPEG de 1995.",
-            "B": "La Ley Moyano de 1857 modificada por la LOMCE de 2013.",
-            "C": "La LOGSE de 1990 en la redacción modificada por la LODE de 1985.",
-            "D": "La LOE de 2006 en la redacción modificada por la LOMLOE de 2020."
+            "A": "Título preliminar",
+            "B": "Título I. Bases para la convivencia",
+            "C": "Título II. Gestión de la convivencia",
+            "D": "Título III. Derechos y deberes"
         },
-        "correct": "D",
-        "justification": "La referencia normativa actual es la LOE (Ley Orgánica 2/2006) en su redacción vigente modificada por la LOMLOE (Ley Orgánica 3/2020)."
+        "correct": "C",
+        "justification": "El Título II (Gestión de la convivencia) aborda la gestión de la convivencia, las faltas leves y las faltas graves."
     },
     {
         "id": "PCE-global-44",
         "num": 44,
-        "question": "¿Cuál es la primera gran ordenación general del sistema educativo español que destaca la cronología histórica en 1857?",
+        "question": "¿Qué agentes ven recogidos sus derechos y deberes en el Título III del Decreto 193/2025 sobre convivencia?",
         "options": {
-            "A": "La Ley de Instrucción Pública o Ley Moyano.",
-            "B": "La Institución Libre de Enseñanza (ILE).",
-            "C": "La Ley Orgánica reguladora del Derecho a la Educación (LODE).",
-            "D": "El Estatuto de Enseñanza Industrial."
+            "A": "Solo el alumnado y el profesorado",
+            "B": "Alumnado, profesorado, familias y personal no docente",
+            "C": "Solo las familias y el equipo directivo",
+            "D": "Únicamente el personal docente y directivo"
         },
-        "correct": "A",
-        "justification": "En 1857 se promulga la Ley de Instrucción Pública o Ley Moyano, considerada el antecedente y la primera gran ordenación general destacada en la cronología."
+        "correct": "B",
+        "justification": "El Título III recoge los derechos y deberes del alumnado, personal docente, padres/madres/representantes legales y personal no docente."
     },
     {
         "id": "PCE-global-45",
         "num": 45,
-        "question": "¿Qué hito histórico de 1876 se asocia en la cronología a un movimiento de renovación pedagógica?",
+        "question": "Cuando un profesor busca que todos los alumnos hagan exactamente lo mismo, del mismo modo y al mismo tiempo siguiendo el ritmo del libro, ¿qué enfoque aplica?",
         "options": {
-            "A": "La Constitución Española.",
-            "B": "La Institución Libre de Enseñanza (ILE).",
-            "C": "Los Programas renovados.",
-            "D": "La Ley Orgánica de Calidad de la Educación (LOCE)."
+            "A": "Pedagogía indiferenciada",
+            "B": "Pedagogía diferenciada",
+            "C": "Diseño Universal de Aprendizaje",
+            "D": "Aprendizaje cooperativo"
         },
-        "correct": "B",
-        "justification": "La Institución Libre de Enseñanza (ILE), fundada en 1876, figura como un movimiento clave de renovación pedagógica en España."
+        "correct": "A",
+        "justification": "La pedagogía indiferenciada propone una enseñanza uniforme donde todos hacen lo mismo, del mismo modo y al mismo tiempo, marcados por el libro de texto."
     },
     {
         "id": "PCE-global-46",
         "num": 46,
-        "question": "¿En qué estado legal registra el BOE a la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación (LOCE)?",
+        "question": "En el Diseño Universal para el Aprendizaje (DUA), ¿qué principio se vincula a la red afectiva y responde a la pregunta «¿por qué se aprende?»?",
         "options": {
-            "A": "Como disposición derogada.",
-            "B": "En vigor con modificaciones parciales de la LOMLOE.",
-            "C": "Como norma marco únicamente para la Educación Primaria.",
-            "D": "Como normativa autonómica de la Comunitat Valenciana."
+            "A": "Implicación",
+            "B": "Acción y expresión",
+            "C": "Representación",
+            "D": "Estrategia"
         },
         "correct": "A",
-        "justification": "El material especifica expresamente que el BOE registra la LOCE de 2002 como una disposición derogada."
+        "justification": "El principio de implicación se relaciona con la red afectiva y la pregunta «¿por qué se aprende?», buscando despertar el interés y sostener el esfuerzo."
     },
     {
         "id": "PCE-global-47",
         "num": 47,
-        "question": "¿Qué ley de 1995 reguló la participación, la evaluación y el gobierno de los centros docentes?",
+        "question": "Un docente ofrece la información de un tema mediante texto escrito, un vídeo subtitulado y un esquema visual para facilitar su comprensión. ¿Qué principio del DUA está aplicando?",
         "options": {
-            "A": "La LODE.",
-            "B": "La LOPEG.",
-            "C": "La LOMCE.",
-            "D": "La LOGSE."
+            "A": "Implicación",
+            "B": "Representación",
+            "C": "Acción y expresión",
+            "D": "Regulación emocional"
         },
         "correct": "B",
-        "justification": "La Ley Orgánica 9/1995 (LOPEG) reguló la participación, la evaluación y el gobierno de los centros docentes."
+        "justification": "El principio de representación (red de reconocimiento, «¿qué se aprende?») orienta a ofrecer varias vías para percibir, comprender y conectar la información."
     },
     {
         "id": "PCE-global-48",
         "num": 48,
-        "question": "¿Qué elementos articulan el enfoque curricular actual impulsado por la LOMLOE?",
+        "question": "Si una alumna con dificultades de escritura puede entregar un trabajo en formato de pódcast o presentación oral, ¿qué principio del DUA se está respetando?",
         "options": {
-            "A": "Únicamente objetivos operativos, exámenes finales y repetición mecánica.",
-            "B": "Diagnóstico psicométrico, selección profesional y emparejamiento razonado.",
-            "C": "Estándares de aprendizaje evaluables, reválidas estatales y currículo cerrado.",
-            "D": "Competencias, perfil de salida, saberes básicos, criterios de evaluación y situaciones de aprendizaje."
+            "A": "Implicación",
+            "B": "Representación",
+            "C": "Acción y expresión",
+            "D": "Percepción"
         },
-        "correct": "D",
-        "justification": "El enfoque curricular actual se articula en torno a competencias, perfil de salida, saberes básicos, criterios de evaluación y situaciones de aprendizaje."
+        "correct": "C",
+        "justification": "El principio de acción y expresión (red estratégica, «¿cómo se aprende?») se ocupa de cómo procesar la información, planificar y expresar lo aprendido sin barreras."
     },
     {
         "id": "PCE-global-49",
         "num": 49,
-        "question": "¿En qué niveles se concreta el currículo desde la normativa hasta el aula?",
+        "question": "¿Cuál de las siguientes opciones corresponde a la pauta DUA de «Esfuerzo y constancia»?",
         "options": {
-            "A": "Concreción curricular del centro, propuestas pedagógicas de los departamentos y programaciones de aula.",
-            "B": "Programación de aula, ley orgánica estatal y consejo escolar.",
-            "C": "Inspección educativa, pruebas estandarizadas y libro de texto.",
-            "D": "Propuesta ministerial, departamento de orientación y tutoría individual."
+            "A": "Aclarar léxico, símbolos y estructuras",
+            "B": "Personalizar la presentación visual",
+            "C": "Combinar medios para construir y comunicar",
+            "D": "Aclarar metas y ajustar reto y apoyo"
         },
-        "correct": "A",
-        "justification": "El currículo se concreta progresivamente en la concreción curricular del centro, las propuestas pedagógicas de los departamentos y las programaciones de aula."
+        "correct": "D",
+        "justification": "La pauta «Esfuerzo y constancia» (del principio de implicación) orienta a aclarar metas, ajustar reto y apoyo, promover la colaboración y dar comentarios que orienten la acción."
     },
     {
         "id": "PCE-global-50",
         "num": 50,
-        "question": "Según el material histórico, ¿en qué dos modelos puede concebirse la función educativa y social de la escuela?",
+        "question": "¿Qué pauta del DUA sugiere ofrecer elección y autonomía, dar relevancia a la tarea y reducir amenazas y distracciones?",
         "options": {
-            "A": "Modelo interno o modelo externo.",
-            "B": "Modelo clínico o modelo de servicios.",
-            "C": "Modelo reproductor o modelo transformador.",
-            "D": "Modelo psicométrico o modelo conductista."
+            "A": "Idioma y símbolos",
+            "B": "Intereses e identidades",
+            "C": "Conocimientos",
+            "D": "Estrategias"
         },
-        "correct": "C",
-        "justification": "El modelo de escuela puede concebirse como reproductor o como transformador, en función de las funciones educativas y sociales que priorice."
+        "correct": "B",
+        "justification": "La pauta de «Intereses e identidades» busca captar el interés ofreciendo elección y autonomía, valor y autenticidad, juego y reducción de sesgos o amenazas."
     },
     {
         "id": "PCE-global-51",
         "num": 51,
-        "question": "¿Qué Real Decreto de 2022 establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria (ESO)?",
+        "question": "Marca la afirmación INCORRECTA respecto a las pautas del principio de Representación en el DUA:",
         "options": {
-            "A": "El Real Decreto 217/2022, de 29 de marzo.",
-            "B": "El Real Decreto 157/2022, de 1 de marzo.",
-            "C": "El Real Decreto 72/2021, de 21 de mayo.",
-            "D": "El Real Decreto 104/2018, de 27 de julio."
+            "A": "Fijar metas para supervisar el progreso",
+            "B": "Conectar conocimientos previos y nuevos",
+            "C": "Ofrecer varias vías de percepción",
+            "D": "Aclarar léxico, símbolos y estructuras"
         },
         "correct": "A",
-        "justification": "El Real Decreto 217/2022 regula la ordenación y enseñanzas mínimas de la ESO, mientras que el Real Decreto 157/2022 corresponde a Educación Primaria."
+        "justification": "Fijar metas y supervisar el progreso pertenece a la pauta «Estrategias», dentro del principio de Acción y expresión, no al de Representación."
     },
     {
         "id": "PCE-global-52",
         "num": 52,
-        "question": "En el proceso de comunicación en el aula, ¿por qué se afirma que 'comunicar es interactuar'?",
+        "question": "Un profesor ofrece una consigna grabada en audio para que un estudiante con dificultades lectoras pueda escucharla varias veces. ¿Qué nivel cognitivo de tarea representa si el docente aplica esta medida?",
         "options": {
-            "A": "Porque el docente habla de forma unidireccional y el alumnado solo toma apuntes.",
-            "B": "Porque las palabras aportan toda la información y el tono o el ritmo resultan irrelevantes.",
-            "C": "Porque solo existe comunicación cuando se utilizan plataformas virtuales.",
-            "D": "Porque docente y alumnado intercambian mensajes, y la respuesta del grupo permite detectar obstáculos y ajustar la explicación."
+            "A": "Aplicar",
+            "B": "Comprender",
+            "C": "Memorizar",
+            "D": "Evaluar"
         },
-        "correct": "D",
-        "justification": "Comunicar implica un intercambio de mensajes entre docente y alumnado; la respuesta del grupo sirve para detectar obstáculos y ajustar la explicación."
+        "correct": "A",
+        "justification": "Ofrecer la consigna grabada en una situación concreta para eliminar una barrera corresponde al nivel de aplicación del DUA."
     },
     {
         "id": "PCE-global-53",
         "num": 53,
-        "question": "Además de las palabras que aportan el contenido verbal, ¿qué elementos de la voz influyen en cómo se interpreta un mensaje en el aula?",
+        "question": "Según la conceptualización sobre la actitud del profesorado, ¿cuáles son sus tres componentes básicos?",
         "options": {
-            "A": "El tono, el volumen y el ritmo.",
-            "B": "Únicamente la corrección ortográfica en la pizarra.",
-            "C": "Exclusivamente la posición del mobiliario escolar.",
-            "D": "La duración total de la jornada lectiva."
+            "A": "Norma, sanción y mediación",
+            "B": "Percepción, memoria y lenguaje",
+            "C": "Representación, acción y expresión",
+            "D": "Cognición, emoción y comportamiento"
         },
-        "correct": "A",
-        "justification": "La voz también comunica: aunque las palabras aportan el contenido verbal, el tono, el volumen y el ritmo influyen directamente en cómo se interpreta el mensaje."
+        "correct": "D",
+        "justification": "Una actitud es una idea con carga emocional que predispone a actuar de cierta manera, e integra tres componentes: cognición (lo que pienso), emoción (lo que siento) y comportamental (cómo me predispongo a actuar)."
     },
     {
         "id": "PCE-global-54",
         "num": 54,
-        "question": "Cuando un docente practica la escucha activa con un estudiante que plantea una duda, ¿qué actitud resulta indispensable?",
+        "question": "¿Cómo actúan los cuatro niveles de respuesta educativa para la inclusión?",
         "options": {
-            "A": "La interrupción rápida para ahorrar tiempo y avanzar en el temario.",
-            "B": "La empatía, para entender el punto de vista de quien habla y transmitirle acompañamiento.",
-            "C": "La evaluación inmediata mediante una calificación numérica.",
-            "D": "La neutralidad distante para evitar cualquier vínculo emocional."
+            "A": "Son progresivos y sumatorios",
+            "B": "Son excluyentes entre sí",
+            "C": "Solo se aplican en Primaria",
+            "D": "Son aleatorios según el docente"
         },
-        "correct": "B",
-        "justification": "La escucha activa exige empatía, lo que permite comprender el punto de vista de quien habla, responder a sus dudas y transmitirle que se le acompaña."
+        "correct": "A",
+        "justification": "Los cuatro niveles de respuesta educativa son progresivos y sumatorios: se añaden apoyos más concretos si los generales resultan insuficientes, sin perder los anteriores."
     },
     {
         "id": "PCE-global-55",
         "num": 55,
-        "question": "En la gestión de la convivencia en los centros educativos, ¿qué diferencia la respuesta ante una falta leve de la respuesta ante una falta grave?",
+        "question": "En un instituto se planifican la distribución general de los apoyos del centro y las relaciones con el entorno sociocomunitario. ¿A qué nivel de respuesta educativa corresponde?",
         "options": {
-            "A": "A las faltas leves les corresponden medidas disciplinarias y a las graves, medidas correctoras.",
-            "B": "Ambas se sancionan exclusivamente con la expulsión temporal del centro.",
-            "C": "A las faltas leves les corresponden medidas correctoras y a las graves, medidas disciplinarias.",
-            "D": "Solo las faltas graves se abordan desde la normativa del centro; las leves no requieren respuesta."
+            "A": "Nivel III",
+            "B": "Nivel II",
+            "C": "Nivel I",
+            "D": "Nivel IV"
         },
         "correct": "C",
-        "justification": "La gravedad de la falta determina la respuesta proporcional: a las faltas leves les corresponden medidas correctoras y a las graves, medidas disciplinarias."
+        "justification": "El Nivel I (Centro y entorno) engloba la planificación, gestión general y organización de los apoyos de todo el centro y las relaciones con el entorno."
     },
     {
         "id": "PCE-global-56",
         "num": 56,
-        "question": "¿En qué consiste el modelo de espacio escolar asociado a los años setenta y a la Ley 14/1970 (LGE)?",
+        "question": "Una programación didáctica incorpora medidas de refuerzo, ampliación y prevención de dificultades para toda la clase. ¿En qué nivel de respuesta educativa se sitúa?",
         "options": {
-            "A": "Aulas flexibles y abiertas impulsadas por European Schoolnet.",
-            "B": "Entornos virtuales sin paredes físicas ni aulas de referencia.",
-            "C": "Un espacio compartimentado de dimensiones iguales con pasillos largos entre aulas compactas y escasa luz natural directa.",
-            "D": "Zonas diferenciadas de investigación, creación e interacción sin pasillos."
+            "A": "Nivel I",
+            "B": "Nivel IV",
+            "C": "Nivel III",
+            "D": "Nivel II"
         },
-        "correct": "C",
-        "justification": "El modelo de los años setenta (LGE) se caracteriza por un espacio compartimentado de dimensiones iguales, con pasillos largos entre aulas compactas y escasa luz natural directa que dificulta orientarse."
+        "correct": "D",
+        "justification": "El Nivel II (Grupo-clase) abarca la programación didáctica para la diversidad de toda la clase, incluyendo ampliación, refuerzo, prevención e igualdad o convivencia."
     },
     {
         "id": "PCE-global-57",
         "num": 57,
-        "question": "¿Qué organismo impulsa el Aula del Futuro en España a partir del Future Classroom Lab de European Schoolnet (2012)?",
+        "question": "¿Qué caracteriza al Nivel III de respuesta educativa (respuesta diferenciada)?",
         "options": {
-            "A": "El Instituto de Orientación y Selección Profesional.",
-            "B": "Las Agrupaciones de Orientación de Zona.",
-            "C": "La Institución Libre de Enseñanza.",
-            "D": "El INTEF."
+            "A": "Apoyos ordinarios adicionales para quien los necesite",
+            "B": "Adaptaciones curriculares individuales significativas",
+            "C": "Planificación general de recursos del centro",
+            "D": "Prórrogas extraordinarias de escolarización"
         },
-        "correct": "D",
-        "justification": "El INTEF impulsa el Aula del Futuro tomando como referencia el Future Classroom Lab de European Schoolnet (2012), reorganizando espacios, materiales y entornos virtuales."
+        "correct": "A",
+        "justification": "El Nivel III consiste en apoyos ordinarios adicionales (como enriquecimiento, refuerzo específico o adaptaciones de acceso sin materiales singulares). Las ACIS y prórrogas son del Nivel IV."
     },
     {
         "id": "PCE-global-58",
         "num": 58,
-        "question": "¿Cómo se trabaja y se aprende la convivencia en los centros educativos según las ideas clave del tema?",
+        "question": "Un alumno con necesidades educativas especiales requiere una adaptación curricular individual significativa (ACIS) y el uso de materiales singulares. ¿Qué nivel de respuesta educativa se aplica?",
         "options": {
-            "A": "Mediante el diálogo, la igualdad de trato, la participación y el respeto por las emociones.",
-            "B": "Mediante la sanción ejemplar y el aislamiento del alumnado conflictivo.",
-            "C": "Mediante la prohibición de interacciones grupales durante las clases.",
-            "D": "Mediante la uniformidad de ritmos de aprendizaje para todo el grupo."
+            "A": "Nivel I",
+            "B": "Nivel II",
+            "C": "Nivel III",
+            "D": "Nivel IV"
         },
-        "correct": "A",
-        "justification": "La convivencia se aprende y se trabaja mediante el diálogo, la igualdad de trato, la participación y el respeto por las emociones."
+        "correct": "D",
+        "justification": "El Nivel IV (Respuesta individualizada) comprende medidas extraordinarias para alumnado con NEAE que precisa apoyos especializados adicionales, como las ACIS o los materiales singulares."
     },
     {
         "id": "PCE-global-59",
         "num": 59,
-        "question": "¿Qué principio de equidad justifica la educación en la diversidad?",
+        "question": "Marca la afirmación INCORRECTA sobre las medidas de Nivel IV de respuesta educativa:",
         "options": {
-            "A": "Una misma propuesta puede ser accesible para unos estudiantes y dejar fuera a otros.",
-            "B": "Ofrecer exactamente los mismos recursos idénticos a todo el alumnado garantiza la igualdad de resultados.",
-            "C": "Solo el alumnado con discapacidad necesita adaptaciones en el diseño didáctico.",
-            "D": "La equidad exige separar al alumnado en aulas distintas según su nivel socioeconómico."
+            "A": "Se dirigen al conjunto de la clase sin distinción",
+            "B": "Pueden contemplar prórrogas para alumnado NEE",
+            "C": "Incluyen adaptaciones curriculares significativas",
+            "D": "Abarcan apoyos de especialistas extraordinarios"
         },
         "correct": "A",
-        "justification": "El principio de equidad parte de que una misma propuesta educativa puede resultar accesible para unos estudiantes y dejar fuera a otros, por lo que es necesario detectar barreras y diseñar opciones diversas."
+        "justification": "Las medidas dirigidas a todo el grupo-clase pertenecen al Nivel II. El Nivel IV está destinado de forma individualizada a alumnado con NEAE que requiere apoyos especializados adicionales."
     },
     {
         "id": "PCE-global-60",
         "num": 60,
-        "question": "¿Qué relación conceptual existe entre las Necesidades Educativas Especiales (NEE) y las Necesidades Específicas de Apoyo Educativo (NEAE)?",
+        "question": "Si una estudiante se pregunta «¿qué valoro, qué metas tengo, qué me motiva y qué sé hacer?», ¿qué fase de la construcción del proyecto de vida está trabajando?",
         "options": {
-            "A": "Son conceptos opuestos sin ninguna relación normativa.",
-            "B": "Las NEE solo existen en Educación Infantil y las NEAE en Secundaria.",
-            "C": "Las NEAE son un subtipo concreto dentro de las NEE.",
-            "D": "Las NEE son uno de los supuestos incluidos dentro de las NEAE."
+            "A": "Conocimiento del entorno",
+            "B": "Autoconocimiento",
+            "C": "Toma de decisiones",
+            "D": "Evaluación sumativa"
         },
-        "correct": "D",
-        "justification": "El material aclara que las necesidades educativas especiales (NEE) son uno de los supuestos de necesidad específica de apoyo educativo (NEAE)."
+        "correct": "B",
+        "justification": "El autoconocimiento es el primer pilar del proyecto de vida, centrado en valores, metas, intereses, motivaciones, capacidades y circunstancias personales."
     },
     {
         "id": "PCE-global-61",
         "num": 61,
-        "question": "¿Qué tres ámbitos prevé el Diseño Universal para el Aprendizaje (DUA) al ofrecer opciones para todo el grupo?",
+        "question": "Un alumno de 4.º de ESO investiga los ciclos formativos disponibles en su comarca y las salidas profesionales que ofrecen. ¿En qué fase del proyecto de vida se encuentra?",
         "options": {
-            "A": "Escuchar, copiar y reproducir el libro de texto.",
-            "B": "Memorizar, repetir y aprobar exámenes estandarizados.",
-            "C": "Diagnosticar, derivar y sancionar.",
-            "D": "Implicarse, acceder a la información y demostrar lo aprendido."
+            "A": "Autoconocimiento",
+            "B": "Intervención clínica",
+            "C": "Toma de decisiones",
+            "D": "Conocimiento del entorno"
         },
         "correct": "D",
-        "justification": "El DUA prevé distintas vías y opciones para implicarse, acceder a la información y demostrar lo aprendido."
+        "justification": "El conocimiento del entorno consiste en explorar las posibilidades de formación y empleo que el alumnado tiene a su alcance."
     },
     {
         "id": "PCE-global-62",
         "num": 62,
-        "question": "Según el ejemplo de Claudia en el aula, si la alumna escucha una explicación grabada en audio y posteriormente graba su propia respuesta, ¿qué principios del DUA está utilizando respectivamente?",
+        "question": "Cuando una joven valora qué opción formativa encaja mejor con su perfil y decide qué alternativas dejar abiertas, ¿qué fase del proyecto de vida realiza?",
         "options": {
-            "A": "Representación primero, y acción y expresión después.",
-            "B": "Acción y expresión primero, y representación después.",
-            "C": "Implicación primero, y evaluación sumativa después.",
-            "D": "Adaptación curricular significativa y modificación de criterios."
+            "A": "Toma de decisiones",
+            "B": "Conocimiento del entorno",
+            "C": "Autoconocimiento",
+            "D": "Diagnóstico psicométrico"
         },
         "correct": "A",
-        "justification": "Al escuchar la explicación utiliza otra forma de representación; al grabar su respuesta cambia la acción y expresión."
+        "justification": "La toma de decisiones es la tercera fase del proyecto de vida, en la que el alumnado elige la opción más coherente consigo mismo manteniendo alternativas."
     },
     {
         "id": "PCE-global-63",
         "num": 63,
-        "question": "¿Cuál de las siguientes afirmaciones describe correctamente lo que NO es el Diseño Universal para el Aprendizaje (DUA)?",
+        "question": "¿Cuál de las siguientes herramientas se orienta específicamente a ayudar a elegir un ciclo de Formación Profesional?",
         "options": {
-            "A": "No es una metodología, una adaptación curricular, una clasificación por estilos de aprendizaje ni una lista de verificación.",
-            "B": "No es un enfoque para diseñar opciones flexibles desde el principio.",
-            "C": "No está pensado para todo el alumnado del grupo clase.",
-            "D": "No permite utilizar distintos medios de representación."
+            "A": "Test de Yuste",
+            "B": "Cuestionario Explora",
+            "C": "FPBide",
+            "D": "Programa Orienta"
         },
-        "correct": "A",
-        "justification": "El DUA orienta el diseño para todo el alumnado; no es una metodología, una adaptación curricular, una clasificación por estilos de aprendizaje ni una lista de verificación, y tampoco se reduce a usar vídeos o aumentar la letra."
+        "correct": "C",
+        "justification": "FPBide es un recurso específico para explorar y elegir ciclos de Formación Profesional. Explora, Yuste y Orienta se emplean para explorar preferencias y autoconocimiento."
     },
     {
         "id": "PCE-global-64",
         "num": 64,
-        "question": "Según la referencia a la taxonomía de Bloom en el contexto de inclusión educativa, ¿qué debe procurarse con todo el alumnado?",
+        "question": "Marca la opción CORRECTA sobre la finalidad de los talleres con recursos como «Ser persona y relacionarse»:",
         "options": {
-            "A": "Que el alumnado con necesidades se limite a los niveles de memorizar y comprender.",
-            "B": "Que se eliminen los niveles inferiores para priorizar únicamente la creación.",
-            "C": "Que solo el alumnado de altas capacidades acceda a los niveles superiores.",
-            "D": "Que todo el alumnado trabaje los seis niveles, desde memorizar hasta crear, con los apoyos que precise."
+            "A": "Evaluar el coeficiente intelectual",
+            "B": "Practicar habilidades socioemocionales",
+            "C": "Clasificar al alumnado por notas",
+            "D": "Gestionar becas económicas estatales"
         },
-        "correct": "D",
-        "justification": "En una escuela inclusiva, todo el alumnado debe trabajar los seis niveles de Bloom, desde memorizar hasta crear, contando con los apoyos que necesite."
+        "correct": "B",
+        "justification": "Los recursos como el Programa Escolar de Desarrollo Emocional o «Ser persona y relacionarse» están diseñados para practicar habilidades socioemocionales en talleres."
     },
     {
         "id": "PCE-global-65",
         "num": 65,
-        "question": "¿Por qué se dice que los cuatro niveles de respuesta educativa son 'progresivos y sumatorios'?",
+        "question": "¿Qué contenido de orientación vocacional responde a la pregunta «¿qué se pide a quienes trabajan y cómo se organiza la producción?»?",
         "options": {
-            "A": "Porque al pasar a un nivel superior se eliminan y sustituyen las medidas anteriores.",
-            "B": "Porque se aplican de forma aleatoria según la preferencia del equipo docente.",
-            "C": "Porque las medidas generales de centro y de aula se mantienen cuando se añaden apoyos más concretos o especializados.",
-            "D": "Porque solo se suman cuando el alumno suspende todas las asignaturas."
+            "A": "Conocimiento de uno mismo",
+            "B": "Estudios y profesiones",
+            "C": "Oferta y contexto socioeconómico",
+            "D": "Perfiles y modelos productivos"
         },
-        "correct": "C",
-        "justification": "Son progresivos y sumatorios porque primero se diseñan medidas generales y, si resultan insuficientes, se añaden apoyos ordinarios o especializados sin perder las medidas anteriores."
+        "correct": "D",
+        "justification": "El contenido de «Perfiles y modelos productivos» aborda las demandas hacia las personas trabajadoras y la forma en que se organiza la producción."
     },
     {
         "id": "PCE-global-66",
         "num": 66,
-        "question": "¿Qué diferencia existe entre el Plan de Actuación Personalizado (PAP) y una Adaptación Curricular Individual Significativa (ACIS)?",
+        "question": "Cuando el alumnado investiga qué trabajos existen actualmente y cuáles están surgiendo con la tecnología, ¿qué contenido de orientación aborda?",
         "options": {
-            "A": "Son exactamente el mismo documento con distinto nombre en Primaria y Secundaria.",
-            "B": "La ACIS es el documento general del centro y el PAP es una sanción por faltas graves.",
-            "C": "El PAP organiza la respuesta individual y una ACIS puede formar parte del plan fijando criterios para evaluar y decidir la promoción.",
-            "D": "El PAP solo sirve para alumnado de altas capacidades y la ACIS para actividades extracurriculares."
+            "A": "Conocimiento de uno mismo",
+            "B": "Empleo existente y emergente",
+            "C": "Estudios y profesiones",
+            "D": "Perfiles y modelos productivos"
         },
-        "correct": "C",
-        "justification": "El PAP organiza la respuesta individualizada al alumnado, mientras que una ACIS es una medida que puede formar parte del PAP y fija criterios específicos para evaluar y decidir la promoción."
+        "correct": "B",
+        "justification": "El contenido «Empleo existente y emergente» responde a la cuestión de qué trabajos hay ahora y cuáles están apareciendo."
     },
     {
         "id": "PCE-global-67",
         "num": 67,
-        "question": "Según Reina (2024), ¿qué es una actitud docente y cuáles son sus tres componentes?",
+        "question": "Según la Teoría General de Sistemas aplicada a la educación, ¿qué implica el principio de interdependencia?",
         "options": {
-            "A": "Una idea con carga emocional que predispone a actuar de cierta manera, integrada por cognición, emoción y componente comportamental.",
-            "B": "Una norma legal compuesta por currículo, evaluación y promoción.",
-            "C": "Un rasgo innato e inmodificable compuesto por percepción, comprensión y regulación.",
-            "D": "Una estrategia didáctica formada por inicio, desarrollo y cierre."
+            "A": "Cada elemento actúa aislado del resto",
+            "B": "Cada parte influye sobre las demás",
+            "C": "El entorno no altera el aprendizaje",
+            "D": "La enseñanza es estática e inmutable"
         },
-        "correct": "A",
-        "justification": "Para Reina (2024), una actitud es una idea con carga emocional que predispone a actuar de cierta manera ante situaciones sociales, y consta de tres componentes: cognición (lo que pienso), emoción (lo que siento) y comportamental (cómo me predispongo a actuar)."
+        "correct": "B",
+        "justification": "La interdependencia significa que cada parte del sistema educativo influye en las demás y que el funcionamiento global no se explica analizando componentes por separado."
     },
     {
         "id": "PCE-global-68",
         "num": 68,
-        "question": "¿Cuál es la forma jurídicamente precisa de citar el principio que presenta la orientación educativa y profesional como medio para personalizar la formación y educar integralmente en conocimientos, destrezas y valores?",
+        "question": "Para comprender por qué un grupo de clase baja su rendimiento, una docente analiza a la vez el clima del aula, la situación familiar y los recursos del barrio. ¿Qué enfoque aplica?",
         "options": {
-            "A": "Artículo 1 de la Ley Moyano de 1857.",
-            "B": "Artículo 73.1 de la LODE de 1985.",
-            "C": "Artículo 10 de la LOCE de 2002.",
-            "D": "Artículo 1.f) de la LOE, en su redacción vigente."
+            "A": "Enfoque psicométrico",
+            "B": "Enfoque conductista",
+            "C": "Enfoque holístico",
+            "D": "Enfoque uniforme"
         },
-        "correct": "D",
-        "justification": "Aunque algunas diapositivas lo atribuyen al artículo 1 de la LOMLOE, la LOMLOE modifica la LOE mediante un artículo único; por tanto, la forma precisa de citarlo es «art. 1.f) de la LOE, en su redacción vigente»."
+        "correct": "C",
+        "justification": "El enfoque holístico plantea que para comprender y mejorar la enseñanza es necesario considerar el conjunto del sistema y las relaciones entre sus elementos."
     },
     {
         "id": "PCE-global-69",
         "num": 69,
-        "question": "¿Cuál fue la idea central asociada a la educación progresiva de John Dewey en los orígenes de la orientación?",
+        "question": "¿Cuáles son los tres grandes ámbitos contextuales que influyen de forma mutua en el alumnado?",
         "options": {
-            "A": "Reducir la escuela a la memorización mecánica para facilitar la selección profesional.",
-            "B": "Separar al alumnado según su origen socioeconómico desde la infancia mediante pruebas psicométricas.",
-            "C": "Defender una escuela orientada a la vida y a la democracia, impulsando la adaptación de los programas a las características reales del alumnado.",
-            "D": "Eliminar la dimensión educativa de la orientación para limitarla al consejo clínico individual."
+            "A": "Estatal, municipal y europeo",
+            "B": "Directivo, económico y sindical",
+            "C": "Biológico, psicométrico y laboral",
+            "D": "Escolar, familiar y sociocultural"
         },
-        "correct": "C",
-        "justification": "La educación progresiva, asociada a John Dewey, defendía una escuela orientada a la vida y a la democracia, no solo a memorizar, lo que impulsó la adaptación de los programas a las características reales del alumnado."
+        "correct": "D",
+        "justification": "Los contextos que influyen en el alumnado se organizan en tres ámbitos relacionados que se afectan mutuamente: escolar, familiar y sociocultural."
     },
     {
         "id": "PCE-global-70",
         "num": 70,
-        "question": "¿Qué objetivo perseguía el principio de 'eficiencia social' en los inicios de la orientación vocacional?",
+        "question": "Un profesor tiene altas expectativas sobre las capacidades de un alumno y, sin darse cuenta, le da más tiempo y ánimos, logrando que rinda mejor. ¿Qué efecto describe esta situación?",
         "options": {
-            "A": "Sustituir las entrevistas individuales por programas comunitarios de educación emocional.",
-            "B": "Situar a cada persona en una ocupación adecuada, previniendo el fracaso vocacional en beneficio propio y social.",
-            "C": "Garantizar la evaluación formativa continua en todas las etapas de la educación obligatoria.",
-            "D": "Promover el liderazgo distribuido dentro de los equipos directivos de los centros públicos."
+            "A": "Efecto de contraste",
+            "B": "Efecto sistémico",
+            "C": "Efecto Pigmalión",
+            "D": "Efecto reproductor"
         },
-        "correct": "B",
-        "justification": "La eficiencia social perseguía situar a cada persona en una ocupación adecuada, considerando que la prevención del fracaso vocacional beneficiaba tanto al individuo como a la sociedad."
+        "correct": "C",
+        "justification": "El efecto Pigmalión se refiere a cómo las expectativas del profesorado influyen en la interacción y en el rendimiento del alumnado dentro del contexto escolar."
     },
     {
         "id": "PCE-global-71",
         "num": 71,
-        "question": "En el counseling de Carl Rogers, ¿qué significa el concepto de 'tendencia actualizante'?",
+        "question": "¿Cuál de los siguientes factores NO se cita directamente como elemento del contexto escolar?",
         "options": {
-            "A": "La necesidad de aplicar pruebas estandarizadas al inicio de cada curso escolar.",
-            "B": "La actualización periódica del currículo según los cambios legislativos de cada década.",
-            "C": "La confianza en la capacidad de la persona para crecer, comprenderse y tomar decisiones si encuentra un clima adecuado.",
-            "D": "La obligación del orientador de ofrecer un consejo prescriptivo y directivo ante cualquier conflicto."
+            "A": "Clima del aula y sentido de pertenencia",
+            "B": "Política arancelaria internacional",
+            "C": "Expectativas del profesorado",
+            "D": "Estructura física, materiales y mobiliario"
         },
-        "correct": "C",
-        "justification": "Carl Rogers plantea la tendencia actualizante como la confianza en el potencial y la capacidad de la persona para crecer, comprenderse y tomar decisiones en un clima relacional adecuado."
+        "correct": "B",
+        "justification": "El clima del aula, las metodologías, la estructura física/mobiliario, las expectativas docentes, las relaciones y los materiales didácticos son elementos del contexto escolar."
     },
     {
         "id": "PCE-global-72",
         "num": 72,
-        "question": "¿Por qué el modelo de orientación actual supera la rigidez del enfoque psicométrico tradicional?",
+        "question": "¿En qué momento histórico y por qué causa nació la orientación educativa?",
         "options": {
-            "A": "Porque prohíbe cualquier forma de evaluación del alumnado durante la etapa obligatoria.",
-            "B": "Porque sustituye a todos los especialistas por entrevistas no directivas realizadas por las familias.",
-            "C": "Porque un diagnóstico centrado solo en tests puede etiquetar al alumnado y relegar las barreras del contexto.",
-            "D": "Porque reduce la orientación académica a una elección puntual al terminar 4.º de ESO."
+            "A": "A mediados del siglo XIX por la Ley Moyano",
+            "B": "En los años noventa por la aprobación de la LOGSE",
+            "C": "A comienzos del siglo XX por la Revolución Industrial",
+            "D": "En el siglo XXI por la digitalización escolar"
         },
         "correct": "C",
-        "justification": "El enfoque actual advierte que centrarse únicamente en tests puede etiquetar al alumnado y dejar en segundo plano las barreras del contexto, por lo que concibe la orientación como un proceso continuo e inclusivo."
+        "justification": "La orientación educativa nació a comienzos del siglo XX ligada a la Revolución Industrial, el crecimiento urbano y la necesidad de incorporar a la juventud al empleo."
     },
     {
         "id": "PCE-global-73",
         "num": 73,
-        "question": "¿Qué diferencia temporal e histórica establece la evolución de la orientación en España entre los periodos 1950-1980 y desde la LOGSE (1990)?",
+        "question": "Si en sus inicios la orientación se centraba exclusivamente en la selección vocacional mediante pruebas, ¿hacia qué se ha transformado en la actualidad?",
         "options": {
-            "A": "En 1950-1980 predominó el enfoque psicométrico y desde 1990 el modelo clínico.",
-            "B": "En 1950-1980 predominaron los modelos clínico y de servicios, y desde 1990 el enfoque psicopedagógico e inclusivo.",
-            "C": "En 1950-1980 se eliminó la atención individual y desde 1990 se prohibieron las actuaciones preventivas.",
-            "D": "Ambas etapas se caracterizaron exclusivamente por la selección profesional mediante pruebas de aptitud."
+            "A": "Hacia un proceso puntual de diagnóstico médico",
+            "B": "Hacia la exclusión del alumnado con dificultades",
+            "C": "Hacia un proceso continuo, preventivo e inclusivo",
+            "D": "Hacia la evaluación exclusiva del profesorado"
         },
-        "correct": "B",
-        "justification": "En España, entre 1950 y 1980 predominaron los modelos clínico y de servicios centrados en la atención individual, mientras que desde la LOGSE (1990) se impuso el predominio del modelo psicopedagógico e inclusivo."
+        "correct": "C",
+        "justification": "La orientación psicopedagógica ha evolucionado desde la selección vocacional basada en pruebas hacia un proceso educativo continuo, preventivo, colaborativo e inclusivo."
     },
     {
         "id": "PCE-global-74",
         "num": 74,
-        "question": "Un orientador planifica y evalúa un programa de prevención del acoso escolar dirigido a todo un curso de ESO. ¿Qué modelo teórico de intervención está utilizando?",
+        "question": "Un centro pasa de aplicar solo pruebas de inteligencia a realizar prevención, desarrollo integral e inclusión con todo el alumnado. ¿Qué modelo histórico ha adoptado?",
         "options": {
-            "A": "Modelo de programas.",
-            "B": "Modelo clínico o counseling.",
-            "C": "Modelo de consulta.",
-            "D": "Modelo de servicios puro."
+            "A": "Diagnóstico psicométrico",
+            "B": "Modelo psicopedagógico actual",
+            "C": "Intervención clínica",
+            "D": "Modelo selectivo industrial"
         },
-        "correct": "A",
-        "justification": "El modelo de programas consiste en actuaciones planificadas, sistemáticas y evaluables dirigidas a grupos o a todo el centro, como un programa de prevención del acoso o de educación emocional."
+        "correct": "B",
+        "justification": "El modelo psicopedagógico actual pone el énfasis en la prevención, el desarrollo integral y la inclusión, superando los modelos psicométrico y clínico tradicionales."
     },
     {
         "id": "PCE-global-75",
         "num": 75,
-        "question": "Un equipo especializado externo acude a un centro educativo únicamente para realizar una evaluación psicopedagógica tras recibir la solicitud del centro. ¿Qué modelo ilustra este ejemplo?",
+        "question": "¿Cuál de las siguientes afirmaciones sobre la orientación psicopedagógica es INCORRECTA?",
         "options": {
-            "A": "Modelo de programas.",
-            "B": "Modelo de consulta.",
-            "C": "Modelo de servicios.",
-            "D": "Modelo de rasgos y factores."
+            "A": "Se limita únicamente al diagnóstico de trastornos",
+            "B": "Debe acompañar a todo el alumnado en las etapas",
+            "C": "Busca favorecer la autonomía y autodeterminación",
+            "D": "Persigue reducir las barreras del entorno escolar"
         },
-        "correct": "C",
-        "justification": "El modelo de servicios organiza la atención desde una estructura especializada que recibe demandas y atiende principalmente los casos derivados por el centro."
+        "correct": "A",
+        "justification": "La orientación no es solo diagnóstico; debe acompañar a todo el alumnado a lo largo de las etapas, promover su autonomía y eliminar barreras del entorno."
     },
     {
         "id": "PCE-global-76",
         "num": 76,
-        "question": "¿Cuál es la finalidad principal de los modelos organizativos de orientación (institucionales o particulares)?",
+        "question": "¿Cuál de los siguientes NO es un modelo de intervención en orientación psicopedagógica?",
         "options": {
-            "A": "Describir la técnica concreta de entrevista utilizada en el counseling.",
-            "B": "Estructurar y distribuir la orientación: ubicación de orientadores, asignación de recursos y relación con el profesorado y la administración.",
-            "C": "Definir las tres fases del Helping Model propuesto por Carkhuff.",
-            "D": "Establecer los criterios de evaluación y promoción de una ACIS."
+            "A": "Modelo clínico o counseling",
+            "B": "Modelo de consulta",
+            "C": "Modelo de exclusión selectiva",
+            "D": "Modelo de programas"
         },
-        "correct": "B",
-        "justification": "Los modelos organizativos no se refieren a técnicas de entrevista, sino a cómo se estructura y distribuye la orientación, dónde se ubican los profesionales, cómo se asignan recursos y cómo se coordinan con el profesorado y la administración."
+        "correct": "C",
+        "justification": "Los modelos de intervención recogidos son el clínico/counseling, el de consulta, el de programas, el de servicios y el de servicios actuando por programas."
     },
     {
         "id": "PCE-global-77",
         "num": 77,
-        "question": "¿Qué institución española creada en 1924 forma parte de las primeras entidades de orientación destacadas en la cronología histórica?",
+        "question": "Según su carácter y titularidad, ¿cómo se clasifican los modelos organizativos de la orientación?",
         "options": {
-            "A": "El Museo Social de Barcelona.",
-            "B": "El Museo Pedagógico Nacional y su laboratorio.",
-            "C": "El Instituto de Orientación y Selección Profesional de Madrid.",
-            "D": "El Instituto de Psicopedagogía Aplicada y Psicotecnia de Barcelona."
+            "A": "Individuales, grupales y familiares",
+            "B": "Urbanos, rurales e internacionales",
+            "C": "Institucionales/públicos y particulares/privados",
+            "D": "Preventivos, correctivos y sancionadores"
         },
         "correct": "C",
-        "justification": "La cronología recoge: 1902 (Museo Pedagógico Nacional), 1908 (Museo Social de Barcelona), 1915 (Instituto de Psicopedagogía Aplicada y Psicotecnia de Barcelona) y 1924 (Instituto de Orientación y Selección Profesional de Madrid)."
+        "justification": "Los modelos organizativos de orientación se clasifican en institucionales o públicos y particulares o privados."
     },
     {
         "id": "PCE-global-78",
         "num": 78,
-        "question": "¿Qué normativa autonómica valenciana de 2019 regula la organización de la respuesta educativa para la inclusión del alumnado en centros sostenidos con fondos públicos?",
+        "question": "¿Cómo pueden ser los sistemas de provisión de la orientación educativa?",
         "options": {
-            "A": "La Orden 20/2019, de 30 de abril.",
-            "B": "La Orden 10/2023, de 22 de mayo.",
-            "C": "La Orden 62/2014, de 1 de agosto.",
-            "D": "El Decreto 72/2021, de 21 de mayo."
+            "A": "Internos, externos o mixtos",
+            "B": "Orales, escritos o digitales",
+            "C": "Estatales, locales o europeos",
+            "D": "Formales, lineales o circulares"
         },
         "correct": "A",
-        "justification": "La Orden 20/2019, de 30 de abril, regula la organización de la respuesta educativa para la inclusión del alumnado en los centros sostenidos con fondos públicos."
+        "justification": "Los sistemas de provisión de la orientación se organizan en internos (dentro del propio centro), externos o mixtos."
     },
     {
         "id": "PCE-global-79",
         "num": 79,
-        "question": "¿Qué norma autonómica valenciana de 2023 concreta aspectos de la organización y funcionamiento de la orientación educativa y profesional?",
+        "question": "¿Quién tiene la responsabilidad de orientar al alumnado dentro de un centro educativo?",
         "options": {
-            "A": "El Decreto 104/2018, de 27 de julio.",
-            "B": "La Orden 10/2023, de 22 de mayo.",
-            "C": "La Orden 20/2019, de 30 de abril.",
-            "D": "El Real Decreto 217/2022, de 29 de marzo."
+            "A": "Exclusivamente la persona orientadora",
+            "B": "Únicamente el equipo directivo",
+            "C": "Todos los docentes de forma transversal",
+            "D": "Solo el profesorado con función tutorial"
         },
-        "correct": "B",
-        "justification": "La Orden 10/2023, de 22 de mayo, concreta aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema valenciano."
+        "correct": "C",
+        "justification": "La función docente implica que todos los docentes orientan, colaboran con las familias, detectan barreras y desarrollan actuaciones de orientación de manera transversal."
     },
     {
         "id": "PCE-global-80",
         "num": 80,
-        "question": "¿Qué tres dimensiones componen la autonomía de los centros docentes públicos?",
+        "question": "¿Qué tres categorías de necesidades educativas deben distinguirse en el marco de la inclusión?",
         "options": {
-            "A": "Clínica, psicométrica y vocacional.",
-            "B": "Pedagógica, organizativa y de gestión.",
-            "C": "Exclusión, segregación e integración.",
-            "D": "Formal, no formal e informal."
+            "A": "Linguísticas, motoras y burocráticas",
+            "B": "Conductuales, económicas y administrativas",
+            "C": "NEAE, NEE y compensación de desigualdades",
+            "D": "Leves, graves y muy graves"
         },
-        "correct": "B",
-        "justification": "La autonomía de los centros educativos públicos abarca tres dimensiones: pedagógica, organizativa y de gestión, las cuales se concretan mediante documentos específicos."
+        "correct": "C",
+        "justification": "En el marco inclusivo de la orientación es necesario distinguir entre NEAE, NEE y necesidades de compensación de desigualdades."
     },
     {
         "id": "PCE-global-81",
         "num": 81,
-        "question": "Dentro de los órganos de un centro educativo público, ¿qué función cumple respectivamente el equipo directivo, el Consejo Escolar y el Claustro?",
+        "question": "Si una norma de 1985 reguló en España el derecho a la educación, ¿de qué ley se trata?",
         "options": {
-            "A": "Los tres órganos tienen exactamente las mismas funciones ejecutivas y de representación.",
-            "B": "El Claustro es el órgano ejecutivo, el equipo directivo canaliza la participación familiar y el Consejo Escolar solo agrupa a docentes.",
-            "C": "El Consejo Escolar redacta exclusivamente las ACIS, el equipo directivo las aprueba y el Claustro las deriva a la inspección.",
-            "D": "El equipo directivo es el órgano ejecutivo, el Consejo Escolar canaliza la participación de distintos sectores y el Claustro es el órgano propio del profesorado."
+            "A": "LGE",
+            "B": "LOPEG",
+            "C": "LOGSE",
+            "D": "LODE"
         },
         "correct": "D",
-        "justification": "El equipo directivo actúa como órgano ejecutivo y coordina el funcionamiento general; el Consejo Escolar canaliza la participación de los distintos sectores; y el Claustro es el órgano de participación propio del profesorado."
+        "justification": "La LODE (1985) es la Ley Orgánica reguladora del Derecho a la Educación. La LOPEG (1995) trató la participación, evaluación y gobierno de los centros."
     },
     {
         "id": "PCE-global-82",
         "num": 82,
-        "question": "¿Qué función cumplen el Proyecto Educativo de Centro (PEC), el Plan de Actuación para la Mejora (PAM) y la memoria anual?",
+        "question": "¿Qué ley de 1995 se centró en la participación, evaluación y gobierno de los centros docentes?",
         "options": {
-            "A": "El PEC vertebra las decisiones del centro, el PAM concreta las intervenciones de mejora y la memoria evalúa el funcionamiento y los resultados.",
-            "B": "El PEC evalúa los resultados finales, el PAM regula la admisión y la memoria sustituye al currículo.",
-            "C": "El PAM vertebra las decisiones generales, la memoria concreta las mejoras y el PEC es un informe de faltas leves.",
-            "D": "Los tres documentos son de uso exclusivo de los equipos externos de orientación."
+            "A": "LOPEG",
+            "B": "LOCE",
+            "C": "LOMCE",
+            "D": "LODE"
         },
         "correct": "A",
-        "justification": "El PEC vertebra las decisiones del centro, el PAM concreta las intervenciones de mejora y la memoria anual evalúa el funcionamiento y los resultados."
+        "justification": "La LOPEG (1995) abordó específicamente la participación, evaluación y gobierno de los centros docentes."
     },
     {
         "id": "PCE-global-83",
         "num": 83,
-        "question": "¿Qué diferencia el 'liderazgo positivo' de una mera dirección administrativa en un centro educativo?",
+        "question": "¿Qué movimiento pedagógico de 1876 destacó como hito de renovación educativa en la historia española?",
         "options": {
-            "A": "El liderazgo positivo elimina los órganos de coordinación docente para agilizar las decisiones unipersonales.",
-            "B": "El liderazgo positivo no se limita a dirigir, sino que moviliza y coordina los esfuerzos de la comunidad educativa hacia objetivos comunes.",
-            "C": "El liderazgo positivo impide la colaboración con servicios municipales o instituciones externas.",
-            "D": "La dirección administrativa se ocupa de la convivencia y el liderazgo positivo únicamente del presupuesto."
+            "A": "Ley Moyano",
+            "B": "Ley General de Educación",
+            "C": "Programas renovados",
+            "D": "Institución Libre de Enseñanza"
         },
-        "correct": "B",
-        "justification": "El liderazgo positivo moviliza a la comunidad educativa para lograr objetivos comunes; no consiste solo en dirigir, sino en coordinar los esfuerzos del resto de la comunidad."
+        "correct": "D",
+        "justification": "La Institución Libre de Enseñanza (ILE), fundada en 1876, se destaca como un movimiento clave de renovación pedagógica."
     },
     {
         "id": "PCE-global-84",
         "num": 84,
-        "question": "Según el modelo de Reina (2024) sobre formas de organizar la participación, ¿qué diferencia a la 'integración' de la 'inclusión'?",
+        "question": "Un estudiante utiliza sus conocimientos previos y su actividad personal para construir nuevos aprendizajes con sentido. ¿Qué teoría del aprendizaje describe este proceso?",
         "options": {
-            "A": "En la integración el alumnado comparte el entorno general pero en un subgrupo diferenciado, mientras que en la inclusión todo el alumnado forma parte del mismo grupo y participa en él.",
-            "B": "En la integración parte del alumnado queda fuera del sistema, y en la inclusión se escolariza en un centro separado.",
-            "C": "En la integración se aplican medidas ordinarias y en la inclusión se prohíbe cualquier apoyo especializado.",
-            "D": "Ambos términos son sinónimos y describen la escolarización en aulas separadas."
+            "A": "Conductismo",
+            "B": "Enseñanza mecánica",
+            "C": "Pedagogía por objetivos",
+            "D": "Constructivismo"
         },
-        "correct": "A",
-        "justification": "En el modelo de Reina (2024), la integración implica compartir el entorno general permaneciendo en un subgrupo diferenciado, mientras que en la inclusión todo el alumnado forma parte del mismo grupo y participa en él."
+        "correct": "D",
+        "justification": "El constructivismo sostiene que el alumnado construye conocimientos a partir de sus conocimientos previos y de la actividad que realiza."
     },
     {
         "id": "PCE-global-85",
         "num": 85,
-        "question": "Un estudiante necesita una adaptación de acceso que no requiere materiales singulares y un refuerzo específico transitorio. ¿En qué nivel de respuesta educativa se sitúa esta medida?",
+        "question": "¿Cuál de los siguientes roles corresponde al perfil de docente mediador e investigador?",
         "options": {
-            "A": "Nivel III (Respuesta diferenciada ordinaria).",
-            "B": "Nivel II (Grupo-clase).",
-            "C": "Nivel I (Centro y entorno).",
-            "D": "Nivel IV (Respuesta individualizada extraordinaria)."
+            "A": "Repetir el libro de texto sin adaptaciones",
+            "B": "Diseñar situaciones, observar y ajustar apoyos",
+            "C": "Evaluar solo mediante exámenes finales escritos",
+            "D": "Ignorar el contexto social de sus estudiantes"
         },
-        "correct": "A",
-        "justification": "El nivel III comprende apoyos ordinarios adicionales para quien los necesite, como enriquecimiento o refuerzo específico, adaptaciones de acceso sin materiales singulares y apoyos transitorios en contextos externos."
+        "correct": "B",
+        "justification": "El docente mediador e investigador diseña situaciones de aprendizaje, observa procesos, ajusta apoyos y reflexiona sobre su propia práctica."
     },
     {
         "id": "PCE-global-86",
         "num": 86,
-        "question": "Para un alumno con NEAE que precisa una ACIS y apoyos especializados adicionales en el nivel IV de respuesta educativa, ¿qué documentos son preceptivos?",
+        "question": "En el enfoque de metodologías activas, ¿qué papel asume el alumnado en el aula?",
         "options": {
-            "A": "Únicamente la memoria anual del centro y el acta de evaluación final.",
-            "B": "Solo un registro de observaciones del tutor sin intervención de orientación.",
-            "C": "La evaluación sociopsicopedagógica, el informe correspondiente y el Plan de Actuación Personalizado (PAP).",
-            "D": "Un programa de diversificación curricular sin informe previo."
+            "A": "Receptor pasivo de apuntes dictados",
+            "B": "Protagonista en investigación y resolución de problemas",
+            "C": "Espectador de las exposiciones magistrales",
+            "D": "Copista de definiciones del manual"
         },
-        "correct": "C",
-        "justification": "En el nivel IV son preceptivos la evaluación sociopsicopedagógica y el informe correspondiente, y el Plan de Actuación Personalizado (PAP) concreta la respuesta propuesta en dicho informe."
+        "correct": "B",
+        "justification": "Las metodologías activas implican que el alumnado participe activamente en la investigación, resolución de problemas, trabajo cooperativo y producción de respuestas."
     },
     {
         "id": "PCE-global-87",
         "num": 87,
-        "question": "¿En qué consiste la 'continuidad educativa en el nivel III' de respuesta a la inclusión?",
+        "question": "Marca la afirmación CORRECTA sobre la competencia clave «Personal, social y de aprender a aprender»:",
         "options": {
-            "A": "En repetir automáticamente el curso escolar ante cualquier falta de asistencia.",
-            "B": "En sustituir las clases presenciales por tutorías privadas pagadas por las familias.",
-            "C": "En ofrecer apoyos ordinarios fuera del centro ante enfermedad, desprotección, medidas judiciales u otro riesgo temporal de exclusión.",
-            "D": "En aplicar una ACIS permanente a todo el alumnado que cambia de etapa educativa."
+            "A": "Implica gestionar el aprendizaje y colaborar",
+            "B": "Se limita a hablar varias lenguas extranjeras",
+            "C": "Consiste únicamente en programar algoritmos",
+            "D": "Equivale a calcular operaciones matemáticas"
         },
-        "correct": "C",
-        "justification": "La continuidad educativa en el nivel III garantiza apoyos ordinarios fuera del centro en situaciones de enfermedad, desprotección, medidas judiciales u otro riesgo temporal de exclusión."
+        "correct": "A",
+        "justification": "La competencia personal, social y de aprender a aprender abarca gestionar el propio aprendizaje y colaborar eficazmente con otras personas."
     },
     {
         "id": "PCE-global-88",
         "num": 88,
-        "question": "¿Qué finalidad persigue el Plan de Acompañamiento a la Continuidad / PAC descrito en los apuntes de inclusión educativa?",
+        "question": "¿Qué competencia clave permite actuar de forma crítica y segura en entornos tecnológicos y en red?",
         "options": {
-            "A": "Sustituir la escolarización obligatoria en los dos primeros cursos de la ESO.",
-            "B": "Organizar únicamente las actividades extracurriculares de deporte y arte.",
-            "C": "Clasificar al alumnado según sus resultados en las pruebas estandarizadas externas.",
-            "D": "Reducir el absentismo y el abandono temprano, reforzar competencias clave, fomentar la cooperación y favorecer el máximo desarrollo personal, intelectual, social y emocional."
+            "A": "Competencia emprendedora",
+            "B": "Competencia ciudadana",
+            "C": "Competencia digital",
+            "D": "Competencia plurilingüe"
         },
-        "correct": "D",
-        "justification": "El PAC busca reducir el absentismo y el abandono temprano, reforzar competencias clave, fomentar la cooperación y favorecer el máximo desarrollo personal, intelectual, social y emocional."
+        "correct": "C",
+        "justification": "La competencia digital prepara al alumnado para actuar de forma crítica, responsable y segura en entornos digitales."
     },
     {
         "id": "PCE-global-89",
         "num": 89,
-        "question": "¿Qué precisa la ampliación normativa respecto a la diferencia entre PMAR/PR y los programas de diversificación curricular del artículo 24 del RD 217/2022?",
+        "question": "Un alumno transforma una idea innovadora en un proyecto escolar viable y colaborativo. ¿Qué competencia clave moviliza principalmente?",
         "options": {
-            "A": "Que son exactamente equivalentes de forma automática en todas las comunidades autónomas.",
-            "B": "Que los programas de diversificación curricular se destinan únicamente a Educación Primaria.",
-            "C": "Que el art. 24 del RD 217/2022 regula los programas de diversificación curricular (generalmente de 3.º a 4.º en dos años) y no cabe asumir una equivalencia automática con PMAR y PR.",
-            "D": "Que el RD 217/2022 derogó por completo la posibilidad de facilitar la titulación en la ESO."
+            "A": "Competencia plurilingüe",
+            "B": "Competencia emprendedora",
+            "C": "Competencia en conciencia cultural",
+            "D": "Competencia matemática"
         },
-        "correct": "C",
-        "justification": "La ampliación advierte que el tema presenta PMAR y PR por separado, mientras que el art. 24 del RD 217/2022 regula los programas de diversificación curricular para facilitar la titulación (generalmente de 3.º a 4.º en dos años), por lo que no cabe asumir una equivalencia automática."
+        "correct": "B",
+        "justification": "La competencia emprendedora se relaciona con la capacidad de transformar ideas en proyectos y acciones concretas."
     },
     {
         "id": "PCE-global-90",
         "num": 90,
-        "question": "¿Con qué concepto se asocia a Senge (2020) en el análisis de los centros escolares como organizaciones que aprenden?",
+        "question": "El proceso de enseñanza-aprendizaje de un centro integra objetivos, competencias, saberes, métodos, recursos y evaluación. ¿Cómo se denomina esta integración?",
         "options": {
-            "A": "Con el modelo clínico o counseling no directivo.",
-            "B": "Con la clasificación de las faltas leves y graves de convivencia.",
-            "C": "Con la Teoría de los Rasgos y Factores vocacionales.",
-            "D": "Con las organizaciones creadoras de conocimiento y las organizaciones que aprenden."
+            "A": "Sistema compuesto por subsistemas",
+            "B": "Sistema educativo aislado",
+            "C": "Estructura burocrática rígida",
+            "D": "Organización unipersonal"
         },
-        "correct": "D",
-        "justification": "Senge (2020, citado en las diapositivas) se asocia con la idea de organizaciones creadoras de conocimiento y organizaciones que aprenden."
+        "correct": "A",
+        "justification": "Desde el enfoque sistémico, la integración de todos esos elementos constituye un sistema compuesto por varios subsistemas que interactúan."
     },
     {
         "id": "PCE-global-91",
         "num": 91,
-        "question": "¿Qué se entiende por 'autoconocimiento organizacional' en un centro educativo que aprende?",
+        "question": "Un centro educativo redacta criterios para personalizar la enseñanza, fomentar aprendizajes significativos y aprovechar recursos del entorno. ¿En qué documento debe incluirlos?",
         "options": {
-            "A": "La evaluación psicométrica individual de cada docente realizada por la dirección.",
-            "B": "La elaboración exclusiva del presupuesto económico anual del centro.",
-            "C": "El proceso por el que la institución construye una identidad, una visión y unos valores compartidos.",
-            "D": "La aplicación de pruebas estandarizadas al alumnado al finalizar la etapa."
+            "A": "En el registro de faltas leves",
+            "B": "En el inventario de secretaría",
+            "C": "En el Proyecto Educativo de Centro",
+            "D": "En la nómina del profesorado"
         },
         "correct": "C",
-        "justification": "El autoconocimiento organizacional es el proceso mediante el cual la institución construye una identidad, una visión y unos valores compartidos, facilitando que las personas compartan conocimientos y experiencias."
+        "justification": "El PEC incorpora criterios para personalizar la enseñanza y promueve metodologías que potencien aprendizajes significativos, cooperación y uso de recursos del entorno."
     },
     {
         "id": "PCE-global-92",
         "num": 92,
-        "question": "¿Qué tres dimensiones distingue Fullan en relación con los procesos de cambio y mejora en el ámbito educativo?",
+        "question": "¿Cuál es la finalidad de la acción tutorial dentro del centro educativo?",
         "options": {
-            "A": "Contenido (qué), contexto (dónde/en qué entorno) y proceso (cómo se implementa).",
-            "B": "Inicio, desarrollo y cierre.",
-            "C": "Cognición, emoción y conducta.",
-            "D": "Exclusión, segregación e integración."
+            "A": "Sustituir las reuniones del Consejo Escolar del instituto",
+            "B": "Orientar el aprendizaje y acompañar en colaboración con familias",
+            "C": "Aprobar los presupuestos económicos de cada departamento",
+            "D": "Imponer sanciones graves sin consultar al equipo directivo"
         },
-        "correct": "A",
-        "justification": "Fullan distingue tres dimensiones: el contenido (qué), el contexto (dónde o en qué entorno) y el proceso (cómo se implementa)."
+        "correct": "B",
+        "justification": "La acción tutorial tiene como finalidad orientar el aprendizaje y acompañar al alumnado en colaboración con las familias."
     },
     {
         "id": "PCE-global-93",
         "num": 93,
-        "question": "¿Qué aporte específico introduce la 'Teoría del Caos' aplicada a la comprensión de la escuela como sistema complejo?",
+        "question": "Marca la afirmación INCORRECTA sobre el Decreto 193/2025 del Consell acerca de la convivencia:",
         "options": {
-            "A": "Que las escuelas funcionan de forma completamente predecible y rígida si se aplican normas estrictas.",
-            "B": "Que los elementos del centro actúan de manera independiente sin influirse mutuamente.",
-            "C": "Que no debe existir ningún tipo de planificación pedagógica ni proyecto educativo.",
-            "D": "Que la incertidumbre, el cambio y la flexibilidad forman parte de la gestión de la escuela como sistema complejo."
+            "A": "El Título I recoge las bases para la convivencia",
+            "B": "El Título II trata la gestión de la convivencia",
+            "C": "El Preámbulo tipifica las faltas leves y graves",
+            "D": "El Título III recoge los derechos y deberes"
         },
-        "correct": "D",
-        "justification": "La Teoría del Caos concibe la escuela como un sistema complejo en el que la incertidumbre, el cambio y la flexibilidad forman parte de su gestión."
+        "correct": "C",
+        "justification": "El Preámbulo presenta la norma. Las faltas leves y graves se recogen en el Título II (Gestión de la convivencia)."
     },
     {
         "id": "PCE-global-94",
         "num": 94,
-        "question": "¿Qué evalúa la escala CES citada en el glosario de los contextos educativos?",
+        "question": "¿Qué factor del alumnado explica que necesite una pedagogía diferenciada en lugar de una uniforme?",
         "options": {
-            "A": "El cociente intelectual verbal y manipulativo del alumnado.",
-            "B": "El clima socioescolar, las relaciones y la organización del aula.",
-            "C": "La competencia digital docente de los equipos directivos.",
-            "D": "El nivel de empleabilidad de los titulados en Formación Profesional."
+            "A": "La diversidad en intereses, ritmos y conocimientos previos",
+            "B": "La homogeneidad absoluta de sus capacidades",
+            "C": "La ausencia de lengua materna y cultura propia",
+            "D": "La igualdad idéntica de sus habilidades lectoras"
         },
-        "correct": "B",
-        "justification": "La escala CES se cita en el material para evaluar el clima socioescolar, las relaciones y la organización del aula."
+        "correct": "A",
+        "justification": "Entre el alumnado varían los conocimientos previos, competencia lectora, habilidades matemáticas, memoria, atención, capacidades, lengua, cultura, expectativas e intereses."
     },
     {
         "id": "PCE-global-95",
         "num": 95,
-        "question": "En el ámbito de los factores familiares, ¿qué caracteriza al 'estilo democrático familiar'?",
+        "question": "Una docente pide a sus estudiantes que reflexionen en grupo sobre sus expectativas, creencias y motivaciones ante un examen. ¿Qué pauta DUA está trabajando?",
         "options": {
-            "A": "La ausencia total de normas y límites para potenciar la autonomía sin acompañamiento.",
-            "B": "El equilibrio entre afecto, comunicación y límites claros.",
-            "C": "La imposición rígida de normas basadas exclusivamente en el miedo al castigo.",
-            "D": "La delegación completa de la crianza en el centro escolar y los servicios sociales."
+            "A": "Percepción visual",
+            "B": "Capacidad emocional",
+            "C": "Idioma y símbolos",
+            "D": "Interacción física"
         },
         "correct": "B",
-        "justification": "El estilo democrático familiar se define por mantener un equilibrio entre afecto, comunicación y límites claros."
+        "justification": "La pauta «Capacidad emocional» incluye reconocer expectativas, creencias y motivaciones, tomar conciencia de uno mismo y de los demás, y cultivar la empatía."
     },
     {
         "id": "PCE-global-96",
         "num": 96,
-        "question": "¿Qué significa el concepto de 'disciplina inteligente' dentro del entorno familiar positivo?",
+        "question": "¿Qué pauta DUA del principio de Representación sugiere destacar patrones, rasgos, ideas principales y relaciones entre lo previo y lo nuevo?",
         "options": {
-            "A": "El uso de sanciones disciplinarias proporcionales a las faltas graves.",
-            "B": "La aplicación sistemática de premios económicos por cada tarea escolar terminada.",
-            "C": "La aceptación razonada de normas, no basada principalmente en el miedo o el premio.",
-            "D": "Evitar transmitir cualquier tipo de expectativa sobre el comportamiento o el rendimiento."
+            "A": "Expresión y comunicación",
+            "B": "Esfuerzo y constancia",
+            "C": "Interacción",
+            "D": "Conocimientos"
         },
-        "correct": "C",
-        "justification": "La disciplina inteligente consiste en la aceptación razonada de las normas, en lugar de basarse principalmente en el miedo o en el premio."
+        "correct": "D",
+        "justification": "La pauta «Conocimientos» orienta a conectar lo previo y lo nuevo, destacar patrones y relaciones, y facilitar la transferencia y generalización del aprendizaje."
     },
     {
         "id": "PCE-global-97",
         "num": 97,
-        "question": "En el análisis del entorno familiar, ¿qué supone el factor 'modelado de conductas positivas'?",
+        "question": "En el diseño de una actividad inclusiva, ¿qué pauta busca asegurar el acceso a materiales, tecnologías y herramientas de asistencia para responder y moverse?",
         "options": {
-            "A": "Explicar verbalmente las normas sin necesidad de cumplirlas en la vida diaria.",
-            "B": "Contratar tutores particulares para reforzar la memorización de contenidos.",
-            "C": "Que los adultos muestran conductas saludables y éticas y cómo afrontar retos y conflictos.",
-            "D": "Establecer rutinas rígidas que impidan la toma de decisiones según la edad."
+            "A": "Idioma y símbolos",
+            "B": "Capacidad emocional",
+            "C": "Intereses e identidades",
+            "D": "Interacción"
         },
-        "correct": "C",
-        "justification": "El modelado de conductas positivas implica que los adultos muestren con su ejemplo conductas saludables y éticas, así como maneras constructivas de afrontar retos y conflictos."
+        "correct": "D",
+        "justification": "La pauta «Interacción» (dentro de Acción y expresión) promueve variar las formas de responder, orientarse y moverse, y asegurar el acceso a materiales y tecnologías de asistencia."
     },
     {
         "id": "PCE-global-98",
         "num": 98,
-        "question": "Dentro de los diez agentes que favorecen un entorno sociocultural positivo, ¿qué papel cumplen los 'líderes comunitarios'?",
+        "question": "Cuando un profesor se plantea cómo separar la dificultad de entender una consigna de la dificultad de redactar la respuesta, ¿qué nivel de análisis DUA aplica?",
         "options": {
-            "A": "Sustituir a las familias como primer entorno de socialización.",
-            "B": "Movilizar a la comunidad hacia objetivos comunes y promover el bienestar social.",
-            "C": "Aprobar las leyes educativas y las políticas públicas de vivienda.",
-            "D": "Sustituir la labor de los departamentos de orientación en secundaria."
+            "A": "Memorizar",
+            "B": "Analizar",
+            "C": "Aplicar",
+            "D": "Comprender"
         },
         "correct": "B",
-        "justification": "Los líderes comunitarios favorecen el entorno sociocultural al movilizar a la comunidad hacia objetivos comunes y promover el bienestar social."
+        "justification": "Separar las distintas barreras o dificultades implicadas en una misma tarea corresponde al nivel cognitivo de analizar."
     },
     {
         "id": "PCE-global-99",
         "num": 99,
-        "question": "¿Por qué se subraya la importancia de que la escuela teja 'redes tecnológicas, colaborativas y organizativas' según Azorín (2022)?",
+        "question": "¿Qué recurso del portal Todo FP está orientado específicamente a explorar ocupaciones profesionales?",
         "options": {
-            "A": "Para sustituir el trabajo presencial en el aula por la enseñanza exclusivamente virtual.",
-            "B": "Para centralizar la innovación educativa en una única empresa privada.",
-            "C": "Para reducir la participación de las familias en la toma de decisiones escolares.",
-            "D": "Para garantizar el acceso a la educación y el éxito de todos."
+            "A": "Elige tu ocupación",
+            "B": "Test de Yuste",
+            "C": "Manual de Educación Emocional",
+            "D": "Ser persona y relacionarse"
         },
-        "correct": "D",
-        "justification": "Azorín (2022, citado en las diapositivas) señala que la escuela debe tejer redes tecnológicas, colaborativas y organizativas para garantizar el acceso a la educación y el éxito de todos, fomentando además culturas colaborativas desde edades tempranas."
+        "correct": "A",
+        "justification": "El recurso «Elige tu ocupación», del portal Todo FP, ayuda al alumnado a explorar ocupaciones y salidas profesionales."
     },
     {
         "id": "PCE-global-100",
         "num": 100,
-        "question": "En el marco de la 'paternidad positiva' descrita en el glosario de los contextos del alumnado, ¿qué actuaciones se consideran esenciales?",
+        "question": "¿Qué característica define al carácter dinámico y evolutivo de la educación como sistema abierto?",
         "options": {
-            "A": "Limitar la comunicación abierta para mantener la autoridad distante.",
-            "B": "Responder a necesidades, favorecer autonomía y desarrollo integral y transmitir valoración.",
-            "C": "Delegar toda la estimulación educativa y cultural exclusivamente en las ONG.",
-            "D": "Sustituir las rutinas estables por improvisación constante."
+            "A": "Permanece idéntica sin importar los cambios sociales",
+            "B": "Depende únicamente de las estructuras físicas del aula",
+            "C": "Cambia continuamente transformando a alumnado y profesorado",
+            "D": "Impide cualquier relación con la cultura del entorno"
         },
-        "correct": "B",
-        "justification": "La paternidad positiva se define por responder a las necesidades de los hijos, favorecer su autonomía y desarrollo integral y transmitirles valoración."
+        "correct": "C",
+        "justification": "El carácter dinámico y evolutivo indica que la educación cambia continuamente y transforma tanto al alumnado como al profesorado en interacción con su entorno."
     }
 ]

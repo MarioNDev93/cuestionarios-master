@@ -2,261 +2,391 @@
     {
         "id": "PCE-T8-01",
         "num": 1,
-        "question": "¿Cuál es la finalidad principal de la cuarta línea estratégica recogida en el artículo 7.1 de la Orden 10/2023?",
+        "question": "Si una alumna de 4.º de ESO elige cursar un ciclo de FP tras valorar sus intereses, habilidades, alternativas reales y circunstancias familiares, ¿qué ha desarrollado?",
         "options": {
-            "A": "Garantizar que todo el alumnado curse estudios de Formación Profesional antes de finalizar la educación básica.",
-            "B": "Potenciar la madurez vocacional y la autoorientación a lo largo de la vida mediante decisiones responsables y libres de sesgos.",
-            "C": "Establecer un calendario obligatorio de visitas a empresas locales para sustituir las actividades de acción tutorial.",
-            "D": "Centralizar las decisiones académicas en el equipo docente para evitar la intervención de las familias en la elección."
+            "A": "Condicionamiento operante",
+            "B": "Madurez vocacional",
+            "C": "Aprendizaje por imitación",
+            "D": "Evaluación continua"
         },
         "correct": "B",
-        "justification": "El artículo 7.1 establece como objetivo potenciar la madurez vocacional y la autoorientación a lo largo de la vida, combinando el autoconocimiento con información académica, formativa y profesional para tomar decisiones responsables, ajustadas y libres de cualquier sesgo, incluido el de género."
+        "justification": "La madurez vocacional se define como el grado en que una persona decide tras conocer sus alternativas académicas y profesionales y analizar sus valores, metas, intereses, habilidades y condicionantes personales y sociales."
     },
     {
         "id": "PCE-T8-02",
         "num": 2,
-        "question": "Según la teoría de Donald Super, ¿qué intervalo de edad corresponde a la etapa de exploración?",
+        "question": "¿Cuál es la finalidad principal de la orientación académica y profesional como proceso continuo, planificado y sistemático?",
         "options": {
-            "A": "De los 4 a los 14 años.",
-            "B": "De los 25 a los 44 años.",
-            "C": "De los 15 a los 24 años.",
-            "D": "De los 45 a los 65 años."
+            "A": "Seleccionar al alumnado según su rendimiento académico",
+            "B": "Asignar un itinerario fijo al finalizar Primaria",
+            "C": "Desarrollar la madurez vocacional y la autoorientación",
+            "D": "Sustituir a la familia en la toma de decisiones"
         },
         "correct": "C",
-        "justification": "En el esquema de Super recogido en el glosario, las etapas son crecimiento (4-14), exploración (15-24), establecimiento (25-44), sostenimiento (45-65) y declive (65 en adelante)."
+        "justification": "La orientación académica y profesional busca desarrollar la madurez vocacional y la autoorientación a lo largo de la vida para que el alumnado aprenda a decidir por sí mismo de forma responsable y sin sesgos."
     },
     {
         "id": "PCE-T8-03",
         "num": 3,
-        "question": "¿Qué modelo teórico propone el proceso DECIDES para definir, planificar, identificar alternativas, evaluarse, prever resultados, descartar opciones y actuar?",
+        "question": "Un estudiante quiere decidir qué estudiar y se pregunta: «¿Qué información necesito, dónde la buscaré y cuándo?». Según el modelo DECIDES de Krumboltz, ¿en qué paso se encuentra?",
         "options": {
-            "A": "El modelo de Krumboltz.",
-            "B": "La teoría de etapas de Super.",
-            "C": "El modelo de Lucas y Carbonero (2003).",
-            "D": "La propuesta de seis acciones de Mónica Diz."
+            "A": "Definir el problema",
+            "B": "Identificar alternativas",
+            "C": "Evaluación de sí mismo",
+            "D": "Establecer un plan"
         },
-        "correct": "A",
-        "justification": "El glosario atribuye a Krumboltz el modelo DECIDES, que permite definir, planificar, identificar alternativas, evaluarse, prever resultados, descartar opciones y actuar."
+        "correct": "D",
+        "justification": "El segundo paso de DECIDES, «Establecer un plan», consiste en determinar qué información se necesita, dónde buscarla y cuándo hacerlo. Definir el problema sería plantear qué hay que decidir al terminar el curso."
     },
     {
         "id": "PCE-T8-04",
         "num": 4,
-        "question": "Un centro educativo quiere trabajar con el alumnado el conocimiento de sí mismo, el análisis del entorno formativo y la toma de decisiones para que construya su proyecto de vida. ¿En qué orden lógico se presentan estas tres dimensiones?",
+        "question": "En el modelo DECIDES de Krumboltz, cuando un alumno descarta dos grados universitarios por su coste económico y falta de ajuste a sus intereses, ¿qué paso está realizando?",
         "options": {
-            "A": "Conocimiento del entorno, autoconocimiento y toma de decisiones.",
-            "B": "Toma de decisiones, conocimiento del entorno y autoconocimiento.",
-            "C": "Autoconocimiento, toma de decisiones y conocimiento del entorno.",
-            "D": "Autoconocimiento, conocimiento del entorno y toma de decisiones."
+            "A": "Eliminar sistemáticamente alternativas",
+            "B": "Investigar los resultados probables",
+            "C": "Identificar alternativas",
+            "D": "Fijar la acción"
         },
-        "correct": "D",
-        "justification": "El apartado sobre el proyecto de vida del alumnado estructura el proceso en tres pasos secuenciales: 01 Autoconocimiento, 02 Conocimiento del entorno y 03 Toma de decisiones."
+        "correct": "A",
+        "justification": "El sexto paso, «Eliminar sistemáticamente alternativas», implica descartar opciones por razones concretas como el acceso, el coste o la falta de ajuste a los intereses personales."
     },
     {
         "id": "PCE-T8-05",
         "num": 5,
-        "question": "¿Qué elemento diferencia principalmente a la actuación de acompañamiento individual (artículo 7.2, letra f) frente a la información para todo el alumnado (letra e)?",
+        "question": "Según la teoría de Super, ¿en qué etapa vital se encuentra un estudiante universitario de 20 años?",
         "options": {
-            "A": "El acompañamiento individual prioriza a quien necesita apoyo educativo específico, sufre desventaja o corre riesgo de abandono y exclusión.",
-            "B": "El acompañamiento individual se dirige exclusivamente a centros del entorno para coordinar visitas profesionales.",
-            "C": "El acompañamiento individual sustituye la elaboración del consejo orientador al finalizar la etapa.",
-            "D": "El acompañamiento individual solo aborda los cinco contenidos del artículo 7.2, letra e), sin ajustar itinerarios."
+            "A": "Crecimiento",
+            "B": "Sostenimiento",
+            "C": "Establecimiento",
+            "D": "Exploración"
         },
-        "correct": "A",
-        "justification": "Mientras la letra e) facilita información general a todo el alumnado trabajando cinco contenidos, la letra f) ajusta itinerarios a capacidades, intereses y contexto, priorizando al alumnado con necesidades de apoyo específico, desventaja social, cultural o económica o riesgo de abandono y exclusión."
+        "correct": "D",
+        "justification": "Super sitúa la etapa de exploración entre los 15 y los 24 años. Crecimiento abarca de 4 a 14 años, establecimiento de 25 a 44 y sostenimiento de 45 a 65."
     },
     {
         "id": "PCE-T8-06",
         "num": 6,
-        "question": "¿A qué se refiere la actuación 'Consejo orientador' del artículo 7.2, letra j)?",
+        "question": "En la elaboración del proyecto de vida del alumnado, ¿qué pregunta corresponde a la fase de autoconocimiento?",
         "options": {
-            "A": "A la elaboración y comunicación de una recomendación individualizada sobre la opción o opciones más convenientes para el futuro formativo y profesional.",
-            "B": "A la coordinación con empresas para conocer las ofertas de empleo y perfiles solicitados.",
-            "C": "A la aplicación de ajustes en las pruebas de acceso a enseñanzas postobligatorias para alumnado con NEAE.",
-            "D": "A la planificación conjunta con el profesorado tutor de las actividades de orientación del grupo clase."
+            "A": "¿Qué valoro, qué me motiva y qué sé hacer?",
+            "B": "¿Qué posibilidades de formación tengo a mi alcance?",
+            "C": "¿Qué opción encaja mejor con la oferta laboral?",
+            "D": "¿Qué alternativas formativas puedo mantener abiertas?"
         },
         "correct": "A",
-        "justification": "La letra j) del artículo 7.2 define el consejo orientador como elaborar y comunicar una recomendación individualizada sobre la opción o las opciones más convenientes para el futuro formativo y profesional del alumnado."
+        "justification": "El autoconocimiento explora los valores, metas, intereses, motivaciones, capacidades y circunstancias personales. Las demás preguntas corresponden al conocimiento del entorno o a la toma de decisiones."
     },
     {
         "id": "PCE-T8-07",
         "num": 7,
-        "question": "Un estudiante de ESO duda entre cursar un ciclo de Formación Profesional u otra opción y quiere explorar qué ciclos existen. ¿Cuál de los siguientes recursos propuestos por el material está diseñado específicamente para ayudar a elegir un ciclo de FP?",
+        "question": "Marca la afirmación INCORRECTA sobre el artículo 7.1 de la Orden 10/2023 respecto a la orientación académica y profesional:",
         "options": {
-            "A": "El cuestionario Explora de TEA Ediciones.",
-            "B": "FPBide.",
-            "C": "El test de preferencias profesionales de Yuste.",
-            "D": "Ser persona y relacionarse I y II."
+            "A": "Busca potenciar la madurez vocacional a lo largo de la vida.",
+            "B": "Delega la decisión final exclusivamente en el equipo orientador.",
+            "C": "Persigue elecciones libres de sesgos, incluido el de género.",
+            "D": "Promueve la autoorientación del alumnado en sus decisiones."
         },
         "correct": "B",
-        "justification": "El material indica expresamente que FPBide ayuda a elegir un ciclo de Formación Profesional, mientras que Explora y el test de Yuste sirven para explorar preferencias y conocerse, y la obra de Manuel Segura se emplea para practicar habilidades en talleres."
+        "justification": "El objetivo del artículo 7.1 es que el propio alumnado combine autoconocimiento e información para tomar decisiones responsables y autónomas, no que el equipo orientador decida por él."
     },
     {
         "id": "PCE-T8-08",
         "num": 8,
-        "question": "Durante una sesión de tutoría, el docente pide al alumnado investigar qué trabajos existen actualmente y cuáles están apareciendo en el mercado laboral. ¿Cuál de los cinco contenidos del artículo 7.2, letra e) está trabajando?",
+        "question": "Un centro detecta estereotipos que disuaden a las chicas de cursar ciclos industriales y realiza actuaciones para combatirlos. ¿A qué actuación del artículo 7.2 corresponde?",
         "options": {
-            "A": "Oferta y contexto socioeconómico.",
-            "B": "Perfiles y modelos productivos.",
-            "C": "Empleo existente y emergente.",
-            "D": "Conocimiento de uno mismo."
+            "A": "Discriminación",
+            "B": "Prevención",
+            "C": "Red formativa",
+            "D": "Consejo orientador"
         },
-        "correct": "C",
-        "justification": "El contenido '4. Empleo existente y emergente' responde a la pregunta de orientación: '¿Qué trabajos hay ahora y cuáles están apareciendo?'."
+        "correct": "A",
+        "justification": "La actuación d) «Discriminación» consiste en combatir la discriminación y los estereotipos que condicionan tanto el desarrollo de intereses como la elección de estudios y profesiones."
     },
     {
         "id": "PCE-T8-09",
         "num": 9,
-        "question": "¿Qué contenido del artículo 7.2, letra e) aborda la pregunta '¿Qué se pide a quienes trabajan y cómo se organiza la producción?'?",
+        "question": "Cuando un instituto personaliza los itinerarios formativos de un alumno para evitar que abandone los estudios prematuramente, ¿qué actuación del artículo 7.2 está aplicando?",
         "options": {
-            "A": "Perfiles y modelos productivos.",
-            "B": "Estudios y profesiones.",
-            "C": "Oferta y contexto socioeconómico.",
-            "D": "Conocimiento de uno mismo."
+            "A": "Pruebas de acceso",
+            "B": "Centros del entorno",
+            "C": "Prevención",
+            "D": "Mundo laboral"
         },
-        "correct": "A",
-        "justification": "Dentro de los cinco contenidos del artículo 7.2, letra e), 'Perfiles y modelos productivos' se corresponde con la pregunta sobre qué se pide a quienes trabajan y cómo se organiza la producción."
+        "correct": "C",
+        "justification": "La actuación g) «Prevención» tiene como objetivo personalizar los itinerarios formativos para evitar el abandono escolar prematuro."
     },
     {
         "id": "PCE-T8-10",
         "num": 10,
-        "question": "Según la tabla de recursos del material, si un centro desea aplicar herramientas para explorar preferencias y favorecer el autoconocimiento del alumnado, ¿qué combinación de recursos se propone?",
+        "question": "¿En qué consiste la actuación denominada «Consejo orientador» dentro del artículo 7.2?",
         "options": {
-            "A": "FPBide y el portal Todo FP.",
-            "B": "Únicamente el Programa Escolar de Desarrollo Emocional del centro.",
-            "C": "El Manual de Educación Emocional para la ESO y Ser persona y relacionarse I y II.",
-            "D": "El test de Yuste, el cuestionario Explora de TEA Ediciones y los tests del programa Orienta de Julián Sábada."
+            "A": "En coordinar ofertas formales y no formales del entorno.",
+            "B": "En realizar ajustes en las pruebas de acceso postobligatorias.",
+            "C": "En planificar las actividades de tutoría del grupo clase.",
+            "D": "En emitir una recomendación individualizada sobre opciones formativas."
         },
         "correct": "D",
-        "justification": "Para la finalidad 'Explorar preferencias y conocerse', el material propone el Test de preferencias profesionales de Yuste, el cuestionario Explora de TEA Ediciones y los tests de autoconocimiento del programa Orienta de Julián Sábada."
+        "justification": "El consejo orientador (actuación j) consiste en elaborar y comunicar una recomendación individualizada sobre la opción o las opciones más convenientes para el futuro formativo y profesional del alumnado."
     },
     {
         "id": "PCE-T8-11",
         "num": 11,
-        "question": "En el planteamiento de la propuesta de Mónica Diz, ¿qué acciones integran la primera fase del proceso?",
+        "question": "Un instituto contacta con empresas locales y cámaras de comercio para conocer las ofertas de empleo y los perfiles más solicitados. ¿Qué actuación del artículo 7.2 desarrolla?",
         "options": {
-            "A": "Decidir y consensuar con la familia.",
-            "B": "Conocerse y desarrollar habilidades.",
-            "C": "Informarse y comparar opciones.",
-            "D": "Aplicar pruebas de acceso y derivar al mundo laboral."
+            "A": "Centros del entorno",
+            "B": "Mundo laboral",
+            "C": "Acción tutorial",
+            "D": "Familias"
         },
         "correct": "B",
-        "justification": "El glosario resume que Mónica Diz propone seis acciones en tres fases: conocerse y desarrollar habilidades; informarse y comparar; decidir y consensuar con la familia."
+        "justification": "La actuación m) «Mundo laboral» implica coordinarse con instituciones, entidades, agentes y empresas para conocer la producción, el contexto socioeconómico, las ofertas de empleo y los perfiles solicitados."
     },
     {
         "id": "PCE-T8-12",
         "num": 12,
-        "question": "Un departamento de orientación planifica una actividad para evitar el abandono prematuro personalizando los itinerarios formativos del alumnado. ¿A qué actuación del artículo 7.2 responde esta medida?",
+        "question": "Marca la afirmación CORRECTA sobre las actuaciones del artículo 7.2 en relación con las pruebas de acceso y el acompañamiento individual:",
         "options": {
-            "A": "Centros del entorno (letra l).",
-            "B": "Familias (letra h).",
-            "C": "Red formativa (letra n).",
-            "D": "Prevención (letra g)."
+            "A": "Las pruebas de acceso no admiten ajustes para alumnado con apoyo específico.",
+            "B": "La perspectiva de género solo se incorpora en la etapa de Bachillerato.",
+            "C": "La red formativa se limita exclusivamente a la enseñanza formal obligatoria.",
+            "D": "El acompañamiento individual prioriza a quien sufre desventaja o riesgo de abandono."
         },
         "correct": "D",
-        "justification": "El artículo 7.2, letra g) ('Prevención') consiste específicamente en personalizar itinerarios formativos para evitar el abandono prematuro."
+        "justification": "El acompañamiento individual (actuación f) prioriza al alumnado que necesita apoyo educativo específico, sufre desventaja social, cultural o económica o corre riesgo de abandono y exclusión social. Las demás opciones contradicen el artículo 7.2."
     },
     {
         "id": "PCE-T8-13",
         "num": 13,
-        "question": "¿Cuál es el objetivo de la actuación 'Red formativa' prevista en el artículo 7.2, letra n)?",
+        "question": "En el proceso de orientación académica y profesional, ¿cuál es la aportación principal del profesorado de materia?",
         "options": {
-            "A": "Evaluar el grado de madurez vocacional de todo el profesorado tutor del centro.",
-            "B": "Coordinar ofertas formales y no formales para alumnado con necesidades educativas especiales, en desventaja o en riesgo de abandono.",
-            "C": "Sustituir las enseñanzas obligatorias por talleres de educación emocional impartidos por empresas.",
-            "D": "Limitar el acceso a la formación complementaria únicamente al alumnado de Bachillerato."
+            "A": "Organizar en solitario las sesiones de evaluación psicopedagógica.",
+            "B": "Reconocer capacidades y vincular contenidos con profesiones concretas.",
+            "C": "Gestionar las ofertas de empleo con ayuntamientos y empresas.",
+            "D": "Elaborar en exclusiva el consejo orientador de cada curso."
         },
         "correct": "B",
-        "justification": "La letra n) ('Red formativa') implica coordinar ofertas formales y no formales para alumnado con necesidades educativas especiales, en desventaja o en riesgo de abandono, además de colaborar con centros que ofrecen formación complementaria."
+        "justification": "El profesorado reconoce capacidades en el aula y relaciona los aprendizajes de cada materia con tareas y profesiones concretas, dentro de una responsabilidad compartida."
     },
     {
         "id": "PCE-T8-14",
         "num": 14,
-        "question": "Según el material, ¿en qué contexto histórico y con qué finalidad inicial surgió la orientación educativa a comienzos del siglo XX?",
+        "question": "¿Qué agente externo de los mencionados para acercar el empleo al aula participa mediante ferias y visitas?",
         "options": {
-            "A": "A comienzos del siglo XX, impulsada por la Revolución Industrial, el crecimiento urbano y la necesidad de incorporar a los jóvenes al empleo.",
-            "B": "A mediados del siglo XX para atender exclusivamente el desarrollo emocional en Educación Infantil.",
-            "C": "A finales del siglo XX tras la publicación de la LOMLOE para prevenir el abandono escolar en la universidad.",
-            "D": "A comienzos del siglo XIX con el objetivo de sustituir la enseñanza académica por formación militar."
+            "A": "El Departamento de Orientación",
+            "B": "El equipo directivo",
+            "C": "El profesorado tutor",
+            "D": "La Cámara de Comercio"
         },
-        "correct": "A",
-        "justification": "El documento señala que el origen de la orientación educativa se sitúa a comienzos del siglo XX, impulsada inicialmente como orientación vocacional por la Revolución Industrial, el crecimiento de las ciudades y la necesidad de incorporar a los jóvenes al empleo."
+        "correct": "D",
+        "justification": "Entre los agentes externos que acercan el empleo al aula con ferias y visitas se citan LABORA, SEPE, agencias de empleo temporal, ayuntamientos y la Cámara de Comercio."
     },
     {
         "id": "PCE-T8-15",
         "num": 15,
-        "question": "¿Cómo definen Lucas y Carbonero (2003) y Vega y Alatrista (2022) las exigencias de la madurez vocacional?",
+        "question": "Al explorar las variables psicosociales que influyen en la elección, ¿en qué grupo se incluyen el autoconcepto, la autoestima y el locus de control?",
         "options": {
-            "A": "Implica elegir la primera opción laboral disponible sin analizar el entorno socioeconómico.",
-            "B": "Exige conocer opciones y analizar valores, intereses, metas, habilidades y circunstancias.",
-            "C": "Requiere exclusivamente obtener buenas calificaciones en las pruebas de acceso postobligatorias.",
-            "D": "Consiste en delegar la elección de estudios en los referentes de familias profesionales de FP."
+            "A": "Variables de personalidad",
+            "B": "Variables motivacionales",
+            "C": "Variables cognitivas",
+            "D": "Variables ambientales"
         },
-        "correct": "B",
-        "justification": "El glosario recoge que para Lucas y Carbonero (2003) y Vega y Alatrista (2022), la madurez vocacional exige conocer opciones y analizar valores, intereses, metas, habilidades y circunstancias."
+        "correct": "A",
+        "justification": "Las variables de personalidad abarcan el autoconcepto, la autoestima, el ajuste personal y el locus de control. Las cognitivas incluyen aptitudes y capacidad para decidir, y las motivacionales recogen preferencias y aspiraciones."
     },
     {
         "id": "PCE-T8-16",
         "num": 16,
-        "question": "Un orientador coordina reuniones con instituciones, entidades, agentes y empresas locales para conocer la producción, el contexto socioeconómico y los perfiles profesionales demandados. ¿Qué actuación del artículo 7.2 está desarrollando?",
+        "question": "Si en una tutoría se analizan las aptitudes, la capacidad para decidir y la percepción de las ocupaciones de un alumno, ¿qué grupo de variables psicosociales se está explorando?",
         "options": {
-            "A": "Familias (letra h).",
-            "B": "Acción tutorial (letra k).",
-            "C": "Mundo laboral (letra m).",
-            "D": "Pruebas de acceso (letra i)."
+            "A": "Personales y sociales",
+            "B": "Educativas",
+            "C": "Ambientales",
+            "D": "Cognitivas"
         },
-        "correct": "C",
-        "justification": "La actuación 'Mundo laboral' (letra m) consiste en coordinarse con instituciones, entidades, agentes y empresas para conocer la producción, el contexto socioeconómico, las ofertas de empleo y los perfiles solicitados."
+        "correct": "D",
+        "justification": "Las variables cognitivas comprenden las aptitudes, la capacidad para decidir y la percepción de las ocupaciones. Las educativas se centran en el rendimiento académico y los aprendizajes adquiridos."
     },
     {
         "id": "PCE-T8-17",
         "num": 17,
-        "question": "¿Qué rasgo caracteriza a la orientación académica y profesional según el glosario del tema?",
+        "question": "Marca la afirmación INCORRECTA sobre las variables psicosociales que intervienen en la orientación:",
         "options": {
-            "A": "Es una intervención puntual que se realiza únicamente al finalizar la Educación Secundaria Obligatoria.",
-            "B": "Es un servicio externo al centro dirigido exclusivamente al alumnado con discapacidad.",
-            "C": "Es una ayuda continua, planificada y sistemática para elegir estudios y profesiones que desarrolla la madurez vocacional.",
-            "D": "Es una asignatura obligatoria centrada en la memorización de convenios colectivos laborales."
+            "A": "Las motivacionales exploran preferencias, aspiraciones y expectativas.",
+            "B": "Las educativas abarcan el estatus socioeconómico y el desplazamiento.",
+            "C": "Las ambientales incluyen las condiciones que facilitan o limitan el acceso.",
+            "D": "Las personales y sociales contemplan las relaciones con la familia."
         },
-        "correct": "C",
-        "justification": "El glosario define la orientación académica y profesional como una ayuda continua, planificada y sistemática para elegir estudios y profesiones, orientada a desarrollar la madurez vocacional."
+        "correct": "B",
+        "justification": "Las variables educativas se refieren al rendimiento académico y los aprendizajes adquiridos. El estatus y las condiciones del entorno pertenecen a las variables ambientales."
     },
     {
         "id": "PCE-T8-18",
         "num": 18,
-        "question": "Una alumna con necesidades específicas de apoyo educativo (NEAE) va a presentarse a una prueba de acceso a enseñanzas postobligatorias. Según el artículo 7.2, letra i), ¿qué actuación corresponde?",
+        "question": "¿Cuál de los siguientes recursos se utiliza específicamente para ayudar al alumnado a elegir un ciclo de Formación Profesional?",
         "options": {
-            "A": "Eximirla de cualquier proceso de orientación y mantenerla sin información adicional.",
-            "B": "Limitar su elección de estudios a los talleres emocionales del centro.",
-            "C": "Sustituir el consejo orientador por una derivación automática a entidades empresariales.",
-            "D": "Aplicar medidas personalizadas y ajustes en el acceso a dichas enseñanzas."
+            "A": "FPBide",
+            "B": "WORKIN",
+            "C": "Euroguidance España",
+            "D": "Padlet de orientación"
         },
-        "correct": "D",
-        "justification": "La letra i) ('Pruebas de acceso') establece que se deben aplicar medidas personalizadas y ajustes en el acceso a enseñanzas postobligatorias al alumnado que precise apoyo educativo específico."
+        "correct": "A",
+        "justification": "FPBide es el recurso indicado para ayudar a elegir un ciclo de Formación Profesional. WORKIN apoya el empleo de personas con discapacidad y Euroguidance ofrece recursos generales a lo largo de la vida."
     },
     {
         "id": "PCE-T8-19",
         "num": 19,
-        "question": "En la 'Fase 2. Información al descubierto', ¿cómo trabaja el alumnado los estudios y profesiones cada curso?",
+        "question": "Un docente pide a su alumnado de Secundaria que investigue en profundidad una ocupación concreta y compare su ficha técnica con la de otra profesión antes de elegir. ¿Qué estrategia está aplicando?",
         "options": {
-            "A": "Memorizando de forma aislada un listado único de grados universitarios sin comparar alternativas.",
-            "B": "Tomando una decisión definitiva sin intervención de las familias ni revisión en cursos posteriores.",
-            "C": "Investigando estudios y profesiones y comparando alternativas con recursos variados, adaptados a su edad y nivel, y con ayuda de organismos del entorno.",
-            "D": "Realizando exclusivamente el test de preferencias de Yuste sin consultar fuentes de información externa."
+            "A": "Investigación de una profesión",
+            "B": "Consulta guiada",
+            "C": "Contacto directo",
+            "D": "Talleres de empleo"
         },
-        "correct": "C",
-        "justification": "En la Fase 2 ('Información al descubierto'), cada curso el alumnado investiga estudios y profesiones y compara alternativas con recursos variados, adaptados a su edad y nivel, y con la ayuda de organismos del entorno."
+        "correct": "A",
+        "justification": "La estrategia «Investigación de una profesión» consiste en preparar un profesiograma para estudiar una ocupación concreta y compararlo con el de otra antes de tomar una decisión."
     },
     {
         "id": "PCE-T8-20",
         "num": 20,
-        "question": "¿Con qué finalidad se incluye en la tabla de recursos el 'Manual de Educación Emocional para la ESO' de la Conselleria de Educación y 'Ser persona y relacionarse I y II' de Manuel Segura?",
+        "question": "En una sesión de clase, el alumnado practica entrevistas de trabajo, habilidades sociales y compara el emprendimiento con el empleo asalariado. ¿Qué estrategia de investigación y comparación se emplea?",
         "options": {
-            "A": "Explorar ciclos formativos de grado medio y superior.",
-            "B": "Elaborar el consejo orientador de acceso a la universidad.",
-            "C": "Evaluar ofertas de empleo y modelos productivos.",
-            "D": "Practicar habilidades en talleres."
+            "A": "Integración curricular",
+            "B": "Consulta guiada",
+            "C": "Contacto directo",
+            "D": "Talleres de empleo"
         },
         "correct": "D",
-        "justification": "Ambos recursos figuran en la tabla bajo la finalidad 'Practicar habilidades en talleres', junto con el Programa Escolar de Desarrollo Emocional del centro."
+        "justification": "Los talleres de empleo motivan para la búsqueda de trabajo, permiten practicar entrevistas, habilidades sociales y herramientas digitales, y comparan el emprendimiento con el empleo asalariado."
+    },
+    {
+        "id": "PCE-T8-21",
+        "num": 21,
+        "question": "¿En qué consiste la estrategia de «Contacto directo» dentro de la fase de información al descubierto?",
+        "options": {
+            "A": "Usar blogs, guías de salidas y páginas institucionales en el aula.",
+            "B": "Relacionar materias y habilidades en pequeños grupos cooperativos.",
+            "C": "Organizar jornadas, visitar centros e invitar a antiguos alumnos.",
+            "D": "Elaborar un profesiograma detallado de dos ocupaciones diferentes."
+        },
+        "correct": "C",
+        "justification": "El contacto directo consiste en organizar jornadas informativas o temáticas, visitar universidades, centros de FP u otros centros de estudios e invitar a antiguos alumnos."
+    },
+    {
+        "id": "PCE-T8-22",
+        "num": 22,
+        "question": "Marca la afirmación CORRECTA sobre los cinco contenidos de información para todo el alumnado establecidos en el artículo 7.2, letra e):",
+        "options": {
+            "A": "Excluyen el conocimiento de uno mismo al reservarlo para tutoría individual.",
+            "B": "Se centran únicamente en la oferta universitaria pública cercana.",
+            "C": "Evitan tratar los modelos productivos para no condicionar al alumnado.",
+            "D": "Abordan tanto el empleo existente como el emergente."
+        },
+        "correct": "D",
+        "justification": "Los cinco contenidos incluyen estudios y profesiones, conocimiento de uno mismo, oferta y contexto socioeconómico, empleo existente y emergente, y perfiles y modelos productivos."
+    },
+    {
+        "id": "PCE-T8-23",
+        "num": 23,
+        "question": "En el desarrollo de la orientación en Secundaria, ¿cuál es la secuencia correcta de las tres fases de trabajo?",
+        "options": {
+            "A": "Investigar opciones, priorizar con la familia y autoconocimiento.",
+            "B": "Priorizar opciones, investigar el entorno y autoconocimiento.",
+            "C": "Autoconocimiento, investigar opciones y consensuar con la familia.",
+            "D": "Autoconocimiento, fijar el consejo y evitar a la familia."
+        },
+        "correct": "C",
+        "justification": "En Secundaria se trabaja en tres fases ordenadas: primero se desarrolla el autoconocimiento, después se investigan y comparan las opciones, y finalmente se priorizan y se acuerdan con la familia."
+    },
+    {
+        "id": "PCE-T8-24",
+        "num": 24,
+        "question": "¿Qué recurso está orientado específicamente a apoyar a entidades sociales que promueven el empleo y las competencias profesionales de personas con discapacidad?",
+        "options": {
+            "A": "Elige tu ocupación",
+            "B": "FPBide",
+            "C": "WORKIN",
+            "D": "Explora"
+        },
+        "correct": "C",
+        "justification": "WORKIN es el recurso destinado a apoyar a entidades sociales que promueven el empleo y la mejora de las competencias profesionales de personas con discapacidad."
+    },
+    {
+        "id": "PCE-T8-25",
+        "num": 25,
+        "question": "Una alumna duda sobre qué bachillerato elegir porque cree que la ingeniería es «cosa de chicos». ¿Qué principio de la orientación académica y profesional se vulnera si el centro no interviene?",
+        "options": {
+            "A": "Integración curricular de materias",
+            "B": "Decisión libre de sesgos de género",
+            "C": "Consulta guiada de videofórums",
+            "D": "Evaluación de resultados probables"
+        },
+        "correct": "B",
+        "justification": "Uno de los principios básicos de la orientación es la autoorientación y la toma de decisiones libres de sesgos de género ni de otro tipo, combatiendo los estereotipos que condicionan los intereses."
+    },
+    {
+        "id": "PCE-T8-26",
+        "num": 26,
+        "question": "Marca la afirmación INCORRECTA sobre el papel de los distintos agentes en la orientación:",
+        "options": {
+            "A": "El alumnado es el protagonista de su propia decisión.",
+            "B": "El Departamento de Orientación asesora al profesorado y familias.",
+            "C": "Los tutores quedan excluidos de evaluar las actividades de orientación.",
+            "D": "Las familias influyen mediante sus expectativas, creencias y medios."
+        },
+        "correct": "C",
+        "justification": "Los tutores y tutoras colaboran activamente en la planificación, puesta en práctica y evaluación de las actividades de orientación con su grupo clase."
+    },
+    {
+        "id": "PCE-T8-27",
+        "num": 27,
+        "question": "Un docente relaciona los contenidos de Matemáticas en clase con las tareas que realizan un analista de datos y una arquitecta. ¿Qué estrategia está usando?",
+        "options": {
+            "A": "Contacto directo",
+            "B": "Taller de empleo",
+            "C": "Integración curricular",
+            "D": "Consejo orientador"
+        },
+        "correct": "C",
+        "justification": "La integración curricular consiste en relacionar materias, habilidades y profesiones para que el alumnado comprenda la vinculación entre el currículo y el mundo laboral."
+    },
+    {
+        "id": "PCE-T8-28",
+        "num": 28,
+        "question": "¿Cuál de las siguientes preguntas resulta adecuada para valorar la madurez vocacional de un estudiante?",
+        "options": {
+            "A": "¿Cuántas horas semanales dedicas a memorizar el temario?",
+            "B": "¿Por qué esta opción encaja contigo y qué otras has considerado?",
+            "C": "¿Qué profesión te han recomendado tus amigos más cercanos?",
+            "D": "¿Cuál es la nota media exacta que obtuviste el curso pasado?"
+        },
+        "correct": "B",
+        "justification": "Una forma de valorar la madurez vocacional es preguntar «¿Por qué esta opción encaja contigo y qué otras posibilidades has considerado?», ya que refleja autoconocimiento y análisis de alternativas."
+    },
+    {
+        "id": "PCE-T8-29",
+        "num": 29,
+        "question": "Marca la afirmación CORRECTA sobre la consulta guiada como estrategia de orientación:",
+        "options": {
+            "A": "Requiere exclusivamente visitas presenciales a empresas del entorno.",
+            "B": "Sustituye la intervención de las familias en la toma de decisiones.",
+            "C": "Emplea cuadernos, guías de salidas, videofórums y webs institucionales.",
+            "D": "Se aplica únicamente en la etapa de Educación Superior."
+        },
+        "correct": "C",
+        "justification": "La consulta guiada utiliza materiales como cuadernos del centro, presentaciones del D. O., guías de salidas profesionales, videofórums, blogs y páginas institucionales."
+    },
+    {
+        "id": "PCE-T8-30",
+        "num": 30,
+        "question": "Al iniciar un proceso de orientación con un estudiante en riesgo de exclusión social, ¿qué actuación prioritaria contempla la normativa?",
+        "options": {
+            "A": "Acompañamiento individual y coordinación de ofertas formales y no formales.",
+            "B": "Derivar al estudiante directamente fuera del sistema educativo.",
+            "C": "Aplicar exclusivamente cuestionarios estandarizados de personalidad.",
+            "D": "Omitir la información sobre salidas profesionales emergentes."
+        },
+        "correct": "A",
+        "justification": "El artículo 7.2 prioriza el acompañamiento individual (letra f) y la coordinación de la red formativa formal y no formal (letra n) para el alumnado en desventaja o en riesgo de abandono y exclusión."
     }
 ]

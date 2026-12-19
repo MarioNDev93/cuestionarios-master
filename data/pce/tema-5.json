@@ -2,261 +2,391 @@
     {
         "id": "PCE-T5-01",
         "num": 1,
-        "question": "¿Cuál es la principal diferencia entre la pedagogía indiferenciada y la pedagogía diferenciada?",
+        "question": "Si una alumna no puede leer una consigna escrita, pero la entiende al escucharla grabada, ¿qué principio del DUA se aplica?",
         "options": {
-            "A": "En la pedagogía indiferenciada todos hacen lo mismo al mismo tiempo y hay una sola vía para procesar información, mientras que la diferenciada personaliza el aprendizaje y ofrece distintas vías mediante el DUA.",
-            "B": "La pedagogía indiferenciada se basa exclusivamente en el trabajo cooperativo, mientras que la diferenciada prioriza el estudio individual.",
-            "C": "La pedagogía indiferenciada evalúa de forma continua durante todo el proceso, mientras que la diferenciada realiza una única prueba al final de la lección.",
-            "D": "En la pedagogía indiferenciada el docente parte de las fortalezas individuales del grupo, mientras que la diferenciada utiliza el libro de texto únicamente como material de apoyo."
+            "A": "Implicación",
+            "B": "Acción y expresión",
+            "C": "Representación",
+            "D": "Función ejecutiva"
         },
-        "correct": "A",
-        "justification": "La pedagogía indiferenciada exige que todos hagan lo mismo, del mismo modo y al mismo tiempo bajo una única definición de éxito, mientras que la diferenciada personaliza el aprendizaje y utiliza el DUA para ofrecer diversas vías de aprendizaje."
+        "correct": "C",
+        "justification": "Ofrecer una grabación para que la alumna escuche la información en lugar de leerla supone cambiar la forma de representación (cómo accede a la información). Si ella graba su respuesta, se cambia la acción y expresión."
     },
     {
         "id": "PCE-T5-02",
         "num": 2,
-        "question": "Según la definición recogida en el material de estudio, ¿qué rasgo caracteriza a la pedagogía indiferenciada respecto al ritmo y la evaluación?",
+        "question": "En el diseño de una tarea, ofrecer elección y autonomía al alumnado, e incorporar el juego, corresponde a la pauta:",
         "options": {
-            "A": "El alumnado marca su propio ritmo de trabajo y se evalúa su progreso de manera diagnóstica al inicio.",
-            "B": "Los intereses del grupo determinan el ritmo y la evaluación se centra en las relaciones sociales.",
-            "C": "El libro marca el ritmo de enseñanza y se evalúa al final de la lección para comprobar lo aprendido.",
-            "D": "Las altas expectativas docentes marcan el ritmo y se evalúa mediante múltiples vías de expresión."
+            "A": "Intereses e identidades",
+            "B": "Capacidad emocional",
+            "C": "Esfuerzo y constancia",
+            "D": "Estrategias"
         },
-        "correct": "C",
-        "justification": "En el esquema comparativo del tema se establece explícitamente que, en la pedagogía indiferenciada, el libro marca el ritmo y se evalúa al final de la lección para comprobar lo aprendido."
+        "correct": "A",
+        "justification": "La pauta de intereses e identidades (pauta 7 del DUA) incluye ofrecer elección y autonomía, dar valor y relevancia a lo que se hace, incorporar alegría y juego, y reducir sesgos y amenazas."
     },
     {
         "id": "PCE-T5-03",
         "num": 3,
-        "question": "¿Qué elementos define el concepto de diversidad en el contexto educativo analizado?",
+        "question": "Un docente decide permitir que un alumno grabe un audio en vez de redactar un ensayo. ¿Qué principio del DUA aplica?",
         "options": {
-            "A": "Únicamente las diferencias relativas a las capacidades físicas e intelectuales del alumnado que requieren apoyo específico.",
-            "B": "Las estrategias metodológicas que el docente diseña para homogeneizar los resultados de aprendizaje del aula.",
-            "C": "La clasificación administrativa del alumnado según su rendimiento académico y su lugar de procedencia geográfica.",
-            "D": "Los rasgos personales y grupales que compartimos y nos diferencian, implicando aceptación y respeto por diferencias como raza, sexo, nivel socioeconómico, edad o creencias."
+            "A": "Implicación",
+            "B": "Representación",
+            "C": "Acción y expresión",
+            "D": "Percepción"
         },
-        "correct": "D",
-        "justification": "El material define la diversidad como los rasgos personales y grupales que compartimos y los que nos diferencian, lo que implica aceptar y respetar diferencias de raza, etnia, sexo, orientación sexual, nivel socioeconómico, edad, capacidades físicas, religión, creencias políticas e ideologías."
+        "correct": "C",
+        "justification": "Variar las formas de responder o demostrar lo aprendido (como grabar un audio en lugar de escribir) corresponde al principio de acción y expresión."
     },
     {
         "id": "PCE-T5-04",
         "num": 4,
-        "question": "De acuerdo con Reina (2024), ¿cómo se define una actitud en el ámbito docente?",
+        "question": "Según los seis niveles de la taxonomía de Bloom, ¿qué nivel trabaja un alumno al juzgar si una medida resuelve dos dificultades y justificarlo?",
         "options": {
-            "A": "Como un conjunto de habilidades técnicas que permiten al profesorado gestionar el currículo de manera eficiente.",
-            "B": "Como una respuesta exclusivamente emocional e instintiva frente a los conflictos de convivencia en el aula.",
-            "C": "Como una idea con carga emocional que predispone a actuar de cierta manera ante situaciones sociales.",
-            "D": "Como una conducta observable que se adquiere únicamente mediante la experiencia profesional acumulada."
+            "A": "Analizar",
+            "B": "Crear",
+            "C": "Aplicar",
+            "D": "Evaluar"
         },
-        "correct": "C",
-        "justification": "Según Reina (2024), una actitud es una idea con carga emocional que predispone a actuar de determinada manera ante situaciones sociales."
+        "correct": "D",
+        "justification": "En el nivel de evaluar, el alumnado emite un juicio crítico y justifica su respuesta, como valorar si una acción resuelve ambas dificultades."
     },
     {
         "id": "PCE-T5-05",
         "num": 5,
-        "question": "¿Cuáles son los tres componentes que integran una actitud según Reina (2024)?",
+        "question": "Marca la INCORRECTA respecto al Diseño Universal para el Aprendizaje (DUA):",
         "options": {
-            "A": "Percepción, expresión y estrategia.",
-            "B": "Cognición, emoción y componente comportamental.",
-            "C": "Conocimiento, motivación y evaluación.",
-            "D": "Interés, esfuerzo y autorregulación."
+            "A": "Se basa en la neurociencia y la educación",
+            "B": "Ofrece distintas vías de aprendizaje",
+            "C": "Es una metodología específica de aula",
+            "D": "Se dirige a todo el alumnado"
         },
-        "correct": "B",
-        "justification": "Reina (2024) señala que los tres componentes de una actitud son la cognición (lo que pienso), la emoción (lo que siento ante esa idea) y el comportamental (cómo me predispongo a actuar)."
+        "correct": "C",
+        "justification": "El DUA no es una metodología, ni una adaptación curricular, ni una clasificación por estilos de aprendizaje, ni una lista de verificación. Orienta el diseño para todo el alumnado."
     },
     {
         "id": "PCE-T5-06",
         "num": 6,
-        "question": "Un docente piensa que la inclusión educativa es beneficiosa (componente A), siente entusiasmo al trabajar con grupos heterogéneos (componente B) y adapta sus materiales para facilitar la participación de todos (componente C). ¿A qué componentes corresponden A, B y C según Reina (2024)?",
+        "question": "Un centro organiza la distribución general de sus apoyos y las relaciones con el entorno sociocomunitario. ¿Qué nivel de respuesta es?",
         "options": {
-            "A": "A: emoción; B: cognición; C: comportamental.",
-            "B": "A: cognición; B: comportamental; C: emoción.",
-            "C": "A: comportamental; B: cognición; C: emoción.",
-            "D": "A: cognición; B: emoción; C: comportamental."
+            "A": "Nivel III",
+            "B": "Nivel II",
+            "C": "Nivel I",
+            "D": "Nivel IV"
         },
-        "correct": "D",
-        "justification": "Según Reina (2024), la cognición corresponde a lo que se piensa, la emoción a lo que se siente ante esa idea y el componente comportamental a cómo se predispone a actuar."
+        "correct": "C",
+        "justification": "El nivel I corresponde al centro y entorno, e incluye la planificación, gestión general, distribución de apoyos y relaciones con el entorno sociocomunitario."
     },
     {
         "id": "PCE-T5-07",
         "num": 7,
-        "question": "¿Qué característica fundamental define el funcionamiento de los cuatro niveles de respuesta educativa?",
+        "question": "¿A qué nivel de respuesta educativa pertenece un refuerzo programado para toda una clase?",
         "options": {
-            "A": "Son excluyentes y alternativos, por lo que aplicar un nivel superior implica abandonar las medidas del nivel anterior.",
-            "B": "Son progresivos y sumatorios, añadiendo apoyos más concretos sin perder las medidas generales previas cuando estas resultan insuficientes.",
-            "C": "Se aplican en orden inverso, comenzando por las medidas más específicas para después generalizarlas a todo el grupo.",
-            "D": "Tienen carácter estático y se asignan de forma definitiva al inicio de la etapa escolar sin posibilidad de modificación."
+            "A": "Nivel I",
+            "B": "Nivel II",
+            "C": "Nivel III",
+            "D": "Nivel IV"
         },
         "correct": "B",
-        "justification": "El material especifica que los cuatro niveles de respuesta educativa son progresivos y sumatorios: primero se diseñan medidas generales y, si son insuficientes, se añaden apoyos más concretos sin perder los anteriores."
+        "justification": "El nivel II se dirige al grupo-clase. Si el refuerzo se programa para todo el grupo es nivel II; si alguien precisa refuerzo ordinario adicional es nivel III."
     },
     {
         "id": "PCE-T5-08",
         "num": 8,
-        "question": "Dentro de las pautas del Diseño Universal para el Aprendizaje (DUA), ¿qué opciones de diseño orienta la Pauta 1 (Percepción)?",
+        "question": "Un alumno en riesgo temporal de exclusión por enfermedad recibe apoyos ordinarios fuera del centro. ¿Qué nivel de respuesta es?",
         "options": {
-            "A": "Personalizar la presentación, ofrecer varias vías de percepción y representar de forma auténtica distintas identidades y perspectivas.",
-            "B": "Aclarar léxico, símbolos y estructuras, facilitando la lectura de textos y la notación matemática.",
-            "C": "Variar y valorar las formas de responder, orientarse y moverse, asegurando el acceso a tecnologías de asistencia.",
-            "D": "Fijar metas con sentido, planificar y anticipar retos, y supervisar el progreso del aprendizaje."
+            "A": "Nivel I",
+            "B": "Nivel III",
+            "C": "Nivel II",
+            "D": "Nivel IV"
         },
-        "correct": "A",
-        "justification": "La Pauta 1 (Percepción) orienta decisiones para personalizar la presentación, ofrecer varias vías de percepción y representar de forma auténtica distintas identidades y perspectivas."
+        "correct": "B",
+        "justification": "La continuidad educativa mediante apoyos ordinarios transitorios en contextos externos (por enfermedad, desprotección o medidas judiciales) forma parte del nivel III."
     },
     {
         "id": "PCE-T5-09",
         "num": 9,
-        "question": "Si un docente decide aclarar el léxico y la notación matemática, respetar idiomas y dialectos y revisar sesgos del lenguaje, ¿qué pauta del DUA está aplicando?",
+        "question": "¿Qué diferencia esencial existe entre el nivel III y el nivel IV de respuesta educativa?",
         "options": {
-            "A": "Pauta 1 · Percepción.",
-            "B": "Pauta 3 · Conocimientos.",
-            "C": "Pauta 2 · Idioma y símbolos.",
-            "D": "Pauta 5 · Expresión y comunicación."
+            "A": "El III es ordinario adicional y el IV especializado",
+            "B": "El III es de centro y el IV es de aula",
+            "C": "El III requiere informe y el IV no lo precisa",
+            "D": "El III usa PAP y el IV solo utiliza el PAM"
         },
-        "correct": "C",
-        "justification": "La Pauta 2 (Idioma y símbolos) incluye aclarar léxico, símbolos y estructuras, facilitar la lectura de textos y notación matemática, respetar idiomas y dialectos, revisar sesgos del lenguaje e ilustrar de varias formas."
+        "correct": "A",
+        "justification": "El nivel III comprende apoyos ordinarios adicionales, mientras que el nivel IV incluye medidas extraordinarias y apoyos especializados adicionales para alumnado con NEAE."
     },
     {
         "id": "PCE-T5-10",
         "num": 10,
-        "question": "¿Cuál es el propósito principal de la Pauta 3 del DUA (Conocimientos)?",
+        "question": "Marca la CORRECTA respecto al plan de actuación personalizado (PAP):",
         "options": {
-            "A": "Ofrecer elección y autonomía al alumnado, incorporando alegría y juego y reduciendo distracciones.",
-            "B": "Conectar lo previo y lo nuevo, destacar patrones y relaciones, admitir varias formas de conocer y transferir lo aprendido.",
-            "C": "Combinar medios para comunicar y herramientas para construir, graduando el apoyo al practicar y actuar.",
-            "D": "Reconocer expectativas, creencias y motivaciones, cultivando la empatía y prácticas reconfortantes."
+            "A": "Es un documento de centro incluido en el PAM",
+            "B": "Tiene carácter anual y se evalúa cada trimestre",
+            "C": "Tener un PAP implica obligatoriamente tener ACIS",
+            "D": "Lo autoriza únicamente el equipo docente"
         },
         "correct": "B",
-        "justification": "La Pauta 3 (Conocimientos) orienta a conectar los conocimientos previos con los nuevos, destacar patrones, rasgos, ideas y relaciones, admitir varias formas de conocer y crear significado, y transferir y generalizar lo aprendido."
+        "justification": "El PAP organiza la respuesta individualizada propuesta en el informe sociopsicopedagógico, tiene vigencia anual y se evalúa trimestralmente. Puede incluir una ACIS u otras medidas, como enriquecimiento curricular."
     },
     {
         "id": "PCE-T5-11",
         "num": 11,
-        "question": "¿Qué diferencia las decisiones de diseño de la Pauta 4 (Interacción) frente a las de la Pauta 5 (Expresión y comunicación) en el DUA?",
+        "question": "¿Qué requisito curricular se exige para aplicar una adaptación curricular individual significativa (ACIS)?",
         "options": {
-            "A": "La Pauta 4 aborda la regulación emocional y la empatía, mientras que la Pauta 5 regula la fijación de metas y la planificación de recursos.",
-            "B": "La Pauta 4 se centra en variar las formas de responder, orientarse y acceder a tecnologías de asistencia, mientras que la Pauta 5 se enfoca en combinar medios para comunicar, herramientas para crear y graduar el apoyo al practicar.",
-            "C": "La Pauta 4 se ocupa de aclarar la notación matemática y los dialectos, mientras que la Pauta 5 personaliza la presentación visual de los contenidos.",
-            "D": "La Pauta 4 promueve la interdependencia y el aprendizaje colectivo, mientras que la Pauta 5 busca reducir amenazas y distracciones en el entorno."
+            "A": "Tener únicamente apoyo ordinario",
+            "B": "Un desfase de al menos un curso",
+            "C": "Un desfase de dos cursos o más",
+            "D": "Estar en un programa de nivel III"
         },
-        "correct": "B",
-        "justification": "Según la tabla de pautas del DUA, la Pauta 4 (Interacción) orienta a variar las formas de responder, orientarse y moverse y asegurar el acceso a materiales y tecnologías de asistencia; la Pauta 5 (Expresión y comunicación) combina medios para comunicar y herramientas para construir y crear, además de graduar el apoyo."
+        "correct": "C",
+        "justification": "La ACIS es una medida extraordinaria de nivel IV que requiere un desfase curricular de dos cursos o más, se actualiza al empezar cada curso y la autoriza la dirección con informe favorable."
     },
     {
         "id": "PCE-T5-12",
         "num": 12,
-        "question": "¿Qué acciones corresponden a la Pauta 6 del DUA (Estrategias)?",
+        "question": "Un programa formativo de cualificación básica adaptado a personas con NEE derivadas de discapacidad corresponde al:",
         "options": {
-            "A": "Fijar metas con sentido, planificar y anticipar retos, organizar información y recursos, supervisar el progreso y cuestionar prácticas excluyentes.",
-            "B": "Ofrecer elección y autonomía, dando valor, relevancia y autenticidad a las tareas realizadas.",
-            "C": "Aclarar las metas, ajustar el reto y el apoyo, y dar comentarios que orienten la acción.",
-            "D": "Ilustrar de varias formas los conceptos y facilitar la lectura de textos complejos."
+            "A": "Nivel IV",
+            "B": "Nivel II",
+            "C": "Nivel III",
+            "D": "Nivel I"
         },
         "correct": "A",
-        "justification": "La Pauta 6 (Estrategias) recoge exactamente las opciones de fijar metas con sentido, planificar y anticipar retos, organizar información y recursos, supervisar el progreso y cuestionar prácticas excluyentes."
+        "justification": "En los programas formativos de cualificación básica, la modalidad ordinaria es de nivel III y la adaptada a personas con NEE derivadas de discapacidad es de nivel IV."
     },
     {
         "id": "PCE-T5-13",
         "num": 13,
-        "question": "Un profesor quiere fomentar la motivación inicial de su alumnado ofreciendo opciones de elección, dando relevancia auténtica a las actividades, incorporando el juego y reduciendo amenazas o distracciones. ¿Qué pauta del DUA está implementando?",
+        "question": "¿Qué documento planifica las actuaciones del nivel I de respuesta educativa?",
         "options": {
-            "A": "Pauta 6 · Estrategias.",
-            "B": "Pauta 9 · Capacidad emocional.",
-            "C": "Pauta 8 · Esfuerzo y constancia.",
-            "D": "Pauta 7 · Intereses e identidades."
+            "A": "Plan de actuación personalizado",
+            "B": "Plan de atención a la diversidad",
+            "C": "Informe sociopsicopedagógico",
+            "D": "Proyecto educativo de centro"
         },
         "correct": "D",
-        "justification": "La Pauta 7 (Intereses e identidades) incluye ofrecer elección y autonomía, dar valor, relevancia y autenticidad a lo que se hace, incorporar alegría y juego, y reducir sesgos, amenazas y distracciones."
+        "justification": "Las medidas de nivel I (centro y entorno) se concretan en el proyecto educativo de centro (PEC) y en el plan de actuación para la mejora (PAM)."
     },
     {
         "id": "PCE-T5-14",
         "num": 14,
-        "question": "¿Qué elementos se incluyen dentro de la Pauta 8 del DUA (Esfuerzo y constancia)?",
+        "question": "Marca la INCORRECTA sobre el personal especializado en inclusión educativa:",
         "options": {
-            "A": "Reconocer expectativas propias, tomar conciencia de uno mismo y reflexionar individualmente y en grupo.",
-            "B": "Aclarar las metas, ajustar reto y apoyo, promover colaboración e interdependencia, crear comunidad y dar comentarios que orienten la acción.",
-            "C": "Representar de forma auténtica distintas identidades y personalizar la presentación de los materiales.",
-            "D": "Revisar sesgos sobre las formas de expresarse y combinar herramientas para componer y crear."
+            "A": "Pedagogía Terapéutica es personal docente",
+            "B": "Audición y Lenguaje es personal docente",
+            "C": "Fisioterapia es personal no docente",
+            "D": "Intérprete de signos es personal docente"
         },
-        "correct": "B",
-        "justification": "La Pauta 8 (Esfuerzo y constancia) orienta a aclarar las metas, ajustar reto y apoyo, promover colaboración, interdependencia y aprendizaje colectivo, crear comunidad y pertenencia, y dar comentarios que orienten la acción."
+        "correct": "D",
+        "justification": "El personal especializado docente comprende Pedagogía Terapéutica y Audición y Lenguaje. El intérprete de lengua de signos, Fisioterapia y el educador de Educación Especial son personal no docente."
     },
     {
         "id": "PCE-T5-15",
         "num": 15,
-        "question": "Cuando en el diseño de una unidad didáctica se busca que el alumnado reconozca sus expectativas y motivaciones, tome conciencia de sí mismo y de los demás, y cultive la empatía y prácticas reconfortantes, ¿qué pauta del DUA se está trabajando?",
+        "question": "Un alumno tiene dificultades de motricidad y pulsa teclas sin querer. ¿Qué recurso le ayuda a evitar pulsaciones involuntarias?",
         "options": {
-            "A": "Pauta 7 · Intereses e identidades.",
-            "B": "Pauta 8 · Esfuerzo y constancia.",
-            "C": "Pauta 3 · Conocimientos.",
-            "D": "Pauta 9 · Capacidad emocional."
+            "A": "Carcasa de teclado",
+            "B": "Escáner OCR",
+            "C": "Lupa de línea",
+            "D": "Horno Zy-Fuse"
         },
-        "correct": "D",
-        "justification": "La Pauta 9 (Capacidad emocional) abarca reconocer expectativas, creencias y motivaciones, tomar conciencia de uno mismo y de los demás, reflexionar individualmente y en grupo, y cultivar la empatía y prácticas reconfortantes."
+        "correct": "A",
+        "justification": "La carcasa de teclado separa las teclas mediante orificios, lo que ayuda a manejar el ordenador y evitar pulsaciones involuntarias."
     },
     {
         "id": "PCE-T5-16",
         "num": 16,
-        "question": "En un instituto se detecta que las medidas generales diseñadas para todo el grupo clase no bastan para atender las necesidades de un estudiante concreto. Según la lógica de los cuatro niveles de respuesta educativa, ¿cómo debe proceder el equipo docente?",
+        "question": "¿Cuál de estos recursos permite explorar materiales mediante el tacto obteniendo copias en relieve?",
         "options": {
-            "A": "Sustituir las medidas generales por medidas individualizadas, dejando de aplicar las primeras con ese estudiante.",
-            "B": "Aplicar directamente el cuarto nivel de respuesta educativa durante un trimestre para comprobar su eficacia.",
-            "C": "Añadir apoyos más concretos de un nivel superior manteniendo vigentes las medidas generales ya establecidas.",
-            "D": "Mantener únicamente las medidas generales pero reduciendo el nivel de exigencia y expectativas sobre el alumno."
+            "A": "Horno Zy-Fuse",
+            "B": "Lector de pantalla JAWS",
+            "C": "Magnificador ZoomText",
+            "D": "Ratón de cabeza"
         },
-        "correct": "C",
-        "justification": "Dado que los niveles de respuesta educativa son progresivos y sumatorios, cuando las medidas generales son insuficientes se añaden apoyos más concretos sin perder los anteriores."
+        "correct": "A",
+        "justification": "El horno Zy-Fuse, junto con el Thermoform y la impresión 3D, se utiliza para realizar copias en relieve que permiten explorar la información mediante el tacto."
     },
     {
         "id": "PCE-T5-17",
         "num": 17,
-        "question": "¿Cuál de las siguientes prácticas refleja el enfoque de la pedagogía diferenciada frente a la indiferenciada?",
+        "question": "Si una estudiante utiliza un puntero sujeto a la cabeza para pulsar las teclas del ordenador, ¿qué recurso emplea?",
         "options": {
-            "A": "Partir de las fortalezas del alumnado, mantener altas expectativas y fomentar la autonomía y el respeto mutuo para crear aulas seguras.",
-            "B": "Establecer una única forma de expresar lo aprendido para garantizar que todos sean evaluados bajo el mismo criterio homogéneo.",
-            "C": "Utilizar exclusivamente el ritmo marcado por el libro de texto para asegurar que se cubren todos los contenidos al mismo tiempo.",
-            "D": "Concentrar toda la evaluación al finalizar cada lección para verificar únicamente la retención de información."
+            "A": "Varilla de boca",
+            "B": "Ratón de bola",
+            "C": "Pasador de páginas",
+            "D": "Licornio"
         },
-        "correct": "A",
-        "justification": "La pedagogía diferenciada personaliza el aprendizaje, favorece la autonomía, la competencia y las relaciones sociales, mantiene altas expectativas partiendo de las fortalezas y promueve el cuidado y el respeto mutuo."
+        "correct": "D",
+        "justification": "El licornio es un puntero sujeto a la cabeza para pulsar teclas. En cambio, la varilla bucal se sostiene con la boca."
     },
     {
         "id": "PCE-T5-18",
         "num": 18,
-        "question": "¿Qué relación establece el material entre la pedagogía y el conocimiento que el docente debe tener de su grupo?",
+        "question": "¿Qué recurso de apoyo permite ampliar el contenido visual de la pantalla para ver mejor el texto?",
         "options": {
-            "A": "La pedagogía se limita al dominio teórico de la materia, sin requerir el análisis de las características individuales del grupo.",
-            "B": "El conocimiento de los intereses del alumnado solo es necesario en la pedagogía indiferenciada para seleccionar un único libro de texto.",
-            "C": "Para conectar cómo enseña con cómo aprende su grupo, el docente necesita competencias profesionales y conocer los intereses, fortalezas y necesidades de cada estudiante.",
-            "D": "Conocer las necesidades individuales sirve principalmente para reducir las expectativas académicas hacia el alumnado con dificultades."
+            "A": "Software de dictado",
+            "B": "Línea braille",
+            "C": "Escáner OCR",
+            "D": "Magnificador ZoomText"
         },
-        "correct": "C",
-        "justification": "El tema indica que la pedagogía estudia la educación y la enseñanza, y que para conectar cómo enseña con cómo aprende su grupo, el docente necesita competencias profesionales y conocer los intereses, fortalezas y necesidades de cada estudiante para proponer retos a todos."
+        "correct": "D",
+        "justification": "El magnificador de pantalla (como ZoomText) es un recurso pensado para ver o seguir el texto ampliando la imagen en pantalla."
     },
     {
         "id": "PCE-T5-19",
         "num": 19,
-        "question": "Entre las siguientes opciones de diseño del DUA, ¿cuál pertenece específicamente a la Pauta 5 (Expresión y comunicación) y no a la Pauta 6 (Estrategias)?",
+        "question": "¿Qué concepto engloba a las necesidades educativas especiales (NEE) junto con otros supuestos como altas capacidades o incorporación tardía?",
         "options": {
-            "A": "Fijar metas con sentido para orientar el aprendizaje autónomo.",
-            "B": "Organizar información y recursos, y supervisar el progreso del alumnado.",
-            "C": "Planificar y anticipar retos, y cuestionar prácticas excluyentes.",
-            "D": "Graduar el apoyo al practicar y actuar, y revisar sesgos sobre las formas de expresarse."
+            "A": "NEAE",
+            "B": "ACIS",
+            "C": "PAP",
+            "D": "DUA"
         },
-        "correct": "D",
-        "justification": "Graduar el apoyo al practicar y actuar y revisar sesgos sobre las formas de expresarse son opciones de diseño de la Pauta 5 (Expresión y comunicación), mientras que las otras opciones corresponden a la Pauta 6 (Estrategias)."
+        "correct": "A",
+        "justification": "Las necesidades educativas especiales (NEE) son uno de los supuestos que forman parte de las necesidades específicas de apoyo educativo (NEAE)."
     },
     {
         "id": "PCE-T5-20",
         "num": 20,
-        "question": "¿Qué función cumple el Diseño Universal para el Aprendizaje (DUA) dentro de la pedagogía diferenciada?",
+        "question": "Si un docente aclara léxico, símbolos y estructuras y respeta los distintos idiomas y dialectos, ¿qué pauta del DUA trabaja?",
         "options": {
-            "A": "Ofrecer distintas vías de aprendizaje para atender la diversidad del aula.",
-            "B": "Establecer un ritmo único de aprendizaje dirigido por el manual escolar.",
-            "C": "Limitar las formas de expresión del alumnado a una única vía estandarizada.",
-            "D": "Sustituir la evaluación continua por una única prueba sumativa final."
+            "A": "Percepción",
+            "B": "Idioma y símbolos",
+            "C": "Conocimientos",
+            "D": "Interacción"
+        },
+        "correct": "B",
+        "justification": "La pauta 2 (Idioma y símbolos) incluye aclarar léxico, símbolos y estructuras, facilitar la lectura de textos y notación matemática, y respetar idiomas y dialectos."
+    },
+    {
+        "id": "PCE-T5-21",
+        "num": 21,
+        "question": "Conectar lo previo con lo nuevo y destacar patrones, ideas y relaciones corresponde a la pauta del DUA:",
+        "options": {
+            "A": "Esfuerzo y constancia",
+            "B": "Estrategias",
+            "C": "Expresión y comunicación",
+            "D": "Conocimientos"
+        },
+        "correct": "D",
+        "justification": "La pauta 3 (Conocimientos) orienta a conectar los aprendizajes previos con los nuevos, destacar patrones y relaciones, y transferir lo aprendido."
+    },
+    {
+        "id": "PCE-T5-22",
+        "num": 22,
+        "question": "En la taxonomía de Bloom, ¿qué nivel se trabaja al separar la dificultad de entender una consigna de la de redactar la respuesta?",
+        "options": {
+            "A": "Comprender",
+            "B": "Analizar",
+            "C": "Aplicar",
+            "D": "Evaluar"
+        },
+        "correct": "B",
+        "justification": "Analizar implica descomponer el problema en partes diferenciadas, como distinguir la barrera de comprensión de la barrera de expresión escrita."
+    },
+    {
+        "id": "PCE-T5-23",
+        "num": 23,
+        "question": "Marca la INCORRECTA respecto a las medidas extraordinarias o de flexibilización:",
+        "options": {
+            "A": "La permanencia excepcional es de nivel III",
+            "B": "La prórroga por NEE es de nivel IV",
+            "C": "Avanzar por altas capacidades es de nivel IV",
+            "D": "La flexibilización por incorporación tardía es de nivel IV"
+        },
+        "correct": "D",
+        "justification": "La flexibilización por incorporación tardía es una medida de nivel III, mientras que avanzar de curso por altas capacidades o ampliar un ciclo de FP son de nivel IV."
+    },
+    {
+        "id": "PCE-T5-24",
+        "num": 24,
+        "question": "¿Cuál es la finalidad de los programas de permanencia excepcional y prórroga?",
+        "options": {
+            "A": "La prórroga es en nivel III antes de repetir",
+            "B": "Ambas se aplican solo en educación infantil",
+            "C": "La permanencia es repetición excepcional en III",
+            "D": "La prórroga no requiere tener NEE"
+        },
+        "correct": "C",
+        "justification": "La permanencia es una repetición excepcional situada en el nivel III, mientras que la prórroga (nivel IV) prolonga la escolarización por NEE tras agotar la permanencia."
+    },
+    {
+        "id": "PCE-T5-25",
+        "num": 25,
+        "question": "Marca la CORRECTA sobre los niveles de respuesta educativa:",
+        "options": {
+            "A": "La respuesta es progresiva y sumatoria",
+            "B": "Los niveles son excluyentes entre sí",
+            "C": "Al añadir apoyos de nivel IV se quitan los de nivel II",
+            "D": "El nivel III sustituye al nivel I"
         },
         "correct": "A",
-        "justification": "En la comparación entre pedagogía indiferenciada y diferenciada, se señala explícitamente que mientras la primera ofrece una sola vía para recibir, procesar y expresar información, en la pedagogía diferenciada el DUA ofrece distintas vías de aprendizaje."
+        "justification": "La respuesta educativa es progresiva y sumatoria: las medidas de centro (nivel I) y de aula (nivel II) se mantienen cuando se añaden apoyos ordinarios o especializados."
+    },
+    {
+        "id": "PCE-T5-26",
+        "num": 26,
+        "question": "¿Qué medida corresponde al nivel III para atender el riesgo de exclusión y el absentismo en la ESO?",
+        "options": {
+            "A": "PAC",
+            "B": "ACIS",
+            "C": "PAP",
+            "D": "Prórroga"
+        },
+        "correct": "A",
+        "justification": "El programa de aula compartida (PAC), junto con PMAR (3.º ESO) y PR (4.º ESO), son medidas de nivel III. El PAC atiende el riesgo de exclusión y el absentismo en ESO."
+    },
+    {
+        "id": "PCE-T5-27",
+        "num": 27,
+        "question": "Marca la CORRECTA sobre la evaluación en el marco de la inclusión educativa:",
+        "options": {
+            "A": "Solo existe una definición válida de éxito",
+            "B": "Todo el alumnado debe trabajar los seis niveles de Bloom",
+            "C": "Los alumnos con NEE no trabajan niveles superiores",
+            "D": "La ACIS no afecta a los criterios de promoción"
+        },
+        "correct": "B",
+        "justification": "Todo el alumnado debe trabajar los seis niveles de la taxonomía de Bloom (desde memorizar hasta crear), con los apoyos que precise. Además, la ACIS sí fija criterios para evaluar y decidir la promoción."
+    },
+    {
+        "id": "PCE-T5-28",
+        "num": 28,
+        "question": "Un docente ajusta el reto y el apoyo, promueve la colaboración y da comentarios que orientan la acción. ¿Qué pauta del DUA aplica?",
+        "options": {
+            "A": "Capacidad emocional",
+            "B": "Intereses e identidades",
+            "C": "Esfuerzo y constancia",
+            "D": "Expresión y comunicación"
+        },
+        "correct": "C",
+        "justification": "La pauta 8 (Esfuerzo y constancia) incluye aclarar las metas, ajustar reto y apoyo, promover colaboración y comunidad, y ofrecer comentarios orientadores."
+    },
+    {
+        "id": "PCE-T5-29",
+        "num": 29,
+        "question": "¿En qué documento se concretan las medidas de nivel IV tras la evaluación sociopsicopedagógica?",
+        "options": {
+            "A": "Plan de igualdad y convivencia",
+            "B": "Plan de actuación personalizado",
+            "C": "Proyecto educativo de centro",
+            "D": "Plan de acción tutorial"
+        },
+        "correct": "B",
+        "justification": "En el nivel IV son preceptivos la evaluación y el informe sociopsicopedagógico, y el plan de actuación personalizado (PAP) concreta la respuesta propuesta en dicho informe."
+    },
+    {
+        "id": "PCE-T5-30",
+        "num": 30,
+        "question": "¿Cuál es la relación exacta entre el informe sociopsicopedagógico, el PAP y la ACIS?",
+        "options": {
+            "A": "El PAP propone, la ACIS organiza y el informe adapta",
+            "B": "La ACIS propone, el informe organiza y el PAP adapta",
+            "C": "El informe propone, el PAP organiza y la ACIS adapta",
+            "D": "El informe adapta, la ACIS propone y el PAP evalúa"
+        },
+        "correct": "C",
+        "justification": "El informe sociopsicopedagógico propone la respuesta, el plan de actuación personalizado (PAP) la organiza y la adaptación curricular individual significativa (ACIS) adapta el currículo."
     }
 ]

@@ -2,261 +2,391 @@
     {
         "id": "PCE-T2-01",
         "num": 1,
-        "question": "Desde el enfoque sistémico aplicado al centro educativo, ¿cuál de los siguientes ámbitos se encarga específicamente de la organización documental, económica y de gestión?",
+        "question": "Si una decisión administrativa sobre presupuestos altera la disponibilidad de recursos para impartir clase, ¿qué característica del centro educativo se refleja?",
         "options": {
-            "A": "El ámbito administrativo",
-            "B": "El ámbito de gobierno",
-            "C": "El ámbito pedagógico",
-            "D": "El ámbito humano y de servicios"
+            "A": "El enfoque sistémico",
+            "B": "La autonomía de gestión",
+            "C": "El liderazgo positivo",
+            "D": "La estructura unipersonal"
         },
         "correct": "A",
-        "justification": "Dentro de los subsistemas que interactúan permanentemente en el centro educativo, el ámbito administrativo comprende la organización documental, económica y de gestión, mientras que el de gobierno atiende la dirección institucional, el pedagógico la enseñanza y el humano las personas y apoyos."
+        "justification": "Desde el enfoque sistémico, el centro funciona como un sistema donde los ámbitos de gobierno, pedagógico, administrativo y humano/de servicios interactúan permanentemente, de modo que una decisión administrativa afecta a la enseñanza."
     },
     {
         "id": "PCE-T2-02",
         "num": 2,
-        "question": "¿Qué característica define al liderazgo positivo en un centro educativo según el material de estudio?",
+        "question": "¿Cuál de los siguientes ámbitos NO forma parte de los cuatro subsistemas que interactúan permanentemente en un centro educativo?",
         "options": {
-            "A": "Ejercer exclusivamente la potestad disciplinaria y el control administrativo sobre el personal adscrito",
-            "B": "Delegar la totalidad de las decisiones pedagógicas y organizativas en los órganos unipersonales",
-            "C": "Movilizar a la comunidad educativa y coordinar sus esfuerzos para lograr objetivos comunes",
-            "D": "Sustituir las directrices de la Administración educativa por criterios internos de autogestión"
+            "A": "Gobierno",
+            "B": "Pedagógico",
+            "C": "Legislativo",
+            "D": "Administrativo"
         },
         "correct": "C",
-        "justification": "Se habla de liderazgo positivo cuando se moviliza a la comunidad educativa para alcanzar objetivos comunes, lo cual no consiste únicamente en dirigir, sino en coordinar los esfuerzos del resto de la comunidad."
+        "justification": "Los cuatro ámbitos que se relacionan de forma permanente en el sistema del centro educativo son el de gobierno, el pedagógico, el administrativo y el humano/de servicios, no el legislativo."
     },
     {
         "id": "PCE-T2-03",
         "num": 3,
-        "question": "Para ejercer su autonomía pedagógica, de organización y de gestión, los centros docentes públicos se dotan de tres instrumentos básicos. ¿Cuáles son?",
+        "question": "Si un centro educativo desea concretar sus principios, prioridades y criterios pedagógicos compartidos, ¿qué instrumento de autonomía debe utilizar?",
         "options": {
-            "A": "El Proyecto educativo de centro (PEC), el Proyecto de gestión y las Normas de organización y funcionamiento (NOF)",
-            "B": "La Programación general anual (PGA), el Plan de actuación para la mejora (PAM) y la Memoria final de curso",
-            "C": "El Decreto de equidad e inclusión, la Concreción curricular y el Plan de igualdad y convivencia",
-            "D": "El Proyecto lingüístico, las Programaciones didácticas y el Presupuesto aprobado por el Consejo Escolar"
+            "A": "Normas de organización y funcionamiento",
+            "B": "Proyecto de gestión",
+            "C": "Proyecto educativo de centro",
+            "D": "Programación general anual"
         },
-        "correct": "A",
-        "justification": "Para ejercer su autonomía en las dimensiones pedagógica, organizativa y de gestión, los centros docentes públicos disponen de tres instrumentos básicos: el Proyecto educativo de centro (PEC), el Proyecto de gestión y las Normas de organización y funcionamiento (NOF)."
+        "correct": "C",
+        "justification": "El Proyecto Educativo de Centro (PEC) es el instrumento básico de autonomía que fija los principios, prioridades y criterios pedagógicos compartidos. El proyecto de gestión ordena recursos y las NOF concretan las reglas organizativas."
     },
     {
         "id": "PCE-T2-04",
         "num": 4,
-        "question": "¿Cuál es la relación correcta entre los documentos de planificación del centro y su función principal?",
+        "question": "Respecto a la autonomía de los centros docentes públicos, marca la INCORRECTA:",
         "options": {
-            "A": "El PAM fija las reglas organizativas y de funcionamiento, mientras que las NOF concretan las intervenciones de mejora del curso",
-            "B": "La memoria final establece las directrices previas del curso y el PAM realiza la autoevaluación posterior de la práctica docente",
-            "C": "El Proyecto de gestión define el currículo y los criterios pedagógicos, mientras que el PEC ordena únicamente el régimen económico",
-            "D": "El PEC vertebra las decisiones y prioridades del centro, el PAM concreta las intervenciones de mejora y la memoria evalúa el funcionamiento y los resultados"
+            "A": "El proyecto de gestión pertenece a la dimensión pedagógica.",
+            "B": "Las NOF pertenecen a la dimensión organizativa del centro.",
+            "C": "Comprende las dimensiones pedagógica, organizativa y de gestión.",
+            "D": "El PAM y la memoria se integran en la dimensión pedagógica."
         },
-        "correct": "D",
-        "justification": "El Proyecto educativo de centro (PEC) vertebra las decisiones y prioridades pedagógicas compartidas, el Plan de actuación para la mejora (PAM) concreta las intervenciones de mejora del curso, y la memoria realiza la autoevaluación del funcionamiento y los resultados."
+        "correct": "A",
+        "justification": "El proyecto de gestión y el régimen económico pertenecen a la dimensión de gestión, no a la pedagógica. La dimensión pedagógica abarca el PEC, el PIIE, la PGA, el PAM y la memoria."
     },
     {
         "id": "PCE-T2-05",
         "num": 5,
-        "question": "Atendiendo a la clasificación de los órganos del centro según su constitución y función, ¿qué órganos tienen carácter colegiado de gobierno?",
+        "question": "¿Qué documento se enmarca específicamente en la dimensión de gestión de la autonomía del centro?",
         "options": {
-            "A": "La Comisión de coordinación pedagógica y los equipos educativos",
-            "B": "El Consejo Escolar y el Claustro de profesorado",
-            "C": "El equipo directivo y los departamentos didácticos",
-            "D": "La dirección, la jefatura de estudios y la secretaría"
+            "A": "La programación general anual",
+            "B": "El plan de actuación para la mejora",
+            "C": "El proyecto de gestión",
+            "D": "La memoria final de curso"
         },
-        "correct": "B",
-        "justification": "Los órganos colegiados de gobierno son el Consejo Escolar y el Claustro de profesorado, cuya función general es tomar parte en el gobierno y articular la participación de la comunidad educativa o del profesorado, respectivamente."
+        "correct": "C",
+        "justification": "La dimensión de gestión se concreta en el proyecto de gestión y el régimen económico, que ordenan la utilización de los recursos. El resto de opciones pertenecen a la dimensión pedagógica."
     },
     {
         "id": "PCE-T2-06",
         "num": 6,
-        "question": "¿Cuál de las siguientes responsabilidades corresponde específicamente a la dirección del centro educativo?",
+        "question": "¿Qué tipo de órgano de gobierno constituyen el Consejo Escolar y el Claustro de profesorado?",
         "options": {
-            "A": "Ordenar el régimen económico de acuerdo con el presupuesto aprobado y redactar las actas de los órganos colegiados",
-            "B": "Ejercer la dirección pedagógica y de gestión, representar a la Administración educativa y dirigir al personal adscrito",
-            "C": "Organizar los apoyos personales para la inclusión siguiendo las directrices de la Comisión de coordinación pedagógica",
-            "D": "Aprobar y evaluar directamente la concreción curricular y los aspectos pedagógicos de los proyectos del centro"
+            "A": "Órganos unipersonales de gobierno",
+            "B": "Órganos colegiados de gobierno",
+            "C": "Órganos colegiados de coordinación docente",
+            "D": "Órganos unipersonales de coordinación docente"
         },
         "correct": "B",
-        "justification": "La dirección ejerce tanto la dirección de la gestión como la dirección pedagógica, representa a la Administración educativa y dirige al personal adscrito al centro, pudiendo emitir informes a la Inspección de Educación ante posibles incumplimientos."
+        "justification": "El Consejo Escolar y el Claustro de profesorado son órganos colegiados de gobierno encargados de articular la participación de la comunidad educativa o del profesorado en el gobierno del centro."
     },
     {
         "id": "PCE-T2-07",
         "num": 7,
-        "question": "Un docente solicita conocer quién coordina las programaciones didácticas, la acción tutorial y los órganos de coordinación docente del instituto. Según la distribución de funciones del equipo directivo, ¿a qué cargo debe dirigirse?",
+        "question": "¿Cuál de los siguientes es un órgano unipersonal de coordinación docente?",
         "options": {
-            "A": "A la jefatura de estudios",
-            "B": "A la vicedirección",
-            "C": "A la secretaría",
-            "D": "A la presidencia del Consejo Escolar"
+            "A": "La comisión de coordinación pedagógica",
+            "B": "La jefatura de estudios",
+            "C": "La secretaría",
+            "D": "La tutoría"
         },
-        "correct": "A",
-        "justification": "La jefatura de estudios tiene entre sus responsabilidades principales coordinar los planes y proyectos del centro, las actividades académicas, las programaciones didácticas, el PAM, los órganos de coordinación docente y la acción tutorial."
+        "correct": "D",
+        "justification": "La tutoría es un órgano unipersonal de coordinación docente encargado del seguimiento educativo de grupos. Jefatura y secretaría son unipersonales de gobierno, y la CCP es un órgano colegiado de coordinación."
     },
     {
         "id": "PCE-T2-08",
         "num": 8,
-        "question": "¿Qué función desempeña la persona titular de la secretaría del centro en relación con los órganos colegiados de gobierno?",
+        "question": "Si la persona titular de la dirección se ausenta temporalmente del centro, ¿quién asume su sustitución?",
         "options": {
-            "A": "Fija los criterios pedagógicos para la asignación de tutorías y la evaluación de la concreción curricular",
-            "B": "Preside las sesiones extraordinarias del Claustro de profesorado en ausencia de la jefatura de estudios",
-            "C": "Ejerce el voto de calidad en el Consejo Escolar cuando se debaten asuntos de gestión económica",
-            "D": "Actúa como secretaría de los órganos colegiados, redacta las actas y da fe de los acuerdos con el visto bueno de la dirección"
+            "A": "La jefatura de estudios",
+            "B": "La secretaría",
+            "C": "La vicedirección",
+            "D": "La presidencia de la CCP"
         },
-        "correct": "D",
-        "justification": "Además de ordenar el régimen económico y rendir cuentas, la secretaría actúa como secretaría de los órganos colegiados, redactando las actas y dando fe de los acuerdos adoptados con el visto bueno de la dirección."
+        "correct": "C",
+        "justification": "Entre las responsabilidades principales de la vicedirección se encuentra colaborar con la dirección y sustituirla en caso de ausencia."
     },
     {
         "id": "PCE-T2-09",
         "num": 9,
-        "question": "En el ámbito de la atención a la diversidad e inclusión educativa regulada en el Decreto 104/2018, ¿qué responsabilidad recae sobre el equipo directivo?",
+        "question": "En un instituto, se deben organizar los apoyos personales para la inclusión siguiendo las directrices de la CCP. ¿A qué cargo corresponde esta tarea?",
         "options": {
-            "A": "Garantizar los niveles de respuesta educativa para la inclusión considerando las características del centro y las barreras de los distintos contextos",
-            "B": "Elaborar en solitario las adaptaciones curriculares significativas de todo el alumnado con necesidades educativas especiales",
-            "C": "Sustituir al departamento de orientación en la identificación técnica de dificultades específicas de aprendizaje",
-            "D": "Aprobar sin intervención del Claustro las modificaciones pedagógicas del Plan de actuación para la mejora"
+            "A": "A la dirección",
+            "B": "A la secretaría",
+            "C": "A la jefatura de estudios",
+            "D": "A la vicedirección"
         },
-        "correct": "A",
-        "justification": "El equipo directivo debe garantizar los niveles de respuesta educativa para la inclusión establecidos en el Decreto 104/2018, atendiendo a las características del centro y a las barreras existentes en los contextos escolar, familiar y sociocultural."
+        "correct": "C",
+        "justification": "La jefatura de estudios coordina los planes, las actividades académicas, la orientación, la tutoría, las programaciones y organiza los apoyos personales para la inclusión según las directrices de la CCP u órgano competente."
     },
     {
         "id": "PCE-T2-10",
         "num": 10,
-        "question": "Respecto al Claustro de profesorado, ¿cuál de las siguientes competencias le corresponde ejercer?",
+        "question": "Si un docente incumple reiteradamente sus funciones legalmente establecidas, ¿qué cargo puede emitir un informe a la Inspección de Educación?",
         "options": {
-            "A": "Aprobar el presupuesto anual del centro y rendir cuentas ante las autoridades educativas",
-            "B": "Constituir la comisión de gestión económica y la comisión de servicios complementarios de comedor y transporte",
-            "C": "Designar directamente a las personas titulares de las jefaturas de los departamentos didácticos",
-            "D": "Fijar criterios pedagógicos para la asignación y coordinación de las tutorías y aprobar los aspectos pedagógicos de los proyectos"
+            "A": "La jefatura de estudios",
+            "B": "La presidencia del Claustro",
+            "C": "La secretaría del centro",
+            "D": "La dirección del centro"
         },
         "correct": "D",
-        "justification": "El Claustro de profesorado tiene entre sus competencias principales fijar criterios pedagógicos para la asignación y coordinación de las tutorías, así como aprobar y evaluar la concreción curricular y los aspectos pedagógicos de los proyectos y del PAM."
+        "justification": "La dirección dirige al personal adscrito al centro y, ante posibles incumplimientos de funciones legalmente establecidas, puede emitir informes a la Inspección de Educación para estudiar medidas o un expediente informativo."
     },
     {
         "id": "PCE-T2-11",
         "num": 11,
-        "question": "¿Cuál es la relación procedimental del Claustro de profesorado con la memoria final de curso?",
+        "question": "¿Cuál de las siguientes funciones corresponde a la secretaría o vicesecretaría del centro?",
         "options": {
-            "A": "Debe redactarla íntegramente a través de su comisión permanente antes de remitirla a la Inspección",
-            "B": "La aprueba con carácter definitivo sin necesidad de trasladarla a ningún otro órgano colegiado",
-            "C": "Debe informar sobre ella antes de que sea presentada al Consejo Escolar",
-            "D": "Únicamente recibe copia informativa una vez que el Consejo Escolar ha cerrado el ejercicio económico"
+            "A": "Coordinar la acción tutorial y la orientación educativa.",
+            "B": "Coordinar las programaciones didácticas y el PAM.",
+            "C": "Representar oficialmente a la Administración educativa.",
+            "D": "Ordenar el régimen económico y redactar las actas."
         },
-        "correct": "C",
-        "justification": "Entre las competencias del Claustro de profesorado se encuentra la de informar sobre la memoria final de curso antes de que esta sea presentada al Consejo Escolar."
+        "correct": "D",
+        "justification": "La secretaría ordena el régimen económico según las directrices de dirección y el presupuesto aprobado, rinde cuentas, redacta las actas de los órganos colegiados y da fe de los acuerdos con el visto bueno de la dirección."
     },
     {
         "id": "PCE-T2-12",
         "num": 12,
-        "question": "Según la composición del Consejo Escolar descrita en el material, ¿en qué condición participa la persona titular de la secretaría del centro?",
+        "question": "Respecto a las funciones del equipo directivo, marca la INCORRECTA:",
         "options": {
-            "A": "Como miembro electo del sector del profesorado con voz y voto",
-            "B": "Como representante del personal de administración y servicios con voto ordinario",
-            "C": "Como secretaría del órgano, con voz pero sin voto",
-            "D": "Como vicepresidencia del órgano, sustituyendo a la dirección con voto de calidad"
+            "A": "Aprueba en exclusiva el presupuesto económico del centro.",
+            "B": "Garantiza los niveles de respuesta educativa para la inclusión.",
+            "C": "Coordina la elaboración y actualización del PEC y del PAM.",
+            "D": "Presenta propuestas al Claustro y al Consejo Escolar."
         },
-        "correct": "C",
-        "justification": "En la composición del Consejo Escolar descrita en el documento, la secretaría del centro actúa como secretaría del Consejo Escolar, participando en sus sesiones con voz pero sin voto."
+        "correct": "A",
+        "justification": "El equipo directivo no aprueba el proyecto de presupuesto; esa competencia corresponde al Consejo Escolar, de acuerdo con el proyecto de gestión."
     },
     {
         "id": "PCE-T2-13",
         "num": 13,
-        "question": "De acuerdo con la distribución de representantes en el Consejo Escolar detallada en los apuntes, ¿cuántos representantes corresponden respectivamente al profesorado, a las familias y al alumnado?",
+        "question": "¿Qué órgano tiene la competencia de aprobar y evaluar la concreción curricular y los aspectos pedagógicos de los proyectos y del PAM?",
         "options": {
-            "A": "Ocho del profesorado, seis de madres, padres o representantes legales y cuatro del alumnado",
-            "B": "Cinco del profesorado, cinco de madres, padres o representantes legales y tres del alumnado",
-            "C": "Seis del profesorado, cuatro de madres, padres o representantes legales y dos del alumnado",
-            "D": "Siete del profesorado, cinco de madres, padres o representantes legales y cuatro del alumnado"
+            "A": "El Consejo Escolar",
+            "B": "El Claustro de profesorado",
+            "C": "El equipo directivo",
+            "D": "La comisión pedagógica"
         },
-        "correct": "D",
-        "justification": "El material especifica que el Consejo Escolar cuenta con siete representantes del profesorado elegidos por el Claustro, cinco representantes de madres, padres o representantes legales del alumnado y cuatro representantes del alumnado."
+        "correct": "B",
+        "justification": "El Claustro de profesorado es el órgano propio de participación docente y tiene la competencia de establecer criterios, aprobar y evaluar la concreción curricular y los aspectos pedagógicos de los proyectos y del PAM."
     },
     {
         "id": "PCE-T2-14",
         "num": 14,
-        "question": "¿Cuáles son las tres comisiones de trabajo que, como mínimo, deben constituirse en el seno del Consejo Escolar?",
+        "question": "Sobre el Claustro de profesorado, marca la CORRECTA:",
         "options": {
-            "A": "Comisión de coordinación pedagógica; comisión de acción tutorial; y comisión de evaluación y promoción",
-            "B": "Comisión de régimen disciplinario; comisión de selección de dirección; y comisión de relaciones con el entorno sociocultural",
-            "C": "Comisión de gestión económica; comisión de inclusión, igualdad y convivencia; y comisión pedagógica, de actividades extraescolares y complementarias y de servicios complementarios",
-            "D": "Comisión de proyectos lingüísticos; comisión de reutilización de libros; y comisión de formación del profesorado"
+            "A": "Lo preside la jefatura de estudios por delegación.",
+            "B": "Incluye representantes del ayuntamiento y familias.",
+            "C": "Aprueba definitivamente la memoria final de curso.",
+            "D": "Fija criterios pedagógicos para asignar las tutorías."
         },
-        "correct": "C",
-        "justification": "Según el material, el Consejo Escolar debe constituir al menos tres comisiones: la de gestión económica; la de inclusión, igualdad y convivencia; y la pedagógica, de actividades extraescolares y complementarias y de servicios complementarios de comedor y transporte."
+        "correct": "D",
+        "justification": "El Claustro fija criterios pedagógicos para la asignación y coordinación de las tutorías. Lo preside la dirección, solo informa sobre la memoria final antes de presentarla al Consejo Escolar y lo integra únicamente el profesorado."
     },
     {
         "id": "PCE-T2-15",
         "num": 15,
-        "question": "¿Qué diferencia estructural existe en la organización de departamentos cuando un centro de Educación Secundaria imparte también enseñanzas de Formación Profesional?",
+        "question": "En la composición del Consejo Escolar, ¿cómo participa la persona que ejerce la secretaría del centro?",
         "options": {
-            "A": "Se añaden los departamentos de familia profesional además de los departamentos didácticos",
-            "B": "Los departamentos didácticos desaparecen y son sustituidos íntegramente por los equipos educativos de ciclo",
-            "C": "La Comisión de coordinación pedagógica deja de existir y sus funciones pasan al departamento de orientación",
-            "D": "Se suprime la jefatura de estudios y cada departamento asume la representación administrativa del centro"
+            "A": "Con voz y con voto",
+            "B": "Con voz pero sin voto",
+            "C": "Sin voz pero con voto",
+            "D": "Con carácter externo consultivo"
         },
-        "correct": "A",
-        "justification": "En los centros de ESO y Bachillerato existen departamentos didácticos; cuando además se imparten enseñanzas de Formación Profesional o de régimen especial, se añaden los departamentos de familia profesional."
+        "correct": "B",
+        "justification": "La secretaría del centro actúa como secretaría del Consejo Escolar participando en sus sesiones con voz pero sin voto."
     },
     {
         "id": "PCE-T2-16",
         "num": 16,
-        "question": "En Educación Secundaria, ¿quiénes integran como mínimo la Comisión de coordinación pedagógica (CCP)?",
+        "question": "¿Cuál de las siguientes comisiones NO se menciona entre las que deben constituirse, al menos, en el Consejo Escolar?",
         "options": {
-            "A": "Exclusivamente el profesorado de orientación educativa y los coordinadores de igualdad y convivencia",
-            "B": "Todo el profesorado del centro, los tutores de cada grupo y un representante de las familias",
-            "C": "La dirección, la secretaría, el representante municipal y los jefes de estudios adjuntos",
-            "D": "La dirección (que la preside), las jefaturas de estudios y las direcciones de departamento"
+            "A": "Comisión de selección del profesorado",
+            "B": "Comisión de inclusión, igualdad y convivencia",
+            "C": "Comisión de gestión económica",
+            "D": "Comisión pedagógica y de servicios complementarios"
         },
-        "correct": "D",
-        "justification": "La Comisión de coordinación pedagógica coordina de forma permanente los asuntos pedagógicos y está integrada en Secundaria, como mínimo, por la dirección (que la preside), las jefaturas de estudios y las direcciones de departamento."
+        "correct": "A",
+        "justification": "Deben constituirse, al menos, la comisión de gestión económica, la comisión de inclusión, igualdad y convivencia, y la comisión pedagógica, de actividades extraescolares y complementarias y de servicios de comedor y transporte."
     },
     {
         "id": "PCE-T2-17",
         "num": 17,
-        "question": "Un alumno de 2.º de ESO con necesidades educativas especiales requiere una adaptación curricular significativa tras haber sido evaluado. Según el material, ¿qué órgano tiene la función de realizar dicha adaptación y con qué participación?",
+        "question": "En la composición del Consejo Escolar descrita para un centro, ¿cuántos representantes del profesorado elegidos por el Claustro participan?",
         "options": {
-            "A": "La Comisión de coordinación pedagógica, con la participación exclusiva de la jefatura de estudios",
-            "B": "El equipo educativo del grupo, con la participación del departamento de orientación y la tutoría",
-            "C": "La comisión de inclusión del Consejo Escolar, con el visto bueno del representante del ayuntamiento",
-            "D": "El departamento didáctico correspondiente, sin intervención de la tutoría ni de orientación"
+            "A": "Cinco representantes",
+            "B": "Siete representantes",
+            "C": "Cuatro representantes",
+            "D": "Una persona representante"
         },
         "correct": "B",
-        "justification": "Entre las funciones de los equipos educativos de grupo en ESO y Bachillerato figura realizar las adaptaciones curriculares significativas del alumnado con necesidades educativas especiales tras su evaluación, contando con la participación del departamento de orientación y la tutoría."
+        "justification": "El Consejo Escolar cuenta con siete representantes del profesorado elegidos por el Claustro, cinco representantes de madres, padres o representantes legales, cuatro del alumnado y uno del personal de administración y servicios."
     },
     {
         "id": "PCE-T2-18",
         "num": 18,
-        "question": "¿Cómo se designa a la persona que ejerce la dirección de un departamento didáctico o de familia profesional y cuál es una de sus competencias esenciales?",
+        "question": "¿Qué órgano colegiado de gobierno garantiza la participación de los distintos sectores de la comunidad educativa?",
         "options": {
-            "A": "Es elegida por el Consejo Escolar y aprueba definitivamente las programaciones didácticas",
-            "B": "Es designada por la dirección del centro, oído el departamento, y coordina la elaboración de las programaciones didácticas siguiendo las directrices de la CCP",
-            "C": "Es nombrada por el Claustro mediante votación secreta y sustituye a la dirección del centro en caso de ausencia",
-            "D": "Es designada por la Inspección de Educación y fija los criterios económicos del presupuesto departamental"
+            "A": "El Claustro de profesorado",
+            "B": "El Consejo Escolar",
+            "C": "La comisión de coordinación pedagógica",
+            "D": "El equipo educativo"
         },
         "correct": "B",
-        "justification": "La dirección de cada departamento didáctico o de familia profesional es designada por la dirección del centro, oído el departamento, y entre sus funciones está coordinar la elaboración de las programaciones didácticas siguiendo las directrices de la CCP."
+        "justification": "El Consejo Escolar es el órgano colegiado de gobierno destinado a garantizar la participación de los distintos sectores de la comunidad educativa (profesorado, familias, alumnado, ayuntamiento y personal)."
     },
     {
         "id": "PCE-T2-19",
         "num": 19,
-        "question": "En un instituto que imparte ESO, Bachillerato y Ciclos Formativos de Formación Profesional, ¿qué perfil profesional adicional debe integrar como mínimo el departamento de orientación académica y profesional?",
+        "question": "Un centro de Secundaria necesita establecer directrices para revisar las programaciones y asegurar la coherencia entre el PEC y los proyectos. ¿Qué órgano debe hacerlo?",
         "options": {
-            "A": "Una persona representante de la asociación de madres y padres más representativa del municipio",
-            "B": "La persona titular de la secretaría del centro para gestionar la bolsa de empleo",
-            "C": "Una persona docente que desarrolle tareas de información y orientación vinculadas a la ocupación",
-            "D": "Un inspector o inspectora de educación adscrito a la zona escolar"
+            "A": "La comisión de coordinación pedagógica",
+            "B": "El equipo educativo del grupo",
+            "C": "El departamento de orientación",
+            "D": "La comisión de gestión económica"
         },
-        "correct": "C",
-        "justification": "El departamento de orientación académica y profesional lo integran como mínimo profesorado de orientación educativa y profesorado docente especializado de apoyo; cuando el centro imparte ciclos formativos, se incorpora además una persona docente que desarrolle tareas de información y orientación vinculadas a la ocupación."
+        "correct": "A",
+        "justification": "La CCP establece directrices para elaborar y revisar las programaciones, comprueba su cumplimiento y asegura la coherencia entre el PEC y los distintos proyectos, planes y programas del centro."
     },
     {
         "id": "PCE-T2-20",
         "num": 20,
-        "question": "¿Qué documentos y ámbitos se encuadran dentro de la dimensión pedagógica de la autonomía de los centros según el esquema del tema?",
+        "question": "¿Quiénes integran, como mínimo, la comisión de coordinación pedagógica (CCP) en Secundaria?",
         "options": {
-            "A": "El Proyecto de gestión y el régimen económico-administrativo del centro",
-            "B": "El PEC, el PIIE, la PGA, el PAM y la memoria",
-            "C": "Las Normas de organización y funcionamiento (NOF) y la estructura interna",
-            "D": "Exclusivamente las actas de los órganos colegiados y los informes a la Inspección"
+            "A": "Todo el profesorado del centro junto con la dirección.",
+            "B": "Dirección, secretaría, tutores y representantes del alumnado.",
+            "C": "Jefatura de estudios, departamento de orientación y familias.",
+            "D": "Dirección, jefaturas de estudios y direcciones de departamento."
+        },
+        "correct": "D",
+        "justification": "En Secundaria, la CCP está integrada como mínimo por la dirección (que la preside), las jefaturas de estudios y las direcciones de departamento."
+    },
+    {
+        "id": "PCE-T2-21",
+        "num": 21,
+        "question": "Un centro imparte ESO, Bachillerato y también ciclos formativos de Formación Profesional. ¿Qué órgano de coordinación se añade a los departamentos didácticos?",
+        "options": {
+            "A": "Comisiones de gestión económica",
+            "B": "Equipos de orientación educativa",
+            "C": "Departamentos de familia profesional",
+            "D": "Agrupaciones de orientación de zona"
+        },
+        "correct": "C",
+        "justification": "Si en el centro se imparten además enseñanzas de FP o de régimen especial, se constituyen los departamentos de familia profesional junto a los departamentos didácticos."
+    },
+    {
+        "id": "PCE-T2-22",
+        "num": 22,
+        "question": "Un grupo de 2.º de ESO tiene un alumno con necesidades educativas especiales que requiere una adaptación curricular significativa tras su evaluación. ¿Qué órgano la realiza?",
+        "options": {
+            "A": "La secretaría del centro",
+            "B": "El Consejo Escolar del centro",
+            "C": "El equipo educativo del grupo",
+            "D": "La comisión pedagógica del Consejo"
+        },
+        "correct": "C",
+        "justification": "El equipo educativo de cada grupo realiza las adaptaciones curriculares significativas del alumnado con necesidades educativas especiales tras su evaluación, con la participación del departamento de orientación y la tutoría."
+    },
+    {
+        "id": "PCE-T2-23",
+        "num": 23,
+        "question": "Sobre los equipos educativos en ESO y Bachillerato, marca la INCORRECTA:",
+        "options": {
+            "A": "Se constituye un equipo educativo por cada grupo.",
+            "B": "Aprueba las programaciones de los departamentos didácticos.",
+            "C": "Actúa bajo la supervisión de la jefatura de estudios.",
+            "D": "Está coordinado por la persona que ejerce la tutoría."
         },
         "correct": "B",
-        "justification": "La tabla de las tres dimensiones de la autonomía asocia la dimensión pedagógica con el PEC, el PIIE, la PGA, el PAM y la memoria, documentos que definen prioridades educativas, concretan la intervención y revisan los resultados."
+        "justification": "Los equipos educativos formulan propuestas sobre el PEC y el PAM, realizan adaptaciones curriculares significativas y desarrollan planes del centro; no aprueban las programaciones de los departamentos."
+    },
+    {
+        "id": "PCE-T2-24",
+        "num": 24,
+        "question": "¿Cómo se designa a la persona que ejerce la dirección de un departamento didáctico o de orientación?",
+        "options": {
+            "A": "Por elección directa del Consejo Escolar.",
+            "B": "Por designación de la dirección del centro.",
+            "C": "Por rotación automática anual del claustro.",
+            "D": "Por votación del alumnado de Bachillerato."
+        },
+        "correct": "B",
+        "justification": "La dirección de los departamentos didácticos es designada por la dirección del centro, oído el departamento; igualmente, el departamento de orientación lo dirige una persona designada por la dirección."
+    },
+    {
+        "id": "PCE-T2-25",
+        "num": 25,
+        "question": "¿Cuál de las siguientes funciones corresponde al departamento de orientación académica y profesional?",
+        "options": {
+            "A": "Aprobar definitivamente la programación general anual.",
+            "B": "Ordenar el régimen económico y redactar las actas.",
+            "C": "Identificar barreras a la inclusión en distintos contextos.",
+            "D": "Presidir las sesiones ordinarias del Consejo Escolar."
+        },
+        "correct": "C",
+        "justification": "El departamento de orientación asesora a los órganos del centro, identifica barreras a la inclusión en los contextos escolar, familiar y social, personaliza la accesibilidad y previene dificultades de aprendizaje."
+    },
+    {
+        "id": "PCE-T2-26",
+        "num": 26,
+        "question": "¿Qué perfil se incorpora al departamento de orientación cuando el centro imparte ciclos formativos?",
+        "options": {
+            "A": "Representante del ayuntamiento del municipio del centro.",
+            "B": "Docente con tareas de información y orientación ocupacional.",
+            "C": "Personal de administración y servicios del centro.",
+            "D": "Jefatura de estudios de Educación Secundaria Obligatoria."
+        },
+        "correct": "B",
+        "justification": "Cuando el centro imparte ciclos formativos, el departamento de orientación académica y profesional integra además a una persona docente que desarrolla tareas de información y orientación vinculadas a la ocupación."
+    },
+    {
+        "id": "PCE-T2-27",
+        "num": 27,
+        "question": "Si un centro educativo realiza al final de curso una autoevaluación de su funcionamiento, programas y resultados académicos, ¿qué documento elabora?",
+        "options": {
+            "A": "El plan de convivencia",
+            "B": "El proyecto de gestión",
+            "C": "Las normas de organización",
+            "D": "La memoria"
+        },
+        "correct": "D",
+        "justification": "La memoria recoge la autoevaluación del funcionamiento del centro, sus programas y actividades, los procesos de enseñanza-aprendizaje, los resultados académicos y las medidas para prevenir dificultades."
+    },
+    {
+        "id": "PCE-T2-28",
+        "num": 28,
+        "question": "¿Qué es el plan de actuación para la mejora (PAM)?",
+        "options": {
+            "A": "Las intervenciones de mejora del curso con seguimiento y evaluación.",
+            "B": "El conjunto de normas organizativas y de funcionamiento interno.",
+            "C": "La ordenación económica de los recursos materiales del centro.",
+            "D": "La autoevaluación final de los resultados académicos del curso."
+        },
+        "correct": "A",
+        "justification": "El PAM concreta las intervenciones de mejora del centro para el curso, incluyendo su seguimiento y evaluación. Las normas corresponden a las NOF, los recursos al proyecto de gestión y la autoevaluación a la memoria."
+    },
+    {
+        "id": "PCE-T2-29",
+        "num": 29,
+        "question": "Respecto al Proyecto Educativo de Centro (PEC), marca la CORRECTA:",
+        "options": {
+            "A": "Expresa las necesidades y prioridades de la comunidad educativa.",
+            "B": "Recoge solo los horarios y presupuestos económicos.",
+            "C": "Sustituye a las programaciones didácticas de cada materia.",
+            "D": "Se aplica únicamente al alumnado con necesidades especiales."
+        },
+        "correct": "A",
+        "justification": "El PEC es el documento vertebrador donde la comunidad educativa expresa necesidades y prioridades, y recoge los principios que orientan los proyectos, planes y actividades del centro."
+    },
+    {
+        "id": "PCE-T2-30",
+        "num": 30,
+        "question": "¿Qué documento de autonomía recoge los aspectos de organización y funcionamiento acordados al comienzo de cada curso, incluidos proyectos, currículo y planes?",
+        "options": {
+            "A": "El protocolo de absentismo",
+            "B": "El proyecto de gestión",
+            "C": "La memoria final de curso",
+            "D": "La programación general anual"
+        },
+        "correct": "D",
+        "justification": "La Programación General Anual (PGA) se elabora al comienzo de cada curso y recoge los aspectos relativos a la organización y funcionamiento, incluidos proyectos, currículo, normas y planes de actuación acordados y aprobados."
     }
 ]
