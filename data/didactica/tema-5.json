@@ -2,261 +2,391 @@
     {
         "id": "DIDA-T5-01",
         "num": 1,
-        "question": "Según Mattos / Alves de Mattos (1974), ¿qué dos ideas principales reúne la definición de método didáctico?",
+        "question": "¿Qué criterio de clasificación de los métodos didácticos distingue entre un enfoque activo y uno pasivo?",
         "options": {
-            "A": "Seleccionar los objetivos curriculares del centro y adaptar las programaciones a la normativa vigente.",
-            "B": "Transmitir contenidos de forma estructurada y evaluar mediante pruebas objetivas los resultados del alumnado.",
-            "C": "Fomentar la autonomía del estudiante con materiales manipulativos y promover la expresión artística en el aula.",
-            "D": "Dirigir el aprendizaje mediante procedimientos y organizar de forma racional los recursos y las técnicas."
+            "A": "Tratamiento del contenido",
+            "B": "Recurso predominante",
+            "C": "Participación del alumnado",
+            "D": "Acceso al conocimiento"
         },
-        "correct": "D",
-        "justification": "Mattos / Alves de Mattos (1974) define el método didáctico reuniendo dos ideas: dirigir el aprendizaje mediante procedimientos y organizar de forma racional los recursos y las técnicas para lograr una intención educativa."
+        "correct": "C",
+        "justification": "El criterio de participación distingue entre métodos activos (el alumnado construye el conocimiento) y pasivos (el docente lleva el peso y el alumnado recibe la información). Los otros criterios clasifican los recursos (verbal, icónico, manipulativo), el tratamiento (analítico, sintético) o el acceso (explicativo, heurístico)."
     },
     {
         "id": "DIDA-T5-02",
         "num": 2,
-        "question": "¿Qué destaca el informe TALIS 2013 (OCDE) respecto a la preparación del profesorado de secundaria inferior en España?",
+        "question": "Si una docente presenta un problema de código antes de explicar la teoría para que el grupo extraiga la regla, ¿qué enfoque aplica?",
         "options": {
-            "A": "Que la mayoría del profesorado recibe más formación pedagógica que formación específica en los contenidos de sus materias.",
-            "B": "Que existe un equilibrio total entre el dominio disciplinar y la capacitación didáctica en todas las especialidades.",
-            "C": "Que menos docentes declaran haber recibido formación pedagógica en todas sus materias que formación en sus contenidos.",
-            "D": "Que los docentes con menor dominio de la materia obtienen mejores resultados al aplicar exclusivamente métodos activos."
+            "A": "Deductivo",
+            "B": "Inductivo",
+            "C": "Analítico",
+            "D": "Explicativo"
         },
-        "correct": "C",
-        "justification": "El informe TALIS 2013 (OCDE) distingue el dominio de la materia de la preparación para enseñarla y destaca que, en España, en secundaria inferior, menos docentes declaran haber recibido formación pedagógica en todas sus materias que formación en sus contenidos."
+        "correct": "B",
+        "justification": "En el enfoque inductivo se parte de casos concretos o problemas para extraer la regla o el concepto general. En cambio, el deductivo parte de la regla o principio para guiar después la ejecución o el caso práctico."
     },
     {
         "id": "DIDA-T5-03",
         "num": 3,
-        "question": "¿Cuál es la diferencia fundamental entre los criterios de participación y de razonamiento al clasificar los métodos didácticos?",
+        "question": "Un profesor explica primero un algoritmo en la pizarra y después pide al alumnado que lo programe. ¿Qué recorrido sigue?",
         "options": {
-            "A": "La participación distingue si se usan recursos verbales o icónicos, mientras que el razonamiento diferencia entre análisis y síntesis.",
-            "B": "La participación (tradicional/activo) describe quién lleva el peso de la actividad, mientras que el razonamiento (deductivo/inductivo) indica si se va de la regla al caso o viceversa.",
-            "C": "La participación indica cómo se pasa de la regla al caso, mientras que el razonamiento determina quién lleva el peso de la actividad.",
-            "D": "La participación mide el nivel de eficacia docente colectiva, mientras que el razonamiento evalúa la percepción de aprendizaje del estudiante."
+            "A": "Deductivo",
+            "B": "Inductivo",
+            "C": "Heurístico",
+            "D": "Sintético"
         },
-        "correct": "B",
-        "justification": "La participación y el razonamiento son dos criterios distintos: tradicional y activo describen quién lleva el peso de la actividad, mientras que deductivo e inductivo indican cómo se pasa de la regla al caso o del caso a la regla."
+        "correct": "A",
+        "justification": "El enfoque deductivo consiste en pasar de la regla o principio general al caso concreto o ejecución práctica. El heurístico implica investigar y descubrir relaciones con la guía del docente."
     },
     {
         "id": "DIDA-T5-04",
         "num": 4,
-        "question": "Según la clasificación por el tratamiento del contenido, ¿cómo se diferencian el método analítico y el sintético?",
+        "question": "¿Cuál es la característica principal de la dimensión heurística en el acceso al conocimiento?",
         "options": {
-            "A": "El analítico presenta el saber de forma estructurada y el sintético guía al alumnado para que descubra relaciones.",
-            "B": "El analítico actúa sobre objetos o experimentos y el sintético emplea exclusivamente la palabra oral o escrita.",
-            "C": "El analítico divide un todo en partes para estudiarlas y el sintético reúne las partes explicando cómo se relacionan.",
-            "D": "El analítico parte de casos concretos para extraer una regla y el sintético aplica una ley general a casos particulares."
+            "A": "El docente presenta el saber de forma muy estructurada",
+            "B": "Se divide un todo complejo en partes pequeñas",
+            "C": "El alumnado investiga y descubre con guía docente",
+            "D": "Se prioriza la palabra oral sobre la imagen"
         },
         "correct": "C",
-        "justification": "Atendiendo al tratamiento del contenido, el método analítico divide un todo en partes para estudiarlas, mientras que el sintético reúne las partes y explica cómo se relacionan, complementándose al estudiar y cerrar un tema."
+        "justification": "El acceso heurístico al conocimiento se caracteriza porque el alumnado investiga y descubre relaciones con la guía del docente. La presentación estructurada corresponde al enfoque explicativo, y dividir en partes al tratamiento analítico."
     },
     {
         "id": "DIDA-T5-05",
         "num": 5,
-        "question": "En la clasificación según el recurso predominante, ¿qué caracteriza al método icónico?",
+        "question": "Cuando un método didáctico emplea principalmente imágenes, mapas o diagramas para representar la información, se clasifica como:",
         "options": {
-            "A": "Representa el conocimiento mediante imágenes, mapas o diagramas.",
-            "B": "Permite actuar directamente sobre objetos, experimentos o recursos interactivos.",
-            "C": "Utiliza principalmente la palabra oral o escrita a través de explicaciones, lecturas o debates.",
-            "D": "Se apoya en la imprenta escolar para elaborar y compartir textos como tarea común."
+            "A": "Verbal",
+            "B": "Icónico",
+            "C": "Manipulativo",
+            "D": "Sintético"
         },
-        "correct": "A",
-        "justification": "Dentro del criterio de recurso predominante, el método icónico es aquel que representa la información mediante imágenes, mapas o diagramas, diferenciándose del verbal (palabra) y del manipulativo (acción sobre objetos o experimentos)."
+        "correct": "B",
+        "justification": "Según el recurso predominante, el método icónico representa la información mediante imágenes, mapas o diagramas. El verbal usa la palabra oral o escrita, y el manipulativo permite actuar sobre objetos o recursos interactivos."
     },
     {
         "id": "DIDA-T5-06",
         "num": 6,
-        "question": "¿Cuál es la principal diferencia entre el acceso al conocimiento de tipo explicativo y el de tipo heurístico?",
+        "question": "¿Qué diferencia a un método analítico de un método sintético?",
         "options": {
-            "A": "En el explicativo el docente presenta el saber de forma estructurada y en el heurístico el alumnado investiga y descubre relaciones con guía docente.",
-            "B": "En el explicativo el alumnado manipula objetos físicos y en el heurístico trabaja exclusivamente con mapas conceptuales.",
-            "C": "En el explicativo se parte siempre de casos particulares y en el heurístico se aplica una norma general dada previamente.",
-            "D": "En el explicativo el alumnado coopera mediante la imprenta escolar y en el heurístico se prioriza la expresión artística."
+            "A": "El analítico divide un todo y el sintético integra partes",
+            "B": "El analítico reúne las partes y el sintético las divide",
+            "C": "El analítico usa imágenes y el sintético usa texto",
+            "D": "El analítico es pasivo y el sintético es siempre activo"
         },
         "correct": "A",
-        "justification": "Según el criterio de acceso al conocimiento, en el enfoque explicativo el docente presenta el saber de forma estructurada, mientras que en el heurístico el alumnado investiga y descubre relaciones contando con la guía del docente."
+        "justification": "Según el tratamiento del contenido, el método analítico divide un todo en partes para estudiarlas, mientras que el sintético reúne las partes y explica cómo se relacionan. Ambos se complementan al estudiar y cerrar un tema."
     },
     {
         "id": "DIDA-T5-07",
         "num": 7,
-        "question": "¿Qué rasgo distingue en el aula al modelo pedagógico de Freinet frente a los modelos Montessori y Waldorf?",
+        "question": "En un aula donde el alumnado gana autonomía trabajando con materiales manipulativos, ¿qué modelo alternativo se reconoce?",
         "options": {
-            "A": "La ganancia de autonomía individual mediante el trabajo con materiales específicamente diseñados para manipular.",
-            "B": "La estructuración sistemática del temario mediante la exposición magistral y la toma de apuntes.",
-            "C": "El aprendizaje cooperativo apoyado en la imprenta escolar para elaborar y compartir textos como tarea común.",
-            "D": "El desarrollo del aprendizaje basado fundamentalmente en la experiencia, la creación y la expresión artística."
+            "A": "Freinet",
+            "B": "Montessori",
+            "C": "Waldorf",
+            "D": "Tradicional"
         },
-        "correct": "C",
-        "justification": "Entre los tres modelos alternativos recogidos, Freinet se caracteriza por el aprendizaje cooperativo donde la imprenta escolar permite elaborar y compartir textos como tarea común, mientras que Montessori se centra en la autonomía con materiales manipulativos y Waldorf en la creación y expresión artística."
+        "correct": "B",
+        "justification": "El modelo Montessori se reconoce porque el alumnado gana autonomía al trabajar con materiales que puede manipular. Freinet se centra en la cooperación y la imprenta escolar, y Waldorf en la experiencia y la expresión artística."
     },
     {
         "id": "DIDA-T5-08",
         "num": 8,
-        "question": "Un docente de Informática propone a sus estudiantes resolver un problema de código antes de estudiar la teoría para que extraigan una regla general. ¿Qué enfoque metodológico está aplicando?",
+        "question": "Un grupo redacta, maqueta y comparte textos de forma cooperativa utilizando una imprenta escolar. ¿A qué modelo corresponde?",
         "options": {
-            "A": "Inducción, porque se parte de un caso práctico para llegar al concepto o regla.",
-            "B": "Método explicativo, porque el profesor presenta el saber estructurado antes de la práctica.",
-            "C": "Método sintético, porque reúne todas las partes del temario para cerrar la unidad.",
-            "D": "Deducción, porque un principio teórico previo guía la ejecución práctica del código."
+            "A": "Montessori",
+            "B": "Waldorf",
+            "C": "Freinet",
+            "D": "Heurístico"
         },
-        "correct": "A",
-        "justification": "Resolver un problema de código antes de estudiar la teoría para extraer una regla ejemplifica la inducción, donde el caso concreto lleva al concepto, a diferencia de la deducción en la que se explica primero el algoritmo y luego se programa."
+        "correct": "C",
+        "justification": "En el modelo Freinet el aprendizaje es cooperativo y la imprenta escolar permite elaborar y compartir textos como tarea común. Montessori se apoya en materiales manipulativos para la autonomía y Waldorf en la creación artística."
     },
     {
         "id": "DIDA-T5-09",
         "num": 9,
-        "question": "En el marco de la brújula metodológica, ¿qué métodos se sugieren para el momento de «Inicio / Motivación» y cuál es su finalidad?",
+        "question": "¿Qué rasgo distingue principalmente al modelo educativo Waldorf?",
         "options": {
-            "A": "Deductivo, tradicional y explicativo, para introducir contenidos nuevos y mostrar cómo se realiza un proceso.",
-            "B": "Inductivo y activo, con el fin de recuperar lo que el grupo ya sabe y despertar su curiosidad mediante un reto.",
-            "C": "Sintético y deductivo, con el objetivo de que el alumnado tome conciencia de su propio aprendizaje y lo regule.",
-            "D": "Heurístico y activo, para comprobar los logros obtenidos mediante rúbricas y feedback tipo ABC."
+            "A": "Uso exclusivo de la imprenta escolar cooperativa",
+            "B": "Transmisión magistral de datos y vocabulario",
+            "C": "Automatización de secuencias fijas de operaciones",
+            "D": "Apoyo en la experiencia, creación y expresión artística"
         },
-        "correct": "B",
-        "justification": "En la brújula metodológica, el primer momento (Inicio / Motivación) se asocia con los métodos inductivo y activo, buscando recuperar los conocimientos previos del grupo y despertar su curiosidad planteando un reto."
+        "correct": "D",
+        "justification": "En el modelo Waldorf el aprendizaje se apoya en la experiencia, la creación y la expresión artística. La imprenta escolar es propia de Freinet y la automatización de secuencias corresponde al método algorítmico."
     },
     {
         "id": "DIDA-T5-10",
         "num": 10,
-        "question": "De acuerdo con la brújula metodológica, ¿qué momento didáctico utiliza apoyos como laboratorios, simuladores, experimentos y estudios de caso bajo un enfoque inductivo, heurístico y activo?",
+        "question": "Marca la INCORRECTA respecto a la elección y naturaleza del método didáctico:",
         "options": {
-            "A": "Desarrollo / Instrucción.",
-            "B": "Exploración / Descubrimiento guiado.",
-            "C": "Reflexión / Metacognición.",
-            "D": "Síntesis / Cierre."
+            "A": "Participación y razonamiento son un mismo criterio",
+            "B": "Organiza procedimientos, técnicas y recursos con intención",
+            "C": "Un método puede cambiar a lo largo de una clase",
+            "D": "La elección depende del objetivo, alumnado y contexto"
         },
-        "correct": "B",
-        "justification": "El momento de Exploración / Descubrimiento guiado emplea métodos inductivos, heurísticos y activos para que el alumnado construya conceptos observando o manipulando mediante laboratorios, simuladores, experimentos y estudios de caso."
+        "correct": "A",
+        "justification": "La afirmación falsa es que participación y razonamiento sean el mismo criterio. En realidad, son dos criterios distintos: tradicional/activo describen quién lleva el peso de la actividad, mientras que deductivo/inductivo indican cómo se pasa de la regla al caso o viceversa."
     },
     {
         "id": "DIDA-T5-11",
         "num": 11,
-        "question": "¿Cuál es la diferencia operativa entre trabajar la «transferencia» y trabajar la «metacognición» en el aula?",
+        "question": "En la brújula metodológica, ¿qué enfoque corresponde al momento de Exploración o Descubrimiento guiado?",
         "options": {
-            "A": "La transferencia consiste en escuchar y tomar notas de una explicación, y la metacognición en realizar un examen final.",
-            "B": "La transferencia se basa en el uso de mapas mentales al inicio de clase, y la metacognición en el uso de simuladores en el laboratorio.",
-            "C": "La transferencia requiere trabajar en espiral alternando inducción y deducción, y la metacognición exige aplicar exclusivamente el método algorítmico.",
-            "D": "La transferencia implica aplicar lo aprendido a un problema nuevo, mientras que la metacognición consiste en identificar decisiones, errores y mejoras para el siguiente intento."
+            "A": "Deductivo, analítico y tradicional",
+            "B": "Inductivo, heurístico y activo",
+            "C": "Sintético y deductivo",
+            "D": "Pasivo y explicativo"
         },
-        "correct": "D",
-        "justification": "Si el alumnado aplica lo aprendido para resolver un problema nuevo en un contexto distinto trabaja la transferencia; en cambio, si identifica qué decisión tomó, dónde se equivocó y qué cambiará en el siguiente intento, trabaja la metacognición."
+        "correct": "B",
+        "justification": "El momento de exploración o descubrimiento guiado es inductivo, heurístico y activo: busca construir conceptos observando o manipulando mediante laboratorios, simuladores o estudios de caso."
     },
     {
         "id": "DIDA-T5-12",
         "num": 12,
-        "question": "En el momento de «Evaluación / Retroalimentación» de la brújula metodológica, ¿qué tres elementos componen el denominado feedback ABC?",
+        "question": "¿Cuál es la finalidad principal del momento de Aplicación o Transferencia en la brújula metodológica?",
         "options": {
-            "A": "Análisis previo, búsqueda de información y conclusión grupal.",
-            "B": "Actividad inicial, base teórica y cierre conceptual.",
-            "C": "Acción realizada, beneficio que aporta y compromiso de mejora.",
-            "D": "Autonomía alcanzada, barómetro de logro y calificación final."
+            "A": "Tomar conciencia del propio aprendizaje y regularlo",
+            "B": "Comprobar logros mediante criterios explícitos",
+            "C": "Usar lo aprendido en un contexto nuevo",
+            "D": "Construir conceptos manipulando por primera vez"
         },
         "correct": "C",
-        "justification": "Dentro de los apoyos e instrumentos del momento de Evaluación / Retroalimentación, el feedback ABC se estructura en torno a tres componentes: acción realizada, beneficio que aporta y compromiso de mejora."
+        "justification": "La aplicación o transferencia consiste en usar lo aprendido en un contexto nuevo, fomentando la autonomía, el diseño y la toma de decisiones. Tomar conciencia del propio aprendizaje corresponde a la reflexión o metacognición."
     },
     {
         "id": "DIDA-T5-13",
         "num": 13,
-        "question": "¿Qué aportación principal y qué límite presentan los métodos activos frente a los métodos centrados en la exposición docente?",
+        "question": "Una docente pide al alumnado usar diarios de aprendizaje y portafolios para identificar sus logros y errores. ¿Qué momento trabaja?",
         "options": {
-            "A": "Permiten eliminar por completo la intervención y guía del docente, pero impiden realizar procesos de coevaluación o autoevaluación.",
-            "B": "Aportan orden, claridad y cobertura sistemática del temario, pero su límite es que el alumnado se limita a memorizar y repetir sin comprender.",
-            "C": "Garantizan que el estudiante perciba siempre un mayor aprendizaje inmediato, aunque reducen su rendimiento académico en áreas STEM.",
-            "D": "Aportan aprendizajes significativos, competenciales, autonomía y reflexión crítica, aunque pueden generar divergencia entre el rendimiento real y la percepción de aprendizaje."
+            "A": "Evaluación o retroalimentación",
+            "B": "Exploración o descubrimiento",
+            "C": "Aplicación o transferencia",
+            "D": "Reflexión o metacognición"
         },
         "correct": "D",
-        "justification": "Los métodos activos favorecen aprendizajes significativos y competenciales, la autonomía y la reflexión crítica; sin embargo, los estudios muestran que rendimiento y percepción pueden divergir, haciendo que el alumnado sienta que aprende menos a pesar de obtener mejores resultados."
+        "justification": "Los diarios de aprendizaje, rúbricas, portafolios y foros de reflexión se emplean en el momento de reflexión o metacognición para que el alumnado tome conciencia de su proceso y proponga mejoras."
     },
     {
         "id": "DIDA-T5-14",
         "num": 14,
-        "question": "¿Qué concluye el metaanálisis de Freeman et al. (2014) sobre 225 estudios en áreas STEM al comparar el aprendizaje activo con la clase magistral?",
+        "question": "¿Qué caracteriza al momento de Evaluación y Retroalimentación en la brújula metodológica?",
         "options": {
-            "A": "Que el aprendizaje activo reduce el rendimiento en un 6 % debido a la falta de estructura expositiva.",
-            "B": "Que la eficacia docente colectiva alcanza un tamaño del efecto de d = 1,57 únicamente en clases magistrales.",
-            "C": "Que tanto el aprendizaje activo como la clase magistral producen exactamente el mismo porcentaje de fracaso escolar.",
-            "D": "Que el rendimiento aumenta un 6 % con el aprendizaje activo y el riesgo relativo de fracaso aumenta un 55 % con la clase magistral."
+            "A": "El alumnado se autoevalúa, coevalúa y ajusta estrategias",
+            "B": "El alumnado observa un experimento sin intervenir",
+            "C": "El docente dicta una regla sin pedir justificación",
+            "D": "El grupo solo memoriza datos y definiciones básicas"
         },
-        "correct": "D",
-        "justification": "El estudio de Freeman et al. (2014) sobre 225 investigaciones STEM demuestra que el aprendizaje activo incrementa el rendimiento en un 6 %, mientras que la clase magistral aumenta el riesgo relativo de fracaso en un 55 %."
+        "correct": "A",
+        "justification": "En el momento de evaluación y retroalimentación (heurístico y activo), el docente explicita criterios y da comentarios a tiempo, mientras que el alumnado se autoevalúa, coevalúa y ajusta sus estrategias."
     },
     {
         "id": "DIDA-T5-15",
         "num": 15,
-        "question": "¿Qué fenómeno observaron Carpenter et al. (2013) y Deslauriers et al. (2019) respecto al aprendizaje real y el percibido en clases de física?",
+        "question": "Si un equipo diseña y desarrolla una aplicación educativa para resolver una necesidad del centro, ¿qué enfoque se reconoce?",
         "options": {
-            "A": "Que los estudiantes que reciben clases magistrales obtienen mayor rendimiento real pero sienten que no han aprendido nada.",
-            "B": "Que quienes aprendieron más mediante actividades activas y guiadas sintieron que habían aprendido menos debido al esfuerzo cognitivo requerido.",
-            "C": "Que la percepción de aprendizaje del alumnado coincide siempre con los resultados objetivos obtenidos en las pruebas diferidas.",
-            "D": "Que el uso de pulseras de actividad electrodérmica elimina cualquier sesgo de fluidez durante las explicaciones teóricas."
+            "A": "Método activo por proyectos",
+            "B": "Método memorístico por repetición",
+            "C": "Método algorítmico mecánico",
+            "D": "Método dialógico limitado"
         },
-        "correct": "B",
-        "justification": "Los trabajos de Carpenter et al. (2013) y Deslauriers et al. (2019) muestran que rendimiento real y percepción pueden divergir: en estudios de física, los estudiantes que aprendieron más con actividades guiadas sintieron que habían aprendido menos."
+        "correct": "A",
+        "justification": "Desarrollar en equipo una aplicación educativa corresponde a un método activo por proyectos, en el que el alumnado diseña y produce una solución en un contexto real."
     },
     {
         "id": "DIDA-T5-16",
         "num": 16,
-        "question": "¿Qué estrategia didáctica investigaron Fiorella y Mayer (2014) evaluando la comprensión inmediata y diferida del alumnado?",
+        "question": "¿Qué demostró la comparación entre rendimiento real y percibido en los estudios de física con actividades guiadas?",
         "options": {
-            "A": "Aprender enseñando a otras personas.",
-            "B": "La aplicación del método algorítmico en la resolución de problemas matemáticos.",
-            "C": "El impacto de la emoción en la consolidación de recuerdos a largo plazo.",
-            "D": "El uso de la imprenta escolar en entornos cooperativos."
+            "A": "Ambos coinciden siempre de forma exacta",
+            "B": "La clase magistral generó mejor rendimiento real",
+            "C": "Quienes aprendieron más sintieron aprender menos",
+            "D": "Quienes aprendieron menos percibieron mayor dificultad"
         },
-        "correct": "A",
-        "justification": "Fiorella y Mayer (2014) investigaron la estrategia de «aprender enseñando», evaluando sus efectos positivos tanto en la comprensión inmediata como en la comprensión diferida de los contenidos."
+        "correct": "C",
+        "justification": "Rendimiento y percepción pueden divergir: en los estudios de física, quienes aprendieron más con actividades guiadas (enseñanza activa) sintieron que habían aprendido menos."
     },
     {
         "id": "DIDA-T5-17",
         "num": 17,
-        "question": "¿Qué aspecto neurobiológico y pedagógico destacan Mora (2013) y Morgado (2014) en relación con los procesos de enseñanza-aprendizaje?",
+        "question": "Según el criterio de combinación de métodos, ¿qué pregunta ayuda al docente a tomar una decisión pedagógica?",
         "options": {
-            "A": "La medición de la actividad electrodérmica mediante pulseras sensoriales en el aula.",
-            "B": "El papel fundamental de la emoción y la atención en la consolidación de los recuerdos.",
-            "C": "La eficacia del aprendizaje activo en etapas escolares K-12 sobre la retención.",
-            "D": "El valor de referencia d = 0,40 en el barómetro de influencias educativas."
+            "A": "¿Cómo evitar que el alumnado cometa errores?",
+            "B": "¿Cuántas páginas del temario faltan por dictar?",
+            "C": "¿Qué autor clásico definió el recurso utilizado?",
+            "D": "¿Cuándo conviene explicar y cuándo investigar o practicar?"
         },
-        "correct": "B",
-        "justification": "Los trabajos de Mora (2013) y Morgado (2014) destacan la importancia de la emoción y la atención como factores clave para la consolidación de los recuerdos durante el aprendizaje."
+        "correct": "D",
+        "justification": "Para combinar métodos, el docente se pregunta en qué momento conviene explicar o demostrar y cuándo debe el alumnado investigar, practicar o justificar una decisión."
     },
     {
         "id": "DIDA-T5-18",
         "num": 18,
-        "question": "¿Qué valores de tamaño del efecto señalan Hattie (2009) como punto de referencia en su barómetro y Donohoo, Hattie y Eells (2018) para la eficacia docente colectiva?",
+        "question": "Marca la CORRECTA respecto a los modelos alternativos estudiados:",
         "options": {
-            "A": "d = 0,06 para el barómetro de referencia y d = 0,55 para la eficacia docente colectiva.",
-            "B": "d = 0,25 para el aprendizaje por descubrimiento y d = 0,80 para la evaluación formativa.",
-            "C": "d = 1,57 para la referencia del barómetro y d = 0,40 para la clase magistral.",
-            "D": "d = 0,40 para la referencia del barómetro y d = 1,57 para la eficacia docente colectiva."
+            "A": "En Freinet predomina el trabajo aislado con fichas",
+            "B": "En Montessori se prohíbe usar materiales manipulativos",
+            "C": "En Waldorf el aprendizaje se basa en la expresión artística",
+            "D": "En el método tradicional el alumnado descubre la regla"
         },
-        "correct": "D",
-        "justification": "Hattie (2009) establece d = 0,40 como punto de referencia del barómetro de influencias en el aprendizaje, mientras que Donohoo, Hattie y Eells (2018) sitúan la eficacia docente colectiva en d = 1,57."
+        "correct": "C",
+        "justification": "En el modelo Waldorf el aprendizaje se apoya en la experiencia, la creación y la expresión artística. Freinet es cooperativo (imprenta escolar), Montessori usa materiales manipulativos para la autonomía y el tradicional se centra en la transmisión docente."
     },
     {
         "id": "DIDA-T5-19",
         "num": 19,
-        "question": "Un docente observa que sus alumnos de física creen haber aprendido menos tras una sesión de descubrimiento guiado que tras una clase expositiva, a pesar de que sus resultados de evaluación son superiores. ¿Cómo debe actuar según las orientaciones del tema?",
+        "question": "¿Qué idea central aporta Alves de Mattos a la definición de método didáctico?",
         "options": {
-            "A": "Abandonar las actividades guiadas y volver exclusivamente a la exposición magistral para mejorar la satisfacción del grupo.",
-            "B": "Eliminar cualquier explicación teórica previa para forzar que el alumnado descubra todos los conceptos sin guía.",
-            "C": "Apoyarse en la evidencia para mantener la decisión metodológica, explicar al alumnado el valor del esfuerzo cognitivo y acompañar al grupo.",
-            "D": "Sustituir las pruebas de evaluación por encuestas de percepción subjetiva sobre la fluidez de la clase."
+            "A": "Separar siempre la teoría de cualquier práctica en aula",
+            "B": "Dirigir el aprendizaje y organizar racionalmente los recursos",
+            "C": "Sustituir la explicación docente por tareas sin guía",
+            "D": "Limitar el método al uso de herramientas digitales"
         },
-        "correct": "C",
-        "justification": "Dado que rendimiento y percepción pueden divergir en actividades guiadas, la evidencia orienta la decisión docente, pero el profesorado debe también explicar el valor del esfuerzo que exige aprender en profundidad y acompañar al grupo en el proceso."
+        "correct": "B",
+        "justification": "Mattos (1974) reúne dos ideas en el método didáctico: dirigir el aprendizaje mediante procedimientos y organizar de forma racional los recursos y las técnicas con un propósito concreto."
     },
     {
         "id": "DIDA-T5-20",
         "num": 20,
-        "question": "Al seleccionar y combinar métodos didácticos para una secuencia de aula, ¿qué criterio permite valorar la «evidencia de aprendizaje»?",
+        "question": "Una actividad se convierte realmente en un método didáctico cuando el docente:",
         "options": {
-            "A": "Identificar qué podrá explicar, resolver o transferir el alumnado para mostrar una comprensión profunda y duradera.",
-            "B": "Decidir en qué momento exacto de la sesión conviene explicar una regla o demostrar un procedimiento.",
-            "C": "Comprobar qué leyes, decretos y artículos normativos respaldan cada actividad programada.",
-            "D": "Determinar qué sabe ya el grupo y de qué tiempo y recursos materiales dispone el centro."
+            "A": "Utiliza obligatoriamente un simulador interactivo en clase",
+            "B": "Mantiene la misma técnica durante todo el curso",
+            "C": "Evita explicar el valor del esfuerzo al grupo",
+            "D": "Decide para qué la usa y cómo se articula"
+        },
+        "correct": "D",
+        "justification": "Una exposición, un juego o un proyecto adquieren sentido como método cuando el docente decide para qué los utiliza y cómo se articulan con las demás actividades."
+    },
+    {
+        "id": "DIDA-T5-21",
+        "num": 21,
+        "question": "Marca la INCORRECTA sobre la brújula metodológica y los momentos didácticos:",
+        "options": {
+            "A": "La exploración usa laboratorios, experimentos y estudios de caso",
+            "B": "La transferencia impide que el alumnado tome decisiones autónomas",
+            "C": "La evaluación busca reajustar la enseñanza con retroalimentación",
+            "D": "La metacognición se asocia al enfoque sintético y deductivo"
+        },
+        "correct": "B",
+        "justification": "En el momento de aplicación o transferencia, el docente orienta y fomenta la autonomía, mientras el alumnado colabora, diseña, resuelve y toma decisiones en un contexto nuevo."
+    },
+    {
+        "id": "DIDA-T5-22",
+        "num": 22,
+        "question": "Si una docente primero deja que el alumnado observe ejemplos para inferir una norma y luego la explica y la aplica, ¿qué recorrido utiliza?",
+        "options": {
+            "A": "Puramente memorístico",
+            "B": "Exclusivamente pasivo",
+            "C": "Únicamente verbal",
+            "D": "En espiral"
+        },
+        "correct": "D",
+        "justification": "El recorrido en espiral consiste en la alternancia entre deducción (regla a caso) e inducción (casos a regla) a lo largo del proceso de enseñanza-aprendizaje."
+    },
+    {
+        "id": "DIDA-T5-23",
+        "num": 23,
+        "question": "¿Qué destaca el informe TALIS 2013 sobre el profesorado de secundaria inferior en España?",
+        "options": {
+            "A": "Más formación pedagógica que dominio de sus contenidos",
+            "B": "Menos formación pedagógica que formación en sus contenidos",
+            "C": "Ausencia total de formación en contenidos de materia",
+            "D": "Equilibrio exacto entre pedagogía y contenidos en todos"
+        },
+        "correct": "B",
+        "justification": "TALIS 2013 (OCDE) distingue el dominio de la materia de la preparación para enseñarla, destacando que en España menos docentes declaran haber recibido formación pedagógica en todas sus materias que formación en sus contenidos."
+    },
+    {
+        "id": "DIDA-T5-24",
+        "num": 24,
+        "question": "Cuando el docente usa la palabra oral o escrita mediante explicaciones, lecturas o debates, ¿qué recurso predomina?",
+        "options": {
+            "A": "Icónico",
+            "B": "Manipulativo",
+            "C": "Heurístico",
+            "D": "Verbal"
+        },
+        "correct": "D",
+        "justification": "El recurso predominante verbal utiliza la palabra oral o escrita (explicación, lectura, debate). El icónico usa imágenes o mapas, y el manipulativo emplea objetos o recursos interactivos."
+    },
+    {
+        "id": "DIDA-T5-25",
+        "num": 25,
+        "question": "Marca la CORRECTA respecto al acceso explicativo al conocimiento:",
+        "options": {
+            "A": "El docente presenta el saber de forma estructurada",
+            "B": "El alumnado descubre relaciones sin ninguna estructura previa",
+            "C": "Se basa únicamente en manipular objetos e experimentos",
+            "D": "Sustituye siempre al método heurístico en cualquier etapa"
         },
         "correct": "A",
-        "justification": "Dentro de los criterios de selección metodológica, la decisión sobre la «evidencia de aprendizaje» responde a la pregunta de qué podrá explicar, resolver o transferir el alumnado para demostrar una comprensión profunda y duradera."
+        "justification": "En el acceso explicativo, el docente presenta el saber de forma estructurada. En el heurístico, en cambio, el alumnado investiga y descubre relaciones con la guía del docente."
+    },
+    {
+        "id": "DIDA-T5-26",
+        "num": 26,
+        "question": "En el criterio de evidencia de aprendizaje para elegir un método, ¿qué aspecto debe considerar el docente?",
+        "options": {
+            "A": "Qué nivel de silencio mantendrá el aula entera",
+            "B": "Qué podrá explicar o transferir el alumnado finalmente",
+            "C": "Cuánto tiempo pasará el profesor hablando seguido",
+            "D": "Qué técnica requiere menos preparación previa docente"
+        },
+        "correct": "B",
+        "justification": "La evidencia de aprendizaje orienta la elección preguntando qué podrá explicar, resolver o transferir el alumnado para mostrar una comprensión profunda y duradera."
+    },
+    {
+        "id": "DIDA-T5-27",
+        "num": 27,
+        "question": "Según la evidencia empírica en cursos STEM revisada en el tema, ¿qué efecto mostró el aprendizaje activo frente a la clase magistral?",
+        "options": {
+            "A": "Menor rendimiento y mayor riesgo de fracaso",
+            "B": "Ninguna diferencia medible en los resultados",
+            "C": "Igual rendimiento pero mayor abandono escolar",
+            "D": "Mayor rendimiento y menor riesgo de fracaso"
+        },
+        "correct": "D",
+        "justification": "En la revisión de 225 estudios STEM (Freeman et al., 2014), el aprendizaje activo incrementó el rendimiento (+6 %), mientras que la clase magistral presentó un riesgo relativo de fracaso mayor (+55 %)."
+    },
+    {
+        "id": "DIDA-T5-28",
+        "num": 28,
+        "question": "Marca la INCORRECTA sobre la combinación de explicación y participación en el aula:",
+        "options": {
+            "A": "Elegir un método es una decisión pedagógica y ética",
+            "B": "Explicación y participación pueden complementarse si comparten objetivo",
+            "C": "Usar un método activo impide explicar nunca una regla",
+            "D": "El docente también explica el valor del esfuerzo"
+        },
+        "correct": "C",
+        "justification": "La afirmación falsa es que usar un método activo impida explicar reglas. La estructura de la explicación y la participación del alumnado pueden y deben complementarse cuando ambas sirven al mismo objetivo."
+    },
+    {
+        "id": "DIDA-T5-29",
+        "num": 29,
+        "question": "En el momento de Exploración de la brújula metodológica, ¿qué papel desempeña principalmente el docente?",
+        "options": {
+            "A": "Hacer preguntas y dar pistas mientras el alumnado experimenta",
+            "B": "Dictar definiciones cerradas para su memorización literal",
+            "C": "Corregir ejercicios mecánicos sin permitir el debate",
+            "D": "Evitar cualquier intervención durante toda la sesión"
+        },
+        "correct": "A",
+        "justification": "Durante la exploración o descubrimiento guiado, el docente hace preguntas y da pistas para que el alumnado experimente, analice y saque conclusiones por sí mismo."
+    },
+    {
+        "id": "DIDA-T5-30",
+        "num": 30,
+        "question": "¿Cuál de los siguientes recursos se asocia de forma directa con el momento de Aplicación o Transferencia?",
+        "options": {
+            "A": "Repetición oral aislada de fechas y listas",
+            "B": "Dictado literal de definiciones conceptuales",
+            "C": "Proyectos, debates y prácticas profesionales",
+            "D": "Lectura silenciosa sin tarea posterior"
+        },
+        "correct": "C",
+        "justification": "Los proyectos, debates, estudios de caso y prácticas profesionales (como diseñar una app de accesibilidad para el centro) son recursos propios de la aplicación o transferencia del conocimiento."
     }
 ]

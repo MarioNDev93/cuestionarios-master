@@ -2,261 +2,391 @@
     {
         "id": "DIDA-T3-01",
         "num": 1,
-        "question": "¿Cuál es la advertencia principal que realiza Marina (2017) en 'El bosque pedagógico. Y cómo salir de él' respecto al vocabulario educativo?",
+        "question": "Si una alumna logra relacionar los nuevos contenidos de historia con acontecimientos que ya conocía previamente, ¿qué tipo de aprendizaje se produce según Ausubel?",
         "options": {
-            "A": "La repetición sin claridad de «palabras mágicas» como competencia, currículo, objetivo, método o estrategia.",
-            "B": "El abandono definitivo de los términos clásicos en favor de neologismos de origen exclusivamente anglosajón.",
-            "C": "La imposibilidad de alcanzar consensos terminológicos entre la didáctica general y las didácticas específicas.",
-            "D": "La sustitución de la planificación docente por protocolos estandarizados de evaluación exclusivamente sumativa."
+            "A": "Memorístico",
+            "B": "Cooperativo",
+            "C": "Autónomo",
+            "D": "Significativo"
         },
-        "correct": "A",
-        "justification": "Según el material, Marina (2017) advierte del uso impreciso de «palabras mágicas» repetidas sin claridad conceptual, como competencia, currículo, objetivo, método o estrategia."
+        "correct": "D",
+        "justification": "Según Ausubel, el aprendizaje significativo ocurre cuando lo nuevo se relaciona sustantivamente con los conocimientos previos del estudiante. El aprendizaje memorístico, en cambio, se basa en la repetición sin conexión profunda."
     },
     {
         "id": "DIDA-T3-02",
         "num": 2,
-        "question": "¿Cómo define Zabalza (2009) la didáctica en relación con el quehacer docente?",
+        "question": "¿Cuál es la cadena de concreción metodológica correcta de lo más general a lo más específico?",
         "options": {
-            "A": "El conjunto de disposiciones legales que prescriben los contenidos mínimos obligatorios de cada etapa del sistema educativo.",
-            "B": "La rama de la psicología educativa encargada de medir mediante pruebas estandarizadas la adquisición de conductas observables.",
-            "C": "El área de la pedagogía que estudia, planifica y analiza el proceso de enseñanza-aprendizaje ofreciendo marcos para tomar decisiones fundamentadas.",
-            "D": "La técnica instrumental dedicada exclusivamente a seleccionar recursos tecnológicos para optimizar la exposición magistral."
+            "A": "Método, modelo, metodología, estrategia, técnica",
+            "B": "Modelo, método, metodología, estrategia, técnica",
+            "C": "Modelo, metodología, método, técnica, estrategia",
+            "D": "Metodología, modelo, método, estrategia, técnica"
         },
-        "correct": "C",
-        "justification": "Zabalza (2009) define la didáctica como el área de la pedagogía que estudia, planifica y analiza el proceso de enseñanza-aprendizaje y ofrece marcos para tomar decisiones fundamentadas."
+        "correct": "B",
+        "justification": "La cadena metodológica desciende desde la visión global (modelo pedagógico) hasta el procedimiento concreto (técnica), pasando por el camino organizado (método), su concreción contextual (metodología) y el plan flexible (estrategia)."
     },
     {
         "id": "DIDA-T3-03",
         "num": 3,
-        "question": "De acuerdo con la definición de Coll (1990), ¿qué implica fundamentalmente el proceso de aprendizaje?",
+        "question": "En una unidad didáctica se especifica: 'El alumnado resolverá ecuaciones de primer grado sin errores en una prueba escrita'. ¿Qué elemento curricular es?",
         "options": {
-            "A": "La exposición sistemática y ordenada de los saberes culturales por parte del docente hacia el grupo clase.",
-            "B": "La reproducción literal de datos e información sin necesidad de establecer vínculos con experiencias previas.",
-            "C": "La adquisición, construcción o modificación de conocimientos, habilidades, actitudes o valores mediante experiencia, interacción y reflexión.",
-            "D": "La aplicación directa de sanciones o refuerzos externos para garantizar el cumplimiento de las normas del aula."
+            "A": "Una competencia",
+            "B": "Un contenido",
+            "C": "Un objetivo",
+            "D": "Un modelo"
         },
         "correct": "C",
-        "justification": "Coll (1990) define el aprendizaje como el proceso por el que una persona adquiere, construye o modifica conocimientos, habilidades, actitudes o valores mediante experiencia, interacción y reflexión, implicando cambios relativamente estables."
+        "justification": "Los objetivos de aprendizaje son formulaciones precisas, observables y alcanzables de lo que se espera lograr tras una secuencia didáctica. En cambio, las competencias son capacidades más amplias y transferibles."
     },
     {
         "id": "DIDA-T3-04",
         "num": 4,
-        "question": "¿Qué diferencia establece Ausubel (1968) entre el aprendizaje significativo y el aprendizaje memorístico?",
+        "question": "Marca la INCORRECTA sobre los contenidos curriculares:",
         "options": {
-            "A": "El significativo relaciona sustantivamente lo nuevo con los conocimientos previos, mientras que en el memorístico predomina la repetición sin conexión profunda.",
-            "B": "El significativo requiere trabajo cooperativo en pequeños grupos, mientras que el memorístico se realiza de forma exclusivamente individual.",
-            "C": "El significativo se orienta únicamente a contenidos procedimentales y el memorístico se limita a la adquisición de actitudes y valores.",
-            "D": "El significativo depende de la mediación tecnológica en el aula y el memorístico se basa en la lectura de materiales impresos."
+            "A": "Responden a la pregunta sobre qué enseñar",
+            "B": "Incluyen dimensiones conceptual, procedimental y actitudinal",
+            "C": "Sostienen a las competencias y metodologías activas",
+            "D": "Se limitan exclusivamente al temario de conceptos"
         },
-        "correct": "A",
-        "justification": "Para Ausubel (1968), el aprendizaje significativo se produce cuando lo nuevo se relaciona sustantivamente con conocimientos previos, frente al memorístico, donde predomina la repetición sin conexión profunda."
+        "correct": "D",
+        "justification": "Los contenidos curriculares son más amplios que un simple temario, ya que abarcan no solo conocimientos (conceptos), sino también procedimientos, habilidades, actitudes y valores."
     },
     {
         "id": "DIDA-T3-05",
         "num": 5,
-        "question": "Según Camilloni (1994), ¿qué dimensiones comprende la enseñanza como conjunto de acciones intencionales del docente para facilitar el aprendizaje?",
+        "question": "Antes de iniciar una unidad nueva, un docente pasa un cuestionario para detectar qué saben ya sus estudiantes. ¿Qué tipo de evaluación aplica?",
         "options": {
-            "A": "Diagnóstico inicial, instrucción directa y calificación numérica final.",
-            "B": "Selección de materiales, exposición teórica y control disciplinario.",
-            "C": "Observación pasiva, registro anecdótico y acreditación institucional.",
-            "D": "Planificación, mediación y evaluación."
+            "A": "Diagnóstica",
+            "B": "Sumativa",
+            "C": "Formativa",
+            "D": "Criterial"
         },
-        "correct": "D",
-        "justification": "Camilloni (1994) define la enseñanza como el conjunto de acciones intencionales del docente para facilitar el aprendizaje, incluyendo la planificación, la mediación y la evaluación."
+        "correct": "A",
+        "justification": "La evaluación diagnóstica tiene como finalidad conocer los saberes previos del alumnado. La formativa acompaña y retroalimenta durante el proceso, mientras que la sumativa sintetiza los logros al final."
     },
     {
         "id": "DIDA-T3-06",
         "num": 6,
-        "question": "¿Qué rasgo distingue al modelo pedagógico según la conceptualización de Gimeno Sacristán y Pérez Gómez (1992)?",
+        "question": "¿Cuál de las siguientes opciones define mejor el concepto de enseñanza?",
         "options": {
-            "A": "Es una actividad puntual de aula diseñada para resolver un problema concreto en una única sesión.",
-            "B": "Es un instrumento auxiliar de carácter material que facilita la transmisión de contenidos conceptuales.",
-            "C": "Es un indicador observable que permite calificar el nivel de logro alcanzado tras una secuencia didáctica.",
-            "D": "Es un marco de referencia global que orienta decisiones y da coherencia al proceso de enseñanza-aprendizaje."
+            "A": "Construcción interna de saberes por el estudiante",
+            "B": "Recogida sistemática de información para calificar logros",
+            "C": "Acciones intencionales docentes para facilitar el aprendizaje",
+            "D": "Marco global que orienta decisiones educativas"
         },
-        "correct": "D",
-        "justification": "Gimeno Sacristán y Pérez Gómez (1992) definen el modelo pedagógico como una visión global o marco de referencia que orienta decisiones y da coherencia al proceso de enseñanza-aprendizaje, basándose en una concepción de enseñanza, aprendizaje, currículo y roles."
+        "correct": "C",
+        "justification": "La enseñanza se define como el conjunto de acciones intencionales del docente (planificación, mediación y evaluación) para facilitar el aprendizaje. La construcción interna de saberes corresponde al concepto de aprendizaje."
     },
     {
         "id": "DIDA-T3-07",
         "num": 7,
-        "question": "Al comparar las tradiciones curriculares europea continental y anglosajona, ¿qué diferencia se señala en el material?",
+        "question": "Un estudiante aprende a trabajar en equipo, muestra respeto por las opiniones ajenas y valora la puntualidad. ¿Qué dimensión de los contenidos trabaja?",
         "options": {
-            "A": "La tradición europea continental rechaza cualquier concreción en el aula, mientras que la anglosajona elimina el nivel oficial de leyes y decretos.",
-            "B": "La tradición europea continental mantiene una estrecha relación con la didáctica, mientras que la anglosajona lo concibe como un campo autónomo centrado en planificación y organización.",
-            "C": "La tradición europea continental se basa exclusivamente en objetivos conductuales observables y la anglosajona prescinde de criterios de evaluación.",
-            "D": "La tradición europea continental se centra en la evaluación sumativa final y la anglosajona únicamente en el diagnóstico inicial de saberes previos."
+            "A": "Actitudinal",
+            "B": "Procedimental",
+            "C": "Conceptual",
+            "D": "Epistemológica"
         },
-        "correct": "B",
-        "justification": "El documento indica que la tradición europea continental guarda una estrecha relación con la didáctica, mientras que la anglosajona (Tyler, 1949) aborda el currículo como un campo autónomo centrado en la planificación y organización, convergiendo hoy en una concepción como proyecto coherente."
+        "correct": "A",
+        "justification": "La dimensión actitudinal de los contenidos curriculares comprende las actitudes y los valores. La conceptual se refiere a conceptos y datos, y la procedimental a procedimientos y habilidades."
     },
     {
         "id": "DIDA-T3-08",
         "num": 8,
-        "question": "¿Cuál es la secuencia correcta de los cuatro niveles de concreción curricular presentados en el documento?",
+        "question": "Marca la CORRECTA respecto a la diferencia entre intervención educativa e intervención didáctica:",
         "options": {
-            "A": "Oficial → institucional → aula → real.",
-            "B": "Oficial → aula → institucional → real.",
-            "C": "Institucional → oficial → real → aula.",
-            "D": "Real → aula → institucional → oficial."
+            "A": "La educativa es más amplia que la didáctica",
+            "B": "La educativa se limita al aula y contenido",
+            "C": "La didáctica incluye la tutoría y participación familiar",
+            "D": "Ambas se utilizan exactamente como sinónimos estrictos"
         },
         "correct": "A",
-        "justification": "Los niveles de concreción del currículo siguen el orden: oficial (leyes y decretos) → institucional (proyecto educativo de centro) → aula (programaciones didácticas) → real (lo que efectivamente ocurre en la interacción docente-alumno)."
+        "justification": "La intervención educativa es un concepto amplio que incluye orientación, tutoría, convivencia y participación familiar. La intervención didáctica es más específica y se centra en la planificación, desarrollo y evaluación de situaciones de enseñanza-aprendizaje."
     },
     {
         "id": "DIDA-T3-09",
         "num": 9,
-        "question": "¿En qué se diferencian esencialmente las competencias de los objetivos de aprendizaje?",
+        "question": "Si un estudiante repasa una lista de fechas de memoria sin comprender su relación ni su contexto histórico, ¿qué tipo de aprendizaje realiza?",
         "options": {
-            "A": "Las competencias son metas observables y alcanzables a corto plazo, mientras que los objetivos son capacidades amplias y no transferibles.",
-            "B": "Las competencias son capacidades amplias, integrales y transferibles a contextos diversos, mientras que los objetivos son concreciones observables de lo esperado tras una secuencia.",
-            "C": "Las competencias se refieren exclusivamente a conocimientos teóricos y los objetivos abarcan únicamente actitudes y valores personales.",
-            "D": "Las competencias pertenecen al nivel real de concreción y los objetivos se formulan exclusivamente en el nivel institucional del centro."
+            "A": "Significativo",
+            "B": "Activo",
+            "C": "Cooperativo",
+            "D": "Memorístico"
         },
-        "correct": "B",
-        "justification": "El material establece como diferencia esencial que la competencia es una capacidad integral, amplia y transferible (Díaz Barriga, 2006; Gimeno Sacristán, 2008), mientras que el objetivo es una formulación precisa y observable de lo esperado tras una secuencia didáctica (Tyler, 1973)."
+        "correct": "D",
+        "justification": "El aprendizaje memorístico sin sentido se caracteriza por la repetición mecánica de información sin establecer una conexión profunda con los conocimientos previos."
     },
     {
         "id": "DIDA-T3-10",
         "num": 10,
-        "question": "¿Qué postura sostiene Marina (2017) respecto al papel de los contenidos curriculares frente al auge de las competencias y las metodologías activas?",
+        "question": "¿Cómo se define el concepto de competencia en el ámbito didáctico?",
         "options": {
-            "A": "Que los contenidos deben suprimirse del currículo porque reducen la enseñanza a un mero temario memorístico.",
-            "B": "Que competencias y metodologías activas no deben relegar los contenidos, pues sin un cuerpo de saberes, métodos y estrategias se vacían.",
-            "C": "Que los contenidos actitudinales son los únicos relevantes para garantizar la transferencia de aprendizajes.",
-            "D": "Que las competencias y metodologías activas sustituyen por completo la necesidad de estructurar saberes conceptuales."
+            "A": "Meta concreta, observable y alcanzable",
+            "B": "Capacidad integral combinada y transferible",
+            "C": "Camino organizado y relativamente estructurado",
+            "D": "Procedimiento específico dentro de una estrategia"
         },
         "correct": "B",
-        "justification": "Marina (2017) advierte que las competencias y las metodologías activas no deben relegar los contenidos, argumentando que sin un cuerpo de saberes, los métodos y las estrategias se vacían."
+        "justification": "Una competencia es una capacidad integral, amplia, combinada y transferible. Por el contrario, el objetivo es la concreción observable de lo esperado, el método es un camino organizado y la técnica es un procedimiento específico."
     },
     {
         "id": "DIDA-T3-11",
         "num": 11,
-        "question": "Un equipo docente de Secundaria está elaborando documentos de planificación. Mientras un grupo diseña el plan de convivencia, tutoría y participación familiar del centro, otro grupo planifica una secuencia de enseñanza-aprendizaje para su materia ajustando el currículo al grupo clase. ¿Qué conceptos corresponden respectivamente a cada actuación?",
+        "question": "Marca la INCORRECTA sobre la evaluación educativa:",
         "options": {
-            "A": "Intervención didáctica para la primera actuación e intervención educativa para la segunda.",
-            "B": "Técnica didáctica para la primera actuación y modelo pedagógico para la segunda.",
-            "C": "Metodología didáctica para la primera actuación y criterio de evaluación para la segunda.",
-            "D": "Intervención educativa para la primera actuación e intervención didáctica para la segunda."
+            "A": "Es un proceso sistemático de recogida de información",
+            "B": "Equivale únicamente a poner notas al alumnado",
+            "C": "Permite tomar decisiones para mejorar la enseñanza",
+            "D": "Funciona como espejo del proceso didáctico"
         },
-        "correct": "D",
-        "justification": "La intervención educativa es un conjunto amplio de acciones planificadas para favorecer aprendizaje, desarrollo personal y socialización, incluyendo orientación, tutoría, convivencia o participación familiar (Medina y Salvador, 2008). La intervención didáctica es más específica y se centra en la planificación, desarrollo y evaluación de situaciones de enseñanza-aprendizaje en la relación docente-estudiante-contenido (Zabalza, 2009)."
+        "correct": "B",
+        "justification": "La evaluación es un proceso sistemático para diagnosticar, acompañar y mejorar la enseñanza y el aprendizaje, por lo que no equivale simplemente a calificar o poner notas."
     },
     {
         "id": "DIDA-T3-12",
         "num": 12,
-        "question": "¿Cuál es la secuencia jerárquica correcta en la cadena metodológica desde el nivel más general hasta el más concreto?",
+        "question": "Un docente utiliza un proyector y una presentación digital para apoyar su explicación. ¿Qué lugar ocupan estos elementos en la planificación?",
         "options": {
-            "A": "Modelo pedagógico → estrategia → método → metodología → técnica.",
-            "B": "Modelo pedagógico → metodología → método → técnica → estrategia.",
-            "C": "Método → modelo pedagógico → estrategia → metodología → técnica.",
-            "D": "Modelo pedagógico → método → metodología → estrategia → técnica."
+            "A": "Son modelos pedagógicos de referencia",
+            "B": "Son objetivos finales del aprendizaje",
+            "C": "Son criterios de evaluación observables",
+            "D": "Son recursos subordinados a la estrategia"
         },
         "correct": "D",
-        "justification": "La cadena metodológica del tema sigue una gradación de lo general a lo específico: modelo pedagógico → método → metodología → estrategia → técnica (quedando los recursos como medios subordinados a objetivos y estrategia)."
+        "justification": "Los recursos son medios auxiliares subordinados a la intencionalidad pedagógica, los objetivos y la estrategia didáctica, nunca el fin en sí mismo."
     },
     {
         "id": "DIDA-T3-13",
         "num": 13,
-        "question": "Dos docentes deciden aplicar el Aprendizaje Basado en Problemas (ABP). Uno lo desarrolla en un instituto con aulas digitales utilizando plataformas colaborativas y el otro en un centro rural empleando dosieres impresos y biblioteca de aula. Según Díaz Barriga (2006), ¿qué concepto refleja esta adaptación situada del mismo camino de enseñanza?",
+        "question": "Durante el desarrollo de un proyecto, la profesora da retroalimentación constante para que los grupos mejoren su trabajo antes de la entrega final. ¿Qué evaluación realiza?",
         "options": {
-            "A": "Estándar de aprendizaje.",
-            "B": "Recurso didáctico.",
-            "C": "Metodología didáctica.",
-            "D": "Criterio de evaluación."
+            "A": "Diagnóstica",
+            "B": "Formativa",
+            "C": "Sumativa",
+            "D": "Normativa"
         },
-        "correct": "C",
-        "justification": "Díaz Barriga (2006) define la metodología didáctica como la manera particular, flexible y situada de implementar un método en un contexto específico considerando grupo, recursos y condiciones del centro, ilustrando precisamente cómo un mismo ABP puede desarrollarse con tecnología o con materiales impresos."
+        "correct": "B",
+        "justification": "La evaluación formativa es aquella que acompaña y retroalimenta al estudiante durante el proceso de aprendizaje para favorecer su mejora continua."
     },
     {
         "id": "DIDA-T3-14",
         "num": 14,
-        "question": "Para que su alumnado comprenda las causas de la Revolución francesa, una profesora diseña un plan de acción que combina secuencialmente el análisis de documentos históricos, un debate dirigido y una redacción individual. En esta situación, ¿qué papel cumple el plan global y qué papel cumplen las acciones puntuales que lo integran?",
+        "question": "¿Qué autor advierte contra el uso impreciso de 'palabras mágicas' en pedagogía y contra la burocratización de los objetivos?",
         "options": {
-            "A": "El plan global es una técnica didáctica y cada una de las tres acciones puntuales es un método didáctico.",
-            "B": "El plan global es una estrategia didáctica y cada una de las tres acciones puntuales es una técnica didáctica.",
-            "C": "El plan global es un recurso didáctico y cada una de las tres acciones puntuales es un modelo pedagógico.",
-            "D": "El plan global es un currículo oficial y cada una de las tres acciones puntuales es una competencia transferible."
+            "A": "Marina",
+            "B": "Ausubel",
+            "C": "Zabalza",
+            "D": "Tyler"
         },
-        "correct": "B",
-        "justification": "La estrategia didáctica es un plan de acción flexible para objetivos específicos que articula varias técnicas y recursos (Zabalza, 2009), mientras que la técnica didáctica es el procedimiento específico y puntual empleado dentro de dicha estrategia, como el análisis de documentos, el debate dirigido o la redacción individual (Díaz Barriga, 2006)."
+        "correct": "A",
+        "justification": "José Antonio Marina (2017) advierte sobre el uso repetitivo y poco claro de términos pedagógicos ('palabras mágicas') y critica la inflación burocrática de objetivos, indicadores y subindicadores."
     },
     {
         "id": "DIDA-T3-15",
         "num": 15,
-        "question": "Un departamento adquiere pizarras digitales interactivas de última generación y obliga a utilizarlas en todas las sesiones, aunque no respondan a los objetivos ni a las estrategias planificadas. ¿Qué fenómeno criticado por Marina (2017) ejemplifica esta situación?",
+        "question": "Marca la CORRECTA sobre los modelos pedagógicos:",
         "options": {
-            "A": "La fetichización de los recursos tecnológicos al asumir que garantizan innovación por sí mismos.",
-            "B": "La inflación burocrática de indicadores y subindicadores de logro.",
-            "C": "La reducción de los contenidos curriculares a un listado meramente conceptual.",
-            "D": "La confusión entre evaluación diagnóstica inicial y evaluación sumativa final."
+            "A": "Son actividades concretas para una sesión",
+            "B": "Se reducen únicamente a técnicas grupales",
+            "C": "Sustituyen por completo al currículo oficial",
+            "D": "Ofrecen una visión global de enseñanza"
         },
-        "correct": "A",
-        "justification": "Marina (2017) critica la fetichización de los recursos tecnológicos, señalando que la tecnología no garantiza la innovación por sí misma; el recurso es un medio auxiliar que solo adquiere valor cuando está alineado con los objetivos y la estrategia (Zabalza, 2009)."
+        "correct": "D",
+        "justification": "Un modelo pedagógico es un marco de referencia y una visión global que orienta decisiones y da coherencia al proceso de enseñanza-aprendizaje, no una actividad o técnica concreta."
     },
     {
         "id": "DIDA-T3-16",
         "num": 16,
-        "question": "¿Cuál es la diferencia funcional entre los criterios de evaluación y los estándares de evaluación según el contenido estudiado?",
+        "question": "Si una escuela decide estructurar el horario, las tareas colectivas y la evaluación individual y grupal en torno a la interacción entre iguales, ¿qué está aplicando?",
         "options": {
-            "A": "Los criterios establecen la calificación numérica final del curso, mientras que los estándares determinan los saberes previos antes de iniciar la unidad.",
-            "B": "Los criterios señalan qué aspectos del aprendizaje se van a valorar, mientras que los estándares concretan mediante indicadores observables el nivel esperado.",
-            "C": "Los criterios son diseñados por el alumnado mediante autoevaluación, mientras que los estándares son fijados por las familias en el nivel institucional.",
-            "D": "Los criterios regulan la selección de recursos materiales del aula, mientras que los estándares definen la filosofía global del modelo pedagógico."
+            "A": "Un estándar de aprendizaje",
+            "B": "Una técnica memorística",
+            "C": "Un modelo cooperativo",
+            "D": "Un contenido conceptual"
         },
-        "correct": "B",
-        "justification": "En el material se distingue que los criterios de evaluación señalan qué aspectos del aprendizaje se van a valorar, mientras que los estándares concretan mediante indicadores observables el nivel esperado (Tyler, 1973), aportando transparencia y coherencia."
+        "correct": "C",
+        "justification": "Un modelo cooperativo orienta de forma global la organización del aula, las tareas colectivas y la evaluación tanto individual como grupal."
     },
     {
         "id": "DIDA-T3-17",
         "num": 17,
-        "question": "¿Por qué Zabalza (2009) sostiene que la evaluación no equivale simplemente a poner notas?",
+        "question": "¿Cuál es la función de los criterios de evaluación en el proceso didáctico?",
         "options": {
-            "A": "Porque consiste en un proceso sistemático de recogida y análisis de información para tomar decisiones que mejoren enseñanza y aprendizaje.",
-            "B": "Porque su función se limita a comprobar la memorización literal de los contenidos conceptuales al término del trimestre.",
-            "C": "Porque debe aplicarse exclusivamente al inicio del curso escolar para clasificar al alumnado según su rendimiento previo.",
-            "D": "Porque sustituye la formulación de objetivos operativos mediante la observación espontánea y no estructurada del docente."
+            "A": "Son referentes sobre qué se valora",
+            "B": "Son indicadores observables del nivel esperado",
+            "C": "Son medios auxiliares para la clase",
+            "D": "Son caminos organizados de la enseñanza"
         },
         "correct": "A",
-        "justification": "Zabalza (2009) define la evaluación como un proceso sistemático de recogida y análisis de información para tomar decisiones que mejoren la enseñanza y el aprendizaje, por lo que no se reduce a calificar."
+        "justification": "Los criterios de evaluación actúan como referentes sobre qué se valora. Los estándares son los indicadores observables del nivel esperado, los recursos son medios auxiliares y el método es un camino organizado."
     },
     {
         "id": "DIDA-T3-18",
         "num": 18,
-        "question": "Durante el desarrollo de una unidad didáctica, una docente revisa los borradores del alumnado y les proporciona orientaciones detalladas para que corrijan errores y mejoren su comprensión antes de la entrega final. ¿Qué modalidad de evaluación está aplicando?",
+        "question": "En un debate en clase, los alumnos gestionan su propio tiempo de búsqueda de información y se hacen responsables de su avance. ¿Qué modalidad de aprendizaje predomina?",
         "options": {
-            "A": "Evaluación diagnóstica.",
-            "B": "Evaluación sumativa.",
-            "C": "Evaluación formativa.",
-            "D": "Evaluación normativa."
+            "A": "Memorístico",
+            "B": "Autónomo",
+            "C": "Transmisivo",
+            "D": "Repetitivo"
         },
-        "correct": "C",
-        "justification": "La evaluación formativa es aquella que acompaña y retroalimenta durante el proceso de aprendizaje para mejorarlo, a diferencia de la diagnóstica (conoce saberes previos) y la sumativa (sintetiza los logros al final)."
+        "correct": "B",
+        "justification": "El aprendizaje autónomo se caracteriza por la autorregulación y la responsabilidad del propio estudiante en su proceso formativo."
     },
     {
         "id": "DIDA-T3-19",
         "num": 19,
-        "question": "¿Con qué metáfora se describe la evaluación en el documento para destacar su papel integrador dentro del proceso didáctico?",
+        "question": "Marca la INCORRECTA sobre el concepto de currículo:",
         "options": {
-            "A": "Como el «faro» que orienta la redacción burocrática de los indicadores curriculares.",
-            "B": "Como el «bosque» terminológico del que el docente debe salir mediante definiciones precisas.",
-            "C": "Como el «camino» estructurado que traduce la visión global del modelo en actividades puntuales.",
-            "D": "Como el «espejo» del proceso didáctico que refleja si se alcanzaron objetivos, desarrollaron competencias y comprendieron contenidos."
+            "A": "Articula finalidades, contenidos, metodologías y evaluación",
+            "B": "Se concreta en distintos niveles educativos",
+            "C": "Se limita al libro de texto",
+            "D": "Es una construcción cultural y social"
         },
-        "correct": "D",
-        "justification": "El documento señala textualmente que la evaluación es el «espejo» del proceso didáctico, ya que refleja si se alcanzaron los objetivos, se desarrollaron las competencias y se comprendieron los contenidos."
+        "correct": "C",
+        "justification": "El currículo es un proyecto amplio que articula finalidades, contenidos, metodologías y evaluación, además de ser una construcción cultural y social; no se reduce a un libro de texto."
     },
     {
         "id": "DIDA-T3-20",
         "num": 20,
-        "question": "¿Cuál es el orden lógico de las cuatro fases propuestas para aplicar el mapa terminológico del tema en la práctica docente?",
+        "question": "¿Qué diferencia a una estrategia de una técnica didáctica?",
         "options": {
-            "A": "Aplicación en una secuencia didáctica → evaluación y autoanálisis → identificación terminológica → comprobación de coherencia.",
-            "B": "Comprobación de coherencia → identificación terminológica → evaluación y autoanálisis → aplicación en una secuencia didáctica.",
-            "C": "Identificación terminológica → aplicación en una secuencia didáctica → comprobación de coherencia → evaluación y autoanálisis del dominio del lenguaje didáctico.",
-            "D": "Evaluación y autoanálisis → comprobación de coherencia → aplicación en una secuencia didáctica → identificación terminológica."
+            "A": "La técnica es un plan flexible general",
+            "B": "La estrategia es un procedimiento específico concreto",
+            "C": "La estrategia articula técnicas y recursos",
+            "D": "La técnica sustituye al modelo pedagógico"
         },
         "correct": "C",
-        "justification": "Las cuatro fases propuestas para la aplicación del tema son: 1) identificación terminológica en una programación o sesión; 2) aplicación en una secuencia didáctica; 3) comprobación de coherencia entre elementos; y 4) evaluación y autoanálisis del dominio del lenguaje didáctico."
+        "justification": "La estrategia es un plan flexible que articula diversas técnicas y recursos, mientras que la técnica es un procedimiento específico dentro de dicha estrategia."
+    },
+    {
+        "id": "DIDA-T3-21",
+        "num": 21,
+        "question": "Un profesor de Física planifica una práctica de laboratorio donde el alumnado experimenta para resolver un problema real. ¿Qué modalidad de aprendizaje promueve?",
+        "options": {
+            "A": "Unidireccional",
+            "B": "Memorístico",
+            "C": "Pasivo",
+            "D": "Activo"
+        },
+        "correct": "D",
+        "justification": "El aprendizaje activo se basa en la participación directa, la experimentación y la resolución de problemas por parte del estudiante."
+    },
+    {
+        "id": "DIDA-T3-22",
+        "num": 22,
+        "question": "Al finalizar el trimestre, el docente integra los resultados obtenidos para valorar el grado de consecución de las metas del curso. ¿Qué evaluación realiza?",
+        "options": {
+            "A": "Diagnóstica",
+            "B": "Inicial",
+            "C": "Sumativa",
+            "D": "Formativa"
+        },
+        "correct": "C",
+        "justification": "La evaluación sumativa tiene como objetivo sintetizar los logros alcanzados al final de un periodo o proceso formativo."
+    },
+    {
+        "id": "DIDA-T3-23",
+        "num": 23,
+        "question": "Marca la CORRECTA sobre la definición de didáctica:",
+        "options": {
+            "A": "Solo se ocupa de calificar resultados",
+            "B": "Estudia, planifica y analiza la enseñanza-aprendizaje",
+            "C": "Ignora el contexto para dar recetas",
+            "D": "Se centra únicamente en el profesorado"
+        },
+        "correct": "B",
+        "justification": "La didáctica se define como el área de la pedagogía que estudia, planifica y analiza el proceso de enseñanza-aprendizaje, ofreciendo marcos para tomar decisiones fundamentadas."
+    },
+    {
+        "id": "DIDA-T3-24",
+        "num": 24,
+        "question": "¿Cuál es la aportación principal del concepto de Zona de Desarrollo Próximo (ZDP) en las teorías del aprendizaje?",
+        "options": {
+            "A": "Destacar la dimensión social y cultural",
+            "B": "Reforzar la repetición mecánica individual",
+            "C": "Eliminar el papel del conocimiento previo",
+            "D": "Centrar la clase en la calificación"
+        },
+        "correct": "A",
+        "justification": "La Zona de Desarrollo Próximo (ZDP), propuesta por Vygotsky, subraya la dimensión social y cultural del aprendizaje y la importancia de la interacción."
+    },
+    {
+        "id": "DIDA-T3-25",
+        "num": 25,
+        "question": "¿Qué diferencia a la metodología respecto al método didáctico?",
+        "options": {
+            "A": "La metodología es más rígida y cerrada",
+            "B": "El método es un recurso material auxiliar",
+            "C": "La metodología es su concreción contextual flexible",
+            "D": "El método es un indicador de evaluación"
+        },
+        "correct": "C",
+        "justification": "Mientras que el método es un camino organizado y relativamente estructurado, la metodología supone su concreción contextual y flexible."
+    },
+    {
+        "id": "DIDA-T3-26",
+        "num": 26,
+        "question": "Marca la INCORRECTA sobre el concepto de aprendizaje:",
+        "options": {
+            "A": "Implica cambios relativamente estables en conducta",
+            "B": "Puede construirse mediante experiencia e interacción",
+            "C": "Describe lo que planifica el docente",
+            "D": "Abarca conocimientos, habilidades, actitudes y valores"
+        },
+        "correct": "C",
+        "justification": "El aprendizaje describe lo que construye o transforma el alumno. Lo que planifica y ejecuta intencionalmente el docente corresponde al concepto de enseñanza."
+    },
+    {
+        "id": "DIDA-T3-27",
+        "num": 27,
+        "question": "Un equipo docente diseña una secuencia didáctica donde se asegura de que las actividades, los recursos y la evaluación estén alineados con los objetivos. ¿Qué fase de aplicación del tema realiza?",
+        "options": {
+            "A": "Identificación terminológica",
+            "B": "Comprobación de coherencia",
+            "C": "Autoanálisis del lenguaje",
+            "D": "Evaluación diagnóstica inicial"
+        },
+        "correct": "B",
+        "justification": "La fase de comprobación de coherencia consiste precisamente en verificar la alineación entre objetivos, contenidos, evaluación, modelo, método, estrategias y competencias."
+    },
+    {
+        "id": "DIDA-T3-28",
+        "num": 28,
+        "question": "¿Qué son los estándares de aprendizaje en relación con los criterios de evaluación?",
+        "options": {
+            "A": "Marcos globales de política educativa",
+            "B": "Indicadores observables del nivel esperado",
+            "C": "Acciones intencionales de mediación docente",
+            "D": "Habilidades previas del ámbito familiar"
+        },
+        "correct": "B",
+        "justification": "Los estándares de aprendizaje concretan los criterios de evaluación actuando como indicadores observables del nivel de desempeño esperado."
+    },
+    {
+        "id": "DIDA-T3-29",
+        "num": 29,
+        "question": "Si una maestra prioriza el saber hacer y aplica actividades de aula que reproducen situaciones de la vida real, ¿qué enfoque didáctico utiliza?",
+        "options": {
+            "A": "Competencial",
+            "B": "Memorístico",
+            "C": "Unidireccional",
+            "D": "Burocrático"
+        },
+        "correct": "A",
+        "justification": "El enfoque competencial o funcional pone el acento en el saber hacer en contexto, buscando un aprendizaje aplicable y transferible a situaciones reales."
+    },
+    {
+        "id": "DIDA-T3-30",
+        "num": 30,
+        "question": "Marca la CORRECTA respecto al papel de la precisión terminológica en didáctica:",
+        "options": {
+            "A": "Dificulta la innovación en el aula",
+            "B": "Se limita a memorizar autores clásicos",
+            "C": "Sustituye la necesidad de programar clases",
+            "D": "Permite planificar, justificar y evaluar coherentemente"
+        },
+        "correct": "D",
+        "justification": "La precisión terminológica es fundamental porque permite al profesorado diseñar clases coherentes, evaluar con precisión y justificar sus decisiones pedagógicas."
     }
 ]

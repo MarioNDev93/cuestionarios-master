@@ -2,261 +2,391 @@
     {
         "id": "DIDA-T8-01",
         "num": 1,
-        "question": "¿Cuál es la idea central que define una clase eficaz según el planteamiento inicial del documento?",
+        "question": "Si una docente explica un tema con claridad, pero además gestiona la curiosidad y el clima de confianza en el aula, ¿qué dos lenguajes está utilizando?",
         "options": {
-            "A": "Transmitir la mayor cantidad de contenidos teóricos posibles en los primeros minutos para garantizar el rigor académico y evaluar mediante pruebas objetivas.",
-            "B": "Conectar lo que el alumno ya sabe con un propósito claro, permitirle practicar con ayuda y terminar comprobando qué ha aprendido y dónde podrá aplicarlo.",
-            "C": "Centrar la sesión exclusivamente en actividades de descubrimiento autónomo sin intervención docente para fomentar la motivación extrínseca del grupo.",
-            "D": "Priorizar el dominio técnico de las herramientas digitales sobre la comunicación interpersonal para evitar la sobrecarga emocional en el aula."
+            "A": "Emocional y no verbal",
+            "B": "Verbal y paraverbal",
+            "C": "Cognitivo y relacional",
+            "D": "Cognitivo y emocional"
         },
-        "correct": "B",
-        "justification": "El documento resume una clase eficaz afirmando que conecta los conocimientos previos del alumno con un propósito claro, facilita la práctica guiada y finaliza verificando el aprendizaje adquirido y su futura aplicación."
+        "correct": "D",
+        "justification": "El lenguaje cognitivo se refiere al dominio del contenido y su explicación comprensible, mientras que el lenguaje emocional gestiona las emociones que acompañan al aprendizaje, como la curiosidad y la confianza. Los lenguajes verbal, paraverbal y no verbal son canales de transmisión, no los tres lenguajes del docente eficaz."
     },
     {
         "id": "DIDA-T8-02",
         "num": 2,
-        "question": "¿En qué diferencia esencial radica la secuencia cognitiva frente a la secuencia emocional al ordenar las ideas de una sesión?",
+        "question": "¿Cuál de las siguientes afirmaciones sobre la sobrecarga cognitiva es INCORRECTA?",
         "options": {
-            "A": "La secuencia cognitiva avanza de la lógica a la emoción, mientras que la secuencia emocional parte de una experiencia y llega a la explicación.",
-            "B": "La secuencia cognitiva parte de una experiencia hacia la explicación, mientras que la emocional avanza de la lógica hacia la emoción.",
-            "C": "La secuencia cognitiva se emplea únicamente en el cierre de la clase, mientras que la emocional se reserva para los primeros cinco minutos.",
-            "D": "La secuencia cognitiva elimina cualquier componente afectivo, mientras que la emocional prescinde de la fundamentación teórica del contenido."
+            "A": "Combinar texto escrito y audio simultáneos mejora el recuerdo",
+            "B": "Leer diapositivas en voz alta añade redundancia",
+            "C": "Se reduce alternando explicación, imágenes e interacción",
+            "D": "Aparece al superar la memoria de trabajo"
         },
         "correct": "A",
-        "justification": "Según las ideas clave sobre el orden de las ideas, la secuencia cognitiva avanza de la lógica a la emoción, en tanto que la secuencia emocional parte de una experiencia concreta para llegar posteriormente a la explicación."
+        "justification": "Coordinar al mismo tiempo texto escrito y su lectura en voz alta genera un trabajo redundante que dificulta el aprendizaje, no lo mejora. Las imágenes acompañadas de explicación oral funcionan mejor que las imágenes con texto escrito o con ambos formatos a la vez."
     },
     {
         "id": "DIDA-T8-03",
         "num": 3,
-        "question": "Dentro de los tres lenguajes del docente eficaz, ¿qué función cumple específicamente el lenguaje relacional?",
+        "question": "Un profesor adapta su explicación al grupo, conecta con sus intereses y logra inspirarlos para que aprendan. ¿Qué lenguaje docente predomina?",
         "options": {
-            "A": "Dominar en profundidad el contenido de la materia y estructurarlo de manera lógica y comprensible.",
-            "B": "Regular el tono de voz, la articulación y las pausas para evitar la monotonía durante la exposición.",
-            "C": "Adaptar el mensaje al grupo concreto para influir en el alumnado, inspirarlo y facilitar que aprenda.",
-            "D": "Gestionar exclusivamente la ansiedad del estudiante mediante el establecimiento de criterios de evaluación."
+            "A": "Relacional",
+            "B": "Emocional",
+            "C": "Cognitivo",
+            "D": "Paraverbal"
         },
-        "correct": "C",
-        "justification": "El lenguaje relacional consiste en adaptar el mensaje a las características del grupo; al hacerlo, el docente logra influir en el alumnado, inspirarlo y facilitar su proceso de aprendizaje."
+        "correct": "A",
+        "justification": "El lenguaje relacional consiste en adaptar el mensaje al grupo para influir en el alumnado, inspirarlo y facilitar que aprenda. El emocional se centra en gestionar las emociones (curiosidad, confianza) y el cognitivo en el dominio comprensible del contenido."
     },
     {
         "id": "DIDA-T8-04",
         "num": 4,
-        "question": "¿Qué ilustra el relato de la rana sorda incluido en el apartado sobre los lenguajes del docente?",
+        "question": "¿Qué se entiende por «likeability» en el contexto de la comunicación docente?",
         "options": {
-            "A": "La necesidad de utilizar recursos visuales para compensar las barreras auditivas en aulas con mala acústica.",
-            "B": "La importancia de mantener el contacto visual por sectores para evitar que el alumnado desconecte de la tarea.",
-            "C": "El efecto negativo de la sobrecarga cognitiva cuando se acumulan instrucciones orales sin pausas de descanso.",
-            "D": "La influencia que ejercen las palabras y expectativas del docente para alentar o desalentar la perseverancia del grupo."
+            "A": "Dominio técnico y profundo de la materia",
+            "B": "Uso adecuado del volumen y la entonación",
+            "C": "Capacidad de despertar afinidad y conectar",
+            "D": "Habilidad para dividir contenidos complejos"
         },
-        "correct": "D",
-        "justification": "El relato muestra cómo una rana se rinde al oír que es inútil seguir intentándolo mientras la rana sorda persevera, ilustrando el impacto de las palabras del docente para alentar o desalentar al alumnado."
+        "correct": "C",
+        "justification": "La «likeability» es la capacidad de conectar con los demás y despertar afinidad, lo que predispone positivamente al alumnado a aprender de un docente que le agrada."
     },
     {
         "id": "DIDA-T8-05",
         "num": 5,
-        "question": "Según Sweller (1988), ¿cuándo se produce exactamente la sobrecarga cognitiva en el aprendizaje?",
+        "question": "Si un docente relata la historia de la rana sorda que persevera al no oír los mensajes negativos, ¿qué principio ilustra?",
         "options": {
-            "A": "Cuando el docente introduce pausas de tres segundos tras formular preguntas complejas al grupo.",
-            "B": "Cuando el alumnado participa activamente en el resumen final de la sesión mediante tarjetas de salida.",
-            "C": "Cuando se vinculan los contenidos nuevos con experiencias previas mediante analogías o mapas mentales.",
-            "D": "Cuando la información que debe procesarse simultáneamente supera la capacidad de la memoria de trabajo."
+            "A": "El efecto de las palabras y expectativas",
+            "B": "La importancia de la sobrecarga cognitiva",
+            "C": "La eficacia de las tarjetas de salida",
+            "D": "La necesidad de eliminar las muletillas"
         },
-        "correct": "D",
-        "justification": "De acuerdo con Sweller (1988), la sobrecarga cognitiva aparece cuando la cantidad de información que hay que procesar a la vez rebasa los límites de la memoria de trabajo, dificultando así el aprendizaje."
+        "correct": "A",
+        "justification": "El relato de la rana sorda ilustra cómo las palabras del docente y las expectativas que transmite pueden alentar o desalentar la perseverancia del grupo."
     },
     {
         "id": "DIDA-T8-06",
         "num": 6,
-        "question": "Un profesor diseña una diapositiva con un esquema visual sencillo y decide comentarla despacio, haciendo aparecer las palabras clave de una en una. ¿Qué principio de intervención está aplicando?",
+        "question": "¿En qué se diferencia una secuencia cognitiva de una secuencia emocional al ordenar las ideas de una clase?",
         "options": {
-            "A": "La prevención de la sobrecarga cognitiva para que el grupo relacione cada término con la parte visual que observa.",
-            "B": "El fomento de la autonomía según Deci y Ryan mediante la transferencia de responsabilidades evaluativas al alumnado.",
-            "C": "La técnica de protagonismo del alumnado en el cierre para sintetizar la sesión en un minuto.",
-            "D": "El uso del lenguaje paraverbal mediante el incremento de la cadencia en los conceptos fundamentales."
+            "A": "La cognitiva parte siempre de una experiencia",
+            "B": "La cognitiva va de la lógica a la emoción",
+            "C": "La emocional evita llegar a la explicación",
+            "D": "Ambas siguen exactamente el mismo recorrido"
         },
-        "correct": "A",
-        "justification": "El documento señala como aplicación práctica contra la sobrecarga cognitiva mostrar una imagen sencilla, comentarla despacio e incorporar las palabras clave una a una para facilitar su asociación visual."
+        "correct": "B",
+        "justification": "La secuencia cognitiva avanza de la lógica a la emoción, mientras que la secuencia emocional parte de una experiencia para llegar posteriormente a la explicación."
     },
     {
         "id": "DIDA-T8-07",
         "num": 7,
-        "question": "¿Cuál de las siguientes asociaciones entre función del inicio de la clase, autor de referencia y objetivo es correcta?",
+        "question": "Marca la opción CORRECTA respecto a los primeros 5–10 minutos de una clase eficaz:",
         "options": {
-            "A": "Conexión — Willis (2018): generar seguridad emocional y reducir la ansiedad inicial del grupo.",
-            "B": "Propósito — Hattie (2009): aclarar qué se aprenderá, para qué y cómo se reconocerá el logro.",
-            "C": "Atención — Ausubel (1968): pasar de la motivación externa a la intrínseca ofreciendo opciones en la tarea.",
-            "D": "Relación — Deci y Ryan (2000): despertar curiosidad mediante un dato llamativo o una situación real."
+            "A": "Deben dedicarse exclusivamente a explicar teoría",
+            "B": "Sirven para evitar la autonomía del grupo",
+            "C": "Excluyen la seguridad emocional del alumnado",
+            "D": "Combinan atención, conocimientos previos y propósito"
         },
-        "correct": "B",
-        "justification": "En la tabla de las cinco funciones del inicio, el Propósito se asocia con Hattie (2009) y busca aclarar qué se aprenderá, para qué sirve y cuáles son los criterios de éxito para reconocer el logro."
+        "correct": "D",
+        "justification": "El inicio activa el aprendizaje combinando en los primeros 5–10 minutos la atención, la activación de conocimientos previos, el propósito de la sesión, la seguridad emocional y la autonomía."
     },
     {
         "id": "DIDA-T8-08",
         "num": 8,
-        "question": "Durante los primeros 5–10 minutos de clase, una docente saluda personalmente a sus estudiantes, admite un error que cometió en la sesión anterior y establece normas positivas que permiten equivocarse. ¿Qué función del inicio está desarrollando según Rogers (1983)?",
+        "question": "Durante una explicación, un docente nota que el alumnado presenta fatiga mental y pérdida de concentración. ¿Qué señal de riesgo conviene revisar primero?",
         "options": {
-            "A": "Relación, destinada a generar seguridad emocional, confianza y empatía.",
-            "B": "Conexión, orientada a activar preguntas de anclaje.",
-            "C": "Atención, centrada en provocar sorpresa cognitiva.",
-            "D": "Propósito, enfocada en hacer visibles los criterios de evaluación."
+            "A": "La falta de muletillas en el discurso",
+            "B": "Un exceso de pausas de tres segundos",
+            "C": "El uso de una señal clara de cierre",
+            "D": "Una diapositiva saturada de información"
         },
-        "correct": "A",
-        "justification": "La función de Relación, vinculada a Rogers (1983), persigue generar seguridad emocional, confianza y empatía para reducir la ansiedad mediante acciones como saludar personalmente, admitir errores propios y permitir equivocarse."
+        "correct": "D",
+        "justification": "La fatiga mental, la pérdida de concentración y el recuerdo fragmentario son señales de sobrecarga cognitiva, y una diapositiva llena de información constituye una señal de riesgo en el propio material."
     },
     {
         "id": "DIDA-T8-09",
         "num": 9,
-        "question": "¿Qué diferencia conceptual establece el tema entre los tres lenguajes y los tres canales de la comunicación docente?",
+        "question": "¿Cuál de las siguientes actuaciones ayuda a evitar la sobrecarga cognitiva al presentar una imagen?",
         "options": {
-            "A": "Los lenguajes (verbal, paraverbal y no verbal) definen el contenido curricular, mientras que los canales (cognitivo, emocional y relacional) regulan el tiempo.",
-            "B": "Los lenguajes se aplican exclusivamente en el inicio de la sesión, mientras que los canales operan únicamente durante el cierre metacognitivo.",
-            "C": "Los lenguajes (cognitivo, emocional y relacional) describen qué gestiona el docente, mientras que los canales (verbal, paraverbal y no verbal) indican cómo transmite el mensaje.",
-            "D": "Los lenguajes corresponden a la comunicación escrita en diapositivas, mientras que los canales se refieren a la expresión oral en el aula."
+            "A": "Incluir un párrafo extenso junto al gráfico",
+            "B": "Incorporar las palabras clave una a una",
+            "C": "Leer textualmente la diapositiva en voz alta",
+            "D": "Acelerar el ritmo en las ideas complejas"
         },
-        "correct": "C",
-        "justification": "El glosario aclara que los tres lenguajes (cognitivo, emocional y relacional) describen qué gestiona el docente, en tanto que los tres canales (verbal, paraverbal y no verbal) indican cómo se transmite el mensaje."
+        "correct": "B",
+        "justification": "Mostrar una imagen sencilla, comentarla despacio e incorporar las palabras clave una a una permite que el alumnado relacione cada término con la parte que está viendo sin saturar su memoria de trabajo."
     },
     {
         "id": "DIDA-T8-10",
         "num": 10,
-        "question": "Dentro de los seis elementos del lenguaje paraverbal, ¿qué regula la cadencia y cómo debe aplicarse eficazmente en el aula?",
+        "question": "Si una profesora varía la velocidad de su discurso y ralentiza al explicar un concepto complejo, ¿qué elemento paraverbal regula?",
         "options": {
-            "A": "Regula la intensidad de la voz; debe mantenerse siempre al máximo nivel para asegurar la atención de la última fila.",
-            "B": "Regula las variaciones del tono; debe suavizarse al destacar una conclusión y elevarse al invitar a la reflexión.",
-            "C": "Regula la pronunciación clara de cada palabra; exige proyectar la voz omitiendo pausas entre términos técnicos.",
-            "D": "Regula el ritmo y la velocidad del discurso; conviene mantener una velocidad moderada, acelerando en lo secundario y ralentizando en ideas complejas."
+            "A": "Articulación",
+            "B": "Cadencia",
+            "C": "Entonación",
+            "D": "Volumen"
         },
-        "correct": "D",
-        "justification": "La cadencia regula el ritmo y la velocidad del discurso; su aplicación adecuada consiste en mantener una velocidad moderada, acelerar en los aspectos secundarios y ralentizar al presentar una idea compleja."
+        "correct": "B",
+        "justification": "La cadencia regula el ritmo y la velocidad del discurso, permitiendo acelerar en lo secundario y ralentizar al presentar una idea compleja. La entonación regula las variaciones de tono, el volumen la intensidad y la articulación la pronunciación clara."
     },
     {
         "id": "DIDA-T8-11",
         "num": 11,
-        "question": "¿Qué recomendación concreta establece el documento respecto al uso de las pausas dentro del lenguaje paraverbal?",
+        "question": "Un docente pronuncia con claridad los términos técnicos sin hablar entre dientes ni omitir sonidos. ¿Qué elemento del lenguaje paraverbal está cuidando?",
         "options": {
-            "A": "Dejar aproximadamente 3 segundos tras formular una pregunta antes de continuar para que el grupo pueda pensar.",
-            "B": "Evitar los silencios prolongados sustituyéndolos por expresiones breves como «¿no?» o «vale» para mantener el dinamismo.",
-            "C": "Realizar pausas únicamente al finalizar la exposición teórica para no interrumpir la fluidez de la memoria de trabajo.",
-            "D": "Utilizar las pausas exclusivamente para consultar las notas personales manteniendo la mirada fija en el guion."
+            "A": "Cadencia",
+            "B": "Entonación",
+            "C": "Volumen",
+            "D": "Articulación"
         },
-        "correct": "A",
-        "justification": "El apartado sobre el lenguaje paraverbal indica que las pausas dan tiempo para respirar, enfatizar y procesar, recomendando dejar por ejemplo 3 segundos tras una pregunta antes de continuar para permitir que el grupo piense."
+        "correct": "D",
+        "justification": "La articulación consiste en la pronunciación clara de cada palabra, proyectando la voz y vocalizando los términos técnicos sin omitir sonidos ni hablar entre dientes."
     },
     {
         "id": "DIDA-T8-12",
         "num": 12,
-        "question": "¿Cuál de las siguientes conductas corresponde a una gestión adecuada del contacto visual según las cinco dimensiones del lenguaje corporal?",
+        "question": "¿Qué estrategia se recomienda ante la aparición frecuente de «eh», «vale» o «¿no?» durante una explicación?",
         "options": {
-            "A": "Fijar la mirada de manera sostenida en un único estudiante atento para transmitir seguridad y cercanía.",
-            "B": "Dirigir la vista hacia la pantalla de proyección mientras se leen los puntos clave para reforzar la coherencia.",
-            "C": "Alternar la mirada entre el suelo y las notas personales para evitar intimidar al alumnado durante las explicaciones.",
-            "D": "Recorrer el aula por sectores con una mirada directa sin fijarla en una persona concreta, pudiendo mirar al entrecejo."
+            "A": "Aumentar el volumen de la voz",
+            "B": "Sustituirlas por un breve silencio",
+            "C": "Acelerar la cadencia del discurso",
+            "D": "Fijar la mirada en una sola persona"
         },
-        "correct": "D",
-        "justification": "Para favorecer la comunicación mediante el contacto visual, se recomienda recorrer el aula por sectores con una mirada directa (pudiendo mirar al entrecejo), evitando fijarla en una persona o mirar al suelo, notas o pantalla."
+        "correct": "B",
+        "justification": "Las muletillas son rellenos y expresiones automáticas sin función que conviene sustituir por un silencio para mejorar la comunicación paraverbal."
     },
     {
         "id": "DIDA-T8-13",
         "num": 13,
-        "question": "Al escribir en la pizarra o señalar una imagen proyectada, ¿qué conducta relativa a la posición espacial favorece la comunicación docente?",
+        "question": "Tras lanzar una pregunta al aula, el profesor guarda silencio durante unos tres segundos antes de continuar. ¿Qué función cumple esta pausa?",
         "options": {
-            "A": "Colocarse completamente de espaldas al grupo para escribir con mayor rapidez y claridad.",
-            "B": "Permanecer sentado en la mesa del profesorado mientras un estudiante señala la pantalla.",
-            "C": "Colocarse de lado para poder seguir viendo al grupo mientras se escribe o señala.",
-            "D": "Mantenerse estático en un rincón del aula para no interferir en el campo visual de la pizarra."
+            "A": "Dar tiempo para procesar y pensar",
+            "B": "Corregir una mala articulación previa",
+            "C": "Sustituir el contacto visual por sectores",
+            "D": "Acelerar el ritmo de la explicación"
         },
-        "correct": "C",
-        "justification": "Dentro de la dimensión de posición espacial, el documento indica que al escribir en la pizarra o señalar una imagen con la mano o un puntero, el docente debe colocarse de lado para seguir viendo al grupo."
+        "correct": "A",
+        "justification": "Las pausas permiten respirar, enfatizar y procesar la información; dejar por ejemplo 3 segundos tras una pregunta da al grupo tiempo para pensar."
     },
     {
         "id": "DIDA-T8-14",
         "num": 14,
-        "question": "¿En qué consiste la estrategia de cierre denominada «método 3–2–1»?",
+        "question": "Marca la afirmación INCORRECTA sobre el lenguaje paraverbal:",
         "options": {
-            "A": "Pedir 3 cosas aprendidas, 2 ideas que han sorprendido y 1 duda pendiente para recuperar lo esencial y revelar lagunas.",
-            "B": "Dedicar 3 minutos a la exposición docente, 2 minutos al debate en parejas y 1 minuto a la lectura de criterios de éxito.",
-            "C": "Seleccionar a 3 estudiantes para resumir el tema, 2 para plantear ejemplos prácticos y 1 para evaluar la sesión.",
-            "D": "Formular 3 preguntas de memorización, 2 de comprensión y 1 de transferencia antes de abandonar el aula."
+            "A": "El volumen se ajusta al aula y momento",
+            "B": "La entonación evita la monotonía del discurso",
+            "C": "La cadencia mide la intensidad de la voz",
+            "D": "Las pausas favorecen el énfasis y reflexión"
         },
-        "correct": "A",
-        "justification": "En la estrategia de cierre de Resumen, el método 3–2–1 solicita al alumnado 3 cosas aprendidas, 2 ideas que le han sorprendido y 1 duda pendiente, con el fin de fijar el recuerdo y detectar lagunas."
+        "correct": "C",
+        "justification": "La cadencia regula el ritmo y la velocidad del discurso, mientras que la intensidad de la voz y la sensación de seguridad corresponden al volumen."
     },
     {
         "id": "DIDA-T8-15",
         "num": 15,
-        "question": "¿Cuál es la diferencia fundamental entre el «resumen» y las «tarjetas de salida (exit tickets)» como estrategias de cierre?",
+        "question": "¿Cuál de las siguientes conductas corresponde a un buen uso del contacto visual en el aula?",
         "options": {
-            "A": "El resumen se realiza siempre por escrito de forma anónima, mientras que las tarjetas de salida se exponen oralmente en gran grupo.",
-            "B": "El resumen recupera los puntos clave para fijar el recuerdo, mientras que la tarjeta de salida recoge una respuesta individual breve que permite al docente ajustar la siguiente sesión.",
-            "C": "El resumen evalúa exclusivamente la metacognición del alumno, mientras que las tarjetas de salida miden el clima emocional del aula.",
-            "D": "El resumen es una señal ritual para gestionar el tiempo, mientras que las tarjetas de salida sustituyen a la evaluación final de la asignatura."
+            "A": "Fijar la mirada en el alumno más participativo",
+            "B": "Orientar la vista hacia las notas al explicar",
+            "C": "Recorrer el aula por sectores con mirada directa",
+            "D": "Mirar continuamente la pantalla de proyección"
         },
-        "correct": "B",
-        "justification": "El cuadro comparativo de conceptos distingue que resumir recupera los puntos clave del contenido, mientras que la tarjeta de salida recoge una respuesta individual breve antes de irse para comprobar qué se ha entendido y ajustar la siguiente sesión."
+        "correct": "C",
+        "justification": "El contacto visual eficaz consiste en recorrer el aula por sectores con una mirada directa, sin fijarla en una persona ni hablar al suelo, la pared, la ventana, las notas o la pantalla."
     },
     {
         "id": "DIDA-T8-16",
         "num": 16,
-        "question": "Al finalizar una sesión, una profesora pide a sus estudiantes que identifiquen qué estrategia les resultó más útil para resolver la tarea y qué harían de otra forma la próxima vez. ¿Qué estrategia de cierre está empleando?",
+        "question": "Si una docente señala un esquema en la pizarra colocándose de lado para seguir viendo al grupo, ¿qué dimensión corporal aplica correctamente?",
         "options": {
-            "A": "Señal clara y ritual docente.",
-            "B": "Futuro, transferencia, intención o desafío.",
-            "C": "Reflexión guiada y metacognición.",
-            "D": "Protagonismo del alumnado en un minuto."
+            "A": "Imagen personal",
+            "B": "Gestos",
+            "C": "Movimiento",
+            "D": "Posición espacial"
         },
-        "correct": "C",
-        "justification": "La estrategia de reflexión guiada y metacognición consiste precisamente en que el alumnado identifique la estrategia que más le ayudó y qué haría de otra manera, favoreciendo la reflexión crítica y la autorregulación."
+        "correct": "D",
+        "justification": "La posición espacial regula la distancia y la orientación en el aula; colocarse de lado al escribir en la pizarra o señalar una imagen permite seguir viendo al grupo."
     },
     {
         "id": "DIDA-T8-17",
         "num": 17,
-        "question": "¿Qué diferencia distingue a la metacognición de la transferencia según el glosario del tema?",
+        "question": "Marca la opción INCORRECTA respecto a las dimensiones del lenguaje corporal:",
         "options": {
-            "A": "La metacognición se pregunta «¿dónde más puedo utilizarlo?», mientras que la transferencia se pregunta «¿cómo he aprendido?».",
-            "B": "La metacognición se pregunta «¿cómo he aprendido?», mientras que la transferencia se pregunta «¿dónde más puedo utilizarlo?».",
-            "C": "La metacognición corresponde al lenguaje cognitivo del docente, mientras que la transferencia pertenece al lenguaje paraverbal.",
-            "D": "La metacognición se aplica en los primeros cinco minutos de clase, mientras que la transferencia se limita al diseño de diapositivas."
+            "A": "Los paseos nerviosos mantienen alta la atención",
+            "B": "Conviene mantener manos abiertas y visibles",
+            "C": "La imagen personal transmite respeto y cercanía",
+            "D": "El movimiento debe alternar quietud y desplazamiento"
         },
-        "correct": "B",
-        "justification": "Según el apartado de conceptos que conviene distinguir, la metacognición responde a la pregunta «¿cómo he aprendido?», mientras que la transferencia responde a «¿dónde más puedo utilizarlo?»."
+        "correct": "A",
+        "justification": "En la dimensión de movimiento se deben evitar los paseos nerviosos y los golpes repetidos con el pie; los desplazamientos deben tener una finalidad."
     },
     {
         "id": "DIDA-T8-18",
         "num": 18,
-        "question": "¿Sobre qué pilares se apoya la credibilidad docente (teacher credibility) y en qué se diferencia de la claridad (teacher clarity)?",
+        "question": "¿Cuál es la diferencia esencial entre los tres lenguajes docentes y los tres canales de comunicación?",
         "options": {
-            "A": "La credibilidad precisa los criterios de evaluación de la tarea, mientras que la claridad se basa en la afinidad personal o likeability.",
-            "B": "La credibilidad se apoya en competencia, confianza y cercanía, mientras que la claridad precisa lo esperado en el aprendizaje.",
-            "C": "La credibilidad depende exclusivamente del dominio técnico de los contenidos, mientras que la claridad se limita al uso de pausas y gestos.",
-            "D": "La credibilidad se construye en el cierre de la clase, mientras que la claridad opera únicamente en la selección de recursos visuales."
+            "A": "Los lenguajes indican cómo y los canales qué",
+            "B": "Los lenguajes describen qué y los canales cómo",
+            "C": "Los canales gestionan emociones y los lenguajes ritmo",
+            "D": "No existe ninguna diferencia práctica entre ambos"
         },
         "correct": "B",
-        "justification": "El glosario diferencia ambos conceptos señalando que la claridad (teacher clarity) precisa lo que se espera que el alumnado aprenda, mientras que la credibilidad (teacher credibility) se sustenta en la competencia, la confianza y la cercanía."
+        "justification": "Los tres lenguajes (cognitivo, emocional y relacional) describen qué gestiona el docente, mientras que los tres canales (verbal, paraverbal y no verbal) indican cómo transmite el mensaje."
     },
     {
         "id": "DIDA-T8-19",
         "num": 19,
-        "question": "En el marco de la argumentación y la explicación en el aula, ¿qué función cumple un contraejemplo respecto a una afirmación y su evidencia?",
+        "question": "¿Cuáles son los tres pilares en los que se apoya la credibilidad docente?",
         "options": {
-            "A": "Sustituye a la evidencia aportando datos estadísticos que confirman la validez universal de la idea.",
-            "B": "Refuerza la afinidad emocional del docente mediante el uso del humor en la apertura de la sesión.",
-            "C": "Delimita dónde deja de cumplirse la afirmación expresada.",
-            "D": "Elimina la necesidad de explicar los criterios de éxito al inicio de una actividad práctica."
+            "A": "Claridad, ritmo y memoria",
+            "B": "Atención, pausa y entonación",
+            "C": "Competencia, confianza y cercanía",
+            "D": "Resumen, transferencia y metacognición"
         },
         "correct": "C",
-        "justification": "El documento establece que, mientras la afirmación expresa una idea y la evidencia aporta razones o datos para sostenerla, el contraejemplo cumple la función de delimitar dónde deja de cumplirse dicha afirmación."
+        "justification": "La credibilidad docente (teacher credibility) se apoya en tres pilares: competencia al dominar el tema, confianza al cumplir la palabra y cercanía al mostrar interés."
     },
     {
         "id": "DIDA-T8-20",
         "num": 20,
-        "question": "¿Cuál de las siguientes relaciones entre los seis principios del desarrollo didáctico y los autores asociados por el profesor es correcta?",
+        "question": "Según los principios de una clase eficaz, ¿cuál de los siguientes presenta mayor tamaño del efecto?",
         "options": {
-            "A": "Feedback — Johnson y Johnson (2009) y Freeman et al. (2014).",
-            "B": "Cooperación — Hattie y Timperley (2007).",
-            "C": "Credibilidad — Mayer (2009), Sweller (1988) y Clark et al. (2006).",
-            "D": "Diseño didáctico — Marzano (2007), Rosenshine (2012), Bloom (1956) y Vygotsky (1978)."
+            "A": "Claridad docente",
+            "B": "Feedback eficaz",
+            "C": "Diseño didáctico",
+            "D": "Credibilidad docente"
         },
         "correct": "D",
-        "justification": "En la tabla de autores y fechas de los seis principios, el Diseño didáctico está asociado a Marzano (2007), Rosenshine (2012), Bloom (1956) y Vygotsky (1978)."
+        "justification": "La credibilidad docente presenta la valoración más alta (d aprox. 0,90), seguida del aprendizaje cooperativo (d aprox. 0,82), por delante de claridad (0,75), feedback (0,70) y diseño didáctico (0,69)."
+    },
+    {
+        "id": "DIDA-T8-21",
+        "num": 21,
+        "question": "Un profesor explicita la meta de aprendizaje, ordena las ideas con esquemas y comprueba la comprensión durante la sesión. ¿Qué principio aplica?",
+        "options": {
+            "A": "Aprendizaje cooperativo",
+            "B": "Claridad docente",
+            "C": "Credibilidad docente",
+            "D": "Feedback eficaz"
+        },
+        "correct": "B",
+        "justification": "La claridad docente consiste en explicitar la meta y cómo alcanzarla, ordenar las ideas con esquemas y ejemplos, y comprobar la comprensión durante la clase."
+    },
+    {
+        "id": "DIDA-T8-22",
+        "num": 22,
+        "question": "Marca la opción CORRECTA sobre el principio de feedback eficaz:",
+        "options": {
+            "A": "Se limita a señalar únicamente los fallos",
+            "B": "Evita el uso de rúbricas o autoevaluación",
+            "C": "Es inmediato, específico y siempre constructivo",
+            "D": "Se reserva exclusivamente para el final del curso"
+        },
+        "correct": "C",
+        "justification": "El feedback eficaz es inmediato, específico y constructivo, identifica qué se ha hecho bien y qué paso conviene dar, y emplea rúbricas o comentarios entre iguales para favorecer la autorregulación."
+    },
+    {
+        "id": "DIDA-T8-23",
+        "num": 23,
+        "question": "Al terminar la clase, una docente pide al alumnado escribir tres cosas aprendidas, dos ideas sorprendentes y una duda pendiente. ¿Qué estrategia emplea?",
+        "options": {
+            "A": "Protagonismo del alumnado",
+            "B": "Resumen mediante método 3–2–1",
+            "C": "Señal clara y ritual",
+            "D": "Futuro, transferencia o desafío"
+        },
+        "correct": "B",
+        "justification": "El método 3–2–1 es una estrategia de resumen que pide 3 cosas aprendidas, 2 ideas que han sorprendido y 1 duda pendiente para fijar el recuerdo y revelar lagunas."
+    },
+    {
+        "id": "DIDA-T8-24",
+        "num": 24,
+        "question": "Si un docente entrega un papel al salir del aula para que cada alumno responda una pregunta breve y así decidir qué retomar mañana, utiliza:",
+        "options": {
+            "A": "Una tarjeta de salida",
+            "B": "Un ritual docente",
+            "C": "Un desafío futuro",
+            "D": "Un debate cooperativo"
+        },
+        "correct": "A",
+        "justification": "Las tarjetas de salida (exit tickets) recogen una respuesta individual breve antes de irse para comprobar qué ha entendido el grupo y decidir qué debe retomar el profesor."
+    },
+    {
+        "id": "DIDA-T8-25",
+        "num": 25,
+        "question": "Una profesora pregunta al grupo: «¿Qué estrategia te ha ayudado más hoy y qué harías de otra forma la próxima vez?». ¿Qué busca fomentar?",
+        "options": {
+            "A": "Protagonismo en un minuto",
+            "B": "Transferencia a otro contexto",
+            "C": "Reflexión guiada y metacognición",
+            "D": "Reducción de sobrecarga cognitiva"
+        },
+        "correct": "C",
+        "justification": "La reflexión guiada y la metacognición llevan al alumno a identificar la estrategia que más le ayudó y qué cambiaría, respondiendo a la pregunta «¿cómo he aprendido?»."
+    },
+    {
+        "id": "DIDA-T8-26",
+        "num": 26,
+        "question": "¿Cuál es la diferencia fundamental entre metacognición y transferencia en el cierre de una clase?",
+        "options": {
+            "A": "La transferencia revisa cómo se ha aprendido",
+            "B": "La metacognición anticipa dónde usar lo aprendido",
+            "C": "La metacognición pregunta cómo y la transferencia dónde",
+            "D": "Ambas se centran únicamente en resumir datos"
+        },
+        "correct": "C",
+        "justification": "La metacognición pregunta «¿cómo he aprendido?» para favorecer la autorregulación, mientras que la transferencia pregunta «¿dónde más puedo utilizarlo?» para anticipar aplicaciones futuras."
+    },
+    {
+        "id": "DIDA-T8-27",
+        "num": 27,
+        "question": "Tras estudiar un algoritmo, el profesor propone como reto para la siguiente sesión usarlo para diseñar una aplicación propia. ¿Qué estrategia de cierre es?",
+        "options": {
+            "A": "Futuro, transferencia o desafío",
+            "B": "Tarjeta de salida",
+            "C": "Resumen 3–2–1",
+            "D": "Señal clara y ritual"
+        },
+        "correct": "A",
+        "justification": "La estrategia de futuro, transferencia, intención o desafío anticipa dónde se usará lo aprendido, como retar al grupo a aplicar un algoritmo en el diseño de una aplicación propia."
+    },
+    {
+        "id": "DIDA-T8-28",
+        "num": 28,
+        "question": "Un docente pide a un estudiante que resuma la sesión en un minuto o a cada equipo que aporte una frase final. ¿Qué estrategia aplica?",
+        "options": {
+            "A": "Comunicación paraverbal",
+            "B": "Señal clara y ritual",
+            "C": "Feedback entre iguales",
+            "D": "Protagonismo del alumnado"
+        },
+        "correct": "D",
+        "justification": "El protagonismo del alumnado en el cierre consiste en que un estudiante resuma la clase en 1 minuto o cada equipo aporte una frase final, aumentando la autonomía y la implicación."
+    },
+    {
+        "id": "DIDA-T8-29",
+        "num": 29,
+        "question": "Marca la opción INCORRECTA sobre el uso de afirmaciones, evidencias y contraejemplos:",
+        "options": {
+            "A": "La afirmación expresa una idea concreta",
+            "B": "La evidencia aporta datos para sostenerla",
+            "C": "La evidencia y el contraejemplo significan lo mismo",
+            "D": "El contraejemplo delimita dónde deja de cumplirse"
+        },
+        "correct": "C",
+        "justification": "La afirmación expresa una idea, la evidencia aporta razones o datos para sostenerla y el contraejemplo delimita dónde deja de cumplirse."
+    },
+    {
+        "id": "DIDA-T8-30",
+        "num": 30,
+        "question": "Marca la opción CORRECTA sobre el principio de diseño didáctico basado en la evidencia:",
+        "options": {
+            "A": "Evita planificar la secuencia emocional de la sesión",
+            "B": "Combina instrucción directa, práctica guiada y autonomía",
+            "C": "Sustituye la evaluación por un resumen final",
+            "D": "Rechaza aplicar los contenidos a otros casos"
+        },
+        "correct": "B",
+        "justification": "El diseño didáctico basado en la evidencia planifica la secuencia cognitiva y emocional, combina instrucción directa, práctica guiada y autonomía progresiva, y utiliza la evaluación para orientar la mejora y la aplicación a otros casos."
     }
 ]

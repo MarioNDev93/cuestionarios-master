@@ -2,261 +2,391 @@
     {
         "id": "DIDA-T9-01",
         "num": 1,
-        "question": "¿En qué consiste fundamentalmente la evaluación del aprendizaje en el contexto didáctico?",
+        "question": "Si una docente aplica un cuestionario al comenzar el curso para conocer los saberes previos y actitudes del grupo, sin asignarle calificación, ¿qué tipo de evaluación realiza?",
         "options": {
-            "A": "En interpretar lo que el alumnado demuestra para ayudarle a avanzar hacia una meta y decidir cómo ajustar la enseñanza",
-            "B": "En asignar una calificación numérica que resuma los resultados obtenidos al finalizar la unidad",
-            "C": "En clasificar al grupo según su nivel de conocimientos previos antes de iniciar la programación",
-            "D": "En verificar exclusivamente el cumplimiento de los objetivos mediante pruebas escritas estandarizadas"
+            "A": "Evaluación sumativa",
+            "B": "Evaluación diagnóstica",
+            "C": "Evaluación auténtica",
+            "D": "Evaluación formativa"
         },
-        "correct": "A",
-        "justification": "Evaluar consiste en interpretar lo que el alumnado demuestra para ayudarle a avanzar hacia una meta y decidir cómo ajustar la enseñanza, ya que una nota solo resume un resultado sin mostrar cómo se llegó a él ni qué ayuda conviene ofrecer."
+        "correct": "B",
+        "justification": "La evaluación diagnóstica se realiza al iniciar un curso o unidad para explorar saberes previos, habilidades y actitudes, tiene finalidad informativa y carece de fines calificadores. En cambio, la sumativa valora resultados finales, la formativa guía el proceso y la auténtica plantea tareas reales."
     },
     {
         "id": "DIDA-T9-02",
         "num": 2,
-        "question": "Dentro del ciclo didáctico, ¿cuál es la decisión que toma el docente en la fase de evaluar?",
+        "question": "Durante el desarrollo de una unidad, un profesor plantea preguntas rápidas, revisa borradores y ajusta el ritmo de sus clases según las dificultades observadas. ¿Qué tipo de evaluación aplica?",
         "options": {
-            "A": "Fija qué quiere que aprenda el grupo y selecciona las estrategias metodológicas más adecuadas",
-            "B": "Contrasta las evidencias recogidas con los objetivos para orientar los ajustes de la siguiente planificación",
-            "C": "Aplica las estrategias diseñadas en el aula y observa directamente cómo responde el alumnado",
-            "D": "Sustituye los criterios de evaluación por calificaciones finales para cerrar el proceso educativo"
+            "A": "Evaluación certificadora",
+            "B": "Evaluación diagnóstica",
+            "C": "Evaluación sumativa",
+            "D": "Evaluación formativa"
         },
-        "correct": "B",
-        "justification": "En la tercera fase del ciclo didáctico (evaluar), el docente contrasta las evidencias con los objetivos, y aquello que falta por aprender orienta los ajustes de la siguiente planificación, reiniciando así el ciclo."
+        "correct": "D",
+        "justification": "La evaluación formativa ocurre durante el aprendizaje mediante observación, diálogo, revisión de trabajos y preguntas rápidas, permitiendo modificar estrategias, ritmos y apoyos a tiempo."
     },
     {
         "id": "DIDA-T9-03",
         "num": 3,
-        "question": "¿Cuál es la finalidad principal de la evaluación diagnóstica?",
+        "question": "¿Cuál es la finalidad principal de la evaluación sumativa al concluir un trimestre o curso?",
         "options": {
-            "A": "Fundamentar la calificación, promoción y acreditación del alumnado al concluir un trimestre",
-            "B": "Ajustar el plan docente al punto de partida del grupo mediante una finalidad meramente informativa y sin fines calificadores",
-            "C": "Valorar el desempeño del estudiante en una simulación relevante que reproduce una situación real",
-            "D": "Modificar los ritmos de trabajo a mitad de una unidad a partir de preguntas rápidas en clase"
+            "A": "Ajustar las estrategias de enseñanza durante la unidad",
+            "B": "Fundamentar la calificación, promoción y acreditación",
+            "C": "Explorar los conocimientos previos del grupo al inicio",
+            "D": "Promover la revisión de borradores entre compañeros"
         },
         "correct": "B",
-        "justification": "La evaluación diagnóstica se realiza al iniciar un curso o unidad para explorar saberes previos, habilidades y actitudes; su finalidad es informativa, carece de fines calificadores y permite ajustar el plan al punto de partida."
+        "justification": "La evaluación sumativa se realiza al concluir una unidad, trimestre o curso para valorar los resultados finales y fundamentar la calificación, promoción y acreditación."
     },
     {
         "id": "DIDA-T9-04",
         "num": 4,
-        "question": "¿Qué diferencia a la evaluación formativa de la evaluación sumativa según el momento y el uso de la información?",
+        "question": "En una asignatura se pide al alumnado diseñar una campaña de sensibilización dirigida a un público real del municipio. ¿Qué tipo de evaluación representa principalmente esta tarea?",
         "options": {
-            "A": "La formativa se realiza al iniciar el curso sin calificar, mientras que la sumativa se aplica durante el aprendizaje para dar apoyos",
-            "B": "La formativa sirve únicamente para que el docente reajuste tiempos, mientras que la sumativa permite al alumno autorregular su estudio",
-            "C": "La formativa reproduce exclusivamente situaciones reales, mientras que la sumativa solo emplea rúbricas y portafolios",
-            "D": "La formativa guía el progreso y permite modificar estrategias a tiempo, mientras que la sumativa valora resultados finales para acreditar"
+            "A": "Evaluación diagnóstica",
+            "B": "Evaluación sumativa",
+            "C": "Evaluación memorística",
+            "D": "Evaluación auténtica"
         },
         "correct": "D",
-        "justification": "La evaluación formativa actúa durante el aprendizaje para modificar estrategias, ritmos y apoyos a tiempo y ayudar al estudiante a regular su aprendizaje, mientras que la sumativa concluye la unidad o curso valorando los resultados finales para fundamentar la calificación y acreditación."
+        "justification": "La evaluación auténtica sitúa al alumnado en una tarea significativa que reproduce una situación real o simulación relevante, como preparar una campaña o producto para un destinatario real."
     },
     {
         "id": "DIDA-T9-05",
         "num": 5,
-        "question": "¿Cómo se reconoce principalmente la evaluación auténtica frente a otros tipos de evaluación?",
+        "question": "Marca la INCORRECTA respecto a las tres fases del ciclo didáctico en relación con la evaluación:",
         "options": {
-            "A": "Por aplicarse de forma exclusiva al comienzo de cada trimestre académico",
-            "B": "Por el contexto de la tarea, ya que reproduce una situación real o una simulación relevante",
-            "C": "Por carecer de criterios explícitos para fomentar la creatividad libre del estudiante",
-            "D": "Por sustituir cualquier forma de evaluación formativa o sumativa dentro del aula"
+            "A": "En la fase de planificar se fijan los objetivos del grupo",
+            "B": "En la fase de enseñar se observa cómo responde el alumnado",
+            "C": "En la fase de evaluar concluye definitivamente el ciclo didáctico",
+            "D": "En la fase de evaluar se contrastan evidencias con objetivos"
         },
-        "correct": "B",
-        "justification": "La evaluación auténtica se reconoce por el contexto de la tarea, pues plantea una actuación significativa que reproduce una situación real o una simulación relevante, pudiendo además combinarse con los demás tipos de evaluación."
+        "correct": "C",
+        "justification": "La evaluación no cierra definitivamente el proceso, sino que reinicia el ciclo didáctico: lo que falta por aprender orienta los ajustes de la siguiente planificación."
     },
     {
         "id": "DIDA-T9-06",
         "num": 6,
-        "question": "Un docente pide a su alumnado redactar una carta dirigida a una institución real de su localidad y, antes del envío, organiza sesiones para revisar los borradores con comentarios de mejora. ¿Qué tipos de evaluación se combinan en esta actividad?",
+        "question": "Una nota numérica al final de una prueba resume un resultado, pero resulta insuficiente por sí sola. ¿Por qué motivo?",
         "options": {
-            "A": "Evaluación sumativa y evaluación normativa",
-            "B": "Evaluación diagnóstica y evaluación sumativa",
-            "C": "Evaluación diagnóstica y evaluación auténtica",
-            "D": "Evaluación auténtica y evaluación formativa"
+            "A": "Porque impide acreditar la promoción del estudiante",
+            "B": "Porque sustituye a los criterios de la planificación docente",
+            "C": "Porque deja fuera dificultades persistentes y ayudas necesarias",
+            "D": "Porque exige elaborar siempre un portafolios de evidencias"
         },
-        "correct": "D",
-        "justification": "La tarea es auténtica porque se dirige a un destinatario real y es formativa porque el grupo revisa el borrador a partir de comentarios durante el proceso para mejorar el trabajo."
+        "correct": "C",
+        "justification": "Una calificación resume un resultado, pero puede dejar fuera cómo se llegó a él, qué dificultades persisten y qué ayuda conviene ofrecer para seguir aprendiendo."
     },
     {
         "id": "DIDA-T9-07",
         "num": 7,
-        "question": "¿Qué implica «ser competente» en relación con la evaluación y el aprendizaje profundo?",
+        "question": "En un taller, el alumnado realiza una simulación clínica para resolver un problema real y revisa sus borradores con comentarios antes de la entrega final. ¿Qué combinación de evaluaciones se produce?",
         "options": {
-            "A": "Memorizar conceptos teóricos aislados para reproducirlos con exactitud en pruebas finales",
-            "B": "Completar tareas mecánicas siguiendo instrucciones cerradas sin necesidad de emitir juicios críticos",
-            "C": "Movilizar e integrar conocimientos, habilidades, actitudes y valores para actuar y transferir lo aprendido a situaciones distintas",
-            "D": "Separar los conocimientos teóricos de las habilidades prácticas para evaluarlos en momentos independientes"
+            "A": "Diagnóstica y sumativa",
+            "B": "Diagnóstica y auténtica",
+            "C": "Sumativa y diagnóstica",
+            "D": "Auténtica y formativa"
         },
-        "correct": "C",
-        "justification": "Ser competente implica movilizar saberes integrando conocimientos, habilidades, actitudes y valores para resolver tareas complejas y contextualizadas, logrando un aprendizaje profundo y transferible a situaciones distintas de aquella en que se estudió."
+        "correct": "D",
+        "justification": "Una tarea puede combinar dos tipos de evaluación: es auténtica porque reproduce una situación real o simulación relevante, y formativa porque el grupo revisa su borrador a partir de comentarios."
     },
     {
         "id": "DIDA-T9-08",
         "num": 8,
-        "question": "¿Qué caracteriza estructuralmente a una rúbrica de evaluación?",
+        "question": "Si un estudiante comprende un principio estudiado en clase y consigue aplicarlo para resolver un problema en un contexto distinto, ¿qué característica del aprendizaje competencial demuestra?",
         "options": {
-            "A": "Es una matriz que cruza criterios (qué se valora) y niveles de desempeño (en qué grado se consigue)",
-            "B": "Es un cuestionario inicial destinado a detectar los conocimientos previos del grupo",
-            "C": "Es una carpeta cronológica donde el estudiante archiva únicamente sus exámenes calificados",
-            "D": "Es un registro anecdótico en el que el docente anota exclusivamente las faltas de asistencia y actitud"
+            "A": "Evaluación diagnóstica",
+            "B": "Aprendizaje transferible",
+            "C": "Calificación sumativa",
+            "D": "Revisión metacognitiva"
         },
-        "correct": "A",
-        "justification": "La rúbrica de evaluación se define como una matriz que cruza criterios (qué se valora) y niveles de desempeño (en qué grado se consigue), haciendo visibles las expectativas de la tarea."
+        "correct": "B",
+        "justification": "El aprendizaje profundo y transferible implica comprender lo aprendido y saber aplicarlo en una situación distinta de aquella en que se estudió."
     },
     {
         "id": "DIDA-T9-09",
         "num": 9,
-        "question": "¿Cuál de los siguientes beneficios aporta el uso de la rúbrica de evaluación en el aula?",
+        "question": "¿Qué implica evaluar competencias desde el enfoque didáctico actual?",
         "options": {
-            "A": "Elimina la necesidad de ofrecer feedback verbal o escrito durante el desarrollo de las tareas",
-            "B": "Aporta transparencia, objetividad y coherencia, facilitando tanto la autoevaluación como la coevaluación",
-            "C": "Garantiza que todo el alumnado alcance el nivel máximo de desempeño sin requerir apoyos docentes",
-            "D": "Sustituye al portafolios al recoger todas las versiones preliminares de los trabajos realizados"
+            "A": "Integrar saberes para actuar en situaciones complejas y reales",
+            "B": "Aplicar una única prueba escrita al término del curso",
+            "C": "Comprobar la memorización aislada de definiciones teóricas",
+            "D": "Separar las actitudes de los conocimientos y habilidades"
         },
-        "correct": "B",
-        "justification": "La rúbrica guía y mejora el trabajo, aporta transparencia, objetividad y coherencia, ahorra tiempo, da consistencia a la calificación y facilita la autoevaluación y la coevaluación."
+        "correct": "A",
+        "justification": "Ser competente implica movilizar e integrar conocimientos, habilidades, actitudes y valores para actuar en tareas complejas y contextualizadas."
     },
     {
         "id": "DIDA-T9-10",
         "num": 10,
-        "question": "¿Qué función cumple principalmente el portafolios de aprendizaje como instrumento de evaluación?",
+        "question": "Marca la CORRECTA sobre las cuatro características de la evaluación de competencias:",
         "options": {
-            "A": "Establecer una escala numérica fija para comparar el rendimiento entre distintos grupos de clase",
-            "B": "Reunir una selección estructurada de evidencias a lo largo del tiempo que muestra el proceso, los avances y los productos finales",
-            "C": "Explorar exclusivamente las actitudes iniciales del alumnado antes de comenzar un proyecto",
-            "D": "Definir los niveles de logro esperados antes de iniciar la redacción de un borrador"
+            "A": "Prioriza tareas simples y descontextualizadas para facilitar la corrección",
+            "B": "Evalúa únicamente los conocimientos conceptuales sin considerar actitudes",
+            "C": "Exige observar la capacidad de actuar al resolver la tarea",
+            "D": "Evita la transferencia para centrarse solo en el ejemplo estudiado"
         },
-        "correct": "B",
-        "justification": "El portafolios de aprendizaje es una selección estructurada de evidencias a lo largo del tiempo que permite reflexionar sobre la evolución, autoevaluarse y ofrecer una visión integral del aprendizaje y del desempeño en contextos auténticos."
+        "correct": "C",
+        "justification": "Las cuatro características de evaluar competencias son: capacidad de actuar, integración de saberes, tareas complejas y contextualizadas, y aprendizaje profundo y transferible."
     },
     {
         "id": "DIDA-T9-11",
         "num": 11,
-        "question": "En el diseño de una campaña educativa, un docente pide al alumnado guardar el primer borrador, los comentarios recibidos y la versión definitiva para analizar qué cambió. ¿Qué instrumento está empleando?",
+        "question": "Un docente entrega una matriz que cruza qué aspectos se van a valorar con el grado en que se consiguen. ¿Qué instrumento está utilizando?",
         "options": {
-            "A": "Una prueba diagnóstica inicial",
-            "B": "Una rúbrica analítica",
-            "C": "Una escala de calificación sumativa",
-            "D": "Un portafolios de aprendizaje"
+            "A": "Rúbrica de evaluación",
+            "B": "Portafolios de aprendizaje",
+            "C": "Diario de observación",
+            "D": "Cuestionario diagnóstico"
         },
-        "correct": "D",
-        "justification": "Al reunir el borrador, los comentarios recibidos y la versión final para mostrar la evolución y qué cambió en el trabajo, se está aplicando el portafolios de aprendizaje."
+        "correct": "A",
+        "justification": "La rúbrica de evaluación es una matriz que cruza criterios (qué se valora) y niveles de desempeño (en qué grado se consigue), haciendo visibles las expectativas."
     },
     {
         "id": "DIDA-T9-12",
         "num": 12,
-        "question": "¿Qué capacidades desarrolla principalmente el alumnado mediante la autoevaluación?",
+        "question": "Para documentar el progreso en un proyecto, el alumnado recopila el borrador inicial, los comentarios recibidos y la versión final. ¿Qué instrumento emplea?",
         "options": {
-            "A": "Dependencia del criterio exclusivo del profesorado para validar sus aciertos",
-            "B": "Competitividad individual, memorización literal y rapidez de ejecución",
-            "C": "Metacognición, autorregulación, responsabilidad y honestidad",
-            "D": "Capacidad para calificar numéricamente el rendimiento global de sus compañeros"
+            "A": "Rúbrica de evaluación",
+            "B": "Portafolios de aprendizaje",
+            "C": "Examen sumativo",
+            "D": "Escala de calificación"
         },
-        "correct": "C",
-        "justification": "En la autoevaluación el estudiante valora su propio proceso y sus resultados, desarrollando metacognición, autorregulación, responsabilidad y honestidad."
+        "correct": "B",
+        "justification": "El portafolios de aprendizaje es una selección estructurada de evidencias a lo largo del tiempo que muestra el proceso, los avances y los productos finales."
     },
     {
         "id": "DIDA-T9-13",
         "num": 13,
-        "question": "¿Qué diferencia la metacognición de la autorregulación en el proceso de aprendizaje del estudiante?",
+        "question": "Marca la INCORRECTA sobre las aportaciones de la rúbrica de evaluación:",
         "options": {
-            "A": "La metacognición consiste en evaluar a los compañeros, mientras que la autorregulación consiste en recibir notas del docente",
-            "B": "La metacognición se aplica solo al final del curso, mientras que la autorregulación ocurre únicamente antes de empezar la unidad",
-            "C": "La metacognición permite reconocer y examinar cómo pensamos al aprender, mientras que la autorregulación usa esa reflexión para fijar metas y ajustar estrategias",
-            "D": "La metacognición mide los resultados finales obtenidos, mientras que la autorregulación determina los criterios de calificación"
+            "A": "Sustituye la necesidad de recoger evidencias del proceso evolutivo",
+            "B": "Facilita tanto la autoevaluación como la coevaluación del alumnado",
+            "C": "Ahorra tiempo y da consistencia a la calificación docente",
+            "D": "Aporta transparencia, objetividad y coherencia a la valoración"
         },
-        "correct": "C",
-        "justification": "La metacognición permite reconocer y examinar cómo pensamos al aprender, mientras que la autorregulación incluye utilizar esa reflexión para fijar metas, comprobar el progreso y ajustar la estrategia, el esfuerzo y la conducta."
+        "correct": "A",
+        "justification": "La rúbrica aclara criterios y niveles de desempeño, pero no sustituye la recopilación de evidencias del proceso evolutivo (función propia del portafolios)."
     },
     {
         "id": "DIDA-T9-14",
         "num": 14,
-        "question": "¿Qué condición resulta indispensable para que la coevaluación funcione eficazmente en el aula?",
+        "question": "¿Qué diferencia principal existe entre la rúbrica y el portafolios?",
         "options": {
-            "A": "Que el alumnado reciba entrenamiento para formular comentarios útiles, respetuosos y constructivos",
-            "B": "Que las valoraciones entre iguales tengan un carácter anónimo y puramente calificador",
-            "C": "Que se realice exclusivamente al finalizar el curso sin posibilidad de revisar los trabajos",
-            "D": "Que los estudiantes diseñen libremente los objetivos curriculares de toda la asignatura"
+            "A": "La rúbrica muestra la evolución y el portafolios fija criterios",
+            "B": "La rúbrica se usa al inicio y el portafolios solo al final",
+            "C": "La rúbrica fija criterios y niveles; el portafolios muestra la evolución",
+            "D": "La rúbrica mide actitudes y el portafolios solo conocimientos teóricos"
         },
-        "correct": "A",
-        "justification": "Para llevar a cabo la coevaluación, el alumnado necesita entrenamiento para formular comentarios útiles, respetuosos y constructivos que ejerciten el juicio crítico y la empatía."
+        "correct": "C",
+        "justification": "La rúbrica fija los criterios y niveles de desempeño para juzgar el trabajo, mientras que el portafolios reúne evidencias a lo largo del tiempo para mostrar su evolución."
     },
     {
         "id": "DIDA-T9-15",
         "num": 15,
-        "question": "¿Cuál es la función principal del feedback dentro de la evaluación formativa?",
+        "question": "Un estudiante analiza su propio trabajo con unos criterios claros para reconocer sus logros y detectar dificultades. ¿Qué modalidad de evaluación practica?",
         "options": {
-            "A": "Justificar la nota numérica asignada tras concluir una prueba sumativa",
-            "B": "Sustituir los criterios de la rúbrica por apreciaciones generales sobre el esfuerzo del grupo",
-            "C": "Conectar el desempeño actual con la meta y concretar el siguiente paso para favorecer la autonomía",
-            "D": "Detectar exclusivamente los errores gramaticales o formales sin valorar los logros alcanzados"
+            "A": "Coevaluación",
+            "B": "Evaluación diagnóstica",
+            "C": "Evaluación sumativa",
+            "D": "Autoevaluación"
         },
-        "correct": "C",
-        "justification": "El feedback proporciona información sobre la distancia a la meta, conectando el desempeño actual con el objetivo esperado; si llega a tiempo y concreta el siguiente paso, favorece la autonomía y la colaboración."
+        "correct": "D",
+        "justification": "En la autoevaluación el estudiante valora su propio proceso y resultados, desarrollando metacognición, autorregulación, responsabilidad y honestidad."
     },
     {
         "id": "DIDA-T9-16",
         "num": 16,
-        "question": "¿Qué rasgos definen a un feedback efectivo?",
+        "question": "En clase, los estudiantes revisan los trabajos de sus compañeros formulando comentarios respetuosos y constructivos. ¿Qué modalidad se aplica y qué desarrolla?",
         "options": {
-            "A": "Oportuno, específico y claro, constructivo y equilibrado, orientado a la acción y dialogado",
-            "B": "Diferido, global, centrado en la persona, sancionador y unidireccional",
-            "C": "Breve, estandarizado, exclusivamente elogioso y emitido al cierre del trimestre",
-            "D": "Exhaustivo, técnico, centrado en la calificación final y cerrado a preguntas"
+            "A": "Autoevaluación; desarrolla la autonomía individual sin interacción grupal",
+            "B": "Evaluación sumativa; determina la acreditación final de la asignatura",
+            "C": "Evaluación diagnóstica; identifica el punto de partida del grupo",
+            "D": "Coevaluación; ejercita el juicio crítico y la empatía"
         },
-        "correct": "A",
-        "justification": "El feedback efectivo se caracteriza por ser oportuno, específico y claro, constructivo y equilibrado, orientado a la acción y dialogado."
+        "correct": "D",
+        "justification": "En la coevaluación los compañeros valoran el trabajo de sus iguales, ejercitando el juicio crítico y la empatía y multiplicando las fuentes de feedback."
     },
     {
         "id": "DIDA-T9-17",
         "num": 17,
-        "question": "Un docente comenta a un estudiante: «Has sustituido los tecnicismos por palabras que conocen las familias. Ahora se entiende qué les pides. Me alegra que hayas tenido en cuenta a quienes van a leer el mensaje». ¿Qué elementos del reconocimiento efectivo integra este comentario?",
+        "question": "¿Qué condición resulta indispensable para que la autoevaluación funcione adecuadamente en el aula?",
         "options": {
-            "A": "Calificación numérica, comparación con el grupo y advertencia de mejora",
-            "B": "Criterio de promoción, nivel de desempeño y sanción formativa",
-            "C": "Diagnóstico inicial, ajuste de tiempos y revisión de objetivos",
-            "D": "Logro preciso, impacto positivo y emoción sincera"
+            "A": "Criterios claros y un clima de confianza",
+            "B": "Entrenamiento exclusivo en la calificación numérica final",
+            "C": "Ausencia de orientación docente durante todo el proceso",
+            "D": "Comparación pública de las notas entre los compañeros"
         },
-        "correct": "D",
-        "justification": "El reconocimiento efectivo combina tres elementos presentes en ese ejemplo: el logro preciso (sustituir tecnicismos por palabras cercanas), el impacto positivo (ahora se entiende qué se pide) y la emoción sincera (alegrarse de que haya pensado en los lectores)."
+        "correct": "A",
+        "justification": "La autoevaluación requiere criterios claros y un clima de confianza para que el alumnado pueda reconocer con honestidad tanto sus logros como sus dificultades."
     },
     {
         "id": "DIDA-T9-18",
         "num": 18,
-        "question": "¿Cómo contribuye el docente a crear una cultura de retroalimentación en el aula?",
+        "question": "¿Qué necesita el alumnado para participar eficazmente en procesos de coevaluación?",
         "options": {
-            "A": "Reservando la emisión de comentarios únicamente para las tutorías individuales de final de curso",
-            "B": "Evitando que los estudiantes pidan aclaraciones sobre las observaciones recibidas para fomentar su independencia",
-            "C": "Mostrando con su propia práctica qué es un comentario respetuoso y útil para que el alumnado aprenda a dar, recibir y utilizar comentarios",
-            "D": "Limitando la retroalimentación a la entrega de soluciones modelo cerradas tras cada ejercicio"
+            "A": "Entrenamiento para formular comentarios útiles, respetuosos y constructivos",
+            "B": "Valorar únicamente el producto final sin revisar borradores",
+            "C": "Aplicar exámenes escritos sin rúbricas de referencia",
+            "D": "Sustituir totalmente el juicio profesional del docente"
         },
-        "correct": "C",
-        "justification": "El aula se convierte en una comunidad de aprendizaje compartido cuando el alumnado aprende a dar, recibir y utilizar comentarios, y el docente enseña cómo hacerlo modelando con su propia práctica qué es un comentario respetuoso y útil."
+        "correct": "A",
+        "justification": "Para que la coevaluación sea provechosa, el alumnado necesita entrenamiento específico para formular comentarios útiles, respetuosos y constructivos."
     },
     {
         "id": "DIDA-T9-19",
         "num": 19,
-        "question": "¿De qué manera mejora la práctica docente a partir de la interpretación de las evidencias de evaluación?",
+        "question": "¿Cuál es la definición esencial del feedback en el contexto didáctico?",
         "options": {
-            "A": "Permite evaluar el efecto de su enseñanza y reajustar estrategias, tiempos y recursos para mantener la coherencia didáctica",
-            "B": "Permite mantener inalterable la programación anual independientemente de las dificultades detectadas",
-            "C": "Reduce la necesidad de dialogar con el alumnado sobre los apoyos que requiere durante el proceso",
-            "D": "Sustituye la reflexión pedagógica por el cumplimiento estricto de los tiempos previstos inicialmente"
+            "A": "Calificación numérica que acredita el cierre de una etapa",
+            "B": "Lista de contenidos conceptuales pendientes de memorizar",
+            "C": "Información que conecta el desempeño actual con la meta",
+            "D": "Control disciplinario de la asistencia y el comportamiento"
         },
-        "correct": "A",
-        "justification": "Al interpretar las evidencias, el profesor evalúa también el efecto de su enseñanza, lo que le permite reajustar estrategias, tiempos y recursos para que lo planificado, lo enseñado y lo evaluado sean coherentes."
+        "correct": "C",
+        "justification": "El feedback es la información sobre la distancia a la meta: conecta el desempeño actual con el objetivo esperado para orientar el avance."
     },
     {
         "id": "DIDA-T9-20",
         "num": 20,
-        "question": "Tras observar en una evaluación formativa que su grupo tiene dificultades para transferir un concepto a un caso práctico, un docente diseña una nueva dinámica de apoyo, la aplica en clase y analiza los resultados obtenidos para decidir el siguiente paso. ¿Qué proceso está llevando a cabo?",
+        "question": "Un docente devuelve un trabajo corregido tres semanas después de acabar el curso, cuando el alumnado ya no puede mejorarlo. ¿Qué característica del feedback efectivo incumple?",
         "options": {
-            "A": "Una evaluación sumativa de acreditación",
-            "B": "Una coevaluación estructurada mediante portafolios",
-            "C": "Una evaluación diagnóstica sin fines de intervención",
-            "D": "Un ciclo de investigación-acción en el aula"
+            "A": "Ser dialogado",
+            "B": "Ser oportuno",
+            "C": "Ser equilibrado",
+            "D": "Ser específico"
+        },
+        "correct": "B",
+        "justification": "El feedback efectivo debe ser oportuno, es decir, llegar cuando el estudiante aún puede utilizarlo para mejorar su trabajo."
+    },
+    {
+        "id": "DIDA-T9-21",
+        "num": 21,
+        "question": "En lugar de escribir «muy bien» o «hay que mejorar», una profesora indica qué argumento está bien fundamentado y propone revisar una fuente concreta. ¿Qué características del feedback efectivo aplica?",
+        "options": {
+            "A": "Global y orientado a la calificación",
+            "B": "Específico y orientado a la acción",
+            "C": "Tardío y centrado en la persona",
+            "D": "Unidireccional y puramente sumativo"
+        },
+        "correct": "B",
+        "justification": "Al señalar un aspecto concreto del desempeño y proponer un paso específico para avanzar, el feedback es específico y claro, así como orientado a la acción."
+    },
+    {
+        "id": "DIDA-T9-22",
+        "num": 22,
+        "question": "Marca la INCORRECTA respecto a las cinco características del feedback efectivo:",
+        "options": {
+            "A": "Es oportuno cuando llega a tiempo para ser utilizado",
+            "B": "Es constructivo y equilibrado al señalar logros y mejoras",
+            "C": "Es unidireccional para evitar que el alumno cuestione la nota",
+            "D": "Es dialogado para permitir preguntar, explicar y reflexionar"
+        },
+        "correct": "C",
+        "justification": "El feedback efectivo debe ser dialogado, dando al alumno espacio para preguntar, explicar y reflexionar, no unidireccional."
+    },
+    {
+        "id": "DIDA-T9-23",
+        "num": 23,
+        "question": "Según el concepto de reconocimiento pedagógico, ¿qué tres elementos deben combinarse al reconocer un logro del alumnado?",
+        "options": {
+            "A": "Rapidez, nota numérica y comparación grupal",
+            "B": "Breviedad, anonimato y distancia afectiva",
+            "C": "Exigencia, sanción y corrección formal",
+            "D": "Precisión, impacto y emoción sincera"
         },
         "correct": "D",
-        "justification": "En la investigación-acción en el aula, el docente identifica una dificultad de su práctica, planifica un cambio, lo lleva al aula y estudia si ha funcionado para que los resultados orienten el siguiente ciclo de mejora."
+        "justification": "El reconocimiento pedagógico refuerza la motivación y el aprendizaje cuando combina precisión al describir la conducta, impacto al explicar su efecto positivo y emoción al expresar un sentimiento sincero."
+    },
+    {
+        "id": "DIDA-T9-24",
+        "num": 24,
+        "question": "Una docente dice a un alumno: «Has escuchado sin interrumpir a tu compañero, lo que ha permitido que el grupo llegara a un acuerdo, y me alegro mucho de tu actitud». ¿Qué práctica evaluativa realiza?",
+        "options": {
+            "A": "Coevaluación entre pares",
+            "B": "Evaluación sumativa",
+            "C": "Evaluación diagnóstica",
+            "D": "Reconocimiento pedagógico"
+        },
+        "correct": "D",
+        "justification": "El ejemplo combina precisión (escuchar sin interrumpir), impacto positivo (lograr un acuerdo en el grupo) y emoción sincera (alegrarse por su actitud), elementos propios del reconocimiento pedagógico."
+    },
+    {
+        "id": "DIDA-T9-25",
+        "num": 25,
+        "question": "Marca la CORRECTA sobre lo que implica una cultura de feedback en el aula:",
+        "options": {
+            "A": "Recibir comentarios en silencio sin pedir aclaraciones al docente",
+            "B": "Interpretar, pedir aclaraciones, autorregularse y valorar la calidad",
+            "C": "Delegar únicamente en el profesor la valoración de cada tarea",
+            "D": "Sustituir las metas de aprendizaje por rankings de calificaciones"
+        },
+        "correct": "B",
+        "justification": "Una cultura de feedback supone que el alumnado aprenda a interpretar los comentarios, pedir aclaraciones, autorregularse y valorar la calidad del trabajo."
+    },
+    {
+        "id": "DIDA-T9-26",
+        "num": 26,
+        "question": "Al analizar los resultados de una evaluación y detectar que la mayoría del grupo falla en un mismo procedimiento, el docente modifica su metodología y tiempos. ¿Qué principio aplica?",
+        "options": {
+            "A": "Evaluación únicamente acreditadora",
+            "B": "Separación entre enseñanza y evaluación",
+            "C": "Reajuste para la mejora de la práctica docente",
+            "D": "Calificación normativa independiente del aula"
+        },
+        "correct": "C",
+        "justification": "Al interpretar las evidencias, el profesor evalúa también el efecto de su enseñanza y reajusta estrategias, tiempos y recursos para mantener la coherencia entre lo planificado, lo enseñado y lo evaluado."
+    },
+    {
+        "id": "DIDA-T9-27",
+        "num": 27,
+        "question": "Un profesor detecta una dificultad recurrente en su clase, planifica un cambio metodológico, lo aplica en el aula y analiza después si ha funcionado. ¿Qué proceso desarrolla?",
+        "options": {
+            "A": "Investigación-acción en el aula",
+            "B": "Evaluación diagnóstica inicial",
+            "C": "Evaluación sumativa de cierre",
+            "D": "Calificación mediante rúbrica analítica"
+        },
+        "correct": "A",
+        "justification": "En la investigación-acción, el docente identifica una dificultad de su práctica, planifica un cambio, lo lleva al aula y estudia si ha funcionado para orientar el siguiente ciclo de mejora."
+    },
+    {
+        "id": "DIDA-T9-28",
+        "num": 28,
+        "question": "Marca la INCORRECTA sobre cómo contribuyen los distintos tipos de evaluación a la mejora de la práctica docente:",
+        "options": {
+            "A": "La evaluación formativa permite detectar dificultades durante el proceso",
+            "B": "La evaluación auténtica acerca al docente a situaciones reales del alumnado",
+            "C": "La evaluación sumativa por sí sola resulta suficiente para guiar el proceso",
+            "D": "Dialogar sobre las dificultades ayuda a decidir qué apoyos hacen falta"
+        },
+        "correct": "C",
+        "justification": "La evaluación sumativa es necesaria para acreditar y calificar, pero por sí sola resulta insuficiente para guiar el proceso de enseñanza y aprendizaje."
+    },
+    {
+        "id": "DIDA-T9-29",
+        "num": 29,
+        "question": "Para que una evaluación mejore realmente la práctica docente, debe garantizar coherencia entre tres elementos. ¿Cuáles son?",
+        "options": {
+            "A": "Lo planificado, lo enseñado y lo evaluado",
+            "B": "El diagnóstico, la sanción y la promoción",
+            "C": "La rúbrica, el examen y el expediente final",
+            "D": "El horario, la asistencia y la calificación"
+        },
+        "correct": "A",
+        "justification": "Reajustar la enseñanza implica revisar estrategias, tiempos y recursos para que lo planificado, lo enseñado y lo evaluado sean coherentes entre sí."
+    },
+    {
+        "id": "DIDA-T9-30",
+        "num": 30,
+        "question": "Marca la CORRECTA respecto al feedback efectivo en el entorno educativo:",
+        "options": {
+            "A": "Favorece la autonomía y la colaboración cuando llega a tiempo y concreta pasos",
+            "B": "Se clasifica exclusivamente según la nota numérica obtenida en la prueba",
+            "C": "Favorece la dependencia del docente cuando se entrega al final del curso",
+            "D": "Debe evitar cualquier diálogo para mantener la objetividad de la corrección"
+        },
+        "correct": "A",
+        "justification": "El feedback conecta el desempeño actual con la meta; si llega a tiempo y concreta el siguiente paso, favorece la autonomía y la colaboración del alumnado."
     }
 ]

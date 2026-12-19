@@ -1,262 +1,392 @@
 [
-  {
-    "id": "DIDA-T1-01",
-    "num": 1,
-    "question": "¿Cuál es la diferencia fundamental entre el foco de estudio de la Didáctica y el de la Pedagogía?",
-    "options": {
-      "A": "La Didáctica se centra en el cómo enseñar, mientras que la Pedagogía establece los fines generales de la educación.",
-      "B": "La Didáctica establece los fines generales de la educación, mientras que la Pedagogía se ocupa exclusivamente de los recursos del aula.",
-      "C": "La Didáctica analiza la dimensión filosófica de la enseñanza, mientras que la Pedagogía aborda únicamente su vertiente experimental.",
-      "D": "La Didáctica adapta los contenidos a disciplinas concretas, mientras que la Pedagogía diseña las estrategias de evaluación."
+    {
+        "id": "DIDA-T1-01",
+        "num": 1,
+        "question": "¿Cuál es la principal diferencia entre la Pedagogía y la Didáctica?",
+        "options": {
+            "A": "La Pedagogía estudia el aula y la Didáctica el entorno.",
+            "B": "La Pedagogía es aplicada y la Didáctica es teórica.",
+            "C": "La Pedagogía usa métodos y la Didáctica define valores.",
+            "D": "La Pedagogía fija fines y la Didáctica cómo enseñar."
+        },
+        "correct": "D",
+        "justification": "La Didáctica se centra en el cómo enseñar aplicando métodos, mientras que la Pedagogía establece los fines generales de la educación."
     },
-    "correct": "A",
-    "justification": "La Didáctica se centra en el cómo enseñar (estudiando, organizando y mejorando el proceso de enseñanza-aprendizaje), mientras que la Pedagogía es la disciplina que establece los fines generales de la educación."
-  },
-  {
-    "id": "DIDA-T1-02",
-    "num": 2,
-    "question": "¿Por qué se afirma que la Didáctica posee una naturaleza híbrida?",
-    "options": {
-      "A": "Porque integra simultáneamente los enfoques de la didáctica general, las didácticas específicas y la neurodidáctica.",
-      "B": "Porque une la tradición histórica artesanal con la incorporación actual de entornos virtuales y recursos multimedia.",
-      "C": "Porque articula el estudio de los actos de enseñanza con las metodologías de investigación-acción y estudios de caso.",
-      "D": "Porque combina arte (creatividad y empatía), técnica (métodos) y ciencia (teoría y sistematicidad)."
+    {
+        "id": "DIDA-T1-02",
+        "num": 2,
+        "question": "Si una docente combina creatividad, empatía, métodos rigurosos y teoría sistemática en clase, ¿qué naturaleza de la Didáctica refleja?",
+        "options": {
+            "A": "Naturaleza exclusivamente técnica",
+            "B": "Naturaleza híbrida integradora",
+            "C": "Naturaleza puramente artística",
+            "D": "Naturaleza solo experimental"
+        },
+        "correct": "B",
+        "justification": "La Didáctica tiene una naturaleza híbrida porque combina arte (creatividad y empatía), técnica (métodos) y ciencia (teoría y sistematicidad)."
     },
-    "correct": "D",
-    "justification": "La naturaleza híbrida de la Didáctica radica en que combina tres dimensiones complementarias: arte (creatividad y empatía), técnica (métodos) y ciencia (teoría y sistematicidad)."
-  },
-  {
-    "id": "DIDA-T1-03",
-    "num": 3,
-    "question": "En el estudio de la Didáctica como disciplina, ¿qué constituye su objeto material?",
-    "options": {
-      "A": "La perspectiva teórica desde la que se analizan la motivación, el aprendizaje significativo y la evaluación.",
-      "B": "Los principios universales que rigen la planificación educativa en cualquier etapa formativa.",
-      "C": "Los actos y recursos de enseñanza, tales como clases, estrategias y materiales.",
-      "D": "El conjunto de fines generales y valores éticos que orientan la formación integral del alumnado."
+    {
+        "id": "DIDA-T1-03",
+        "num": 3,
+        "question": "Según la etimología de la palabra Didáctica, ¿qué dos raíces griegas la conforman?",
+        "options": {
+            "A": "Enseñar y pensar",
+            "B": "Enseñar y técnica",
+            "C": "Aprender y guiar",
+            "D": "Saber y razonar"
+        },
+        "correct": "B",
+        "justification": "Procede del griego didáskein ('enseñar') y didaktiké ('enseñar'), junto con tékhne ('arte, técnica'), de ahí la idea de arte de enseñar."
     },
-    "correct": "C",
-    "justification": "El objeto material de la Didáctica está constituido por los actos y recursos de enseñanza (clases, estrategias, materiales, etc.), mientras que la mirada teórica desde la que se analizan corresponde a su objeto formal."
-  },
-  {
-    "id": "DIDA-T1-04",
-    "num": 4,
-    "question": "¿Cómo se define el objeto formal de la Didáctica?",
-    "options": {
-      "A": "Como los materiales, estrategias y actos concretos que tienen lugar durante la clase.",
-      "B": "Como la mirada o perspectiva teórica desde la que se analizan los procesos de enseñanza-aprendizaje, como la motivación o la evaluación.",
-      "C": "Como el conjunto de metodologías de investigación cualitativa aplicadas en el entorno escolar.",
-      "D": "Como la adaptación curricular de los contenidos a las distintas disciplinas y niveles educativos."
+    {
+        "id": "DIDA-T1-04",
+        "num": 4,
+        "question": "Un profesor formula preguntas para que el alumnado extraiga el conocimiento que ya posee y diferencie el bien del mal. ¿Qué método usa?",
+        "options": {
+            "A": "Mayéutica socrática",
+            "B": "Método intuitivo",
+            "C": "Diálogo reflexivo platónico",
+            "D": "Instrucción metódica"
+        },
+        "correct": "A",
+        "justification": "La mayéutica socrática, de la fase artesanal, concibe la filosofía como práctica para obtener el conocimiento que está en la persona y diferenciar entre bien y mal."
     },
-    "correct": "B",
-    "justification": "El objeto formal de la Didáctica es la mirada o perspectiva teórica desde la que se analizan los procesos de enseñanza-aprendizaje, abarcando aspectos como la motivación, el aprendizaje significativo o la evaluación."
-  },
-  {
-    "id": "DIDA-T1-05",
-    "num": 5,
-    "question": "¿Cuál de las siguientes series recoge exactamente las cinco preguntas fundamentales que orientan la Didáctica?",
-    "options": {
-      "A": "¿Para qué enseñar?, ¿qué contenidos?, ¿con qué tecnologías?, ¿cuándo? y ¿cómo evaluar?",
-      "B": "¿Qué enseñar?, ¿dónde?, ¿con qué recursos?, ¿por qué? y ¿cuánto?",
-      "C": "¿Cómo enseñar?, ¿qué evaluar?, ¿a quién?, ¿dónde? y ¿con qué método?",
-      "D": "¿Qué enseñar?, ¿cómo?, ¿cuándo?, ¿a quién? y ¿para qué?"
+    {
+        "id": "DIDA-T1-05",
+        "num": 5,
+        "question": "¿En qué fase histórica de la Didáctica se sitúa el diálogo maestro-discípulo para enseñar a vivir de forma racional y equilibrada?",
+        "options": {
+            "A": "Fase metódica",
+            "B": "Fase filosófica",
+            "C": "Fase artesanal",
+            "D": "Fase aplicativa"
+        },
+        "correct": "C",
+        "justification": "En la fase artesanal (hasta 1600), Platón defendía en la Academia la transmisión del conocimiento mediante el diálogo y la práctica reflexiva para vivir de forma racional y equilibrada."
     },
-    "correct": "D",
-    "justification": "Las cinco preguntas fundamentales que orientan la Didáctica para organizar y mejorar la enseñanza son: ¿qué enseñar?, ¿cómo?, ¿cuándo?, ¿a quién? y ¿para qué?"
-  },
-  {
-    "id": "DIDA-T1-06",
-    "num": 6,
-    "question": "Según la evolución histórica de la Didáctica, ¿qué fase se desarrolla durante los siglos XVII y XVIII y coincide con la publicación de Didáctica Magna (1657)?",
-    "options": {
-      "A": "La fase metódica.",
-      "B": "La fase artesanal.",
-      "C": "La fase aplicativa.",
-      "D": "La fase epistémica."
+    {
+        "id": "DIDA-T1-06",
+        "num": 6,
+        "question": "¿Cuál de las siguientes afirmaciones sobre la fase metódica es INCORRECTA?",
+        "options": {
+            "A": "Defiende el principio de que todos deben aprender todo.",
+            "B": "Propone el uso adecuado del lenguaje y la imagen.",
+            "C": "Origina la división entre didáctica general y específica.",
+            "D": "Sitúa los intereses del niño como núcleo educativo."
+        },
+        "correct": "D",
+        "justification": "Situar los intereses y necesidades del niño como núcleo de la práctica pedagógica (paidocentrismo) corresponde a la fase filosófica (siglo XVIII) con Rousseau, no a la fase metódica."
     },
-    "correct": "A",
-    "justification": "La fase metódica abarca los siglos XVII y XVIII, periodo en el que se sitúa la publicación de Didáctica Magna de Juan Amos Comenio en 1657."
-  },
-  {
-    "id": "DIDA-T1-07",
-    "num": 7,
-    "question": "¿Qué periodo histórico corresponde a la fase epistémica en la evolución de la Didáctica?",
-    "options": {
-      "A": "Hasta el año 1600.",
-      "B": "El siglo XIX.",
-      "C": "Entre 1980 y 2008.",
-      "D": "A partir de 2025."
+    {
+        "id": "DIDA-T1-07",
+        "num": 7,
+        "question": "Si un centro escolar organiza su enseñanza dividiendo principios universales, materias concretas y gestión del centro, ¿a qué obra histórica recuerda?",
+        "options": {
+            "A": "Escuela Activa",
+            "B": "Didáctica Magna",
+            "C": "Pedagogía naturalista",
+            "D": "Teoría epistémica"
+        },
+        "correct": "B",
+        "justification": "En Didáctica Magna (1657), Comenio divide su obra en Didáctica General, Didáctica Especial (materias específicas) y Organización Escolar."
     },
-    "correct": "C",
-    "justification": "En la periodización histórica de la Didáctica, la fase epistémica comprende el intervalo de 1980 a 2008, situándose entre la fase explicativa/experimental (siglo XX) y las tendencias actuales (2025-...)."
-  },
-  {
-    "id": "DIDA-T1-08",
-    "num": 8,
-    "question": "¿Cuál es la ordenación cronológica correcta de las etapas históricas de la Didáctica desde sus orígenes hasta la actualidad?",
-    "options": {
-      "A": "Artesanal, filosófica, metódica, aplicativa, epistémica, explicativa/experimental y tendencias actuales.",
-      "B": "Metódica, artesanal, aplicativa, filosófica, explicativa/experimental, epistémica y tendencias actuales.",
-      "C": "Artesanal, metódica, filosófica, aplicativa, explicativa/experimental, epistémica y tendencias actuales.",
-      "D": "Artesanal, metódica, aplicativa, filosófica, epistémica, explicativa/experimental y tendencias actuales."
+    {
+        "id": "DIDA-T1-08",
+        "num": 8,
+        "question": "En un aula, el docente decide el currículo partiendo de las necesidades e intereses propios del alumnado. ¿Qué concepto aplica?",
+        "options": {
+            "A": "Constructivismo",
+            "B": "Enfoque científico",
+            "C": "Neurodidáctica",
+            "D": "Paidocentrismo"
+        },
+        "correct": "D",
+        "justification": "El paidocentrismo, surgido en la fase filosófica con Rousseau, considera al niño centro y fin del proceso educativo, convirtiendo sus intereses y necesidades en el núcleo de la práctica."
     },
-    "correct": "C",
-    "justification": "La evolución histórica de la Didáctica sigue el orden: fase artesanal (hasta 1600), metódica (siglos XVII-XVIII), filosófica (siglo XVIII), aplicativa (siglo XIX), explicativa o de experimentación científica (siglo XX), epistémica (1980-2008) y tendencias actuales (2025-...)."
-  },
-  {
-    "id": "DIDA-T1-09",
-    "num": 9,
-    "question": "¿Qué idea central aporta Juan Amos Comenio a la fundamentación de la Didáctica?",
-    "options": {
-      "A": "Enseñar todo a todos con solidez.",
-      "B": "Comprender y guiar el aprendizaje cultural del alumnado.",
-      "C": "Sustituir la enseñanza metódica por la experimentación científica.",
-      "D": "Adaptar los contenidos exclusivamente a los intereses individuales de cada etapa."
+    {
+        "id": "DIDA-T1-09",
+        "num": 9,
+        "question": "¿Qué caracteriza principalmente a la fase filosófica de la Didáctica (siglo XVIII)?",
+        "options": {
+            "A": "La enseñanza concebida como formación intelectual.",
+            "B": "La transmisión artesanal mediante la mayéutica.",
+            "C": "La enseñanza basada en evidencias experimentales.",
+            "D": "La integración de tecnologías y entornos virtuales."
+        },
+        "correct": "A",
+        "justification": "La fase filosófica aporta principios de acción didáctica fundamentados teóricamente, concibiendo la enseñanza como formación intelectual y no solo transmisión de conocimientos."
     },
-    "correct": "A",
-    "justification": "Juan Amos Comenio, autor de Didáctica Magna (1657), sintetiza su propuesta educativa en el principio de «enseñar todo a todos con solidez»."
-  },
-  {
-    "id": "DIDA-T1-10",
-    "num": 10,
-    "question": "Según José Gimeno Sacristán, ¿cuál debe ser el cometido de la Didáctica?",
-    "options": {
-      "A": "Establecer exclusivamente los métodos técnicos para transmitir conocimientos de forma eficaz.",
-      "B": "Comprender y guiar el aprendizaje cultural del alumnado.",
-      "C": "Priorizar el desarrollo de herramientas digitales frente a los procesos teóricos.",
-      "D": "Limitarse a describir cómo ocurre la enseñanza en el aula sin intervenir en ella."
+    {
+        "id": "DIDA-T1-10",
+        "num": 10,
+        "question": "Una maestra basa sus clases en la experiencia directa del alumnado mediante la observación y los sentidos. ¿Qué método emplea?",
+        "options": {
+            "A": "Método magistral",
+            "B": "Método mayéutico",
+            "C": "Método intuitivo",
+            "D": "Método epistémico"
+        },
+        "correct": "C",
+        "justification": "En la fase aplicativa (siglo XIX), Pestalozzi desarrolla el método intuitivo basado en la experiencia directa del alumno, sentando las bases de la Escuela Nueva."
     },
-    "correct": "B",
-    "justification": "José Gimeno Sacristán sostiene que la Didáctica debe comprender y guiar el aprendizaje cultural del alumnado."
-  },
-  {
-    "id": "DIDA-T1-11",
-    "num": 11,
-    "question": "¿Qué rasgo define a la concepción educativa denominada paidocentrismo?",
-    "options": {
-      "A": "La ubicación del niño o educando, junto con sus intereses y necesidades, en el centro del proceso educativo.",
-      "B": "La consideración del docente como transmisor principal del saber cultural acumulado.",
-      "C": "La primacía de los contenidos disciplinares y de la sistematicidad científica en la programación.",
-      "D": "La aplicación directa de los hallazgos neurocientíficos al diseño de estrategias de aula."
+    {
+        "id": "DIDA-T1-11",
+        "num": 11,
+        "question": "¿En qué fase histórica se incorpora el enfoque científico que vincula la enseñanza con la instrucción?",
+        "options": {
+            "A": "Fase aplicativa",
+            "B": "Fase metódica",
+            "C": "Fase epistémica",
+            "D": "Fase artesanal"
+        },
+        "correct": "A",
+        "justification": "En la fase aplicativa (siglo XIX), Herbart incorpora un enfoque científico, vincula enseñanza e instrucción y es considerado el fundador de la pedagogía como ciencia."
     },
-    "correct": "A",
-    "justification": "El paidocentrismo es la concepción educativa que sitúa al niño o educando, así como sus intereses y necesidades, en el centro del proceso de enseñanza-aprendizaje."
-  },
-  {
-    "id": "DIDA-T1-12",
-    "num": 12,
-    "question": "¿Cómo concibe el aprendizaje el enfoque constructivista?",
-    "options": {
-      "A": "Como un proceso activo en el que el alumno construye significados mediante la interacción con el medio y con los demás.",
-      "B": "Como un oficio artesanal basado en la imitación de modelos docentes consolidados.",
-      "C": "Como un proceso exclusivamente individual determinado por la maduración biológica del estudiante.",
-      "D": "Como la asimilación pasiva de contenidos organizados mediante principios universales de enseñanza."
+    {
+        "id": "DIDA-T1-12",
+        "num": 12,
+        "question": "Si un colegio fundamenta sus métodos en evidencias científicas y promueve la formación integral democrática, ¿qué fase histórica refleja?",
+        "options": {
+            "A": "Fase filosófica",
+            "B": "Fase aplicativa",
+            "C": "Fase epistémica",
+            "D": "Fase explicativa"
+        },
+        "correct": "D",
+        "justification": "La fase explicativa o de experimentación científica (siglo XX) busca fundamentar la acción didáctica en evidencias científicas e impulsa con la Escuela Activa la formación integral democrática."
     },
-    "correct": "A",
-    "justification": "El constructivismo entiende el aprendizaje como un proceso activo en el cual el alumnado construye significados a través de la interacción con el medio y con las demás personas."
-  },
-  {
-    "id": "DIDA-T1-13",
-    "num": 13,
-    "question": "Un equipo docente de Educación Secundaria decide investigar su propia práctica en el aula para detectar problemas de comprensión en su alumnado y aplicar mejoras continuas sobre la marcha. ¿Qué metodología científica propia de la Didáctica está empleando?",
-    "options": {
-      "A": "La fase artesanal.",
-      "B": "La investigación-acción.",
-      "C": "El paidocentrismo.",
-      "D": "La didáctica general."
+    {
+        "id": "DIDA-T1-13",
+        "num": 13,
+        "question": "Un alumno aprende a resolver un conflicto construyendo significados propios al interactuar con sus compañeros y el entorno. ¿Qué corriente refleja?",
+        "options": {
+            "A": "Naturalismo",
+            "B": "Artesanalismo",
+            "C": "Mayéutica",
+            "D": "Constructivismo"
+        },
+        "correct": "D",
+        "justification": "El constructivismo, propio de la fase epistémica (1980-2008), entiende el aprendizaje como un proceso activo en el que el alumno construye significados mediante la interacción con el medio y con los demás."
     },
-    "correct": "B",
-    "justification": "La Didáctica, como disciplina científica aplicada e interdisciplinaria, emplea metodologías de investigación como la investigación-acción y los estudios de caso para comprender y mejorar la práctica educativa."
-  },
-  {
-    "id": "DIDA-T1-14",
-    "num": 14,
-    "question": "Dentro de las funciones y finalidades de la Didáctica, ¿qué aporta específicamente la función epistemológica?",
-    "options": {
-      "A": "El diseño de estrategias, técnicas y recursos para intervenir en el aula.",
-      "B": "La búsqueda de una educación integral en los planos intelectual, ético, social y emocional.",
-      "C": "El puente entre el alumno y el saber adaptando los contenidos a sus intereses.",
-      "D": "La teoría del acto educativo."
+    {
+        "id": "DIDA-T1-14",
+        "num": 14,
+        "question": "¿Cuál de las siguientes características corresponde a las tendencias actuales (2025-…) de la Didáctica?",
+        "options": {
+            "A": "Currículum rígido y descontextualizado.",
+            "B": "Paradigmas interpretativos y humanistas.",
+            "C": "Evaluación como mero control final.",
+            "D": "Rechazo de las tecnologías digitales."
+        },
+        "correct": "B",
+        "justification": "Las tendencias actuales implican un cambio de paradigma hacia concepciones interpretativas, sociales y humanistas, con un currículum flexible, TIC e investigación para mejorar."
     },
-    "correct": "D",
-    "justification": "La función epistemológica de la Didáctica proporciona la teoría del acto educativo, diferenciándose de las funciones metodológica, mediadora y formativa."
-  },
-  {
-    "id": "DIDA-T1-15",
-    "num": 15,
-    "question": "Un docente de Bachillerato adapta los contenidos de su materia a los intereses de sus estudiantes para facilitar su comprensión y conexión con el saber. ¿Qué función de la Didáctica está desempeñando principalmente?",
-    "options": {
-      "A": "La función epistemológica.",
-      "B": "La función innovadora e investigadora.",
-      "C": "La función metodológica.",
-      "D": "La función mediadora."
+    {
+        "id": "DIDA-T1-15",
+        "num": 15,
+        "question": "En el estudio de la Didáctica, ¿qué se entiende por objeto material?",
+        "options": {
+            "A": "La mirada teórica sobre el aprendizaje.",
+            "B": "Los actos y recursos de enseñanza.",
+            "C": "Los valores éticos de la educación.",
+            "D": "Las teorías de la motivación escolar."
+        },
+        "correct": "B",
+        "justification": "El objeto material comprende los actos y recursos de enseñanza (clases, estrategias, materiales), mientras que el objeto formal es la mirada teórica desde la que se analizan."
     },
-    "correct": "D",
-    "justification": "La función mediadora de la Didáctica consiste en actuar como puente entre el alumno y el saber, adaptando los contenidos a los intereses del alumnado."
-  },
-  {
-    "id": "DIDA-T1-16",
-    "num": 16,
-    "question": "¿Qué diferencia existe entre la función formativa y la función innovadora e investigadora de la Didáctica?",
-    "options": {
-      "A": "La formativa diseña estrategias y recursos, mientras que la innovadora proporciona la teoría del acto educativo.",
-      "B": "La formativa busca una educación integral (intelectual, ética, social y emocional), mientras que la innovadora e investigadora favorece la reflexión y la mejora continua.",
-      "C": "La formativa se ocupa únicamente del desarrollo intelectual, mientras que la innovadora atiende al desarrollo ético y emocional.",
-      "D": "La formativa adapta los contenidos a los intereses del alumno, mientras que la innovadora establece los fines de la Pedagogía."
+    {
+        "id": "DIDA-T1-16",
+        "num": 16,
+        "question": "Un investigador analiza cómo influye el aprendizaje significativo y la motivación en una clase de secundaria. ¿Qué elemento didáctico aborda?",
+        "options": {
+            "A": "Objeto material",
+            "B": "Didáctica general",
+            "C": "Objeto formal",
+            "D": "Organización escolar"
+        },
+        "correct": "C",
+        "justification": "El objeto formal es la mirada o perspectiva teórica desde la que se analizan los procesos de enseñanza-aprendizaje, como la motivación, el aprendizaje significativo o la evaluación."
     },
-    "correct": "B",
-    "justification": "La función formativa persigue una educación integral en las dimensiones intelectual, ética, social y emocional, mientras que la función innovadora e investigadora promueve la reflexión y la mejora continua de la enseñanza."
-  },
-  {
-    "id": "DIDA-T1-17",
-    "num": 17,
-    "question": "¿Cuál es la relación de distinción y complementariedad entre la Didáctica General y las didácticas específicas?",
-    "options": {
-      "A": "La Didáctica General se centra en la investigación-acción, mientras que las didácticas específicas se ocupan únicamente de los estudios de caso.",
-      "B": "La Didáctica General se limita al objeto material de la enseñanza, mientras que las didácticas específicas estudian exclusivamente el objeto formal.",
-      "C": "La Didáctica General se aplica en Educación Secundaria y Bachillerato, mientras que las didácticas específicas se reservan para Formación Profesional.",
-      "D": "La Didáctica General estudia la enseñanza desde principios universales, mientras que las didácticas específicas la adaptan a disciplinas o niveles concretos."
+    {
+        "id": "DIDA-T1-17",
+        "num": 17,
+        "question": "Señala la afirmación INCORRECTA sobre la Didáctica como disciplina científica:",
+        "options": {
+            "A": "Es una ciencia aplicada e interdisciplinaria.",
+            "B": "Dispone de un lenguaje especializado propio.",
+            "C": "Aplica metodologías como la investigación-acción.",
+            "D": "Se aísla de la psicología y la sociología."
+        },
+        "correct": "D",
+        "justification": "La Didáctica es interdisciplinaria porque se nutre de otras ciencias como la psicología, la sociología y la neurociencia, no se aísla de ellas."
     },
-    "correct": "D",
-    "justification": "La Didáctica General aborda y fundamenta la enseñanza a partir de principios universales, mientras que las didácticas específicas adaptan dicha enseñanza a disciplinas o niveles educativos concretos."
-  },
-  {
-    "id": "DIDA-T1-18",
-    "num": 18,
-    "question": "En el marco de los retos actuales de la Didáctica, ¿qué transformación implica el nuevo rol docente frente al papel del alumnado?",
-    "options": {
-      "A": "El profesor se concentra en la exposición magistral sistemática y el alumno actúa como receptor de la tradición cultural.",
-      "B": "El profesor actúa como facilitador y el alumno adquiere un papel protagonista en su aprendizaje.",
-      "C": "El profesor delega la planificación metodológica en entornos virtuales y el alumno selecciona los fines educativos.",
-      "D": "El profesor asume el control exclusivo de los recursos multimedia y el alumno ejecuta técnicas estandarizadas."
+    {
+        "id": "DIDA-T1-18",
+        "num": 18,
+        "question": "¿Cuál de las siguientes opciones es un ejemplo actual de aplicación científica interdisciplinaria de la Didáctica?",
+        "options": {
+            "A": "Mayéutica",
+            "B": "Neurodidáctica",
+            "C": "Paidocentrismo",
+            "D": "Método intuitivo"
+        },
+        "correct": "B",
+        "justification": "La neurodidáctica es el ejemplo actual citado de cómo la Didáctica se nutre de disciplinas como la neurociencia, la psicología y la sociología."
     },
-    "correct": "B",
-    "justification": "Uno de los retos actuales de la Didáctica contemporánea es la redefinición de roles: el profesorado pasa a actuar como facilitador y el alumnado adquiere un papel protagonista."
-  },
-  {
-    "id": "DIDA-T1-19",
-    "num": 19,
-    "question": "Ante un aula heterogénea en Formación Profesional, una profesora decide aplicar el Diseño Universal de Aprendizaje (DUA) y estrategias diferenciadas. ¿A qué reto actual de la Didáctica responde directamente esta actuación?",
-    "options": {
-      "A": "A la formación docente continua.",
-      "B": "A la educación basada en evidencia.",
-      "C": "A la inclusión y diversidad.",
-      "D": "A la integración de TIC."
+    {
+        "id": "DIDA-T1-19",
+        "num": 19,
+        "question": "Si un docente diseña estrategias, técnicas y recursos como el aula invertida para su clase, ¿qué función didáctica ejerce?",
+        "options": {
+            "A": "Función metodológica",
+            "B": "Función epistemológica",
+            "C": "Función formativa",
+            "D": "Función mediadora"
+        },
+        "correct": "A",
+        "justification": "La función metodológica consiste en diseñar estrategias, técnicas y recursos (como el aprendizaje basado en proyectos o el aula invertida)."
     },
-    "correct": "C",
-    "justification": "El uso de estrategias diferenciadas y del Diseño Universal de Aprendizaje (DUA) constituye la respuesta específica al reto contemporáneo de la inclusión y la diversidad."
-  },
-  {
-    "id": "DIDA-T1-20",
-    "num": 20,
-    "question": "¿Qué elementos se incluyen dentro del reto de las competencias del siglo XXI en la educación contemporánea?",
-    "options": {
-      "A": "El dominio de la fase artesanal, la experimentación científica y el estudio de casos.",
-      "B": "La incorporación de entornos virtuales, recursos multimedia y actualización tecnológica.",
-      "C": "El pensamiento crítico, la creatividad, la ciudadanía y las habilidades socioemocionales.",
-      "D": "La articulación entre Didáctica General, didácticas específicas y teoría del acto educativo."
+    {
+        "id": "DIDA-T1-20",
+        "num": 20,
+        "question": "Un profesor adapta unos contenidos complejos a los intereses del alumnado para facilitar su comprensión. ¿Qué función cumple?",
+        "options": {
+            "A": "Función innovadora",
+            "B": "Función epistemológica",
+            "C": "Función mediadora",
+            "D": "Función formativa"
+        },
+        "correct": "C",
+        "justification": "La función mediadora actúa como puente entre el alumno y el saber, adaptando los contenidos a los intereses del alumnado."
     },
-    "correct": "C",
-    "justification": "Dentro de los retos actuales de la Didáctica, las competencias del siglo XXI abarcan el pensamiento crítico, la creatividad, la ciudadanía y las habilidades socioemocionales."
-  }
+    {
+        "id": "DIDA-T1-21",
+        "num": 21,
+        "question": "Cuando la Didáctica busca una educación integral en los planos intelectual, ética, social y emocional, ¿qué función desarrolla?",
+        "options": {
+            "A": "Formativa",
+            "B": "Metodológica",
+            "C": "Epistemológica",
+            "D": "Investigadora"
+        },
+        "correct": "A",
+        "justification": "La función formativa es la que busca una educación integral del alumnado abarcando las dimensiones intelectual, ética, social y emocional."
+    },
+    {
+        "id": "DIDA-T1-22",
+        "num": 22,
+        "question": "Marca la afirmación CORRECTA sobre las funciones de la Didáctica:",
+        "options": {
+            "A": "La epistemológica diseña técnicas de aula.",
+            "B": "La formativa proporciona teoría del acto.",
+            "C": "La innovadora favorece la mejora continua.",
+            "D": "La mediadora investiga con casos reales."
+        },
+        "correct": "C",
+        "justification": "La función innovadora e investigadora favorece la reflexión y la mejora continua. La epistemológica aporta teoría del acto educativo, la metodológica diseña técnicas y la formativa busca la educación integral."
+    },
+    {
+        "id": "DIDA-T1-23",
+        "num": 23,
+        "question": "En su relación con otras ciencias, ¿qué aportación concreta realiza la Sociología y la Antropología a la Didáctica?",
+        "options": {
+            "A": "Las teorías del aprendizaje cognitivo.",
+            "B": "Los valores y finalidades educativas.",
+            "C": "El análisis del contexto social y cultural.",
+            "D": "Los fines generales de la educación."
+        },
+        "correct": "C",
+        "justification": "La Sociología y la Antropología aportan el análisis del contexto social y cultural de la enseñanza; las teorías del aprendizaje vienen de la Psicología educativa y los valores de la Filosofía y ética."
+    },
+    {
+        "id": "DIDA-T1-24",
+        "num": 24,
+        "question": "Marca la relación INCORRECTA entre la Didáctica y otras ciencias o campos de la educación:",
+        "options": {
+            "A": "Filosofía y ética: diseñan recursos y estrategias.",
+            "B": "Currículum: se traduce en acción en el aula.",
+            "C": "Psicología educativa: aporta teorías del aprendizaje.",
+            "D": "Pedagogía: fija los fines educativos generales."
+        },
+        "correct": "A",
+        "justification": "La Filosofía y la ética definen los valores y finalidades de la educación; quien diseña recursos y estrategias es la propia Didáctica en su función metodológica."
+    },
+    {
+        "id": "DIDA-T1-25",
+        "num": 25,
+        "question": "¿Cuál de las siguientes actuaciones corresponde a la Didáctica General?",
+        "options": {
+            "A": "Aplicar talleres de escritura en Lengua.",
+            "B": "Usar el método científico en Ciencias.",
+            "C": "Establecer principios universales de enseñanza.",
+            "D": "Resolver problemas en clase de Matemáticas."
+        },
+        "correct": "C",
+        "justification": "La Didáctica General establece principios universales aplicables a la enseñanza, mientras que las otras opciones son ejemplos de didácticas específicas."
+    },
+    {
+        "id": "DIDA-T1-26",
+        "num": 26,
+        "question": "Un docente de Educación Física emplea juegos y aprendizaje cooperativo para su materia. ¿Qué ámbito didáctico está aplicando?",
+        "options": {
+            "A": "Didáctica general",
+            "B": "Didáctica específica",
+            "C": "Función epistemológica",
+            "D": "Investigación-acción"
+        },
+        "correct": "B",
+        "justification": "Las didácticas específicas adaptan la enseñanza a disciplinas o niveles concretos, como el uso de aprendizaje cooperativo y juegos en Educación Física."
+    },
+    {
+        "id": "DIDA-T1-27",
+        "num": 27,
+        "question": "En un aula inclusiva, la profesora utiliza estrategias diferenciadas y el Diseño Universal de Aprendizaje (DUA). ¿A qué reto actual responde?",
+        "options": {
+            "A": "Educación basada en evidencia",
+            "B": "Integración de las TIC",
+            "C": "Formación docente continua",
+            "D": "Inclusión y diversidad"
+        },
+        "correct": "D",
+        "justification": "El uso de estrategias diferenciadas y el Diseño Universal de Aprendizaje (DUA) son las respuestas planteadas ante el reto de la inclusión y la diversidad."
+    },
+    {
+        "id": "DIDA-T1-28",
+        "num": 28,
+        "question": "Marca la afirmación INCORRECTA respecto a los retos actuales de la Didáctica contemporánea:",
+        "options": {
+            "A": "El alumno pierde protagonismo ante el profesor.",
+            "B": "Las TIC incorporan entornos virtuales y multimedia.",
+            "C": "El docente actúa como facilitador del aprendizaje.",
+            "D": "Las prácticas se fundamentan en la investigación."
+        },
+        "correct": "A",
+        "justification": "En el nuevo rol docente, el profesor actúa como facilitador y el alumno adquiere un papel protagonista, no lo pierde."
+    },
+    {
+        "id": "DIDA-T1-29",
+        "num": 29,
+        "question": "Si una escuela fomenta el pensamiento crítico, la creatividad y las habilidades socioemocionales, ¿qué reto actual está atendiendo?",
+        "options": {
+            "A": "Competencias del siglo XXI",
+            "B": "Integración de TIC",
+            "C": "Organización escolar",
+            "D": "Didáctica especial"
+        },
+        "correct": "A",
+        "justification": "Las competencias del siglo XXI incluyen el pensamiento crítico, la creatividad, la ciudadanía y las habilidades socioemocionales."
+    },
+    {
+        "id": "DIDA-T1-30",
+        "num": 30,
+        "question": "Un equipo docente basa sus cambios metodológicos en resultados contrastados de estudios educativos. ¿Qué principio sigue?",
+        "options": {
+            "A": "Paidocentrismo",
+            "B": "Método intuitivo",
+            "C": "Enfoque artesanal",
+            "D": "Educación basada en evidencia"
+        },
+        "correct": "D",
+        "justification": "La educación basada en evidencia, uno de los retos actuales de la Didáctica, consiste en desarrollar prácticas educativas fundamentadas en la investigación."
+    }
 ]
