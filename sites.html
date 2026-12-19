@@ -1219,6 +1219,7 @@
         const subj = SUBJECTS_DB[subjId];
         const totalQuestions = subj.totalSubjectQuestions;
         const totalGlobalQuestions = subj.globalQuestions;
+        const themesCount = subj.themes.filter(t => t.id.startsWith("tema")).length;
 
         return `
           <article
@@ -1251,7 +1252,7 @@
 
             <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
               <span class="text-xs font-medium text-slate-500">
-                ${subj.themes.length} temas · ${totalQuestions} preguntas · ${totalGlobalQuestions} preguntas global 
+                ${themesCount} temas · ${totalQuestions} preguntas · ${totalGlobalQuestions} preguntas global 
               </span>
               <span class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 group-hover:translate-x-0.5 transition-transform">
                 Entrar
@@ -1315,7 +1316,7 @@
                 </h2>
               </div>
               <p class="text-sm text-slate-500">
-                Haz clic en cualquier tarjeta para elegir tema o cuestionario global.
+                Haz clic en cualquier tarjeta para elegir tema, repaso o cuestionario global.
               </p>
             </div>
 
@@ -1335,7 +1336,8 @@
     function renderSubjectView() {
       const subject = SUBJECTS_DB[state.subjectId] || SUBJECTS_DB.SFE;
       const palette = SUBJECT_THEMES[subject.id] || SUBJECT_THEMES.SFE;
-      const themesCount = subject.themes.length;
+      const themesCount = subject.themes.filter(t => t.id.startsWith("tema")).length;
+      const repasoCount = subject.themes.filter(t => t.id.startsWith("repaso")).length;
       const globalQuestionsCount = subject.globalQuestions;
 
       const optionsHtml = subject.themes.map((theme) => {
@@ -1394,7 +1396,7 @@
             </div>
             <div>
               <p class="text-base sm:text-lg font-semibold text-slate-900 leading-relaxed">
-                En la asignatura de ${escapeHTML(subject.code)} existen ${themesCount} temas. Puedes hacer cuestionarios por cada tema o un cuestionario global.
+                En la asignatura de ${escapeHTML(subject.code)} existen ${themesCount} temas y ${repasoCount} test de repaso. Puedes hacer cuestionarios por cada tema, repaso o un cuestionario global.
               </p>
               <p class="mt-1.5 text-sm text-slate-600">
                 ${escapeHTML(subject.description)}
@@ -1409,10 +1411,10 @@
                 Opción 1 · Práctica específica
               </span>
               <h2 class="mt-1 text-xl font-bold text-slate-900">
-                Cuestionario por tema
+                Cuestionario por tema o repaso
               </h2>
               <p class="mt-1 text-sm text-slate-600">
-                Selecciona uno de los ${themesCount} temas disponibles en el desplegable para iniciar su prueba de repaso.
+                Selecciona uno de los ${themesCount} temas o ${repasoCount} repasos disponibles en el desplegable para iniciar su prueba de repaso.
               </p>
             </div>
 
