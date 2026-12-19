@@ -2,261 +2,391 @@
     {
         "id": "PCEI-T5-01",
         "num": 1,
-        "question": "En la etapa de Educación Secundaria Obligatoria (ESO), ¿en qué documento institucional se integran las medidas de inclusión dirigidas a que todo el alumnado pueda alcanzar las competencias del Perfil de salida y los objetivos de la etapa?",
+        "question": "En ESO, ¿en qué documento del centro se integran las medidas de inclusión educativa?",
         "options": {
-            "A": "En el informe de admisión y orientación.",
-            "B": "En el plan formativo personalizado.",
-            "C": "En el Proyecto educativo de centro.",
-            "D": "En el plan terapéutico individual."
+            "A": "En el informe de admisión",
+            "B": "En el informe final de evaluación",
+            "C": "En el plan formativo personalizado",
+            "D": "En el Proyecto educativo de centro"
         },
-        "correct": "C",
-        "justification": "En ESO, las medidas de inclusión forman parte del Proyecto educativo de centro y se orientan al Perfil de salida y a los objetivos de la etapa, sin que su aplicación pueda impedir la promoción o titulación."
+        "correct": "D",
+        "justification": "En ESO, las medidas de inclusión forman parte del Proyecto educativo de centro y se orientan al Perfil de salida y a los objetivos de la etapa. Las otras opciones corresponden a documentos propios de la Formación Profesional."
     },
     {
         "id": "PCEI-T5-02",
         "num": 2,
-        "question": "¿Cuál es la finalidad principal de la adecuación personalizada de las programaciones didácticas regulada en el artículo 14 de la Orden 20/2019?",
+        "question": "En ESO, aplicar medidas de inclusión educativa:",
         "options": {
-            "A": "Limitar el uso de metodologías cooperativas en favor del trabajo individual.",
-            "B": "Suprimir los criterios de evaluación para el alumnado con necesidades específicas.",
-            "C": "Sustituir las unidades previstas para el grupo por un currículo paralelo independiente.",
-            "D": "Ajustar la programación a los ritmos, estilos y capacidades de aprendizaje del alumnado."
+            "A": "Exige siempre una adaptación curricular significativa",
+            "B": "No puede impedir promocionar ni titular",
+            "C": "Impide promocionar al curso siguiente",
+            "D": "Obliga a cursar un programa de refuerzo"
         },
-        "correct": "D",
-        "justification": "Según el artículo 14, el profesorado ajusta la programación a los ritmos, estilos y capacidades de aprendizaje partiendo de las unidades y actividades previstas para el grupo y favoreciendo la motivación, implicación y cooperación."
+        "correct": "B",
+        "justification": "El Proyecto educativo integra las medidas para que todo el alumnado alcance las competencias del Perfil de salida y los objetivos de la ESO; aplicarlas no puede ser un impedimento para promocionar de curso o etapa ni para obtener el título de Graduado o Graduada en ESO."
     },
     {
         "id": "PCEI-T5-03",
         "num": 3,
-        "question": "Al aplicar una adecuación personalizada de la programación didáctica en ESO o FP, ¿qué requisito deben cumplir los criterios, instrumentos y técnicas de evaluación?",
+        "question": "¿Qué medida curricular ordinaria se aplica para todo el grupo en el nivel II y ofrece respuesta diferenciada en el nivel III?",
         "options": {
-            "A": "Eximir al alumnado de alcanzar las competencias del título correspondiente si recibe apoyos.",
-            "B": "Aplicar exactamente los mismos instrumentos escritos a todo el alumnado sin variación.",
-            "C": "Guardar coherencia con la medida aplicada y asegurar el logro de las competencias clave o profesionales.",
-            "D": "Evaluar únicamente la motivación y la implicación dejando al margen los criterios de evaluación."
+            "A": "El plan terapéutico individual",
+            "B": "La adecuación personalizada de la programación",
+            "C": "El informe final de evaluación",
+            "D": "El sistema aumentativo de comunicación"
         },
-        "correct": "C",
-        "justification": "Los criterios, instrumentos y técnicas de evaluación deben guardar coherencia con la medida aplicada y asegurar, según los criterios de evaluación, el logro de las competencias clave de la etapa o de la competencia profesional del título."
+        "correct": "B",
+        "justification": "La adecuación personalizada de la programación es una medida curricular ordinaria de nivel II para todo el grupo y de nivel III cuando se necesita una respuesta diferenciada."
     },
     {
         "id": "PCEI-T5-04",
         "num": 4,
-        "question": "¿Qué diferencia fundamental existe entre el nivel II y el nivel III en la planificación de una situación de aprendizaje?",
+        "question": "Un docente de ESO parte de las unidades previstas para el grupo, pero varía su amplitud, las metodologías y las formas de expresión para ajustarse a los ritmos de aprendizaje. ¿Qué medida está aplicando?",
         "options": {
-            "A": "El nivel II se aplica únicamente fuera del aula ordinaria y el nivel III se dirige exclusivamente al grupo completo.",
-            "B": "El nivel II planifica medidas ordinarias para todo el grupo-clase y el nivel III ofrece una respuesta diferenciada con apoyos adicionales.",
-            "C": "El nivel II contempla actividades de refuerzo y ampliación y el nivel III prohíbe expresamente cualquier tipo de ampliación.",
-            "D": "El nivel II requiere personal especializado externo y el nivel III se limita a modificar la iluminación del aula."
+            "A": "Programa de prevención de la violencia",
+            "B": "Plan formativo personalizado de FP",
+            "C": "Adecuación personalizada de la programación didáctica",
+            "D": "Informe de orientación para la admisión"
         },
-        "correct": "B",
-        "justification": "El nivel II engloba medidas curriculares ordinarias previstas para todo el grupo-clase, mientras que el nivel III constituye una respuesta diferenciada con recursos materiales adicionales y personales ordinarios para el alumnado que requiere apoyos adicionales."
+        "correct": "C",
+        "justification": "La adecuación personalizada de las programaciones didácticas (art. 14 de la Orden 20/2019) consiste en ajustar la programación a los ritmos, estilos y capacidades, partiendo de las unidades del grupo y variando su amplitud, metodologías, formas de representación y expresión, y actividades e instrumentos de evaluación."
     },
     {
         "id": "PCEI-T5-05",
         "num": 5,
-        "question": "¿Cuál de las siguientes actuaciones corresponde específicamente al nivel II de respuesta educativa en una situación de aprendizaje?",
+        "question": "¿A qué se ajusta principalmente la adecuación personalizada de las programaciones didácticas?",
         "options": {
-            "A": "Diseñar un plan específico individualizado para alumnado que repite curso.",
-            "B": "Incorporar al alumnado a un programa de diversificación curricular.",
-            "C": "Planificar agrupamientos prioritariamente heterogéneos y programación multinivel dentro de la actividad del grupo.",
-            "D": "Aplicar medidas extraordinarias exclusivas para deportistas de élite o alumnado de Música y Danza."
+            "A": "A los recursos económicos disponibles",
+            "B": "A la preferencia metodológica del departamento",
+            "C": "A las calificaciones obtenidas el curso previo",
+            "D": "A los ritmos, estilos y capacidades"
         },
-        "correct": "C",
-        "justification": "En el nivel II (todo el grupo-clase) se planifican la metodología y los agrupamientos con prioridad para los heterogéneos, la programación multinivel y opciones de implicación, representación y expresión."
+        "correct": "D",
+        "justification": "El profesorado ajusta la programación a los ritmos, estilos y capacidades de aprendizaje del alumnado."
     },
     {
         "id": "PCEI-T5-06",
         "num": 6,
-        "question": "Un docente de ESO incorpora en su aula un taller de refuerzo y actividades de enriquecimiento con distintos niveles de dificultad cognitiva para atender talentos y ritmos específicos. ¿En qué nivel de respuesta educativa se encuadran estas medidas?",
+        "question": "Marca la INCORRECTA respecto a la adecuación personalizada de las programaciones didácticas:",
         "options": {
-            "A": "Nivel II.",
-            "B": "Nivel III.",
-            "C": "Nivel IV.",
-            "D": "Nivel I."
+            "A": "Elimina las competencias clave de la etapa",
+            "B": "Varia las actividades e instrumentos de evaluación",
+            "C": "Debe favorecer la motivación y la cooperación",
+            "D": "Mantiene coherencia con la medida aplicada"
         },
-        "correct": "B",
-        "justification": "El nivel III incluye el refuerzo y ampliación o enriquecimiento mediante actividades con distintos niveles de dificultad cognitiva, psicomotora o afectiva, así como ejemplos como el taller de refuerzo."
+        "correct": "A",
+        "justification": "Los criterios, instrumentos y técnicas de evaluación deben guardar coherencia con la medida aplicada y asegurar el logro de las competencias clave de la etapa para obtener la titulación o de la competencia profesional del título correspondiente; no se eliminan."
     },
     {
         "id": "PCEI-T5-07",
         "num": 7,
-        "question": "¿En qué apartado de la plantilla de ESO se ubican las medidas de respuesta educativa para la inclusión?",
+        "question": "Un taller de refuerzo, un plan específico para alumnado que repite curso o medidas para deportistas de élite son ejemplos de:",
         "options": {
-            "A": "En el informe final de evaluación, junto al balance de resultados de aprendizaje.",
-            "B": "En el apartado exclusivo de calificación final, separado de la metodología y los recursos.",
-            "C": "En el apartado de organización, junto a la secuenciación, los espacios, el tiempo y los recursos y materiales.",
-            "D": "En el apartado de admisión, vinculado al dictamen de escolarización."
+            "A": "Respuesta de nivel II para el grupo",
+            "B": "Respuesta diferenciada de nivel III",
+            "C": "Medidas de acceso de nivel IV",
+            "D": "Plan terapéutico de salud mental"
         },
-        "correct": "C",
-        "justification": "En la plantilla de ESO, las medidas de respuesta educativa para la inclusión aparecen en el apartado de organización, junto a la secuenciación, los espacios, el tiempo y los recursos y materiales."
+        "correct": "B",
+        "justification": "El nivel III (respuesta diferenciada) emplea recursos materiales adicionales y personales ordinarios e incluye ejemplos como el taller de refuerzo, el plan específico para repetidores, las medidas para deportistas de élite o alumnado de Música o Danza y el programa de diversificación curricular."
     },
     {
         "id": "PCEI-T5-08",
         "num": 8,
-        "question": "¿Cómo se aborda el refuerzo y la ampliación entre los niveles II y III de respuesta educativa?",
+        "question": "¿Cuál es la diferencia entre el refuerzo y la ampliación en el nivel II frente al nivel III?",
         "options": {
-            "A": "Pueden aparecer en ambos niveles: el II los integra en la planificación del grupo y el III los concreta como apoyo adicional.",
-            "B": "El refuerzo pertenece exclusivamente al nivel II y la ampliación exclusivamente al nivel III.",
-            "C": "Ambos se reservan únicamente al nivel IV cuando intervienen agentes externos al centro.",
-            "D": "El nivel II los aplica fuera del horario lectivo y el nivel III dentro de la programación ordinaria del grupo."
+            "A": "El nivel II los integra en el grupo y el III como apoyo adicional",
+            "B": "El nivel III no permite usar TIC",
+            "C": "El nivel II elimina contenidos básicos",
+            "D": "El nivel III solo se aplica a alumnado con discapacidad"
         },
         "correct": "A",
-        "justification": "El refuerzo y la ampliación pueden aparecer en ambos niveles: el nivel II los integra dentro de la planificación del grupo y el nivel III los concreta como apoyo adicional para quienes lo requieren."
+        "justification": "El refuerzo y la ampliación pueden aparecer en ambos niveles: el nivel II los integra en la planificación del grupo y el nivel III los concreta como apoyo adicional para quienes lo requieren."
     },
     {
         "id": "PCEI-T5-09",
         "num": 9,
-        "question": "¿Qué tres ámbitos de opciones orienta el Diseño Universal para el Aprendizaje (DUA) en la planificación docente?",
+        "question": "En la plantilla de una situación de aprendizaje de ESO, ¿en qué apartado aparecen las medidas de respuesta educativa para la inclusión?",
         "options": {
-            "A": "Admitir, dictaminar y orientar profesionalmente.",
-            "B": "Diagnosticar, calificar y promocionar al alumnado.",
-            "C": "Agrupar, secuenciar y temporalizar los contenidos.",
-            "D": "Implicarse, acceder a la información y expresar lo aprendido."
+            "A": "En el apartado de bibliografía",
+            "B": "En el apartado de organización",
+            "C": "En el apartado de anexos finales",
+            "D": "En el apartado de justificación legal"
         },
-        "correct": "D",
-        "justification": "El Diseño Universal para el Aprendizaje (DUA) orienta la planificación para que el alumnado disponga de distintas opciones para implicarse, acceder a la información y expresar lo aprendido."
+        "correct": "B",
+        "justification": "En la plantilla de ESO, las medidas de respuesta educativa para la inclusión aparecen en el apartado de organización, junto a la secuenciación, los espacios, el tiempo y los recursos y materiales."
     },
     {
         "id": "PCEI-T5-10",
         "num": 10,
-        "question": "¿Qué rasgo distintivo introduce el modelo Diseño Universal y Aprendizaje Accesible (DUA-A) elaborado por el CEFIRE específico de Educación Inclusiva?",
+        "question": "¿Qué tres ámbitos orientan la planificación en el Diseño Universal para el Aprendizaje (DUA)?",
         "options": {
-            "A": "Limita la accesibilidad únicamente al uso de tecnologías digitales avanzadas en el aula.",
-            "B": "Sitúa la accesibilidad como condición previa para diseñar las actividades.",
-            "C": "Aplica las medidas de accesibilidad exclusivamente al finalizar la evaluación sumativa.",
-            "D": "Sustituye los cuatro tipos de accesibilidad por un único criterio de calificación."
+            "A": "Acceso, matrícula y certificación final",
+            "B": "Implicarse, acceder a la información y expresar lo aprendido",
+            "C": "Memorizar, repetir y examinar contenidos",
+            "D": "Planificar, calificar y sancionar conductas"
         },
         "correct": "B",
-        "justification": "El modelo DUA-A del CEFIRE específico de Educación Inclusiva parte de cuatro tipos de accesibilidad y sitúa la accesibilidad como condición previa para diseñar las actividades."
+        "justification": "El DUA orienta la planificación para que el alumnado disponga de distintas opciones para implicarse, acceder a la información y expresar lo aprendido."
     },
     {
         "id": "PCEI-T5-11",
         "num": 11,
-        "question": "Un profesor de Informática redacta el enunciado de una práctica con pasos numerados e incluye una lista de verificación que anticipa los requisitos de entrega. Según el modelo DUA-A, ¿qué tipo de accesibilidad favorece directamente esta actuación?",
+        "question": "¿Qué sitúa el modelo DUA-A como condición previa para diseñar las actividades?",
         "options": {
-            "A": "La accesibilidad cognitiva.",
-            "B": "La accesibilidad arquitectónica.",
-            "C": "La accesibilidad sensorial auditiva.",
-            "D": "La accesibilidad motriz."
+            "A": "La evaluación sumativa",
+            "B": "La retroalimentación final",
+            "C": "La calificación numérica",
+            "D": "La accesibilidad"
         },
-        "correct": "A",
-        "justification": "Un enunciado con pasos numerados y una lista que anticipa la entrega favorecen la accesibilidad cognitiva, ya que ayudan a entender qué exige la tarea y qué viene después."
+        "correct": "D",
+        "justification": "El modelo Diseño Universal y Aprendizaje Accesible (DUA-A), elaborado por el CEFIRE específico de Educación Inclusiva, sitúa la accesibilidad como condición previa para diseñar las actividades."
     },
     {
         "id": "PCEI-T5-12",
         "num": 12,
-        "question": "¿Qué tres documentos específicos se utilizan para la atención a la diversidad en Formación Profesional (FP)?",
+        "question": "¿Cuáles son los cuatro tipos de accesibilidad que contempla el modelo DUA-A?",
         "options": {
-            "A": "Informe de admisión, plan formativo personalizado e informe final de evaluación.",
-            "B": "Proyecto educativo de centro, propuesta pedagógica y programación de aula.",
-            "C": "Dictamen de escolarización, boletín trimestral y acta de promoción.",
-            "D": "Plan terapéutico, informe de orientación y memoria anual de departamento."
+            "A": "Oral, escrita, gráfica y corporal",
+            "B": "Técnica, digital, económica y social",
+            "C": "Física, sensorial, cognitiva y emocional",
+            "D": "Legal, curricular, horaria y espacial"
         },
-        "correct": "A",
-        "justification": "En Formación Profesional se emplean tres documentos específicos: el informe de admisión, el plan formativo personalizado y el informe final de evaluación."
+        "correct": "C",
+        "justification": "El componente de accesibilidad del DUA-A incluye las dimensiones física, sensorial, cognitiva y emocional para que el alumnado pueda usar los espacios y recursos, percibir y comprender la información y participar en un entorno que le dé seguridad."
     },
     {
         "id": "PCEI-T5-13",
         "num": 13,
-        "question": "En Formación Profesional, ¿qué órgano o agente define el plan formativo personalizado para cada estudiante con necesidades educativas especiales (NEE)?",
+        "question": "Un docente se asegura de que la clase sea un entorno que dé seguridad al alumnado antes de iniciar una tarea compleja. ¿Qué tipo de accesibilidad del DUA-A está cuidando?",
         "options": {
-            "A": "La comisión de coordinación pedagógica de ESO.",
-            "B": "Exclusivamente la inspección educativa.",
-            "C": "El equipo educativo.",
-            "D": "Únicamente el tutor de empresa."
+            "A": "Accesibilidad física",
+            "B": "Accesibilidad sensorial",
+            "C": "Accesibilidad cognitiva",
+            "D": "Accesibilidad emocional"
         },
-        "correct": "C",
-        "justification": "El equipo educativo es el encargado de definir un plan formativo personalizado para cada estudiante con necesidades educativas especiales (NEE) en Formación Profesional."
+        "correct": "D",
+        "justification": "En el DUA-A, la accesibilidad emocional implica participar en un entorno que dé seguridad al alumnado, mientras que la física, sensorial y cognitiva se refieren a usar espacios/recursos y percibir o comprender la información."
     },
     {
         "id": "PCEI-T5-14",
         "num": 14,
-        "question": "¿Qué información debe registrar cada docente en el plan formativo personalizado de FP por cada módulo profesional?",
+        "question": "En el modelo DUA-A, ¿qué componente cuida la motivación, la atención, la memoria y la participación durante la actividad?",
         "options": {
-            "A": "La denominación del módulo, los resultados de aprendizaje (RA) de la programación, la adaptación curricular y el grado de consecución de cada RA.",
-            "B": "Únicamente la calificación numérica global del curso y las faltas de asistencia trimestrales.",
-            "C": "Exclusivamente el dictamen médico y las medidas disciplinarias aplicadas en el centro.",
-            "D": "La lista de materiales singulares adquiridos y el presupuesto del departamento."
+            "A": "La accesibilidad",
+            "B": "La implicación",
+            "C": "La retroalimentación",
+            "D": "La evaluación sumativa"
         },
-        "correct": "A",
-        "justification": "En el plan formativo personalizado, cada docente anota por módulo su denominación y los resultados de aprendizaje (RA) tal como figuran en la programación, registrando la adaptación curricular y el grado de consecución de cada RA con seguimiento trimestral."
+        "correct": "B",
+        "justification": "El componente de implicación, que se da durante la actividad, consiste en cuidar la motivación, atención, memoria y participación del alumnado."
     },
     {
         "id": "PCEI-T5-15",
         "num": 15,
-        "question": "En Formación Profesional, ¿en qué tres ámbitos se organizan las medidas de los niveles III y IV según su finalidad?",
+        "question": "¿Cuál es la secuencia correcta en el componente 'Diseño de la actividad' del modelo DUA-A?",
         "options": {
-            "A": "Metodología, agrupamientos y calificación.",
-            "B": "Implicación, representación y expresión.",
-            "C": "Admisión, seguimiento y titulación.",
-            "D": "Acceso, aprendizaje y participación."
+            "A": "Acceso → procesamiento → expresión → evaluación sumativa",
+            "B": "Expresión → procesamiento → acceso → evaluación",
+            "C": "Evaluación → acceso → procesamiento → expresión",
+            "D": "Procesamiento → acceso → evaluación → expresión"
         },
-        "correct": "D",
-        "justification": "En FP, las medidas de los niveles III y IV se presentan en tres ámbitos según su finalidad: acceso, aprendizaje y participación."
+        "correct": "A",
+        "justification": "En el modelo DUA-A, el diseño de la actividad sigue la secuencia: acceso a la información → procesamiento → expresión del conocimiento → evaluación sumativa."
     },
     {
         "id": "PCEI-T5-16",
         "num": 16,
-        "question": "En el marco de las medidas de inclusión en FP, ¿cuál es la diferencia entre los ámbitos de acceso, aprendizaje y participación?",
+        "question": "Durante el aprendizaje, un profesor ofrece feedback sobre la tarea para orientar el proceso y ayudar al alumnado a autorregularse. ¿A qué componente del DUA-A corresponde?",
         "options": {
-            "A": "El acceso regula la admisión administrativa; el aprendizaje define el horario lectivo; y la participación gestiona las actividades extraescolares.",
-            "B": "El acceso elimina barreras del entorno o materiales; el aprendizaje ajusta enseñanza y evaluación; y la participación permite el seguimiento y la intervención en convivencia o bienestar.",
-            "C": "El acceso se aplica solo en nivel IV; el aprendizaje solo en nivel II; y la participación exclusivamente en ESO.",
-            "D": "El acceso adapta los criterios de calificación; el aprendizaje elimina obstáculos físicos; y la participación selecciona materiales curriculares."
+            "A": "Acceso a la información",
+            "B": "Evaluación sumativa",
+            "C": "Accesibilidad cognitiva",
+            "D": "Retroalimentación"
         },
-        "correct": "B",
-        "justification": "Las medidas de acceso eliminan barreras del entorno o los materiales, las de aprendizaje ajustan la enseñanza y la evaluación, y las de participación permiten el seguimiento, la coordinación y la intervención ante necesidades de convivencia o bienestar."
+        "correct": "D",
+        "justification": "El componente de retroalimentación del DUA-A se produce durante el aprendizaje y consiste en dar feedback sobre la tarea, orientar el proceso y ayudar al alumnado a autorregularse."
     },
     {
         "id": "PCEI-T5-17",
         "num": 17,
-        "question": "Un estudiante de FP con discapacidad auditiva necesita contar en el aula con un intérprete de lengua de signos y materiales singulares. ¿En qué ámbito y nivel se sitúa esta medida?",
+        "question": "Marca la INCORRECTA respecto a la lista de control para una situación de aprendizaje inclusiva:",
         "options": {
-            "A": "Ámbito de participación, nivel IV.",
-            "B": "Ámbito de acceso, nivel III.",
-            "C": "Ámbito de aprendizaje, nivel III.",
-            "D": "Ámbito de acceso, nivel IV."
+            "A": "Presentar la información en un único formato estándar",
+            "B": "Conectar con los desafíos y los ODS",
+            "C": "Considerar las perspectivas cultural, de género y socioeconómica",
+            "D": "Ofrecer distintas formas de expresar el conocimiento"
         },
-        "correct": "D",
-        "justification": "Proporcionar sistemas aumentativos o alternativos de comunicación, materiales singulares y personal especializado como un intérprete de lengua de signos corresponde al ámbito de acceso en el nivel IV."
+        "correct": "A",
+        "justification": "La lista de control exige presentar la información en distintos formatos, no en uno único estándar, para favorecer la accesibilidad y la comprensión."
     },
     {
         "id": "PCEI-T5-18",
         "num": 18,
-        "question": "¿Cuál de las siguientes actuaciones corresponde al ámbito de aprendizaje (nivel III) en Formación Profesional?",
+        "question": "¿Qué tres documentos específicos se utilizan en FP para la atención al alumnado con necesidades educativas especiales?",
         "options": {
-            "A": "Coordinar a los agentes externos y al departamento de orientación mediante entrevistas individualizadas.",
-            "B": "Señalizar y organizar los espacios físicos del taller mejorando la iluminación y sonoridad.",
-            "C": "Aplicar un plan terapéutico para alumnado con problemas graves de salud mental.",
-            "D": "Ampliar el tiempo de entrega de tareas o pruebas y adaptar el formato de las técnicas de evaluación."
+            "A": "Informe de admisión, plan formativo personalizado e informe final",
+            "B": "Acta, historial y certificado académico",
+            "C": "Proyecto educativo, programación de aula y rúbrica",
+            "D": "Propuesta pedagógica, memoria y boletín trimestral"
         },
-        "correct": "D",
-        "justification": "En el ámbito de aprendizaje (nivel III) se incluyen adecuar la programación, ampliar tiempos de entrega o pruebas, dar retroalimentación individualizada, adaptar el formato de evaluación, ofrecer trabajos complementarios para mejorar un RA y personalizar criterios de calificación."
+        "correct": "A",
+        "justification": "En FP se utilizan tres documentos: informe de admisión, plan formativo personalizado e informe final de evaluación."
     },
     {
         "id": "PCEI-T5-19",
         "num": 19,
-        "question": "En el ámbito de participación en FP, ¿qué distingue las actuaciones del nivel III respecto a las del nivel IV?",
+        "question": "En FP, ¿quién define el plan formativo personalizado para cada estudiante con NEE?",
         "options": {
-            "A": "El nivel III realiza entrevistas y coordinación con orientación y agentes externos, mientras el nivel IV aplica programas especializados ante alteraciones graves de conducta, violencia o salud mental.",
-            "B": "El nivel III proporciona sistemas alternativos de comunicación y el nivel IV adapta la iluminación del aula.",
-            "C": "El nivel III ofrece trabajos complementarios para mejorar un RA y el nivel IV amplía el tiempo de examen.",
-            "D": "El nivel III se aplica únicamente en la formación en empresa y el nivel IV en el proceso de admisión."
+            "A": "Exclusivamente la tutoría de empresa",
+            "B": "El equipo educativo",
+            "C": "La familia del estudiante",
+            "D": "La inspección educativa"
         },
-        "correct": "A",
-        "justification": "En participación, el nivel III abarca entrevistas individualizadas, implicación del departamento de orientación y coordinación del equipo educativo y agentes externos; el nivel IV comprende programas específicos ante alteraciones graves de conducta, violencia/desprotección y plan terapéutico de salud mental."
+        "correct": "B",
+        "justification": "El equipo educativo define un plan formativo personalizado para cada estudiante con NEE, dirigido a alumnado con graves dificultades de audición, visión o motricidad, u otras NEE debidamente dictaminadas."
     },
     {
         "id": "PCEI-T5-20",
         "num": 20,
-        "question": "De acuerdo con la normativa recogida en el tema sobre Formación Profesional (RD 659/2023), ¿qué porcentaje mínimo de reserva de plazas se establece para alumnado con discapacidad y qué relación guardan las NEE con las NEAE según la LOE?",
+        "question": "En el plan formativo personalizado de FP, ¿con qué periodicidad se realiza el seguimiento de los resultados de aprendizaje (RA)?",
         "options": {
-            "A": "Una reserva mínima del 10 % para discapacidad, y las NEAE forman parte de las NEE.",
-            "B": "Una reserva mínima del 5 % para discapacidad, y las NEE forman parte de las NEAE.",
-            "C": "Una reserva mínima del 3 % para discapacidad, siendo NEE y NEAE categorías excluyentes.",
-            "D": "Una reserva mínima del 15 % para discapacidad, aplicable solo en el nivel IV de participación."
+            "A": "Semanal",
+            "B": "Mensual",
+            "C": "Trimestral",
+            "D": "Anual"
+        },
+        "correct": "C",
+        "justification": "El plan formativo personalizado realiza un seguimiento trimestral en el que cada docente anota por módulo la denominación, los RA, la adaptación curricular, el grado de consecución y las observaciones."
+    },
+    {
+        "id": "PCEI-T5-21",
+        "num": 21,
+        "question": "En el plan formativo personalizado de FP, ¿qué categorías se utilizan para registrar el grado de consecución de cada RA?",
+        "options": {
+            "A": "En proceso, consolidado, excelente",
+            "B": "Insuficiente, suficiente, notable, sobresaliente",
+            "C": "No logrado, logrado parcialmente, logrado",
+            "D": "Apto, pendiente, no presentado"
+        },
+        "correct": "C",
+        "justification": "El plan formativo personalizado registra el grado de consecución de cada RA mediante las categorías: no logrado, logrado parcialmente o logrado."
+    },
+    {
+        "id": "PCEI-T5-22",
+        "num": 22,
+        "question": "¿Para qué sirve principalmente el informe final de evaluación del alumnado con NEE en FP?",
+        "options": {
+            "A": "Para sancionar faltas de asistencia",
+            "B": "Para autorizar la repetición automática",
+            "C": "Para sustituir el título oficial del ciclo",
+            "D": "Para la orientación profesional hacia el empleo"
+        },
+        "correct": "D",
+        "justification": "El informe final de evaluación recoge los RA logrados y no logrados, su porcentaje de logro y las observaciones, y sirve para la orientación profesional de cara al empleo."
+    },
+    {
+        "id": "PCEI-T5-23",
+        "num": 23,
+        "question": "En una adaptación curricular de FP se eliminan contenidos fundamentales para alcanzar un RA. ¿Cómo debe registrarse ese RA?",
+        "options": {
+            "A": "Como logrado con adaptación",
+            "B": "Como logrado parcialmente",
+            "C": "Como no logrado",
+            "D": "Como exento de evaluación"
+        },
+        "correct": "C",
+        "justification": "Si se eliminan contenidos fundamentales para alcanzar el RA, debe marcarse como no logrado; en cambio, si se conservan los contenidos básicos, el RA puede alcanzarse y se registra su grado de consecución."
+    },
+    {
+        "id": "PCEI-T5-24",
+        "num": 24,
+        "question": "En FP, ¿en qué tres ámbitos se presentan las medidas de los niveles III y IV?",
+        "options": {
+            "A": "Prevención, intervención y sanción",
+            "B": "Docencia, tutoría y evaluación",
+            "C": "Aula, taller y empresa",
+            "D": "Acceso, aprendizaje y participación"
+        },
+        "correct": "D",
+        "justification": "En FP, las medidas de los niveles III y IV se organizan según su finalidad en tres ámbitos: acceso, aprendizaje y participación."
+    },
+    {
+        "id": "PCEI-T5-25",
+        "num": 25,
+        "question": "Un centro de FP adecua la iluminación, la sonoridad y señaliza los espacios para un estudiante. ¿A qué ámbito y nivel corresponde esta medida?",
+        "options": {
+            "A": "Acceso de nivel III",
+            "B": "Acceso de nivel IV",
+            "C": "Participación de nivel III",
+            "D": "Aprendizaje de nivel III"
+        },
+        "correct": "A",
+        "justification": "Eliminar obstáculos, adecuar la iluminación y la sonoridad, señalizar y organizar espacios y adaptar materiales curriculares son medidas de acceso de nivel III."
+    },
+    {
+        "id": "PCEI-T5-26",
+        "num": 26,
+        "question": "En FP, proporcionar un sistema aumentativo de comunicación o contar con un intérprete de lengua de signos corresponde a:",
+        "options": {
+            "A": "Medidas de acceso de nivel III",
+            "B": "Medidas de participación de nivel IV",
+            "C": "Medidas de aprendizaje de nivel III",
+            "D": "Medidas de acceso de nivel IV"
+        },
+        "correct": "D",
+        "justification": "Proporcionar sistemas aumentativos o alternativos de comunicación, materiales singulares y personal especializado (como un intérprete de lengua de signos) son medidas de acceso de nivel IV."
+    },
+    {
+        "id": "PCEI-T5-27",
+        "num": 27,
+        "question": "Ampliar el tiempo de realización de pruebas, adaptar su formato (oral, escrito o gráfico) u ofrecer trabajos complementarios para mejorar un RA son medidas de FP del ámbito de:",
+        "options": {
+            "A": "Aprendizaje de nivel III",
+            "B": "Acceso de nivel III",
+            "C": "Participación de nivel III",
+            "D": "Participación de nivel IV"
+        },
+        "correct": "A",
+        "justification": "En FP, las medidas de aprendizaje de nivel III incluyen adecuar la programación, ampliar tiempos, dar retroalimentación individualizada, adaptar técnicas y formatos de evaluación, ofrecer trabajos complementarios y personalizar criterios de calificación."
+    },
+    {
+        "id": "PCEI-T5-28",
+        "num": 28,
+        "question": "¿Cuál de las siguientes es una medida de participación de nivel III en FP?",
+        "options": {
+            "A": "Plan terapéutico para problemas graves de salud mental",
+            "B": "Programas específicos ante alteraciones graves de conducta",
+            "C": "Realizar entrevistas individualizadas y coordinar al equipo",
+            "D": "Proporcionar un intérprete de lengua de signos"
+        },
+        "correct": "C",
+        "justification": "En el ámbito de participación de nivel III se sitúan las entrevistas individualizadas, la implicación del departamento de orientación y la coordinación del equipo educativo y agentes externos. Las opciones A y B son de participación de nivel IV, y la D es de acceso de nivel IV."
+    },
+    {
+        "id": "PCEI-T5-29",
+        "num": 29,
+        "question": "Un plan terapéutico para alumnado con problemas graves de salud mental en FP se clasifica como:",
+        "options": {
+            "A": "Medida de acceso de nivel III",
+            "B": "Medida de participación de nivel IV",
+            "C": "Medida de participación de nivel III",
+            "D": "Medida de aprendizaje de nivel III"
         },
         "correct": "B",
-        "justification": "El Real Decreto 659/2023 establece una reserva estatal mínima del 5 % de plazas para discapacidad, y conforme a los artículos 71.2 y 73.1 de la LOE, las necesidades educativas especiales (NEE) forman parte de las necesidades específicas de apoyo educativo (NEAE)."
+        "justification": "El plan terapéutico para alumnado con problemas graves de salud mental, junto con los programas específicos ante alteraciones graves de conducta y las acciones frente a la violencia y la desprotección, forma parte del ámbito de participación de nivel IV."
+    },
+    {
+        "id": "PCEI-T5-30",
+        "num": 30,
+        "question": "Marca la CORRECTA respecto al porcentaje de reserva de plazas para personas con discapacidad en FP:",
+        "options": {
+            "A": "La reserva estatal mínima es del 15 %",
+            "B": "La reserva estatal mínima es del 10 %",
+            "C": "Existe una reserva estatal mínima del 5 %",
+            "D": "No existe ninguna reserva porcentual estatal"
+        },
+        "correct": "C",
+        "justification": "El Real Decreto 659/2023 (art. 15.5) establece una reserva estatal mínima del 5 % de plazas para personas con discapacidad en Formación Profesional."
     }
 ]

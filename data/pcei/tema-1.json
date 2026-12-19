@@ -2,209 +2,391 @@
     {
         "id": "PCEI-T1-01",
         "num": 1,
-        "question": "¿Cuál es la finalidad principal de los currículos de Informática en ESO, Bachillerato y Formación Profesional según el resumen general del tema?",
+        "question": "Si una alumna de ESO tiene preferencia por una materia cuyo profesorado es de Informática y, en su ausencia, de Tecnología, ¿a qué tipo de materia corresponde?",
         "options": {
-            "A": "Definir los estándares de competencia internacionales y los planes de formación permanente del profesorado de las familias profesionales tecnológicas.",
-            "B": "Establecer exclusivamente los criterios de calificación cuantitativa y las plantillas de programación de aula para los centros educativos públicos de la Comunitat Valenciana.",
-            "C": "Regular los procedimientos de acceso a los cuerpos docentes de enseñanza secundaria y las pruebas prácticas de oposición de la especialidad de Informática.",
-            "D": "Determinar las materias y módulos que pueden impartir los docentes de Informática, la organización curricular de las materias digitales de ESO y Bachillerato, y la normativa y elementos curriculares de la FP de Informática y Comunicaciones."
+            "A": "Optativa o de opción",
+            "B": "Troncal obligatoria",
+            "C": "Proyecto intermodular",
+            "D": "Módulo transversal"
         },
-        "correct": "D",
-        "justification": "El tema se centra en explicar qué materias y módulos pueden impartir los docentes de la especialidad de Informática, cómo se organiza el currículo de las materias digitales de ESO y Bachillerato, y qué normativa y elementos curriculares deben consultarse en la FP de la familia de Informática y Comunicaciones."
+        "correct": "A",
+        "justification": "En ESO, Digitalización (materia de opción) da preferencia a Informática sobre Tecnología, y en las optativas Taller de Relaciones Digitales Responsables y PIAR el orden de prelación es Informática y después Tecnología. Las demás opciones pertenecen a la estructura de la Formación Profesional."
     },
     {
         "id": "PCEI-T1-02",
         "num": 2,
-        "question": "¿Qué norma regula con carácter general la asignación de materias de ESO y Bachillerato a las especialidades de los cuerpos docentes y modifica diversas normas relativas al profesorado no universitario?",
+        "question": "¿Qué componente de la competencia según la fórmula A + O + C responde a la pregunta «¿con qué contenido opera?»?",
         "options": {
-            "A": "El Real Decreto 286/2023, de 18 de abril.",
-            "B": "El Decreto 107/2022, de 5 de agosto, del Consell.",
-            "C": "El Decreto 114/2025, de 29 de julio, del Consell.",
-            "D": "El Real Decreto 1691/2007, de 14 de diciembre."
+            "A": "Acción",
+            "B": "Objeto de aprendizaje",
+            "C": "Contexto",
+            "D": "Criterio de evaluación"
         },
-        "correct": "A",
-        "justification": "El Real Decreto 286/2023, de 18 de abril, es la norma que regula la asignación de materias de ESO y Bachillerato a las especialidades de los cuerpos docentes y modifica varias normas relativas al profesorado no universitario."
+        "correct": "B",
+        "justification": "El objeto de aprendizaje (O) representa el contenido, saber o elemento sobre el que actúa el alumnado. La acción (A) indica qué debe hacer y el contexto (C) las condiciones y la finalidad."
     },
     {
         "id": "PCEI-T1-03",
         "num": 3,
-        "question": "En el Real Decreto 286/2023, de 18 de abril, ¿cómo se distribuye la información relativa a la asignación de materias según la etapa educativa?",
+        "question": "En un centro, la Comisión de Coordinación Pedagógica parte del perfil de salida para concretar el currículo. ¿Qué enfoque de diseño curricular está utilizando?",
         "options": {
-            "A": "El anexo I recoge la atribución docente en Bachillerato y el anexo II regula la asignación en Educación Secundaria Obligatoria.",
-            "B": "El anexo I contiene la asignación de materias en ESO y el anexo II recoge la correspondiente a Bachillerato.",
-            "C": "El anexo I establece las materias comunes de ambas etapas y el anexo II detalla únicamente las materias optativas.",
-            "D": "El anexo I regula los módulos de Formación Profesional Básica y el anexo II abarca conjuntamente ESO y Bachillerato."
+            "A": "Inductivo",
+            "B": "Deductivo",
+            "C": "Modular",
+            "D": "Transversal"
         },
         "correct": "B",
-        "justification": "De acuerdo con el criterio general y normativo de atribución de materias, el anexo I del Real Decreto 286/2023 contiene la asignación de materias en ESO y el anexo II recoge la de Bachillerato."
+        "justification": "El enfoque deductivo (de arriba abajo) parte del perfil de salida y lo concreta la COCOPE y las comisiones de trabajo. El enfoque inductivo parte de las materias y sus competencias específicas en los departamentos didácticos."
     },
     {
         "id": "PCEI-T1-04",
         "num": 4,
-        "question": "Respecto al currículo de Programación, Inteligencia Artificial y Robótica (PIAR), ¿qué establece el artículo 10 del Decreto 107/2022, de 5 de agosto, del Consell?",
+        "question": "Marca la afirmación INCORRECTA respecto a la programación en Formación Profesional:",
         "options": {
-            "A": "Que los departamentos didácticos pueden crear libremente materias optativas de robótica al margen del catálogo oficial establecido por el Consell.",
-            "B": "Que la materia PIAR tiene carácter obligatorio en todos los cursos de la Educación Secundaria Obligatoria con una carga de tres horas semanales.",
-            "C": "Que el alumnado de 4.º de ESO y 1.º de Bachillerato debe cursar simultáneamente PIAR I y PIAR II dentro del bloque de materias troncales.",
-            "D": "Que el alumnado de 1.º a 3.º de ESO cursa una materia optativa en cada curso, ajustándose la oferta del centro al catálogo de optativas."
+            "A": "Los resultados de aprendizaje son prescriptivos",
+            "B": "Los criterios de evaluación son prescriptivos",
+            "C": "Los contenidos ya no son prescriptivos",
+            "D": "Los equipos pueden eliminar resultados de aprendizaje"
         },
         "correct": "D",
-        "justification": "El artículo 10 del Decreto 107/2022, de 5 de agosto, del Consell, establece que el alumnado de 1.º a 3.º de ESO cursa una materia optativa en cada curso y que la oferta del centro debe ajustarse al catálogo de optativas."
+        "justification": "En FP no se pueden crear ni eliminar resultados de aprendizaje (RA) ni criterios de evaluación (CE) establecidos normativamente. Los equipos educativos sí pueden adaptar los contenidos, que ya no son un elemento curricular prescriptivo."
     },
     {
         "id": "PCEI-T1-05",
         "num": 5,
-        "question": "¿Cuál es la carga horaria semanal de la materia optativa en 3.º de ESO y qué denominaciones relacionadas con PIAR recoge el catálogo según el material?",
+        "question": "¿Cuál es la definición de saberes básicos?",
         "options": {
-            "A": "Tiene asignadas 3 horas semanales en 3.º de ESO y el catálogo incluye únicamente la denominación genérica PIAR.",
-            "B": "Tiene asignadas 4 horas semanales en 3.º de ESO y el catálogo contempla PIAR I, PIAR II y PIAR III.",
-            "C": "Tiene asignada 1 hora semanal en 3.º de ESO y el catálogo distingue entre PIAR Básico y PIAR Avanzado.",
-            "D": "Tiene asignadas 2 horas semanales en 3.º de ESO y el catálogo contiene las denominaciones PIAR I y PIAR II."
+            "A": "Referentes para valorar el desempeño",
+            "B": "Conocimientos, destrezas, actitudes y valores",
+            "C": "Actuaciones propias de cada materia",
+            "D": "Contextos para movilizar aprendizajes"
         },
-        "correct": "D",
-        "justification": "La presentación indica una carga de 2 horas semanales para la optativa de 3.º de ESO y señala que el catálogo contiene PIAR I y PIAR II, aunque no detalla por separado si cada denominación tiene un horario distinto dentro de ese curso."
+        "correct": "B",
+        "justification": "Los saberes básicos son los conocimientos, destrezas, actitudes y valores necesarios para adquirir y desarrollar las competencias específicas. Las otras opciones describen criterios de evaluación, competencias específicas y situaciones de aprendizaje."
     },
     {
         "id": "PCEI-T1-06",
         "num": 6,
-        "question": "¿Qué elementos curriculares se reproducen en el material base respecto a la materia de Digitalización?",
+        "question": "Si un docente de Bachillerato imparte la nueva materia que sustituye a Programación, Redes y Sistemas Informáticos en 1.º desde el curso 2026-2027, ¿qué materia imparte?",
         "options": {
-            "A": "La definición de saberes básicos, los nombres de los cuatro bloques, el detalle del bloque 1 y los criterios de la competencia específica 1 (CE1).",
-            "B": "Los enunciados íntegros de las cinco competencias específicas y la totalidad de los saberes básicos de los cuatro bloques.",
-            "C": "Exclusivamente las orientaciones metodológicas y los instrumentos de evaluación estandarizados para 4.º de ESO.",
-            "D": "Los criterios de evaluación de las cinco competencias específicas y el desarrollo completo de los bloques 2, 3 y 4."
+            "A": "Digitalización",
+            "B": "Robótica I",
+            "C": "Informática I",
+            "D": "Ofimática I"
         },
-        "correct": "A",
-        "justification": "En el material sobre Digitalización se reproducen la definición de saberes básicos, los cuatro nombres de bloque, el detalle del bloque 1 y los criterios de la CE1, sin desarrollarse íntegramente las cinco competencias específicas ni todos los bloques."
+        "correct": "C",
+        "justification": "En Bachillerato, Programación, Redes y Sistemas Informáticos I y II se sustituye por Informática I y II, con implantación en 1.º desde 2026-2027 y en 2.º desde 2027-2028, con 4 horas semanales."
     },
     {
         "id": "PCEI-T1-07",
         "num": 7,
-        "question": "En el estudio del currículo de Programación, Inteligencia Artificial y Robótica (PIAR), ¿qué contenidos concretos se muestran en las diapositivas del material?",
+        "question": "Marca la afirmación CORRECTA sobre la estructura del Grado D de Formación Profesional:",
         "options": {
-            "A": "El desarrollo completo de todas las competencias específicas y de los cuatro bloques de saberes básicos de la etapa.",
-            "B": "La competencia específica 2 (CE2), sus criterios de evaluación por curso y una tabla parcial de saberes del bloque 2.",
-            "C": "Únicamente la competencia específica 1 (CE1) y las situaciones de aprendizaje ejemplificadas para 1.º de ESO.",
-            "D": "Los criterios de calificación de PIAR I y PIAR II junto con el listado completo de equipamiento de robótica del aula."
+            "A": "La parte optativa flexibiliza la oferta",
+            "B": "Carece de proyecto intermodular",
+            "C": "La parte troncal es opcional",
+            "D": "Solo incluye módulos de estándares"
         },
-        "correct": "B",
-        "justification": "En el currículo de PIAR del material base se muestra la CE2, sus criterios de evaluación por curso y una tabla parcial de saberes del bloque 2, sin aparecer el desarrollo completo de las demás competencias ni de todos los bloques."
+        "correct": "A",
+        "justification": "La parte optativa en ciclos de grado medio y superior flexibiliza y adapta la oferta. La parte troncal es obligatoria, incluye al menos un proyecto intermodular y contempla también módulos no asociados a estándares."
     },
     {
         "id": "PCEI-T1-08",
         "num": 8,
-        "question": "¿A qué disposición normativa y ubicación remite el material para consultar la incorporación del currículo de Informática de Bachillerato?",
+        "question": "En el contexto de la FP actual, un alumno cursa una oferta que le otorga una acreditación parcial de competencia. ¿Qué grado de oferta está cursando?",
         "options": {
-            "A": "Al Decreto 107/2022, página 112 y siguientes.",
-            "B": "Al Real Decreto 286/2023, anexo III, página 54.",
-            "C": "Al Decreto 103/2026, página 428 y siguientes.",
-            "D": "Al Decreto 114/2025, anexo I, página 210."
+            "A": "Grado C",
+            "B": "Grado B",
+            "C": "Grado A",
+            "D": "Grado E"
         },
         "correct": "C",
-        "justification": "Para el currículo de Informática de Bachillerato, el material remite expresamente al Decreto 103/2026, página 428 y siguientes, señalando además que no adjunta el texto curricular que allí se incorpora."
+        "justification": "El Grado A corresponde a una acreditación parcial de competencia. El Grado B es un certificado de competencia, el Grado C un certificado profesional y el Grado E un curso de especialización."
     },
     {
         "id": "PCEI-T1-09",
         "num": 9,
-        "question": "En Formación Profesional, ¿qué documentos normativos establecen los resultados de aprendizaje (RA) y los criterios de evaluación prescriptivos para diseñar las programaciones didácticas?",
+        "question": "Si un docente selecciona contenidos procurando que despierten la curiosidad y no resulten ajenos al alumnado, ¿qué criterio de selección aplica?",
         "options": {
-            "A": "Exclusivamente las orientaciones pedagógicas del proyecto educativo de centro aprobadas por el departamento didáctico.",
-            "B": "El anexo II del Real Decreto 286/2023 junto con el catálogo de materias optativas del Decreto 107/2022.",
-            "C": "El anexo I del correspondiente real decreto de título junto con las concreciones curriculares de los anexos III a X del Decreto 114/2025.",
-            "D": "El anexo I del Decreto 103/2026 junto con los acuerdos individuales de evaluación de cada equipo educativo."
+            "A": "Interés y motivación",
+            "B": "Amplitud y profundidad",
+            "C": "Diversidad y equidad",
+            "D": "Relevancia y pertinencia"
         },
-        "correct": "C",
-        "justification": "Los resultados de aprendizaje (RA) y los criterios de evaluación de los módulos profesionales son los incluidos en el anexo I del correspondiente real decreto de título, junto con las concreciones curriculares de los anexos III, IV, V, VI, VII, VIII, IX y X del Decreto 114/2025, siendo prescriptivos."
+        "correct": "A",
+        "justification": "El criterio de interés y motivación exige que los contenidos despierten el interés del alumnado, evitando que le resulten ajenos y conectando con sus aspiraciones personales."
     },
     {
         "id": "PCEI-T1-10",
         "num": 10,
-        "question": "Además de los resultados de aprendizaje y los criterios de evaluación, ¿qué otro elemento curricular se indica que incluye el real decreto de un título de Formación Profesional?",
+        "question": "¿Cuál es la carga horaria semanal de la materia de Digitalización en 4.º de ESO?",
         "options": {
-            "A": "El calendario escolar autonómico.",
-            "B": "Las orientaciones pedagógicas.",
-            "C": "La distribución horaria por trimestres.",
-            "D": "Las plantillas de unidades de trabajo."
+            "A": "Una hora",
+            "B": "Dos horas",
+            "C": "Tres horas",
+            "D": "Cuatro horas"
         },
-        "correct": "B",
-        "justification": "El material señala expresamente que el real decreto del título incluye también las orientaciones pedagógicas, además de los resultados de aprendizaje y los criterios de evaluación."
+        "correct": "C",
+        "justification": "Digitalización se cursa en 4.º de ESO con una carga de 3 horas semanales. PIAR y el Taller de Relaciones Digitales Responsables tienen 2 horas semanales, e Informática en Bachillerato tiene 4 horas."
     },
     {
         "id": "PCEI-T1-11",
         "num": 11,
-        "question": "¿Qué módulo profesional, código y norma estatal se citan en el material como ejemplo de referencia en el anexo I de un real decreto de título de Formación Profesional?",
+        "question": "En una programación didáctica, ¿qué principio implica anticipar barreras y ofrecer opciones de acceso y expresión desde el inicio?",
         "options": {
-            "A": "Sistemas operativos monopuesto, código 0221, en el anexo I del RD 286/2023.",
-            "B": "Redes locales, código 0225, en el anexo I del Decreto 114/2025.",
-            "C": "Aplicaciones ofimáticas, código 0223, en el anexo I del RD 1691/2007.",
-            "D": "Seguridad informática, código 0226, en el anexo I del Decreto 107/2022."
+            "A": "Atribución docente",
+            "B": "Diseño Universal para el Aprendizaje",
+            "C": "Proyecto intermodular",
+            "D": "Concreción curricular"
         },
-        "correct": "C",
-        "justification": "Como ejemplo de regulación en el real decreto del título, el material señala el módulo profesional Aplicaciones ofimáticas, con código 0223, recogido en el anexo I del RD 1691/2007."
+        "correct": "B",
+        "justification": "El Diseño Universal para el Aprendizaje (DUA) consiste en anticipar barreras y planificar opciones de participación, acceso y expresión del aprendizaje desde el principio de la programación."
     },
     {
         "id": "PCEI-T1-12",
         "num": 12,
-        "question": "¿Qué cifras de ratio de alumnado recoge la diapositiva correspondiente para ciclos de Grado Medio/Grado Superior presencial y para la familia profesional de Informática y Comunicaciones?",
+        "question": "Marca la afirmación INCORRECTA sobre el significado de las siglas en el currículo:",
         "options": {
-            "A": "30 alumnos para GM/GS presencial y 24 alumnos para la familia profesional de Informática y Comunicaciones.",
-            "B": "25 alumnos como máximo general en GM/GS presencial y 20 alumnos para la familia de Informática y Comunicaciones.",
-            "C": "35 alumnos para GM/GS presencial y 28 alumnos para la familia profesional de Informática y Comunicaciones.",
-            "D": "24 alumnos para GM/GS presencial y 18 alumnos para la familia profesional de Informática y Comunicaciones."
+            "A": "RA significa resultado de aprendizaje",
+            "B": "SA significa situación de aprendizaje",
+            "C": "UT significa unidad de trabajo",
+            "D": "CE en FP significa competencia específica"
         },
-        "correct": "A",
-        "justification": "La diapositiva enumera 30 alumnos para Grado Medio/Grado Superior presencial y, además, 24 para la familia profesional de Informática y Comunicaciones, indicando que no se explica expresamente la relación entre ambos máximos."
+        "correct": "D",
+        "justification": "En Formación Profesional, las siglas CE se utilizan para referirse a los criterios de evaluación. En ESO y Bachillerato (LOMLOE), CE suele emplearse para competencia específica."
     },
     {
         "id": "PCEI-T1-13",
         "num": 13,
-        "question": "Un docente de la especialidad de Informática debe comprobar si tiene atribución para impartir una determinada materia en 2.º de Bachillerato. ¿Qué norma y apartado específico debe consultar según el material?",
+        "question": "Un departamento didáctico parte de sus propias materias y competencias específicas para realizar el diseño curricular. ¿Qué enfoque aplica?",
         "options": {
-            "A": "El anexo I del Real Decreto 286/2023, de 18 de abril.",
-            "B": "El anexo II del Real Decreto 286/2023, de 18 de abril.",
-            "C": "El artículo 10 del Decreto 107/2022, de 5 de agosto.",
-            "D": "El anexo III del Decreto 114/2025, de 29 de julio."
+            "A": "Deductivo",
+            "B": "Optativo",
+            "C": "Inductivo",
+            "D": "Normalizador"
         },
-        "correct": "B",
-        "justification": "El Real Decreto 286/2023, de 18 de abril, regula la asignación de materias a las especialidades docentes, recogiendo en su anexo I la asignación en ESO y en su anexo II la correspondiente a Bachillerato."
+        "correct": "C",
+        "justification": "El enfoque inductivo parte de las materias y competencias específicas y lo concretan los departamentos didácticos. El deductivo parte del perfil de salida."
     },
     {
         "id": "PCEI-T1-14",
         "num": 14,
-        "question": "Al elaborar la programación didáctica de un módulo de Formación Profesional en la Comunitat Valenciana, un profesor decide modificar la redacción de los resultados de aprendizaje del real decreto del título para adaptarlos al centro. ¿Por qué es incorrecta esta actuación según el material?",
+        "question": "En la Comunitat Valenciana, ¿en qué curso de la ESO se oferta la materia optativa Taller de Relaciones Digitales Responsables?",
         "options": {
-            "A": "Porque los resultados de aprendizaje y criterios de evaluación del anexo I del real decreto del título y de los anexos III a X del Decreto 114/2025 son elementos prescriptivos.",
-            "B": "Porque los resultados de aprendizaje solo pueden ser modificados por la inspección educativa mediante resolución publicada antes del inicio del curso.",
-            "C": "Porque en Formación Profesional los resultados de aprendizaje únicamente tienen carácter orientativo y se sustituyen por los bloques de saberes básicos.",
-            "D": "Porque la modificación de resultados de aprendizaje requiere su previa inclusión en el catálogo de optativas del Decreto 107/2022."
+            "A": "Cuarto",
+            "B": "Segundo",
+            "C": "Tercero",
+            "D": "Primero"
         },
-        "correct": "A",
-        "justification": "El material indica expresamente que los resultados de aprendizaje (RA) y los criterios de evaluación incluidos en el anexo I del real decreto de título y en los anexos III a X del Decreto 114/2025 son prescriptivos para el diseño de las programaciones didácticas y la evaluación."
+        "correct": "D",
+        "justification": "El Taller de Relaciones Digitales Responsables se ofrece en 1.º de ESO con 2 horas semanales. PIAR se oferta en 2.º y 3.º de ESO, y Digitalización en 4.º de ESO."
     },
     {
         "id": "PCEI-T1-15",
         "num": 15,
-        "question": "¿Cuál es la diferencia en el alcance documental entre el tratamiento de la materia de Digitalización y el de PIAR en los apuntes del tema?",
+        "question": "¿Qué elemento de la estructura básica de un módulo profesional se incluye únicamente cuando responde a estándares de competencia de nivel 3?",
         "options": {
-            "A": "En Digitalización se detallan exclusivamente los criterios de la CE2 y el bloque 2, mientras que en PIAR se reproducen los criterios de la CE1 y el bloque 1.",
-            "B": "En Digitalización se reproducen todas las competencias específicas y criterios de evaluación, mientras que en PIAR solo se menciona el artículo 10 del Decreto 107/2022.",
-            "C": "En Digitalización se incluye el texto completo del Decreto 103/2026, mientras que en PIAR se desarrollan íntegramente los cuatro bloques de saberes básicos.",
-            "D": "En Digitalización se detalla la CE1, sus criterios, el bloque 1 y los nombres de los cuatro bloques, mientras que en PIAR se muestra la CE2, sus criterios por curso y una tabla parcial del bloque 2."
+            "A": "Créditos ECTS",
+            "B": "Código del módulo",
+            "C": "Duración mínima",
+            "D": "Criterios de evaluación"
         },
-        "correct": "D",
-        "justification": "El apartado de dudas a revisar precisa que en Digitalización se detallan la CE1, sus criterios, el bloque 1 y los nombres de los cuatro bloques, mientras que en PIAR se muestra la CE2, sus criterios de evaluación por curso y una tabla parcial de saberes del bloque 2."
+        "correct": "A",
+        "justification": "Según el artículo 12 del Real Decreto 659/2023, los créditos ECTS se indican cuando el módulo responde a uno o varios estándares de competencia de nivel 3."
     },
     {
         "id": "PCEI-T1-16",
         "num": 16,
-        "question": "Si un equipo directivo de un instituto de Educación Secundaria desea ofertar la materia de Programación, Inteligencia Artificial y Robótica en 2.º de ESO, ¿qué condición normativa debe respetar según el artículo 10 del Decreto 107/2022?",
+        "question": "Si una propuesta didáctica busca equilibrar la cantidad de contenidos y su nivel de complejidad para no sobrecargar, ¿qué criterio aplica?",
         "options": {
-            "A": "Impartir PIAR únicamente si el centro dispone de ciclos formativos de la familia profesional de Informática y Comunicaciones.",
-            "B": "Sustituir la materia de Digitalización por PIAR en 2.º de ESO, ya que ambas pertenecen al mismo bloque de libre configuración autonómica.",
-            "C": "Asegurar que la oferta del centro se ajusta al catálogo de optativas, dado que el alumnado de 1.º a 3.º de ESO cursa una materia optativa en cada curso.",
-            "D": "Establecer una carga horaria mínima de cuatro horas semanales para garantizar el desarrollo de los cuatro bloques de saberes básicos."
+            "A": "Interés y motivación",
+            "B": "Importancia y significado",
+            "C": "Amplitud y profundidad",
+            "D": "Diversidad y equidad"
         },
         "correct": "C",
-        "justification": "Según el artículo 10 del Decreto 107/2022, de 5 de agosto, del Consell, el alumnado de 1.º a 3.º de ESO cursa una materia optativa en cada curso y la oferta del centro debe ajustarse al catálogo de optativas."
+        "justification": "El criterio de amplitud y profundidad exige valorar tanto la cantidad de contenidos como su nivel de detalle y complejidad, equilibrando ambos para evitar sobrecargar o tratar todo superficialmente."
+    },
+    {
+        "id": "PCEI-T1-17",
+        "num": 17,
+        "question": "Marca la afirmación CORRECTA sobre la integración del profesorado de Sistemas y Aplicaciones Informáticas:",
+        "options": {
+            "A": "Se denomina Profesor Técnico de FP",
+            "B": "Pierde la atribución en Grado Superior",
+            "C": "Solo imparte materias en ESO",
+            "D": "Pasa a denominarse Profesor de Secundaria"
+        },
+        "correct": "D",
+        "justification": "Tras el Real Decreto 800/2022, la referencia a Profesor Técnico de FP (PT) queda desactualizada y se utiliza la denominación de Profesor de Secundaria de Sistemas y Aplicaciones Informáticas (PS)."
+    },
+    {
+        "id": "PCEI-T1-18",
+        "num": 18,
+        "question": "¿Cuál es la unidad didáctica de referencia en la planificación de aula de Formación Profesional?",
+        "options": {
+            "A": "Unidad de trabajo",
+            "B": "Propuesta pedagógica",
+            "C": "Situación de aprendizaje",
+            "D": "Perfil de salida"
+        },
+        "correct": "A",
+        "justification": "En FP la unidad de referencia es la unidad de trabajo (UT) o unidad de programación, mientras que en ESO y Bachillerato es la situación de aprendizaje (SA)."
+    },
+    {
+        "id": "PCEI-T1-19",
+        "num": 19,
+        "question": "Un estudiante realiza una oferta de FP que incluye un único módulo profesional perteneciente a una oferta superior. ¿Qué grado cursa?",
+        "options": {
+            "A": "Grado A",
+            "B": "Grado C",
+            "C": "Grado B",
+            "D": "Grado D"
+        },
+        "correct": "C",
+        "justification": "El Grado B corresponde al certificado de competencia, que consiste en un módulo profesional incluido en una oferta superior. El Grado A es acreditación parcial, el C certificado profesional y el D ciclo formativo."
+    },
+    {
+        "id": "PCEI-T1-20",
+        "num": 20,
+        "question": "En la fórmula competencial A + O + C, ¿qué representa la letra C?",
+        "options": {
+            "A": "El proceso que debe desarrollarse",
+            "B": "El contenido sobre el que se opera",
+            "C": "Las condiciones y la finalidad",
+            "D": "El criterio de calificación final"
+        },
+        "correct": "C",
+        "justification": "El contexto (C) responde a la pregunta «¿cómo y para qué?» y representa las condiciones en las que se aplica la acción y su finalidad."
+    },
+    {
+        "id": "PCEI-T1-21",
+        "num": 21,
+        "question": "Marca la afirmación INCORRECTA sobre la programación de aula en ESO y Bachillerato:",
+        "options": {
+            "A": "Sustituye a la propuesta pedagógica",
+            "B": "Se adapta a un grupo concreto",
+            "C": "Organiza situaciones de aprendizaje",
+            "D": "Concreta la evaluación y la inclusión"
+        },
+        "correct": "A",
+        "justification": "La programación de aula no sustituye a la propuesta pedagógica del departamento, sino que se elabora a partir de ella para organizar las situaciones de aprendizaje de un nivel y grupo concreto."
+    },
+    {
+        "id": "PCEI-T1-22",
+        "num": 22,
+        "question": "¿Qué documento del centro acuerda la propuesta de un ciclo formativo en su contexto?",
+        "options": {
+            "A": "Perfil de salida",
+            "B": "Situación de aprendizaje",
+            "C": "Proyecto Curricular de Ciclo Formativo",
+            "D": "Catálogo Nacional de Estándares"
+        },
+        "correct": "C",
+        "justification": "El Proyecto Curricular de Ciclo Formativo (PCCF) es el documento que acuerda la propuesta del ciclo en el contexto del centro y con el que debe alinearse la programación del módulo."
+    },
+    {
+        "id": "PCEI-T1-23",
+        "num": 23,
+        "question": "Si una docente incluye variedad de enfoques y refleja diferentes perspectivas culturales al elegir contenidos, ¿qué criterio sigue?",
+        "options": {
+            "A": "Relevancia y pertinencia",
+            "B": "Importancia y significado",
+            "C": "Amplitud y profundidad",
+            "D": "Diversidad y equidad"
+        },
+        "correct": "D",
+        "justification": "El criterio de diversidad y equidad exige incluir variedad de contenidos y enfoques que reflejen diferentes perspectivas y culturas, promoviendo la equidad y la inclusión."
+    },
+    {
+        "id": "PCEI-T1-24",
+        "num": 24,
+        "question": "¿Qué característica define al modelo actual de Formación Profesional en cuanto a la acumulación de aprendizajes acreditados?",
+        "options": {
+            "A": "Es rígido y terminal",
+            "B": "Es independiente de los estándares",
+            "C": "Es exclusivamente presencial",
+            "D": "Es integrado, flexible y capitalizable"
+        },
+        "correct": "D",
+        "justification": "El modelo de FP es integrado, flexible y capitalizable: sus ofertas se conectan y los aprendizajes acreditados pueden acumularse tomando como referencia el Catálogo Nacional de Estándares de Competencia."
+    },
+    {
+        "id": "PCEI-T1-25",
+        "num": 25,
+        "question": "En el diseño curricular de ESO y Bachillerato, ¿cómo se denominan las actuaciones propias de cada materia que concretan el enfoque competencial?",
+        "options": {
+            "A": "Saberes básicos",
+            "B": "Competencias específicas",
+            "C": "Resultados de aprendizaje",
+            "D": "Módulos transversales"
+        },
+        "correct": "B",
+        "justification": "Las competencias específicas son las actuaciones propias de cada materia que concretan el enfoque competencial. Los saberes básicos son los conocimientos, destrezas y actitudes movilizados."
+    },
+    {
+        "id": "PCEI-T1-26",
+        "num": 26,
+        "question": "Marca la afirmación CORRECTA sobre la materia de Programación, Inteligencia Artificial y Robótica II (PIAR II) en ESO:",
+        "options": {
+            "A": "Se contempla en tercero",
+            "B": "Es obligatoria en cuarto",
+            "C": "Tiene tres horas semanales",
+            "D": "Prioriza a Tecnología"
+        },
+        "correct": "A",
+        "justification": "El catálogo contempla PIAR II como materia optativa en 3.º de ESO, con 2 horas semanales y prelación de Informática sobre Tecnología."
+    },
+    {
+        "id": "PCEI-T1-27",
+        "num": 27,
+        "question": "En una programación de FP, ¿qué función cumple el proyecto intermodular?",
+        "options": {
+            "A": "Sustituir a la evaluación final",
+            "B": "Integrar aprendizajes de varios módulos",
+            "C": "Eliminar los módulos optativos",
+            "D": "Definir la atribución docente"
+        },
+        "correct": "B",
+        "justification": "El proyecto intermodular tiene como función integrar aprendizajes de varios módulos profesionales a lo largo de los cursos del ciclo formativo."
+    },
+    {
+        "id": "PCEI-T1-28",
+        "num": 28,
+        "question": "Marca la afirmación INCORRECTA sobre la coherencia interna de una propuesta didáctica:",
+        "options": {
+            "A": "Alinea objetivos, actividades y evaluación",
+            "B": "Trata la inclusión como añadido final",
+            "C": "Vincula criterios, evidencias e instrumentos",
+            "D": "Conecta los RA con las competencias"
+        },
+        "correct": "B",
+        "justification": "La inclusión educativa, la accesibilidad y el DUA forman parte de la planificación desde el principio y no deben tratarse como un añadido final."
+    },
+    {
+        "id": "PCEI-T1-29",
+        "num": 29,
+        "question": "Si en una plantilla de situación de aprendizaje se registra el reto del siglo XXI, los ODS y el curso académico, ¿a qué bloque corresponde?",
+        "options": {
+            "A": "Recursos organizativos",
+            "B": "Diseño y desarrollo",
+            "C": "Inclusión educativa",
+            "D": "Identificación y contexto"
+        },
+        "correct": "D",
+        "justification": "El bloque de identificación y contexto incluye el curso, materia, nivel, grupo, título, justificación, contexto y relación con los retos del siglo XXI y los ODS."
+    },
+    {
+        "id": "PCEI-T1-30",
+        "num": 30,
+        "question": "En Formación Profesional, ¿qué norma autonómica de la Comunitat Valenciana regula la secuenciación y distribución horaria de los ciclos de Grado Básico?",
+        "options": {
+            "A": "Decreto 107/2022",
+            "B": "Decreto 117/2025",
+            "C": "Decreto 114/2025",
+            "D": "Decreto 108/2022"
+        },
+        "correct": "B",
+        "justification": "El Decreto 117/2025 regula la secuenciación y horarios de Grado Básico desde 2025-2026. El Decreto 114/2025 regula Grado Medio y Superior, el 107/2022 ESO y el 108/2022 Bachillerato."
     }
 ]
