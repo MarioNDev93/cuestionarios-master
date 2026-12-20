@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ADA-repaso-1-01",
+    "num": 1,
+    "question": "¿A qué etapa de desarrollo cognitivo de Piaget corresponde \"lo posible está subordinado a lo real\"?",
+    "options": {
+      "A": "operaciones concretas",
+      "B": "operaciones formales",
+      "C": "etapa pre-operacional"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-02",
+    "num": 2,
+    "question": "Etapa de Kohlberg: se obedece por miedo al castigo",
+    "options": {
+      "A": "moralidad preconvencional",
+      "B": "moralidad convencional",
+      "C": "moralidad postconvencional"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-03",
+    "num": 3,
+    "question": "Definición de habilidad social:",
+    "options": {
+      "A": "capacidad para interactuar de forma adecuada, eficaz y respetuosa con los demás, expresando derechos, sentimientos y opiniones",
+      "B": "esta no es correcta",
+      "C": "esta tampoco"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-04",
+    "num": 4,
+    "question": "Si una alumna es optimista, tiene alta autoestima, pero es caprichosa, ¿qué estilo de parentalidad tiene en casa?",
+    "options": {
+      "A": "autoritarios",
+      "B": "permisivos",
+      "C": "negligentes"
+    },
+    "correct": "B",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-05",
+    "num": 5,
+    "question": "Marca la correcta:",
+    "options": {
+      "A": "en las familias democráticas el conflicto se entiende como una oportunidad para aprender a negociar y mejorar las relaciones en la etapa de adolescencia media",
+      "B": "adolescencia media los grupos de amistades no son mixtos",
+      "C": "los grupos de amigos en adolescencia tardía solo son para trabajos de clase"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-06",
+    "num": 6,
+    "question": "Marca la INCORRECTA en base a la bulimia nerviosa",
+    "options": {
+      "A": "tienen comportamientos compensatorios inapropiados",
+      "B": "miedo irracional a engordar",
+      "C": "baja conciencia de enfermedad"
+    },
+    "correct": "C",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-07",
+    "num": 7,
+    "question": "Marca la correcta en base a la anorexia",
+    "options": {
+      "A": "la edad de inicio suele ser entre los 13 y los 18 años.",
+      "B": "esta no es correcta",
+      "C": "esta tampoco"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-08",
+    "num": 8,
+    "question": "Un adolescente con una alta autoestima",
+    "options": {
+      "A": "expresará sus emociones positivas y negativas",
+      "B": "expresará las positivas, pero reprimirá las negativas",
+      "C": "tendrá problemas de comportamiento"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-09",
+    "num": 9,
+    "question": "Para mejorar la autoestima del alumnado, qué estrategia debe seguir el docente",
+    "options": {
+      "A": "dar menos feedback para potenciar la autonomía",
+      "B": "aplicar castigos",
+      "C": "dar instrucciones claras y atención genuina al estudiante"
+    },
+    "correct": "C",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-10",
+    "num": 10,
+    "question": "Marca la respuesta correcta:",
+    "options": {
+      "A": "la adolescencia se refiere a la etapa de cambios físicos, hormonales",
+      "B": "es una etapa sociocultural que surge a partir de las familias industrializadas",
+      "C": "la adolescencia siempre ha existido en todas las épocas/culturas"
+    },
+    "correct": "B",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-11",
+    "num": 11,
+    "question": "El modelo ecológico del desarrollo humano marca la correcta",
+    "options": {
+      "A": "ninguna persona puede ser comprendida de forma aislada de los contextos en los que se integra",
+      "B": "esta no es correcta",
+      "C": "esta tampoco"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-12",
+    "num": 12,
+    "question": "La técnica del tiempo fuera en qué situación es más recomendable utilizarla",
+    "options": {
+      "A": "peleas, gritos y conflictos",
+      "B": "inatención del alumnado",
+      "C": "destrucción de material"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-13",
+    "num": 13,
+    "question": "Si un alumno repetidamente pide salir al patio, qué estrategia sería la indicada para aplicar",
+    "options": {
+      "A": "sobrecorrección",
+      "B": "disco rayado",
+      "C": "tiempo fuera"
+    },
+    "correct": "B",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-14",
+    "num": 14,
+    "question": "Teoría del aprendizaje que sostiene que el conocimiento no se recibe de manera pasiva, sino que se forma o construye en el interior del individuo:",
+    "options": {
+      "A": "teoría cognitiva",
+      "B": "conductismo",
+      "C": "constructivismo"
+    },
+    "correct": "C",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-15",
+    "num": 15,
+    "question": "¿Definición de teoría cognitiva?",
+    "options": {
+      "A": "se basa en los procesos mentales, el desequilibrio cognitivo y la reorganización del pensamiento.",
+      "B": "esta no es correcta",
+      "C": "esta tampoco"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-16",
+    "num": 16,
+    "question": "Si un alumno recibe feedback positivo y negativo al hacer conductas, qué tipo de aprendizaje es:",
+    "options": {
+      "A": "clásico",
+      "B": "operante",
+      "C": "cognitivo"
+    },
+    "correct": "B",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-17",
+    "num": 17,
+    "question": "Si cada vez que se escucha el timbre del colegio llega un momento en el que me parece un estímulo agradable por asociarlo con la hora del recreo, qué tipo de condicionamiento es:",
+    "options": {
+      "A": "clásico",
+      "B": "esta no es correcta",
+      "C": "esta tampoco"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-18",
+    "num": 18,
+    "question": "Si tras darle elogios o premios a un niño aumenta la probabilidad de que se repita esa conducta en el futuro",
+    "options": {
+      "A": "social",
+      "B": "clásico",
+      "C": "operante"
+    },
+    "correct": "C",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-19",
+    "num": 19,
+    "question": "Si un adolescente ha decidido qué carrera quiere estudiar tras haber investigado y reflexionado sus opciones, ¿en qué identidad se encuentra?",
+    "options": {
+      "A": "hipotecada",
+      "B": "lograda",
+      "C": "moratoria."
+    },
+    "correct": "B",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-20",
+    "num": 20,
+    "question": "Según la teoría de desarrollo moral de Piaget, si piensas en la intencionalidad del que comente un delito, sería:",
+    "options": {
+      "A": "heterónoma",
+      "B": "autónoma",
+      "C": "convencional"
+    },
+    "correct": "B",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-21",
+    "num": 21,
+    "question": "Si das puntos positivos y puntos negativos, ¿qué sería?",
+    "options": {
+      "A": "operante",
+      "B": "clásico",
+      "C": "estímulo neutro reforzante"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-22",
+    "num": 22,
+    "question": "Relación negativa entre el colegio y los padres que afecta al propio niño, ¿qué sería?:",
+    "options": {
+      "A": "mesosistema",
+      "B": "esta no es correcta",
+      "C": "esta tampoco"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-23",
+    "num": 23,
+    "question": "Una persona que se excede con sus derechos, ¿qué sería?:",
+    "options": {
+      "A": "sumiso",
+      "B": "estilo agresivo",
+      "C": "asertivo"
+    },
+    "correct": "B",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-24",
+    "num": 24,
+    "question": "Un riesgo de los trabajos cooperativos:",
+    "options": {
+      "A": "mejora el compañerismo",
+      "B": "se gana mucha confianza",
+      "C": "se puede culpabilizar a compañeros más vulnerables de que no haya salido bien"
+    },
+    "correct": "C",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-25",
+    "num": 25,
+    "question": "Las estructuras internas del sujeto se transforman para ajustarse a las propiedades de la nueva información",
+    "options": {
+      "A": "acomodación",
+      "B": "asimilación",
+      "C": "constructivismo"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-26",
+    "num": 26,
+    "question": "Si todos los niños de un mismo momento han pasado por una guerra y ahora tienen consecuencias para la salud",
+    "options": {
+      "A": "no normativa",
+      "B": "normativa de la edad",
+      "C": "normativa histórica"
+    },
+    "correct": "C",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-27",
+    "num": 27,
+    "question": "Si un alumno está motivado para estudiar porque si saca buena nota, su padre le va a regalar algo que quiere, ¿qué sería?",
+    "options": {
+      "A": "motivación extrínseca",
+      "B": "motivación intrínseca",
+      "C": "motivación internalizada"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-28",
+    "num": 28,
+    "question": "Según la neurociencia, la fase de consolidación, ¿en qué consiste?",
+    "options": {
+      "A": "eliminar conexiones que no sirven",
+      "B": "estabiliza y fortalece las conexiones neuronales a largo plazo",
+      "C": "esta no es correcta"
+    },
+    "correct": "B",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-29",
+    "num": 29,
+    "question": "Qué tipo de componente influye en la motivación",
+    "options": {
+      "A": "esfuerzo",
+      "B": "esta no es correcta",
+      "C": "esta tampoco"
+    },
+    "correct": "A",
+    "justification": "Respuesta del examen verificada"
+  },
+  {
+    "id": "ADA-repaso-1-30",
+    "num": 30,
+    "question": "Si un niño asume que sus notas han sido altas porque ha estudiado y se ha esforzado",
+    "options": {
+      "A": "incontrolable",
+      "B": "externo",
+      "C": "locus de control interno controlable"
+    },
+    "correct": "C",
+    "justification": "Respuesta del examen verificada"
+  }
+]

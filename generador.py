@@ -5,6 +5,8 @@ import argparse
 import json
 import sys
 
+# Usar como python .\generador.py <KEY> <PREGUNTAS>
+# python .\generador.py ADA-repaso-1 30
 
 def generar_plantilla(key: str, total: int) -> list[dict]:
     # Ancho del relleno: mínimo 2 dígitos (01, 02...), más si el total lo requiere (100 -> 001)
