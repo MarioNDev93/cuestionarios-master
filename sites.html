@@ -319,6 +319,12 @@
             title: "Repaso examen 1",
             questions: 30,
           },
+          {
+            id: "repaso-examen-2",
+            number: 10,
+            title: "Repaso examen 2",
+            questions: 30,
+          },
         ]
       },
 
@@ -728,6 +734,13 @@
       return div.innerHTML;
     }
 
+    // Conserva la letra original de cada respuesta aunque haya huecos.
+    function getAvailableOptionLetters(question) {
+      return ["A", "B", "C", "D"].filter((letter) =>
+        String(question.options?.[letter] ?? "").trim() !== ""
+      );
+    }
+
     function shuffleArray(array) {
       const copy = [...array];
       for (let i = copy.length - 1; i > 0; i--) {
@@ -956,7 +969,7 @@
     function selectAnswer(letter) {
       if (state.view !== "quiz" || state.quizPhase !== "active") return;
       const currentQ = state.activeQuestions[state.currentIndex];
-      if (!currentQ) return;
+      if (!currentQ || !getAvailableOptionLetters(currentQ).includes(letter)) return;
 
       // En Modo Estudio se bloquea tras responder para respetar la corrección inmediata
       if (state.mode === "study" && state.userAnswers[currentQ.id]) {
@@ -1715,7 +1728,7 @@
       const progressPercent = Math.round(((state.currentIndex + 1) / total) * 100);
       const isLast = state.currentIndex === total - 1;
 
-      const optionsHtml = ["A", "B", "C", "D"].map((letter) => {
+      const optionsHtml = getAvailableOptionLetters(currentQ).map((letter) => {
         const optionText = currentQ.options[letter];
         const isSelected = userChoice === letter;
         const isCorrectOption = currentQ.correct === letter;
@@ -2086,7 +2099,7 @@
                   ? `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800">Sin responder</span>`
                   : `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800">✕ Incorrecta</span>`;
 
-              const optionsHtml = ["A", "B", "C", "D"]
+              const optionsHtml = getAvailableOptionLetters(q)
                 .map((letter) => {
                   const isUserChoice = userAns === letter;
                   const isRight = q.correct === letter;
