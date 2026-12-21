@@ -1,0 +1,431 @@
+[
+    {
+        "id": "ADA-repaso-3-01",
+        "num": 1,
+        "question": "Que un alumno no tire papeles al suelo del aula porque en ocasiones anteriores ha sido castigado por este comportamiento, es un ejemplo de condicionamiento operante.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-02",
+        "num": 2,
+        "question": "En un aprendizaje por condicionamiento operante, el estímulo neutro pasa a ser un estímulo condicionado para una determinada respuesta en la persona. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-03",
+        "num": 3,
+        "question": "Vigotsky propuso que el avance intelectual y el aprendizaje dependen fundamentalmente de los desafíos cognitivos. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-04",
+        "num": 4,
+        "question": "La adolescencia es el conjunto de cambios físicos que acontecen en la segunda década de la vida y que transforman el cuerpo infantil en uno adulto con capacidad para la reproducción. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-05",
+        "num": 5,
+        "question": "El \"Miedo intenso a ganar peso o a engordar, o comportamiento persistente que interfiere en el aumento de peso, incluso con un peso significativamente bajo\" es un criterio diagnóstico de la Bulimia Nerviosa. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-06",
+        "num": 6,
+        "question": "El alcohol, la marihuana y el tabaco son las tres drogas más populares de consumo en la adolescencia, y generalmente se les denomina drogas de entrada. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-07",
+        "num": 7,
+        "question": "El condicionamiento clásico explica el aprendizaje relacionando la conducta emitida por la persona directamente con lo que ocurre después de emitirla (es decir, la consecuencia). *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-08",
+        "num": 8,
+        "question": "Por regla general, las chicas adolescentes muestran mayor insatisfacción por su aspecto físico que los chicos. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-09",
+        "num": 9,
+        "question": "En la Teoría Sociocultural, la Zona de Desarrollo Próximo representa el aprendizaje que recorre la distancia entre el Nivel de Desarrollo Real y el Nivel de Desarrollo Potencial. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-10",
+        "num": 10,
+        "question": "La \"asimilación\" es el proceso a través del cual los viejos esquemas cognitivos se reestructuran y acomodan para incluir las nuevas experiencias o la nueva realidad. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-11",
+        "num": 11,
+        "question": "Según la teoría de Desarrollo Cognitivo de Piaget, el período sensorio-motor es aquel que se da desde el nacimiento hasta los 4 años aproximadamente.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-12",
+        "num": 12,
+        "question": "La pubertad tardía suele conllevar más consecuencias negativas a nivel de ajuste psicosocial para los chicos. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-13",
+        "num": 13,
+        "question": "Una medida de mejora de la convivencia escolar, es tratar de implicar a los alumnos en la toma de decisiones en el centro a través de asambleas y adjudicarles responsabilidades, como mediar en conflictos entre compañeros. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-14",
+        "num": 14,
+        "question": "En el Estadio 1 de la Teoría de Desarrollo Moral de Kohlberg, las personas respetan las normas por miedo al castigo.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-15",
+        "num": 15,
+        "question": "EI tercer nivel de desarrollo moral en Ia Teoría de Kohlberg es el \"Nivel Post-Convencional\" *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-16",
+        "num": 16,
+        "question": "Visualizar escenas violentas en la TV o videojuegos no se considera un factor de riesgo para el desarrollo de problemas de conducta en menores *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-17",
+        "num": 17,
+        "question": "El autoconcepto se define como un sentimiento valorativo de la propia identidad, de quien se es, del conjunto de rasgos (físicos, cognitivos y emocionales) que configuran la personalidad del individuo. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-18",
+        "num": 18,
+        "question": "El roleplaying es una técnica de dramatización que cumple un papel fundamental para desarrollar la empatía, una habilidad fundamental para el desarrollo moral. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-19",
+        "num": 19,
+        "question": "Según Piaget, un niño que juzga la moralidad de un acto por sus consecuencias, se encuentra en la etapa de desarrollo moral denominada \"autónoma\" *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-20",
+        "num": 20,
+        "question": "Las actividades en pandilla son más habituales durante la adolescencia media (14-16 años) *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-21",
+        "num": 21,
+        "question": "El estilo parental de socialización que se relaciona con un mejor ajuste psicosocial en los hijos es el permisivo. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-22",
+        "num": 22,
+        "question": "Un alumno con elevada autoestima tiene un umbral más bajo de tolerancia a la frustración. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-23",
+        "num": 23,
+        "question": "Sólo una minoría de familias con adolescentes informan de conflictos relevantes, frecuentes y de gran intensidad (menos de una cuarta parte de las familias). *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-24",
+        "num": 24,
+        "question": "Se ha constatado que los adolescentes con problemas de agresividad en la escuela obtienen bajas puntuaciones en autoestima familiar, pero elevadas en autoestima social y escolar. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-25",
+        "num": 25,
+        "question": "EI acoso escolar es el maltrato repetido y continuo en el tiempo a una víctima con Ia que existe un desequilibrio de poder agresor/víctima. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-26",
+        "num": 26,
+        "question": "Los estudios indican que para la mayoría de los adolescentes la implicación en conductas problemáticas disminuye de forma importante al coincidir con Ia adquisición de roles sociales adultos. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-27",
+        "num": 27,
+        "question": "En el Modelo Ecológico del Desarrollo Humano de Bronfenbrenner, la familia y los amigos se encuentran en el \"exosistema\" *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-28",
+        "num": 28,
+        "question": "Sería recomendable que María utilice la técnica de la \"sobrecorrección\" con Alfonso *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-29",
+        "num": 29,
+        "question": "Una estrategia de intervención para ayudar a los alumnos a resolver de forma pacífica sus conflictos, y que contribuye además a la prevención de diversas problemáticas interpersonales, es la creación en el centro escolar de un equipo de alumnos mediadores. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-30",
+        "num": 30,
+        "question": "La motivación extrínseca implica hacer algo porque ese algo es el fin, por la satisfacción que se genera al realizarlo. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-31",
+        "num": 31,
+        "question": "Según el \"Modelo de Déficit\" se explica que una persona no muestre asertividad porque puede quedar paralizada por sus ideas de tipo irracional. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-32",
+        "num": 32,
+        "question": "María ha prestado atención a las burlas de Marcos y Luis y eso aumentará la probabilidad de que repitan ese comportamiento.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-33",
+        "num": 33,
+        "question": "Si se va a castigar al alumno por un hecho reprobable, lo haremos tan pronto como sea posible después de la mala conducta, pues los estudios indican que todo castigo pierde su eficacia si se retrasa demasiado.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-34",
+        "num": 34,
+        "question": "La técnica del disco rayado es una estrategia de modificación de conducta que resulta de gran utilidad para aquellos alumnos que rechazan el \"no\" como respuesta y siguen insistiendo a pesar de la negativa del docente.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-35",
+        "num": 35,
+        "question": "María debería haber aplicado la técnica del \"tiempo fuera\" con Marcos y Luis *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-36",
+        "num": 36,
+        "question": "María tendría que haber reñido a Alfonso en el momento en que estaba pintando su pupitre, aunque ello suponga paralizar la explicación",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-37",
+        "num": 37,
+        "question": "Un profesor que sabe motivar a sus alumnos, atribuirá los fracasos a factores que pueden modificarse como la falta de esfuerzo, y no a la falta de habilidades o capacidades. *",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-38",
+        "num": 38,
+        "question": "El alumno con un locus de control interno explica su éxito o su fracaso por su propia conducta, capacidades, habilidades y esfuerzos.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-3-39",
+        "num": 39,
+        "question": "El alumno con estilo asertivo de comunicación se caracteriza por un bajo nivel de contacto social, inhibición y poca popularidad entre sus compañeros.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    }
+]

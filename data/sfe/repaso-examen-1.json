@@ -1,0 +1,652 @@
+[
+    {
+        "id": "SFE-repaso-1-01",
+        "num": 1,
+        "question": "La sociología de la educación es una rama de la sociología que intenta dar:",
+        "options": {
+            "A": "Una explicación a la influencia del entorno social en la educación.",
+            "B": "Una explicación a la influencia de la política en la educación.",
+            "C": "Una explicación a la influencia de las teorías educativas en la educación.",
+            "D": "Una explicación a la no influencia del entorno social en la educación."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-02",
+        "num": 2,
+        "question": "Según Duckreim (1975):",
+        "options": {
+            "A": "La socialización constituye siempre un proceso armónico sino que conlleva la superación de tensiones por medio de una adaptación progresiva, y es aquí donde la educación institucionalizada se convierte en un instrumento de presión de la sociedad para conseguir sus objetivos.",
+            "B": "La socialización no constituye siempre un proceso armónico sino que conlleva la superación de tensiones por medio de una adaptación progresiva, y es aquí donde la educación institucionalizada se convierte en un instrumento de presión de la sociedad para conseguir sus objetivos.",
+            "C": "La socialización no constituye siempre un proceso armónico sino que conlleva la supresión de tensiones por medio de una adaptación progresiva, y es aquí donde la educación institucionalizada se convierte en un instrumento de presión de la sociedad para conseguir sus objetivos.",
+            "D": "La socialización no constituye siempre un proceso armónico sino que conlleva la superación de tensiones por medio de una adaptación directa y total, y es aquí donde la educación institucionalizada se convierte en un instrumento de presión de la sociedad para conseguir sus objetivos."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-03",
+        "num": 3,
+        "question": "Se entiende por competencia:",
+        "options": {
+            "A": "Una combinación de conocimientos que capacitarán a un estudiante, o a un titulado, para afrontar con garantías la resolución de problema o la intervención en un asunto profesional o social determinado.",
+            "B": "Se entiende como una combinación de habilidades (intelectuales, manuales, sociales…) que capacitarán a un estudiante, o a un titulado, para afrontar con garantías la resolución de problemas o la intervención en un asunto profesional o social determinado.",
+            "C": "El término competencia, en su aceptación académica, se entiende como una combinación de conocimientos, habilidades (intelectuales, manuales, sociales…) actitudes y valores, que capacitarán a un estudiante, o titulado, para afrontar con garantías la resolución de problemas o la intervención en un asunto profesional o social determinado.",
+            "D": "El término competencia, en su aceptación académica, se entiende como una combinación de situaciones que capacitarán a un estudiante, o a un titulado, para afrontar con garantías, la resolución de problemas, o la intervención en un asunto profesional o social determinado."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-04",
+        "num": 4,
+        "question": "Refiriéndose a la educación, Jaccard establecía que:",
+        "options": {
+            "A": "No es necesario que un pueblo sea instruido para que pueda sacar provecho de las inversiones económicas.",
+            "B": "Solo un pueblo instruido puede sacar partido de las inversiones económicas.",
+            "C": "Solo un pueblo que hace inversiones económicas puede ser instruido.",
+            "D": "Ninguna es correcta."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-05",
+        "num": 5,
+        "question": "La cultura es:",
+        "options": {
+            "A": "El conjunto de todas las formas, los modelos o los patrones, explícitos o implícitos, a través de los cuales, una sociedad no regula el comportamiento de las personas que la conforman. Como tal incluye costumbres, prácticas, códigos, normas y reglas de la manera de ser, vestimenta, religión, rituales, normas de comportamiento y sistemas de creencias.",
+            "B": "Acción de vivir con otros en orden, paz y de manera solidaria.",
+            "C": "La cultura es el conjunto de todas las formas, los modelos o los patrones, explícitos o implícitos, a través de los cuales una sociedad regula el comportamiento de las personas que la conforman. Como tal incluye costumbres, prácticas, códigos, normas y reglas de la manera de ser, vestimenta, religión, rituales, normas de comportamiento y sistemas de creencias.",
+            "D": "Todas las respuestas anteriores son correctas."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-06",
+        "num": 6,
+        "question": "Las creencias (filosofía, espiritualidad/religión), valores /criterio de juicio, moral y/o ética), actos humanitarios, normas y sanciones (jurídicas, morales, convencionalismos sociales), organización social y sistemas políticos, símbolos (representaciones de creencias y valores), arte (apreciación), lenguaje (un sistema de comunicación simbólica), tecnología y ciencia son los elementos de la cultura llamados:",
+        "options": {
+            "A": "Concretos.",
+            "B": "Materiales.",
+            "C": "Simbólicos.",
+            "D": "Todas las respuestas anteriores son correctas."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-07",
+        "num": 7,
+        "question": "La flexibilidad del sistema educativo lleva aparejada necesariamente:",
+        "options": {
+            "A": "La autonomía de los docentes.",
+            "B": "La autonomía del sistema educativo.",
+            "C": "La autonomía de los centros docentes.",
+            "D": "Ninguna de las anteriores es correcta."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-08",
+        "num": 8,
+        "question": "La estrategia “Europa 2000” establece cinco objetivos principales de la UE, que constituyen objetivos comunes y se traducen en objetivos nacionales:",
+        "options": {
+            "A": "Aumentar el índice de abandono escolar y que las generaciones más jóvenes no tengan un título de enseñanza superior.",
+            "B": "Mantener el índice de abandono escolar y que las generaciones más jóvenes se centren en otros aspectos diferentes de la enseñanza superior.",
+            "C": "Reducir el índice de abandono escolar y que las generaciones más jóvenes tengan un título de enseñanza superior.",
+            "D": "Todas las anteriores son correctas."
+        },
+        "correct": "8",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-09",
+        "num": 9,
+        "question": "Las principales propuestas que se formulan en materia de diversidad cultural son:",
+        "options": {
+            "A": "La multiculturalidad y la transculturalidad.",
+            "B": "La multiculturalidad y la interculturalidad.",
+            "C": "La multiculturalidad y la proculturalidad.",
+            "D": "Todas las anteriores son correctas."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-10",
+        "num": 10,
+        "question": "Las habilidades sociales son:",
+        "options": {
+            "A": "Conductas y repertorios de conductas adquiridos principalmente a través del aprendizaje.",
+            "B": "Rasgos de personalidad.",
+            "C": "Conductas y repertorios de conductas innatas.",
+            "D": "Conductas y repertorios de conductas heredadas."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-11",
+        "num": 11,
+        "question": "Podemos clasificar las habilidades sociales en:",
+        "options": {
+            "A": "Cognitivas, emocionales y necesarias.",
+            "B": "Cognitivas, emocionales e instrumentales.",
+            "C": "Emocionales, instrumentales y principales.",
+            "D": "Cognitivas, emocionales y organizativas."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-12",
+        "num": 12,
+        "question": "Cuando la respuesta de un individuo ante un estímulo determinado pretende molestar, dañar o perjudicar a otros se trata de:",
+        "options": {
+            "A": "Agresividad cognitiva.",
+            "B": "Agresividad emocional.",
+            "C": "Agresividad instrumental.",
+            "D": "Ninguna respuesta es correcta."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-13",
+        "num": 13,
+        "question": "Podemos mejorar nuestras habilidades sociales mediante algunas técnicas como:",
+        "options": {
+            "A": "Banco de niebla.",
+            "B": "Disco rayado.",
+            "C": "Aserción negativa.",
+            "D": "Todas son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-14",
+        "num": 14,
+        "question": "Pedir permiso, aprender a negociar y evitar los problemas con los demás forman parte del grupo de habilidades:",
+        "options": {
+            "A": "Básicas.",
+            "B": "Avanzadas.",
+            "C": "Relacionadas con los sentimientos.",
+            "D": "Alternativas a la agresión."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-15",
+        "num": 15,
+        "question": "Respecto al concepto de familia, es cierto que:",
+        "options": {
+            "A": "Los momentos de interacción padres-hijos, se consideran más influyentes para el desarrollo de la competencia social de la persona que los que tienen lugar entre alumno-docente.",
+            "B": "Solamente se conoce la formación de las familias en las sociedades más primitivas.",
+            "C": "Solamente se conoce la formación de las familias en las sociedades más desarrolladas.",
+            "D": "Ninguna de las anteriores es verdadera."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-16",
+        "num": 16,
+        "question": "La distinción más conocida de los tipos de familia es la que hace referencia a:",
+        "options": {
+            "A": "La familia nueva y la antigua.",
+            "B": "La familia nueva y la extensiva.",
+            "C": "La familia prejuventud y la postjuventud.",
+            "D": "La familia nuclear y la extensa."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-17",
+        "num": 17,
+        "question": "Para autores como Elboj e Íñiguez (2012), una de las conclusiones del fenómeno de la familia a lo largo de los años es:",
+        "options": {
+            "A": "Que la familia tradicional ha desaparecido.",
+            "B": "Que la familia tradicional sigue siendo predominante junto a otras formas nuevas de convivencia.",
+            "C": "Que la familia tradicional ha perdido su hegemonía y que se combina con nuevas fórmulas familiares que surgen de valores como la inclusión y la tolerancia.",
+            "D": "Ninguna de las anteriores es correcta."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-18",
+        "num": 18,
+        "question": "Desde diferentes modelos de desarrollo (ej: Buss y Plomin, 1984), el ajuste de una persona a su entorno es consecuencia de:",
+        "options": {
+            "A": "La calidad de vida que tenga en ese momento.",
+            "B": "Las variables biológicas (como su nivel de emocionalidad positiva).",
+            "C": "La interacción entre aspectos biológicos y ambientales.",
+            "D": "El número de apoyos sociales que disponga."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-19",
+        "num": 19,
+        "question": "Entre los factores que promueven la armonía y la estabilidad familiar encontramos:",
+        "options": {
+            "A": "Comunicación abierta y empática entre la pareja y entre éstos con sus hijos.",
+            "B": "Comunicar únicamente los aspectos positivos de los acontecimientos de la vida diaria a los hijos, evitando cualquier desencuentro.",
+            "C": "Utilizar estilos de educación autoritarios para evitar el conformismo en los hijos.",
+            "D": "Utilizar estilos de educación negligentes para no invadir el desarrollo de la personalidad de los hijos."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-20",
+        "num": 20,
+        "question": "Con respecto a la reunión del tutor con los padres, deberíamos tener en cuenta:",
+        "options": {
+            "A": "La edad de los padres y su nivel educativo.",
+            "B": "Incidir en los aspectos negativos de alumno/a para que recuerden su importancia.",
+            "C": "Consensuar objetivos comunes.",
+            "D": "Subrayar la importancia del cambio inmediato en la problemática que se está debatiendo."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-21",
+        "num": 21,
+        "question": "Llamamos nativo digital a:",
+        "options": {
+            "A": "Todas las personas nacidas a partir de 1980 y que poseen habilidades psicocognitivas que les permiten asimilar con mayor facilidad los usos de herramientas como internet, dispositivos móviles y multiplataformas.",
+            "B": "Todos los espectadores y actores, generalmente privilegiados, del proceso de cambio tecnológico.",
+            "C": "Todas aquellas personas que no pueden ni quieren acceder a la Web.",
+            "D": "Ninguna respuesta es correcta."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-22",
+        "num": 22,
+        "question": "Llamamos usuarios de la sociedad de la información a:",
+        "options": {
+            "A": "Los medios técnicos que hacen posible el acceso remoto a los contenidos.",
+            "B": "Las personas u organizaciones que acceden a los contenidos a través de las infraestructuras.",
+            "C": "La información o productos o servicios a los que se puede acceder sin necesidad de desplazarse obligatoriamente a un lugar determinado.",
+            "D": "Los factores o agentes de tipo social y económico que influyen en cualquier fenómeno que tenga lugar en la sociedad."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-23",
+        "num": 23,
+        "question": "El modelo TPACK resulta de la intersección de los tipos primarios de conocimiento:",
+        "options": {
+            "A": "Contenidos, pedagógicos y tecnológicos.",
+            "B": "Contenidos, pedagógicos y tareas.",
+            "C": "Cooperación, pedagógicos y tecnológicos.",
+            "D": "Colaboración, pedagógicos y tecnológicos."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-24",
+        "num": 24,
+        "question": "El proyecto Escuela 2.0 se basa en los siguientes ejes de intervención:",
+        "options": {
+            "A": "Aulas digitales.",
+            "B": "Promover la formación del profesorado.",
+            "C": "Generar y facilitar el acceso a materiales digitales educativos.",
+            "D": "Todas las respuestas son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-25",
+        "num": 25,
+        "question": "El término TAC hace referencia a:",
+        "options": {
+            "A": "Tecnología del aprendizaje y la colaboración.",
+            "B": "Tecnología del aprendizaje y la cooperación.",
+            "C": "Tecnología del aprendizaje y el conocimiento.",
+            "D": "Tecnología del aprendizaje y la comunicación."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-26",
+        "num": 26,
+        "question": "Una vez dentro de la docencia, gran parte del contenido del trabajo viene determinado por los programas oficiales fijados en ámbitos e instancias externas dejando una reducida capacidad de decisión al profesorado:",
+        "options": {
+            "A": "El docente no tiene un amplio margen de maniobra para decidir los contenidos educativos.",
+            "B": "El docente tiene un amplio margen de maniobra para decidir los contenidos educativos.",
+            "C": "El docente debe comunicar sus decisiones educativas a Conselleria de Educación.",
+            "D": "La libertad del docente depende de lo que decida el Consejo Escolar."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-27",
+        "num": 27,
+        "question": "Un problema que se le plantea a todo el profesorado es la pérdida de su prestigio y de su valoración social; relacionado con ello, los actuales cambios sociales, económicos, culturales, están influyendo de forma decisiva en:",
+        "options": {
+            "A": "Las oposiciones que se realizan para acceder a la profesión docente.",
+            "B": "La identidad profesional del profesor en nuestro país.",
+            "C": "Los contenidos curriculares de cada materia.",
+            "D": "Las actividades extraescolares."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-28",
+        "num": 28,
+        "question": "¿Cuáles de los siguientes aspectos de la comunicación mejoran la interacción profesor-alumno?",
+        "options": {
+            "A": "Parafrasear: verificar lo que el alumno acaba de decir.",
+            "B": "Mantener la atención tanto al inicio del mensaje, como en su desarrollo y al final.",
+            "C": "Expresar al alumno que se le está escuchando con comunicación verbal y con comunicación no verbal.",
+            "D": "Todas las opciones son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-29",
+        "num": 29,
+        "question": "¿Cómo se denomina el aprendizaje que requiere la interacción de todos los miembros del grupo para la realización de la tarea asignada y la consecución de los objetivos de ésta?",
+        "options": {
+            "A": "Aprendizaje cooperativo.",
+            "B": "Aprendizaje significativo.",
+            "C": "Tutorial.",
+            "D": "Aprendizaje grupal."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-30",
+        "num": 30,
+        "question": "Si se divide la clase en grupos de 6 personas para discutir en no más de 6 minutos los cambios legislativos en educación. ¿Qué temática grupal se ha llevado a cabo?",
+        "options": {
+            "A": "Técnica de comisión.",
+            "B": "Dramatización.",
+            "C": "Phillips 66",
+            "D": "Torbellino de ideas."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-31",
+        "num": 31,
+        "question": "La educación y las nuevas tecnologías implican:",
+        "options": {
+            "A": "Formación continua: imprescindible para hacer frente a los cambios producidos en los entornos laborales.",
+            "B": "Formación discontinua: imprescindible para hacer frente a los cambios producidos en los entornos laborales.",
+            "C": "Formación interlinial.",
+            "D": "Ninguna de las anteriores es correcta."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-32",
+        "num": 32,
+        "question": "Se entiende por “educar en convivencia”:",
+        "options": {
+            "A": "Educarse recíprocamente en valores asumidos por todos y puestos en práctica. Existen derechos y deberes a cumplir por parte de docentes y alumnos.",
+            "B": "Acción de vivir con otros en orden, paz y de manera solidaria.",
+            "C": "Modelo de conducta que han de observar las personas en el status o posición social que ocupen, implica derechos, deberes, actitudes y rasgos de carácter.",
+            "D": "Todas las respuestas son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-33",
+        "num": 33,
+        "question": "La interculturalidad implica:",
+        "options": {
+            "A": "El reconocimiento de los valores democráticos de igualdad de oportunidades y derechos.",
+            "B": "El reconocimiento de la diferencia y la adaptación.",
+            "C": "El encuentro y la comunicación entre culturas, su interacción, el interés por ellas, su contraste y aprendizaje, concienciación para afrontar la realidad y la resolución pacífica de posibles conflictos.",
+            "D": "Todas las anteriores son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-34",
+        "num": 34,
+        "question": "Señala la opción correcta:",
+        "options": {
+            "A": "Los cursos de formación de adultos y la enseñanza de actividades de ocio o deporte son ejemplos de Educación no formal.",
+            "B": "Los procesos educativos que no implican intencionalidad y planificación, sino que se dan en la propia interacción cotidiana pertenecen a la Educación no formal.",
+            "C": "La oferta educativa conocida como “escolarización obligatoria” es un ejemplo de intervención socioeducativa.",
+            "D": "Todas las anteriores son falsas."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-35",
+        "num": 35,
+        "question": "Cuando hablamos de los principales elementos del cambio social podemos afirmar que:",
+        "options": {
+            "A": "Es el aumento de las contradicciones en el ejercicio de la docencia la que, entre otras, determina ese cambio.",
+            "B": "Es la aparición de otras entidades las que determina el cambio.",
+            "C": "Ni hay ningún agente que provoque el cambio social.",
+            "D": "Ninguna de las anteriores es correcta."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-36",
+        "num": 36,
+        "question": "Respecto a las actuales funciones de la familia:",
+        "options": {
+            "A": "En las últimas décadas, la función reproductiva, la educación formal y religiosa han perdido importancia.",
+            "B": "En los países industrializados, la función de cuidado a ancianos y enfermos está en auge.",
+            "C": "La función económica y de apoyo o afectiva sigue siendo común hoy en día en todas las tipologías familiares.",
+            "D": "Todas las opciones son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-37",
+        "num": 37,
+        "question": "Señala la opción correcta:",
+        "options": {
+            "A": "La familia puede considerarse un agente influyente y decisivo en la educación del alumnado, siendo el tercer punto de encuentro social.",
+            "B": "Los niños/as se identifican siempre de forma consciente con sus progenitores.",
+            "C": "La familia es la única institución que se encuentra presente en todas las sociedades conocidas, desde las más desarrolladas hasta las más primitivas.",
+            "D": "Ninguna de las opciones anteriores es correcta."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-38",
+        "num": 38,
+        "question": "Con respecto a los estilos de educación familiar, señala la opción correcta:",
+        "options": {
+            "A": "Se establecen a partir de dos dimensiones: la del afecto y la de los intereses.",
+            "B": "Los padres que presentan un estilo autoritario no muestran afecto a sus hijos pero sí dialogan con ellos respecto a sus intereses y necesidades.",
+            "C": "Tanto el estilo democrático como el permisivo presentan altos valores en comunicación y afecto.",
+            "D": "Ninguna de las anteriores es correcta."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-39",
+        "num": 39,
+        "question": "En la relación entre la educación y las nuevas tecnologías, se hace imprescindible:",
+        "options": {
+            "A": "La alfabetización digital.",
+            "B": "El conocimiento del medio.",
+            "C": "El currículum oculto.",
+            "D": "La rapidez de las respuestas."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-40",
+        "num": 40,
+        "question": "La sociedad de la información es:",
+        "options": {
+            "A": "Un estadio de desarrollo social caracterizado por la capacidad de sus miembros (ciudadanos, empresas y Administraciones públicas) para obtener, compartir, y procesar cualquier información por medios telemáticos instantáneamente, desde cualquier lugar y en la forma que se prefiera.",
+            "B": "Un estadio de desarrollo social caracterizado por la incapacidad de sus miembros (ciudadanos, empresas y Administraciones públicas) para obtener, compartir, y procesar cualquier información por medios telemáticos instantáneamente, desde cualquier lugar y en la forma que se prefiera.",
+            "C": "Un estadio de desarrollo económico caracterizado por la capacidad de sus miembros (ciudadanos, empresas y Administraciones públicas) para obtener, compartir y procesar cualquier información por medios telemáticos instantáneamente, desde cualquier lugar y en la forma que se prefiera.",
+            "D": "Ninguna de las anteriores es correcta."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-41",
+        "num": 41,
+        "question": "Se puede entender por competencias básicas:",
+        "options": {
+            "A": "Los conceptos, definiciones, datos, procesos y otros elementos intangibles referidos al conocimiento.",
+            "B": "El dominio de herramientas, instrumentos, dispositivos y equipos necesarios para la actividad profesional.",
+            "C": "El componente volitivo o actitudinal del profesional.",
+            "D": "Todas las anteriores son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-42",
+        "num": 42,
+        "question": "Cuando se carece de habilidades sociales, las situaciones se afrontan de dos maneras. ¿Cómo se llaman estas posibles conductas?",
+        "options": {
+            "A": "Conductas asertivas y pasivas.",
+            "B": "Conductas pasivas y agresivas.",
+            "C": "Conductas incompetentes y negativas.",
+            "D": "Conductas equitativas y esquivas."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-43",
+        "num": 43,
+        "question": "Dentro del Principio de Comunicación se señala la “triple faceta de la comunicación”. ¿A qué aspectos se refiere?",
+        "options": {
+            "A": "A las facetas: Informativa, persuasiva y emotiva.",
+            "B": "A las facetas: Informal, persuasiva y directa.",
+            "C": "A las facetas: Informativa, permisiva y autoritaria.",
+            "D": "A las facetas: Informativa, permisiva y emotiva."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-44",
+        "num": 44,
+        "question": "Las habilidades sociales son conductas que necesitamos para poder interactuar y relacionarnos con las demás personas de forma:",
+        "options": {
+            "A": "Efectiva y satisfactoria pero únicamente para el emisor de dicha habilidad.",
+            "B": "Efectiva y satisfactoria de manera mutua (tanto para el emisor como para el receptor o receptores)",
+            "C": "Interesada para el emisor, aunque dicha conducta genere malestar en la otra persona (receptor).",
+            "D": "Todas las opciones anteriores son falsas."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-45",
+        "num": 45,
+        "question": "Cuando hablamos de socialización nos referimos a:",
+        "options": {
+            "A": "Conocer los valores de una sociedad.",
+            "B": "Aprender los valores de una sociedad, las pautas de comportamiento, las normas y los roles.",
+            "C": "Interiorizar los valores de una sociedad lo cual conduce, por ejemplo, a sensaciones de agrado o desagrado ante conductas que promueven o que conculcan dichos valores.",
+            "D": "Ninguna de las anteriores es correcta."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-46",
+        "num": 46,
+        "question": "En el currículum oculto:",
+        "options": {
+            "A": "El profesor manda ejercicios con arreglo a la programación didáctica.",
+            "B": "Los alumnos utilizan los materiales y hacen los ejercicios.",
+            "C": "Está formado por aquellos conocimientos y valores (colaterales al aprendizaje) que se imparten en los centros de manera no explícita. Se trata en las enseñanzas que el profesor y la institución educativa imparten sin que estén implícitas y que muchas veces ni el profesor es consciente de ellas.",
+            "D": "Los alumnos hacen actividades extraescolares."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-47",
+        "num": 47,
+        "question": "¿Qué distribución espacial de la clase se ha considerado, generalmente, más favorecedora para el trabajo grupal en el aula?",
+        "options": {
+            "A": "Distribución en filas de un alumno.",
+            "B": "Organización en U.",
+            "C": "Ninguna opción es correcta.",
+            "D": "Distribución en filas de dos alumnos."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-48",
+        "num": 48,
+        "question": "La flexibilidad del sistema educativo lleva aparejada, necesariamente:",
+        "options": {
+            "A": "La autonomía de los docentes.",
+            "B": "La autonomía del sistema educativo.",
+            "C": "La autonomía de los centros docentes.",
+            "D": "Ninguna de las anteriores es correcta."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-49",
+        "num": 49,
+        "question": "En el camino hacia una mayor estabilidad familiar, los expertos recomiendan:",
+        "options": {
+            "A": "mostrar calidez afectiva y apoyo a los hijos siempre.",
+            "B": "Que los hijos participen activa y cooperativamente en un proyecto común de educación.",
+            "C": "Practicar la expresión abierta de opiniones y sentimientos.",
+            "D": "Todas las opciones anteriores son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-1-50",
+        "num": 50,
+        "question": "Señala la opción correcta:",
+        "options": {
+            "A": "La familia extensa incluye como miembros de la unidad familiar a personas de varias generaciones.",
+            "B": "La familia extensa se estructura a través de la herencia o legado.",
+            "C": "En la actualidad el aumento del divorcio ha supuesto un incremento en el número de familias reconstruidas y monoparentales.",
+            "D": "Todas las anteriores son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    }
+]

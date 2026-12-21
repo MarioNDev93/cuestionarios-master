@@ -1,0 +1,249 @@
+[
+    {
+        "id": "BICE-repaso-2-01",
+        "num": 1,
+        "question": "Cuando estamos redactando nuestro informe de investigación según las normas APA 7ª Edición, ¿cómo debemos ordenar las referencias?",
+        "options": {
+            "A": "Las debemos ordenar alfabéticamente y con sangría de primera línea.",
+            "B": "Las debemos ordenar por años y con sangría de primera línea",
+            "C": "Las debemos ordenar alfabéticamente y con sangría francesa.",
+            "D": "Las debemos ordenar por años y con sangría francesa."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-02",
+        "num": 2,
+        "question": "Dentro del razonamiento hipotético-deductivo, la formulación de hipótesis es…",
+        "options": {
+            "A": "El cuarto paso",
+            "B": "El primer paso",
+            "C": "El segundo paso",
+            "D": "El tercer paso"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-03",
+        "num": 3,
+        "question": "Señale la opción VERDADERA de las siguientes:",
+        "options": {
+            "A": "La media, la moda y la mediana son índices de variabilidad",
+            "B": "La asimetría y la curtosis son índices de tendencia central",
+            "C": "La desviación típica es un índice de dispersión",
+            "D": "La varianza y rango son índices de tendencia central"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-04",
+        "num": 4,
+        "question": "El muestreo intencional, ¿qué tipo de muestreo es?",
+        "options": {
+            "A": "Muestreo probabilístico",
+            "B": "Muestreo no probabilístico",
+            "C": "Muestreo semi-probabilístico",
+            "D": "Ninguno"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-05",
+        "num": 5,
+        "question": "Seleccione una de las siguientes opciones",
+        "options": {
+            "A": "El conjunto de valores resultantes de medir una característica de interés sobre cada elemento de una población",
+            "B": "A la capacidad del instrumento de producir resultados estables y coherentes a lo largo del tiempo.",
+            "C": "Al proceso por el cual se asignan valores a objetos o sucesos según determinadas reglas.",
+            "D": "Ninguna definición es correcta."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-06",
+        "num": 6,
+        "question": "En la pregunta de investigación \"¿en el alumnado de BICE, se asocia la utilización de tecnologías durante clase con un mayor rendimiento escolar?\", según las preguntas PICO, ¿qué representa la C?",
+        "options": {
+            "A": "El no uso de tecnologías",
+            "B": "El uso de manuales de texto",
+            "C": "El no uso de manuales de texto",
+            "D": "Un menor rendimiento escolar"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-07",
+        "num": 7,
+        "question": "Cuando en la escala de medida el 0 no indica ausencia del atributo, ¿qué tipo de escala es?",
+        "options": {
+            "A": "Ordinal",
+            "B": "Intervalo",
+            "C": "Razón",
+            "D": "Nominal"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-08",
+        "num": 8,
+        "question": "La principal diferencia entre los diseños experimental y cuasi-experimental radica en…",
+        "options": {
+            "A": "La aleatorización a los grupos en el cuasi-experimental",
+            "B": "La no existencia de grupos controles en el experimental",
+            "C": "La falta de intervención en ambos diseños",
+            "D": "Ninguna de las respuestas anteriores es correcta"
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-09",
+        "num": 9,
+        "question": "Si en una investigación no es posible manipular la variable independiente, pero se desea observar su relación con otras variables, ¿qué diseño sería el más adecuado?",
+        "options": {
+            "A": "Experimental",
+            "B": "Ninguna es correcta",
+            "C": "Correlacional",
+            "D": "Longitudinal"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-11",
+        "num": 11,
+        "question": "Durante la generación del problema de investigación, por ejemplo en Psicología, usar un estilo de expresión específico de la Psicología es característico en",
+        "options": {
+            "A": "Nivel experto",
+            "B": "Nivel básico",
+            "C": "Nivel avanzado",
+            "D": "Todos los niveles"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-12",
+        "num": 12,
+        "question": "¿Qué es el Medical Subject Headings (MeSH)?",
+        "options": {
+            "A": "Es un programa estadístico utilizado en biomedicina y ciencias de la salud para realizar análisis estadísticos.",
+            "B": "Es un vocabulario controlado utilizado para indexar y categorizar la literatura biomédica y de ciencias de la salud. Se utiliza en la base de datos bibliográfica PubMed.",
+            "C": "Es una aplicación informática que permite la distribución de protocolos de evaluación en biomedicina y ciencias de la salud",
+            "D": "Es una base de datos bibliográfica que almacena artículos científicos del área de la salud"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-13",
+        "num": 13,
+        "question": "La validez del contenido se caracteriza por…",
+        "options": {
+            "A": "El establecimiento de diferencias",
+            "B": "El grado de eficacia a la hora de predecir una variable",
+            "C": "El cumplimiento de la función",
+            "D": "La representatividad de todos los aspectos de la variable a evaluar"
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-14",
+        "num": 14,
+        "question": "Si obtenemos un valor de correlación de Pearson .91, con una p mayor a .05, ¿qué interpretación del dato podemos hacer?",
+        "options": {
+            "A": "Que no hay asociación entre las variables puesto que el valor obtenido es cercano a 1.",
+            "B": "Que hay una asociación positiva entre las variables, aunque no significativa.",
+            "C": "Que hay una asociación significativa y positiva entre las variables.",
+            "D": "Que hay asociación entre las variables pues que el valor obtenido es cercano a 1."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-15",
+        "num": 15,
+        "question": "¿Cuál de las siguientes afirmaciones es correcta?",
+        "options": {
+            "A": "Chi cuadrado es una medida para evaluar la asociación entre dos variables categóricas",
+            "B": "C de Contingencia es una medida para evaluar la asociación entre dos variables categóricas",
+            "C": "Coeficiente V de Cramer es una medida para evaluar la relación entre dos variables categóricas",
+            "D": "Todas las respuestas son correctas"
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-16",
+        "num": 16,
+        "question": "La observación de patrones y la extracción de conclusiones genéricas es característica de…",
+        "options": {
+            "A": "El razonamiento inductivo",
+            "B": "El razonamiento hipotético-deductivo",
+            "C": "El razonamiento silogístico",
+            "D": "Ninguna de las respuestas"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-17",
+        "num": 17,
+        "question": "Si quiero realizar una búsqueda que recoja solo trabajos sobre inteligencia emocional, la empatía y el acoso escolar, ¿cuál debería ser mi ecuación de búsqueda?",
+        "options": {
+            "A": "(\"emotional intelligence\") AND (\"empathy\" OR \"empathic\") AND (\"bullying\" OR \"peer aggression\")",
+            "B": "(\"emotional intelligence\") OR (\"empathy\" AND \"empathic\") OR (\"bullying\" OPR \"peer aggression\")",
+            "C": "(\"emotional intelligence\") NOT (\"empathy\" OR \"empathic\") NOT (\"bullying\" AND \"peer aggression\")",
+            "D": "(\"emotional intelligence\") AND (\"empathy\" AND \"empathic\") AND (\"bullying\" OR \"peer aggression\")"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-18",
+        "num": 18,
+        "question": "¿Qué variables son las que están detrás de las variables independientes, varíal al mismo tiempo que ellas y pueden influir sobre la variable dependiente en el mismo sentido que la variable independiente?",
+        "options": {
+            "A": "Las variables enmascaradas",
+            "B": "Las variables controladas",
+            "C": "Las variables aletorias",
+            "D": "Ninguna es correcta"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-19",
+        "num": 19,
+        "question": "La perspectiva holística es característica del enfoque…",
+        "options": {
+            "A": "Mixto",
+            "B": "Cualitativo",
+            "C": "Cuantitativo",
+            "D": "Ninguna de las respuestas es correcta"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-2-20",
+        "num": 20,
+        "question": "La mejora en el rendimiento académico se hipotetiza que está relacionada con el uso de tecnologías en los estudiantes de BICE. ¿Cuál es la variable dependiente de nuestro ejemplo?",
+        "options": {
+            "A": "La mejora en el rendimiento académico",
+            "B": "El uso de tecnologías",
+            "C": "El estudiantado de BICE",
+            "D": "El nivel de aprendizaje de los estudiantes"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    }
+]

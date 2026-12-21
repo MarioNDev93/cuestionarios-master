@@ -1,0 +1,362 @@
+[
+    {
+        "id": "BICE-repaso-1-01",
+        "num": 1,
+        "question": "Cuando un investigador busca datos que vayan en contra de su hipótesis, ¿qué estrategia de contrastación está utilizando?",
+        "options": {
+            "A": "La verificación",
+            "B": "La falsación",
+            "C": "La confirmación"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-02",
+        "num": 2,
+        "question": "Durante el proceso de generar la pregunta de investigación, si esta se expresa con un adecuado uso del lenguaje específico de la materia, sin expresar errores populares, ¿en qué nivel del proceso estamos?",
+        "options": {
+            "A": "Nivel básico",
+            "B": "Nivel avanzado",
+            "C": "Nivel experto"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-03",
+        "num": 3,
+        "question": "¿Cuál es la diferencia entre la hipótesis nula y la hipótesis alternativa?",
+        "options": {
+            "A": "Que la hipótesis nula sirve para refutar la hipótesis de investigación y la hipótesis alternativa expresa lo que generalmente el investigador espera encontrar",
+            "B": "Que la hipótesis alternativa expresa que no hay efecto o relación entre las variables de estudio y la hipótesis nula que sí hay efecto",
+            "C": "Que la hipótesis alternativa sirve para expresar lo que generalmente el investigador espera encontrar y la hipótesis nula para expresar lo que generalmente no se espera encontrar"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-04",
+        "num": 4,
+        "question": "En la siguiente pregunta de investigación, según las preguntas PICO, ¿cuál es la intervención?: ¿En estudiantes de secundaria, se asocia el uso de los juegos de gamificación con un mayor rendimiento académico?",
+        "options": {
+            "A": "Estudiantes de secundaria",
+            "B": "Rendimiento académico",
+            "C": "Uso de los juegos de gamificación"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-05",
+        "num": 5,
+        "question": "Las hipótesis deben cumplir una serie de características ¿Cuál de las siguientes es FALSA?",
+        "options": {
+            "A": "Deben referirse a situaciones abstractas",
+            "B": "Los términos o variables que contiene su enunciado deben ser comprensibles, precisas y concretas",
+            "C": "La relación expresada en la hipótesis debe ser verosímil"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-06",
+        "num": 6,
+        "question": "La selección de los individuos en una investigación debe cumplir tres requisitos. ¿A qué hace referencia la accesibilidad?",
+        "options": {
+            "A": "A que los participantes deben parecerse a los demás individuos de la población objeto de estudio",
+            "B": "A que los participantes sean adecuados en relación con la naturaleza de los fenómenos que se van a estudiar",
+            "C": "A la importancia de considerar las limitaciones espacio-temporales de la investigación"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-07",
+        "num": 7,
+        "question": "El muestreo por conveniencia ¿qué tipo de muestreo es?",
+        "options": {
+            "A": "Muestreo probabilístico",
+            "B": "Muestreo no probabilístico",
+            "C": "Muestreo semi-probabilístico"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-08",
+        "num": 8,
+        "question": "En relación con los principios básicos de la investigación ética, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+        "options": {
+            "A": "Los participantes no tienen necesariamente el derecho de conocer el propósito de la investigación, aunque sí debemos decir cómo se usarán, se citarán y se almacenarán los datos generados. Además, podemos ser parcialmente honestos a la hora de reportar los hallazgos y métodos",
+            "B": "Los participantes tienen el derecho de conocer el propósito de la investigación y de qué modo van a implicarse, pero no necesariamente tenemos que decir cómo se usarán, se citarán y se almacenarán los datos generados. Además, debemos ser honestos a la hora de reportar los hallazgos y métodos.",
+            "C": "Los participantes tienen el derecho de conocer el propósito de la investigación, de qué modo van a implicarse y cómo se usarán, se citarán y se almacenarán los datos generados. Además, debemos ser honestos a la hora de reportar los hallazgos y métodos."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-09",
+        "num": 9,
+        "question": "En el siguiente ejemplo, ¿cuál es la variable dependiente?: El aumento en la ansiedad académica se hipotetiza que está relacionada con el uso de manuales de estudio en los estudiantes de secundaria.",
+        "options": {
+            "A": "La ansiedad académica",
+            "B": "El uso de manuales de estudio",
+            "C": "Los estudiantes de secundaria"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-10",
+        "num": 10,
+        "question": "En una investigación preguntamos a los participantes por su estado civil ¿De qué tipo de variable se trata?",
+        "options": {
+            "A": "Una variable cualitativa",
+            "B": "Una variable cuasicuantitativa",
+            "C": "Una variable cuantitativa"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-11",
+        "num": 11,
+        "question": "¿Con qué tipo de escala mediremos la temperatura en grados Celsius?",
+        "options": {
+            "A": "Con una escala de medida ordinal",
+            "B": "Con una escala de medida de intervalos",
+            "C": "Con una escala de medida de razón"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-12",
+        "num": 12,
+        "question": "Cuando una variable es medida con una escala de tipo intervalo, ¿qué tipo de variable hemos medido?",
+        "options": {
+            "A": "Una variable cualitativa",
+            "B": "Una variable cuasicuantitativa",
+            "C": "Una variable cuantitativa"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-13",
+        "num": 13,
+        "question": "Hay un tipo de variables que se pueden clasificar en variables discretas y continuas, ¿de qué variables se trata?",
+        "options": {
+            "A": "De las variables cualitativas",
+            "B": "De las variables cuasicuantitativas",
+            "C": "De las variables cuantitativas"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-14",
+        "num": 14,
+        "question": "Cuando evaluamos si un instrumento cumple con la función para la cual fue diseñado, ¿qué tipo de validez se está analizando?",
+        "options": {
+            "A": "La validez aparente",
+            "B": "La validez de contenido",
+            "C": "La validez de constructo"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-15",
+        "num": 15,
+        "question": "Cuando evaluamos el grado de consistencia del registro a lo largo del tiempo, aplicando el mismo procedimiento de evaluación, ¿qué tipo de fiabilidad se está analizando?",
+        "options": {
+            "A": "La estabilidad temporal",
+            "B": "La consistencia interna",
+            "C": "El acuerdo interjueces"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-16",
+        "num": 16,
+        "question": "Cuando hablamos de propiedades psicométricas de un instrumento, ¿a qué nos referimos con fiabilidad?",
+        "options": {
+            "A": "Se refiere a la consistencia de un test psicométrico, es decir, la capacidad de un instrumento para producir resultados estables y coherentes a lo largo del tiempo, en diferentes grupos si las condiciones medidas no han cambiado",
+            "B": "Se refiere a la exactitud con la que un test mide lo que pretende medir, es decir, si realmente captura el constructo que está diseñado para evaluar",
+            "C": "Ambas opciones son correctas"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-17",
+        "num": 17,
+        "question": "Un tipo de investigación que recopila y analiza de manera comprensiva todas las investigaciones disponibles sobre una pregunta específica, siguiendo una metodología clara, reproducible y explícita, ¿de qué tipo de investigación se trata?",
+        "options": {
+            "A": "De una revisión narrativa",
+            "B": "De una revisión sistemática",
+            "C": "De una revisión bibliográfica"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-18",
+        "num": 18,
+        "question": "En una búsqueda en bases de datos bibliográficas, ¿qué finalidad tiene emplear términos truncados?",
+        "options": {
+            "A": "Hacer una búsqueda más reducida y específica",
+            "B": "Hacer una búsqueda incluyendo sinónimos de los descriptores",
+            "C": "Hacer una búsqueda más amplia y sensible"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-19",
+        "num": 19,
+        "question": "¿Para qué sirve el histograma?",
+        "options": {
+            "A": "Para la representación visual de las relaciones entre dos variables",
+            "B": "Para la representación visual de la distribución de frecuencia de un conjunto de datos numéricos",
+            "C": "Para la representación visual de la media y la desviación estándar para cada variable"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-20",
+        "num": 20,
+        "question": "De los siguientes estadísticos, ¿cuál nos permite obtener información sobre la tendencia central de los datos?",
+        "options": {
+            "A": "La mediana y la moda",
+            "B": "La desviación típica y la varianza",
+            "C": "La asimetría y la curtosis"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-21",
+        "num": 21,
+        "question": "¿Qué tipo de información proporcionan las tablas de contingencias?",
+        "options": {
+            "A": "Proporcionan un formato simple para presentar y analizar la frecuencia con la que ocurren combinaciones de categorías entre variables continuas",
+            "B": "Proporcionan un formato simple para presentar y analizar la media de las puntuaciones de dos o más variables categóricas",
+            "C": "Proporcionan un formato simple para presentar y analizar la frecuencia con la que ocurren combinaciones de categorías entre dos o más variables categóricas."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-22",
+        "num": 22,
+        "question": "Cuando el valor del coeficiente V de Cramer es 0, ¿qué indica?",
+        "options": {
+            "A": "Ausencia total de asociación entre dos variables",
+            "B": "Asociación perfecta entre dos variables",
+            "C": "El coeficiente V de Cramer no indica asociación entre variables"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-23",
+        "num": 23,
+        "question": "Cuando obtenemos un valor de Coeficiente de Phi = -0.90 ¿qué indica?",
+        "options": {
+            "A": "Una asociación negativa casi perfecta",
+            "B": "Ausencia de asociación",
+            "C": "Una asociación positiva casi perfecta"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-24",
+        "num": 24,
+        "question": "Al analizar las diferencias de sexo en la variable “cheating”, obtenemos un valor de - 0.81 en la prueba de t-Student, con un valor de p de 0.15, ¿Como debemos interpretar estos resultados?",
+        "options": {
+            "A": "Que se han hallado diferencias estadísticamente significativas entre los dos grupos de estudio",
+            "B": "Que no se han hallado diferencias estadísticamente significativas entre los dos grupos de estudio",
+            "C": "Que se han hallado diferencias estadísticamente significativas entre los dos grupos de estudio, aunque negativas."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-25",
+        "num": 25,
+        "question": "Si obtenemos un valor de correlación de Pearson de 0.55 con una p menor a 0.05 ¿como debemos interpretar estos resultados?",
+        "options": {
+            "A": "Que hay asociación significativa y positiva entre las variables",
+            "B": "Que hay una asociación positiva entre las variables, aunque no significativa",
+            "C": "Que no hay una asociación significativa entre las variables puesto que el valor obtenido no alcanza el 0.80"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-26",
+        "num": 26,
+        "question": "Si al realizar un análisis de correlación obtenemos una r=0.3, ¿qué tamaño del efecto se ha obtenido? Es decir, ¿cuál es la magnitud de la relación entre las dos variables?",
+        "options": {
+            "A": "Se ha obtenido un tamaño del efecto pequeño",
+            "B": "Se ha obtenido un tamaño del efecto mediano",
+            "C": "Se ha obtenido un tamaño del efecto grande"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-27",
+        "num": 27,
+        "question": "¿Cuál es la diferencia entre el coeficiente de correlación de Pearson y el coeficiente de correlación de Spearman?",
+        "options": {
+            "A": "Que el coeficiente de correlación de Spearman es particularmente útil cuando los datos no cumplen con los supuestos necesarios para el coeficiente de correlación de Pearson, como la distribución normal de las variables o la linealidad de la relación.",
+            "B": "Que el coeficiente de correlación de Pearson es particularmente útil cuando los datos no cumplen con los supuestos necesarios para el coeficiente de correlación de Spearman, como la distribución normal de las variables o la linealidad de la relación",
+            "C": "No hay diferencias entre estos coeficientes"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-28",
+        "num": 28,
+        "question": "Cuando estamos redactando nuestro informe de investigación, ¿en qué apartado debemos describir a los participantes?",
+        "options": {
+            "A": "En la introducción, cuando especificamos nuestros objetivos",
+            "B": "En el método",
+            "C": "En los resultados"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-29",
+        "num": 29,
+        "question": "Cuando estamos describiendo los instrumentos empleados en nuestro informe de investigación, ¿qué información debemos reportar?",
+        "options": {
+            "A": "Debemos reportar la versión original de la escala empleada",
+            "B": "Debemos reportar la adaptación al español de la escala empleada",
+            "C": "Ambas son correctas"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-1-30",
+        "num": 30,
+        "question": "¿Qué tiempo verbal se debe usar cuando redactamos el apartado del método en nuestro informe de investigación?",
+        "options": {
+            "A": "El pasado",
+            "B": "El presente",
+            "C": "El futuro"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    }
+]

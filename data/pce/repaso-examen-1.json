@@ -1,0 +1,362 @@
+[
+    {
+        "id": "PCE-repaso-1-01",
+        "num": 1,
+        "question": "De la siguiente normativa, ¿cuál no tiene nada que ver con Sistemas de orientación y asesoramiento psicopedagógico?",
+        "options": {
+            "A": "Decreto 104/2018, de 27 de julio, del Consell.",
+            "B": "Decreto 122/2001, de 10 de julio, del Govern Valencia.",
+            "C": "Decreto 72/2021, de 21 de mayo, del Consell."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-02",
+        "num": 2,
+        "question": "En la estructura del sistema de orientación en la Comunidad Valenciana, ¿cuál de los siguientes servicios no forma parte de dicha estructura?",
+        "options": {
+            "A": "Equipos de Orientación Educativa y Psicopedagógica (EOEPs).",
+            "B": "Departamentos de Orientación Educativa y Profesional (DOEPs).",
+            "C": "Equipos de Orientación Educativa (EOEs)."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-03",
+        "num": 3,
+        "question": "El servicio que se encarga de coordinar el resto de servicios de orientación de un territorio concreto que agrupa Centros de Educación Infantil y Primaria e Institutos de Educación Secundaria, se denomina:",
+        "options": {
+            "A": "Agrupación de Orientación de la comarca (AOC).",
+            "B": "Agrupación de Orientación de Zona (AOZ).",
+            "C": "Equipos de Orientación Educativa de Zona (EOZ)."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-04",
+        "num": 4,
+        "question": "Los servicios de orientación que se encargan de asesorar a los centros de forma externa sobre distintos perfiles de alumnado con NEE son:",
+        "options": {
+            "A": "Departamentos de Orientación Educativa y Profesional (DOEPs).",
+            "B": "Agrupaciones de Orientación de Zona (AOZ).",
+            "C": "Unidades Especializadas de Orientación (UEO)."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-05",
+        "num": 5,
+        "question": "De las siguientes líneas estratégicas, ¿cuál no corresponde a las marcadas para el sistema de orientación?",
+        "options": {
+            "A": "Línea estratégica: igualdad, convivencia y bienestar emocional.",
+            "B": "Línea estratégica: innovación y calidad.",
+            "C": "Línea estratégica: transición y acogida."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-06",
+        "num": 6,
+        "question": "De los 5 elementos clave para la gestión del aula expuestos en el tema 4, ¿cuál de los siguientes no aparece como fundamental?",
+        "options": {
+            "A": "El tiempo.",
+            "B": "La organización del centro.",
+            "C": "La materia."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-07",
+        "num": 7,
+        "question": "Entre las estrategias de recogida de información del aula, las más importantes son:",
+        "options": {
+            "A": "Comisión de Coordinación Pedagógica, expedientes, cuestionarios, entrevistas, reuniones.",
+            "B": "Observación, expedientes, cuestionarios, entrevistas, reuniones, claustro.",
+            "C": "Observación, expedientes, cuestionarios, entrevistas, reuniones, sociograma."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-08",
+        "num": 8,
+        "question": "Entre las estrategias de recogida de información de la familia, las más importantes son:",
+        "options": {
+            "A": "Expedientes judiciales, entrevistas, reuniones.",
+            "B": "Sociograma, expedientes, entrevistas, reuniones, órdenes.",
+            "C": "Expedientes, cuestionarios, entrevistas, sector productivo, reuniones."
+        },
+        "correct": "C",
+        "justification": "Respuesta no identificada en el examen"
+    },
+    {
+        "id": "PCE-repaso-1-09",
+        "num": 9,
+        "question": "Entre los organismos con los que los centros deben relacionarse principalmente para la coordinación externa con el entorno, elija aquella opción que mejor recoja las principales instituciones:",
+        "options": {
+            "A": "CEFIREs, inspección educativa, partidos políticos.",
+            "B": "Ayuntamientos, Servicios sociales, empresas, USMIA, otros centros.",
+            "C": "Diputaciones provinciales, Asociaciones alumnado NEAE, instituciones financieras."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-10",
+        "num": 10,
+        "question": "Señale la afirmación que mejor recoja la actual perspectiva de análisis de contextos escolares:",
+        "options": {
+            "A": "El paradigma desde el que partimos es el de la Teoría general de sistemas aislados.",
+            "B": "Los contextos escolares son tan complejos que todavía no hemos encontrado una teoría válida.",
+            "C": "El paradigma desde el que partimos es el de la Teoría general de sistemas."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-11",
+        "num": 11,
+        "question": "La comunicación paraverbal en contextos educativos...",
+        "options": {
+            "A": "Tiene la doble función de mejorar la comprensión del lenguaje verbal y expresar opiniones personales.",
+            "B": "Tiene la doble función de mejorar la comprensión del lenguaje verbal y favorecer la manifestación de sentimientos.",
+            "C": "Tiene una función principal que es emocionar a la persona que escucha la clase."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-12",
+        "num": 12,
+        "question": "Las expresiones faciales, los gestos con manos y brazos, la postura corporal y los desplazamientos son elementos principalmente relacionados con:",
+        "options": {
+            "A": "El lenguaje verbal.",
+            "B": "El lenguaje gráfico.",
+            "C": "El lenguaje no verbal."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-13",
+        "num": 13,
+        "question": "La lección magistral...",
+        "options": {
+            "A": "Es una metodología innovadora.",
+            "B": "Siempre es participativa.",
+            "C": "Solo es participativa si existe interacción bidireccional real con el alumnado."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-14",
+        "num": 14,
+        "question": "El trabajo colaborativo es lo mismo que el trabajo cooperativo:",
+        "options": {
+            "A": "Verdadero.",
+            "B": "Falso.",
+            "C": "El colaborativo está estructurado y definido como metodología activa y el cooperativo no."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-15",
+        "num": 15,
+        "question": "Entre los Modelos educativos y métodos de enseñanza, el aprendizaje servicio se define como...",
+        "options": {
+            "A": "Una metodología dirigida a mejorar la comunidad.",
+            "B": "Una metodología que parte de los intereses del alumnado.",
+            "C": "Las dos son correctas."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-16",
+        "num": 16,
+        "question": "En todos los procedimientos y las decisiones que afecten al alumnado, se garantizará su derecho a ser escuchado, oído e informado.",
+        "options": {
+            "A": "En la mayoría de los casos esta expresión es correcta, pero existen excepciones.",
+            "B": "En la mayoría de los casos esta expresión es correcta, excepto para alumnado con NEE.",
+            "C": "Esta premisa no tiene excepciones y siempre se debe cumplir."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-17",
+        "num": 17,
+        "question": "ITACA. WEBFAMILIA:",
+        "options": {
+            "A": "Es la web oficial para familias, con un apartado de preguntas frecuentes.",
+            "B": "Es la plataforma para docentes y alumnado para gestionar tareas.",
+            "C": "Permite ver notas, faltas y recibir mensajes de docentes."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-18",
+        "num": 18,
+        "question": "La tutoría como función docente:",
+        "options": {
+            "A": "Es una competencia exclusiva del tutor/a.",
+            "B": "Puede ser desarrollada por otros docentes que intervienen con el grupo.",
+            "C": "Todos los docentes deben ser tutores obligatoriamente."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-19",
+        "num": 19,
+        "question": "Según la normativa vigente, serán relevantes las actuaciones de orientación académica y profesional siguientes:",
+        "options": {
+            "A": "Conocimiento del entorno socioeconómico, movilidad y progreso en itinerarios formativos.",
+            "B": "Coordinación con Unidades Especializadas para diagnóstico.",
+            "C": "Implicación de padres mediante certificados de autorización."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-20",
+        "num": 20,
+        "question": "El consejo orientador en la Comunidad Valenciana...",
+        "options": {
+            "A": "Debe entregarse a todo el alumnado al finalizar cada curso de la ESO.",
+            "B": "Puede entregarse según la situación del alumno.",
+            "C": "Debe entregarse al finalizar la ESO y Bachillerato."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-21",
+        "num": 21,
+        "question": "¿Qué elementos curriculares establece la Ley Orgánica 3/2020 de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación?",
+        "options": {
+            "A": "Objetivos, contenidos, competencias clave, competencias específicas, criterios de evaluación, saberes básicos.",
+            "B": "Objetivos, competencias clave, competencias específicas, criterios de evaluación, saberes básicos.",
+            "C": "Objetivos, contenidos, competencias clave, competencias específicas, criterios de evaluación."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-22",
+        "num": 22,
+        "question": "¿Cuáles son los órganos de gobierno colegiados en un centro educativo?",
+        "options": {
+            "A": "COCOPE, departamentos, equipos educativos.",
+            "B": "Dirección, jefatura de estudios, secretario (puede haber también vicedirección, jefatura de estudios de FP y vicesecretario).",
+            "C": "Claustro y consejo escolar."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-23",
+        "num": 23,
+        "question": "Señala la opción correcta respecto a las necesidades que presenta el alumnado con necesidad específica de apoyo educativo (ACNEAE), atendiendo a lo establecido en el artículo 71 de la Ley Orgánica 2/2006 (LOE) modificada por la Ley Orgánica 3/2020 (LOMLOE):",
+        "options": {
+            "A": "Necesidades educativas especiales, retraso madurativo, trastornos del desarrollo del lenguaje y la comunicación, trastornos de atención o de aprendizaje, desconocimiento grave de la lengua de aprendizaje, situación de vulnerabilidad socioeducativa, altas capacidades intelectuales, incorporación tardía al sistema educativo.",
+            "B": "Necesidades educativas especiales, retraso madurativo, trastornos del desarrollo del lenguaje y la comunicación, y trastornos de atención o de aprendizaje.",
+            "C": "Necesidades educativas especiales, retraso madurativo, trastornos del desarrollo del lenguaje y la comunicación, trastornos de atención o de aprendizaje, desconocimiento grave de la lengua de aprendizaje y situación de vulnerabilidad socioeducativa."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-24",
+        "num": 24,
+        "question": "Las medidas de carácter ordinario o con medios comunes incluyen:",
+        "options": {
+            "A": "La eliminación de los obstáculos que dificultan el desplazamiento o el acceso físico.",
+            "B": "Provisión de sistemas aumentativos o alternativos de comunicación.",
+            "C": "Productos de apoyo."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-25",
+        "num": 25,
+        "question": "Señala la opción correcta. Un programa de diversificación curricular supone:",
+        "options": {
+            "A": "El establecimiento de medidas organizativas diferenciadas que afectan a los espacios y el tiempo.",
+            "B": "Se modifica y adapta el currículo desde tercer curso de educación secundaria obligatoria.",
+            "C": "Ampliación o enriquecimiento de los objetivos y contenidos."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-26",
+        "num": 26,
+        "question": "El nivel de respuesta educativa Nivel I es:",
+        "options": {
+            "A": "Son las medidas que se tienen que tomar en aspectos como la planificación, la gestión del centro y la organización de los apoyos.",
+            "B": "Medidas para un grupo-clase que implican apoyos ordinarios.",
+            "C": "Actividades de enriquecimiento o refuerzo."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-27",
+        "num": 27,
+        "question": "El Nivel IV de respuesta hace referencia a:",
+        "options": {
+            "A": "Adaptaciones de acceso que requieren materiales singulares, personal especializado o medidas organizativas extraordinarias.",
+            "B": "Flexibilización de la escolarización.",
+            "C": "Todas son correctas."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-28",
+        "num": 28,
+        "question": "Señala la opción correcta. La claridad emocional según Mayer y Salovey (1990) hace referencia a:",
+        "options": {
+            "A": "Habilidad de comprensión emocional.",
+            "B": "Habilidad de facilitación emocional.",
+            "C": "Habilidad de percepción emocional."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-29",
+        "num": 29,
+        "question": "Señala la opción correcta respecto al papel del profesor en el clima del aula:",
+        "options": {
+            "A": "La baja inteligencia emocional en el docente aumenta la probabilidad de incidentes violentos en el aula.",
+            "B": "El maltrato docente-estudiante favorece el acoso entre pares.",
+            "C": "Todas son correctas."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-1-30",
+        "num": 30,
+        "question": "Señala la opción que corresponde a la definición de emoción:",
+        "options": {
+            "A": "Reacción psicofisiológica.",
+            "B": "De larga duración.",
+            "C": "Incluye evaluaciones conscientes de lo sentido."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    }
+]
