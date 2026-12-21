@@ -1,0 +1,132 @@
+[
+    {
+        "id": "SFE-repaso-2-01",
+        "num": 1,
+        "question": "La idea de que la Sociología de la educación es un área de conocimiento que se debe formar a través de la ciencia, debido a que la educación es un hecho social y puede ser abordado científicamente, representa la idea de:",
+        "options": {
+            "A": "Max Weber",
+            "B": "Émile Durkheim",
+            "C": "Thorstein Veblen",
+            "D": "Sigmud Freud"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-02",
+        "num": 2,
+        "question": "Algunos de los beneficios de la profesión docente según Lortie serían los siguientes:",
+        "options": {
+            "A": "Los beneficios materiales y la permanencia en la misma institución.",
+            "B": "Los programas de movilidad.",
+            "C": "La motivación intrínseca.",
+            "D": "No hay ningún beneficio"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-03",
+        "num": 3,
+        "question": "¿Qué fase de socialización aborda procesos donde la persona adulta relativiza o ignora significados aprendidos en etapas anteriores de socialización?",
+        "options": {
+            "A": "Primaria",
+            "B": "Secundaria",
+            "C": "Terciaria",
+            "D": "No corresponde a ninguna etapa"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-04",
+        "num": 4,
+        "question": "Durkheim dividía las sociedades en las siguientes categorías:",
+        "options": {
+            "A": "Tradicionales y modernas o complejas",
+            "B": "Tradicionales y simples",
+            "C": "Simples y compuestas",
+            "D": "Cohesionadas y separadas"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-05",
+        "num": 5,
+        "question": "Ante un conflicto con el profesorado, el padre y madre del estudiante no intervienen ni preguntan qué ocurrió, asumiendo que “se resolverá solo”. ¿Qué estilo educativo representa esta actuación?",
+        "options": {
+            "A": "Democrático",
+            "B": "Negligente",
+            "C": "Permisivo",
+            "D": "Autoritario"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-06",
+        "num": 6,
+        "question": "Respecto a la diversidad cultural, podemos decir que:",
+        "options": {
+            "A": "En una misma cultura, únicamente encontramos homogeneidad de prácticas",
+            "B": "En una misma cultura, encontramos homogeneidad y heterogeneidad de prácticas.",
+            "C": "No implica diversidad de prácticas",
+            "D": "Implica seis tipos de prácticas"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-07",
+        "num": 7,
+        "question": "Respecto al concepto de familia:",
+        "options": {
+            "A": "Representa el primer punto de encuentro social de la persona",
+            "B": "Es la segunda institución social en orden de importancia",
+            "C": "Después de los iguales, sería el siguiente punto donde el niño aprende a comportarse socialmente",
+            "D": "Su existencia está en proceso de extinción"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-08",
+        "num": 8,
+        "question": "¿En qué siglo aparecen los primeros escritos sobre sociología de la familia?",
+        "options": {
+            "A": "Siglo XX",
+            "B": "Siglo XVIII",
+            "C": "Siglo XIX",
+            "D": "Siglo XVII"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-09",
+        "num": 9,
+        "question": "Área y Pessoa (2012) destacan cinco dimensiones vinculadas a la competencia informacional y digital que todo estudiante debería desarrollar: “asumir e interiorizar actitudes y valores éticos sobre la información y la comunicación” pertenece a la dimensión:",
+        "options": {
+            "A": "Cognitiva",
+            "B": "Emocional",
+            "C": "Axiológica",
+            "D": "Pragmática"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "SFE-repaso-2-10",
+        "num": 10,
+        "question": "La identificación y discriminación de conductas socialmente deseables, de necesidades, preferencias, gustos y deseos en uno mismo y en los demás, y la habilidad de resolución de problemas mediante el uso de pensamiento alternativo, y relacional, son un ejemplo de habilidades:",
+        "options": {
+            "A": "Instrumentales",
+            "B": "Cognitivas",
+            "C": "Emocionales",
+            "D": "Innatas"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    }
+]

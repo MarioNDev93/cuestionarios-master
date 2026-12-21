@@ -1,0 +1,182 @@
+[
+    {
+        "id": "TICS-repaso-2-01",
+        "num": 1,
+        "question": "En regulación con las herramientas de gamificación, ¿cuál de las siguientes afirmaciones es FALSA?",
+        "options": {
+            "A": "Kahoot! Permite crear cuestionarios como si de un concurso se tratase",
+            "B": "Blooket no combina cuestionarios y juegos de azar",
+            "C": "Socrative proporciona retroalimentación inmediata a través de encuesta y cuestionarios interactivos"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-02",
+        "num": 2,
+        "question": "En relación con los formularios para evaluar online, ¿qué afirmación es incorrecta?",
+        "options": {
+            "A": "Los formularios online no permiten la personalización sin necesidad de codificar",
+            "B": "Typeform es una alternativa a Google Forms",
+            "C": "La mayoría de herramientas no permiten generar resultados inmediatos"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-03",
+        "num": 3,
+        "question": "¿Cuál de las siguientes NO es una tecnología asociada al aula inmersiva?",
+        "options": {
+            "A": "Realidad Virtual (RV)",
+            "B": "Realidad Aumentada (RA)",
+            "C": "Realidad Disminuida (RD)"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-04",
+        "num": 4,
+        "question": "¿Cuál de las siguientes herramientas NO se menciona para la edición de imágenes en el contexto educativo?",
+        "options": {
+            "A": "GIMP",
+            "B": "Adobe Photoshop",
+            "C": "Microsoft Excel"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-05",
+        "num": 5,
+        "question": "¿Qué NO es un beneficio potencial de la utilización de tutores virtuales basados en IA en la educación?",
+        "options": {
+            "A": "Los tutores virtuales pueden estar disponibles 24/7 para asistir a los estudiantes",
+            "B": "Los tutores virtuales basados en IA pueden reemplazar completamente la interacción humana en el proceso de aprendizaje",
+            "C": "Los tutores virtuales pueden ofrecer un aprendizaje personalizado y adaptativo"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-06",
+        "num": 6,
+        "question": "En relación con las suites ofimáticas, ¿cuál de estas afirmaciones es FALSA?",
+        "options": {
+            "A": "OpenOffice y LibreOffice no permiten la edición de documentos en formatos estándares",
+            "B": "Google Workspace y Microsoft Office 365 ofrecen servicios tanto en la nube como aplicaciones de escritorio",
+            "C": "Las suites ofimáticas incluyen procesadores de texto, hojas de cálculo y gestores de presentaciones"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-07",
+        "num": 7,
+        "question": "Respecto a las plataformas de blogs, ¿cuál de las siguientes afirmaciones es INCORRECTA?",
+        "options": {
+            "A": "WordPress es exclusivamente para blogs y no se puede utilizar para crear sitios web",
+            "B": "Blogger es una plataforma sencilla ofrecida por Google",
+            "C": "Medium enfoca en la calidad del contenido más que en el alcance en masas"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-08",
+        "num": 8,
+        "question": "En el contexto del almacenamiento en la nube, ¿cuál de las siguientes opciones NO es un servicio conocido?",
+        "options": {
+            "A": "Google Drive",
+            "B": "Microsoft OneDrive",
+            "C": "Adobe Cloud Storage"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-09",
+        "num": 9,
+        "question": "Genially se destaca por ofrecer:",
+        "options": {
+            "A": "Creación de contenido interactivo y visual como documentos y presentaciones",
+            "B": "Funciones avanzadas de modelado 3D para arquitectos",
+            "C": "Herramientas exclusivas para la edición de video profesional"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-10",
+        "num": 10,
+        "question": "Loom es útil en la educación porque permite:",
+        "options": {
+            "A": "Crear y compartir grabaciones de pantalla y videos de forma sencilla",
+            "B": "Desarrollar complejas simulaciones de inteligencia artificial",
+            "C": "Ejecutar análisis estadísticos avanzados en datos educativos"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-11",
+        "num": 11,
+        "question": "Powtoon se utiliza para:",
+        "options": {
+            "A": "Crear contenido visual animado sin necesidad de habilidades avanzadas en animación",
+            "B": "Programar aplicaciones móviles educativas",
+            "C": "Realizar ediciones de audio en formato profesional"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-12",
+        "num": 12,
+        "question": "¿Cuál de las siguientes herramientas NO es recomendada para la edición avanzada de imágenes en el contexto educativo?",
+        "options": {
+            "A": "GIMP",
+            "B": "Adobe Photoshop",
+            "C": "Microsoft Paint"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-13",
+        "num": 13,
+        "question": "¿Cuál de las siguientes herramientas NO se mencionan como un ejemplo de IA en la docencia?",
+        "options": {
+            "A": "AI Course Creator",
+            "B": "ZeroGPT",
+            "C": "RapidMinder"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-14",
+        "num": 14,
+        "question": "¿Cuál de las siguientes opciones NO es una herramienta de visualización de la información mencionada?",
+        "options": {
+            "A": "Google Charts",
+            "B": "Adobe Illustrator",
+            "C": "Microsoft Excel"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-2-15",
+        "num": 15,
+        "question": "Referente a la metodología Flipped Classroom, ¿cuál de las siguientes afirmaciones es FALSA?",
+        "options": {
+            "A": "Promueve la autonomía del estudiante al permitirle estudiar el material teórico en casa",
+            "B": "Requiere que el profesorado invierta menos tiempo en preparación que en un aula tradicional",
+            "C": "Utiliza el tiempo de clase para realizar actividades participativas y colaborativas"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    }
+]

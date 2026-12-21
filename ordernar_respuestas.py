@@ -23,6 +23,7 @@ import re
 import sys
 
 LETRAS = ["A", "B", "C", "D"]
+# LETRAS = ["A", "B", "C"]
 MAX_SEGUIDAS = 2  # máximo de letras iguales consecutivas
 
 # Opciones o justificaciones que dependen de la posición/letra

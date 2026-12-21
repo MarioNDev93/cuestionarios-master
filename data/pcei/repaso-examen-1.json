@@ -1,0 +1,782 @@
+[
+    {
+        "id": "PCEI-repaso-1-01",
+        "num": 1,
+        "question": "¿Cuál de las siguientes afirmaciones describe mejor la relación entre resultados de aprendizaje (RA), criterios de evaluación (CE) y actividades?",
+        "options": {
+            "A": "Las actividades determinan los RA y luego se ajustan los CE.",
+            "B": "Los RA y CE deben diseñarse en función del estilo personal del docente.",
+            "C": "Las actividades deben diseñarse para generar evidencias que permitan valorar los CE asociados a cada RA.",
+            "D": "Los CE se adaptan a las actividades creadas por el profesor."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-02",
+        "num": 2,
+        "question": "¿Qué característica convierte al DUA en un marco imprescindible para la planificación en FP?",
+        "options": {
+            "A": "Permite diseñar UDs muy rígidas.",
+            "B": "Obliga a duplicar materiales para cada alumno.",
+            "C": "Previene barreras desde el diseño, ofreciendo múltiples formas de representación, acción y motivación.",
+            "D": "Introduce barreras intencionadas para medir resiliencia."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-03",
+        "num": 3,
+        "question": "Cuando la programación destaca que la metodología debe ser “situada”, ¿qué implica en FP?",
+        "options": {
+            "A": "El uso preferente de libros de texto.",
+            "B": "Diseñar experiencias vinculadas a contextos profesionales reales o simulados.",
+            "C": "Evitar actividades prácticas para centrarse en teoría consolidada.",
+            "D": "Reducir la participación del alumnado."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-04",
+        "num": 4,
+        "question": "¿Cuál es el error más grave al diseñar contenidos curriculares en una PD?",
+        "options": {
+            "A": "Convertirlos en listados enciclopédicos desvinculados de la práctica profesional.",
+            "B": "Relacionarlos con los RA y la temporalización.",
+            "C": "Mantenerlos según el currículo oficial.",
+            "D": "Agruparlos por bloques temáticos."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-05",
+        "num": 5,
+        "question": "¿Qué función REAL cumple la justificación del módulo dentro de la programación?",
+        "options": {
+            "A": "Explicar únicamente por qué gusta al docente.",
+            "B": "Introducir contenidos transversales.",
+            "C": "Identificar los alumnos con dificultades.",
+            "D": "Alinear el módulo con el perfil profesional, la normativa y las necesidades del sector."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-06",
+        "num": 6,
+        "question": "¿Qué elemento asegura que las unidades didácticas no sean compartimentos estancos?",
+        "options": {
+            "A": "Un anexo con tareas de ampliación.",
+            "B": "La presencia de un hilo conductor profesionalizador que vincula todos los aprendizajes.",
+            "C": "El uso de actividades repetitivas.",
+            "D": "La presentación de contenidos exclusivamente teóricos."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-07",
+        "num": 7,
+        "question": "¿Cuál de los siguientes errores metodológicos contradice la orientación competencial de la FP?",
+        "options": {
+            "A": "Diseñar simulaciones de situaciones laborales.",
+            "B": "Priorizar exposiciones magistrales sin aplicación práctica.",
+            "C": "Trabajar mediante aprendizaje basado en proyectos.",
+            "D": "Planificar actividades con un propósito evaluable."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-08",
+        "num": 8,
+        "question": "¿Qué criterio permite diferenciar una medida de Nivel III de una adaptación significativa?",
+        "options": {
+            "A": "Las adaptaciones significativas alteran elementos esenciales del currículo; las de Nivel III no.",
+            "B": "Las medidas de Nivel III modifican los RA.",
+            "C": "Las medidas de Nivel III las dicta exclusivamente la inspección.",
+            "D": "Las adaptaciones significativas no requieren informes."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-09",
+        "num": 9,
+        "question": "¿Cuál es el rasgo más importante de la evaluación formativa?",
+        "options": {
+            "A": "Se realiza solo al inicio del módulo.",
+            "B": "Sustituye la evaluación final.",
+            "C": "Su función es regular el proceso de enseñanza y aprendizaje mediante feedback continuo.",
+            "D": "Sirve para asignar calificaciones numéricas."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-10",
+        "num": 10,
+        "question": "¿Por qué es incorrecto modificar los RA oficiales en una programación?",
+        "options": {
+            "A": "Porque la normativa prohíbe añadir actividades prácticas.",
+            "B": "Porque los RA garantizan la uniformidad mínima del título en todo el Estado.",
+            "C": "Porque limita la creatividad del docente.",
+            "D": "Porque los CE no tienen relación con ellos."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-11",
+        "num": 11,
+        "question": "¿Qué instrumento permite valorar mejor un desempeño competencial complejo?",
+        "options": {
+            "A": "Un test tipo verdadero/falso.",
+            "B": "Una rúbrica con niveles de logro alineados a los CE.",
+            "C": "Una prueba oral improvisada.",
+            "D": "Un formulario de autoevaluación sin criterios."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-12",
+        "num": 12,
+        "question": "¿Qué afirmación sobre la temporalización es pedagógicamente correcta?",
+        "options": {
+            "A": "Debe fijarse sin tener en cuenta periodos de FCT.",
+            "B": "Debe ser idéntica en todos los ciclos formativos.",
+            "C": "Permite reorganizar sesiones según el ritmo del grupo.",
+            "D": "No debe recoger horas por unidades didácticas."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-13",
+        "num": 13,
+        "question": "¿Qué caracteriza a una actividad verdaderamente competencial en FP?",
+        "options": {
+            "A": "Requiere memorización exacta de conceptos.",
+            "B": "No necesita estar vinculada a criterios de evaluación.",
+            "C": "Simula tareas profesionales generando evidencias evaluables.",
+            "D": "Es igual para todos los módulos."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-14",
+        "num": 14,
+        "question": "¿Cuál es el principal motivo para integrar contenidos transversales?",
+        "options": {
+            "A": "Rellenar horas.",
+            "B": "Justificar proyectos externos.",
+            "C": "Completar contenidos enciclopédicos.",
+            "D": "Responder a retos sociales actuales: igualdad, sostenibilidad, digitalización."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-15",
+        "num": 15,
+        "question": "¿Qué riesgo supone no aplicar evaluación inicial?",
+        "options": {
+            "A": "Tener demasiados instrumentos.",
+            "B": "Desconocer los saberes previos y ajustar mal la programación.",
+            "C": "Generar exceso de motivación.",
+            "D": "Aumentar las actividades cooperativas."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-16",
+        "num": 16,
+        "question": "La “unidad didáctica flexible” significa…",
+        "options": {
+            "A": "Adaptar el desarrollo de tareas al ritmo real sin perder coherencia con RA y CE.",
+            "B": "Modificar completamente el currículo según preferencias.",
+            "C": "No definir actividades concretas.",
+            "D": "Evitar tareas prácticas para poder improvisar."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-17",
+        "num": 17,
+        "question": "¿Qué principio metodológico NO es coherente con la FP actual?",
+        "options": {
+            "A": "Aprendizaje significativo.",
+            "B": "Aprendizaje basado en proyectos.",
+            "C": "Exposición magistral como único método.",
+            "D": "Aprendizaje cooperativo."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-18",
+        "num": 18,
+        "question": "¿Cuál es el propósito principal de la heteroevaluación entre docentes?",
+        "options": {
+            "A": "Criticar el trabajo ajeno.",
+            "B": "Revisar coherencia, metodología y evaluación de las programaciones del departamento.",
+            "C": "Reducir horas lectivas.",
+            "D": "Sustituir autoevaluación."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-19",
+        "num": 19,
+        "question": "La rúbrica debe relacionarse con…",
+        "options": {
+            "A": "Cada criterio de evaluación vinculado al RA.",
+            "B": "Preferencias del docente.",
+            "C": "Las actividades que menos trabajo generen.",
+            "D": "Los contenidos transversales exclusivamente."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-20",
+        "num": 20,
+        "question": "¿Qué efecto tendría eliminar el hilo conductor en una programación de FP?",
+        "options": {
+            "A": "Favorece la motivación.",
+            "B": "Aumenta la conexión con el entorno profesional.",
+            "C": "Facilita la evaluación.",
+            "D": "Fragmenta el aprendizaje y dificulta la coherencia entre UDs."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-21",
+        "num": 21,
+        "question": "¿Qué justifica mejor el uso de metodologías activas en FP?",
+        "options": {
+            "A": "Son tendencia y quedan bien en la programación.",
+            "B": "Reducen la carga docente.",
+            "C": "Permiten calificar sin instrumentos.",
+            "D": "Alinean teoría y práctica en situaciones profesionales, facilitando competencias."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-22",
+        "num": 22,
+        "question": "¿Cuál de estas prácticas estaría mal alineada con el Diseño Universal para el Aprendizaje?",
+        "options": {
+            "A": "Prohibir alternativas y exigir un único producto final para todos los alumnos.",
+            "B": "Permitir distintas formas de demostrar lo aprendido.",
+            "C": "Ofrecer formatos de contenido variados.",
+            "D": "Facilitar motivación con retos graduados."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-23",
+        "num": 23,
+        "question": "¿Qué elemento NO debe incluirse en una contextualización simulada?",
+        "options": {
+            "A": "Rasgos genéricos del centro.",
+            "B": "Características verosímiles del alumnado.",
+            "C": "Información inventada imposible de justificar.",
+            "D": "Entorno profesional del ciclo."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-24",
+        "num": 24,
+        "question": "¿Qué papel juega la evaluación de la enseñanza dentro de la PD?",
+        "options": {
+            "A": "Analizar la eficacia docente y generar propuestas de mejora.",
+            "B": "Valorar únicamente los errores del alumnado.",
+            "C": "Establecer sanciones.",
+            "D": "Reducir las actividades prácticas."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-25",
+        "num": 25,
+        "question": "¿Cuál es el fundamento de la mejora continua en FP?",
+        "options": {
+            "A": "La repetición exacta de la programación año tras año.",
+            "B": "El análisis de evidencias, indicadores e informes para ajustar la PD.",
+            "C": "Eliminar actividades prácticas para ahorrar tiempo.",
+            "D": "Usar únicamente metodologías innovadoras."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-26",
+        "num": 26,
+        "question": "¿Qué elemento caracteriza mejor la perspectiva inclusiva de la programación didáctica?",
+        "options": {
+            "A": "Introducir medidas que anticipan barreras y facilitan el acceso al currículo.",
+            "B": "Diseñar actividades idénticas para todos los estudiantes.",
+            "C": "Prohibir el uso de TIC para evitar distracciones.",
+            "D": "Evaluar únicamente mediante pruebas escritas."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-27",
+        "num": 27,
+        "question": "¿Cuál de las siguientes afirmaciones sobre el papel del docente en la FP es más precisa según la normativa?",
+        "options": {
+            "A": "El docente solo transmite contenidos especializados.",
+            "B": "El docente diseña, desarrolla y evalúa procesos formativos orientados a competencias.",
+            "C": "El docente solo debe cumplir el libro de texto.",
+            "D": "El docente no participa en la evaluación del proceso de enseñanza."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-28",
+        "num": 28,
+        "question": "¿Cuál de estos elementos NO es obligatorio en la estructura de la Programación Didáctica?",
+        "options": {
+            "A": "Metodología didáctica.",
+            "B": "Resultados de Aprendizaje.",
+            "C": "Plan de comunicación con las familias.",
+            "D": "Criterios de evaluación."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-29",
+        "num": 29,
+        "question": "¿Para qué sirve la relación Objetivos–Contenidos–Metodología–Evaluación en una PD?",
+        "options": {
+            "A": "Para justificar el libro de texto.",
+            "B": "Para simplificar la labor del inspector.",
+            "C": "Para demostrar coherencia curricular interna.",
+            "D": "Para aumentar la calificación del alumnado."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-30",
+        "num": 30,
+        "question": "¿Qué principio pedagógico se vulnera si las actividades de un módulo no están alineadas con los RA?",
+        "options": {
+            "A": "El principio de coherencia interna del currículo.",
+            "B": "El principio de evaluación sumativa.",
+            "C": "El principio de aprendizaje repetitivo.",
+            "D": "El principio de calificación numérica."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-31",
+        "num": 31,
+        "question": "¿Qué afirma la Orden de evaluación sobre la calificación de los módulos en FP?",
+        "options": {
+            "A": "Que se permite poner sobresaliente+ como en Bachillerato.",
+            "B": "Que debe expresarse en escala del 1 al 10 sin decimales.",
+            "C": "Que cada docente decide su propia escala.",
+            "D": "Que solo se evalúa con aprobado/suspenso."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-32",
+        "num": 32,
+        "question": "¿Qué caracteriza a una actividad inicial bien diseñada?",
+        "options": {
+            "A": "Debe evaluar todos los RA del módulo.",
+            "B": "Debe centrarse exclusivamente en teoría.",
+            "C": "Debe sustituir la evaluación formativa.",
+            "D": "Debe activar conocimientos previos y motivar al alumnado."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-33",
+        "num": 33,
+        "question": "¿Cuál es la finalidad de la evaluación integradora?",
+        "options": {
+            "A": "Valorar cada contenido aislado.",
+            "B": "Sustituir la evaluación sumativa.",
+            "C": "Valorar de forma conjunta la adquisición de RA y competencias.",
+            "D": "Evitar la participación activa."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-34",
+        "num": 34,
+        "question": "¿Por qué es necesario que un docente revise su programación incluso si no ha impartido todavía el módulo?",
+        "options": {
+            "A": "Para no tener que justificar nada a inspección.",
+            "B": "Porque debe prever cómo medirá la eficacia de su programación y cómo la mejorará después.",
+            "C": "Porque así no necesita preparar unidades didácticas.",
+            "D": "Porque la normativa no permite cambios durante el curso."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-35",
+        "num": 35,
+        "question": "¿Cuál de las siguientes afirmaciones describe mejor la función formativa de la evaluación en FP?",
+        "options": {
+            "A": "Comprobar si el alumnado ha alcanzado los resultados al final del módulo.",
+            "B": "Determinar si el estudiante obtiene la titulación oficial.",
+            "C": "Realizar un diagnóstico inicial del punto de partida del grupo.",
+            "D": "Orientar el aprendizaje durante el proceso para introducir mejoras y ajustar la enseñanza."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-36",
+        "num": 36,
+        "question": "¿Qué principio de la evaluación obliga a que los criterios y procedimientos sean conocidos por el alumnado desde el inicio del módulo?",
+        "options": {
+            "A": "Integración",
+            "B": "Transparencia",
+            "C": "Flexibilidad",
+            "D": "Continuidad"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-37",
+        "num": 37,
+        "question": "Según la Orden 8/2025, ¿cuál de estas es una novedad en el ámbito de la FP en la Comunitat Valenciana?",
+        "options": {
+            "A": "Establecer la calificación numérica para el módulo FCT.",
+            "B": "Eliminar la evaluación extraordinaria.",
+            "C": "Ampliar su ámbito de aplicación para incluir cursos de especialización.",
+            "D": "Reducir a una sola sesión de evaluación por curso."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-38",
+        "num": 38,
+        "question": "¿Qué caracteriza a las adaptaciones de Nivel III para la atención a la diversidad?",
+        "options": {
+            "A": "Medidas de acceso y metodologías adaptadas sin alterar contenidos ni criterios.",
+            "B": "Modificaciones significativas del currículo y objetivos del módulo.",
+            "C": "Elaboración de un PAP con cambios sustanciales en los RA.",
+            "D": "Medidas de acceso genéricas que afectan a objetivos y resultados."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-39",
+        "num": 39,
+        "question": "Según la Orden 8/2025, ¿cuál de las siguientes finalidades NO se considera objetivo principal de la evaluación en FP?",
+        "options": {
+            "A": "Analizar la eficacia de la práctica docente.",
+            "B": "Limitarse a certificar únicamente conocimientos teóricos.",
+            "C": "Ofrecer al alumnado visión de su evolución para autorregularse.",
+            "D": "Regular el proceso de aprendizaje para introducir mejoras."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-40",
+        "num": 40,
+        "question": "Según la Orden 8/2025, ¿cuál es la función principal del tutor de empresa en la evaluación de la FCT?",
+        "options": {
+            "A": "Presidir las sesiones colegiadas del centro.",
+            "B": "Asignar la calificación final en actas del centro.",
+            "C": "Diseñar las rúbricas de todo el ciclo.",
+            "D": "Emitir informe cualitativo sobre la adquisición de competencias (Apto/No apto)."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-41",
+        "num": 41,
+        "question": "¿Cuál de los siguientes requisitos hace de la evaluación un proceso de calidad?",
+        "options": {
+            "A": "Que se base en opiniones personales del docente.",
+            "B": "Que se realice sin criterios claros.",
+            "C": "Que ignore la diversidad del alumnado.",
+            "D": "Que sea ética, objetiva y transparente."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-42",
+        "num": 42,
+        "question": "¿Cuál de las siguientes marca una estrategia de evaluación innovadora según el tema?",
+        "options": {
+            "A": "Medición objetiva de resultados mediante examen tradicional.",
+            "B": "Pruebas orales y calificación numérica.",
+            "C": "Evaluación auténtica en contextos reales (ABP, portafolios, simulaciones).",
+            "D": "Útiles exclusivamente para contenidos teóricos."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-43",
+        "num": 43,
+        "question": "¿Cuál es la finalidad principal de una evaluación diagnóstica?",
+        "options": {
+            "A": "La calificación de los alumnos al final del curso.",
+            "B": "Evaluar la conducta del alumnado.",
+            "C": "Comparar el rendimiento entre estudiantes.",
+            "D": "Conocer el punto de partida del alumnado e identificar fortalezas y necesidades."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-44",
+        "num": 44,
+        "question": "¿Cuál de los siguientes instrumentos permite documentar la evolución del aprendizaje a lo largo del tiempo y la reflexión del alumnado?",
+        "options": {
+            "A": "Lista de cotejo.",
+            "B": "Prueba objetiva tipo test.",
+            "C": "Examen final.",
+            "D": "Portafolio / e-portafolio."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-45",
+        "num": 45,
+        "question": "En el módulo FCT, ¿quién es el agente principal que evalúa la adquisición de competencias en el entorno laboral?",
+        "options": {
+            "A": "El tutor de empresa.",
+            "B": "El propio alumnado mediante autoevaluación.",
+            "C": "La Inspección de Educación.",
+            "D": "Exclusivamente el tutor del grupo del centro educativo."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-46",
+        "num": 46,
+        "question": "De acuerdo con la Ley Orgánica 3/2022, la evaluación debe ser principalmente:",
+        "options": {
+            "A": "Punitiva y centrada en la calificación.",
+            "B": "Sumativa y estandarizada.",
+            "C": "Exclusivamente diagnóstica.",
+            "D": "Competencial, integradora y continua."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-47",
+        "num": 47,
+        "question": "¿Qué instrumento consiste en una tabla con criterios e indicadores que describen niveles de logro para una tarea?",
+        "options": {
+            "A": "Prueba objetiva.",
+            "B": "Escala de valoración.",
+            "C": "Lista de cotejo.",
+            "D": "Rúbrica de evaluación."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-48",
+        "num": 48,
+        "question": "Según los tipos de evaluación, ¿qué propósito tiene la evaluación inicial dentro del proceso educativo?",
+        "options": {
+            "A": "Diagnosticar la situación de partida del alumnado.",
+            "B": "Acreditar los resultados finales del aprendizaje.",
+            "C": "Garantizar responsabilidad compartida entre docentes.",
+            "D": "Mejorar la práctica docente mediante reflexión interna."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-49",
+        "num": 49,
+        "question": "¿Qué tipo de evaluación se realiza al inicio del curso para conocer la situación de partida del alumnado?",
+        "options": {
+            "A": "Evaluación diagnóstica.",
+            "B": "Evaluación sumativa.",
+            "C": "Evaluación extraordinaria.",
+            "D": "Evaluación formativa."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-50",
+        "num": 50,
+        "question": "¿Qué tipo de evaluación se realiza al finalizar el curso para asignar la calificación definitiva?",
+        "options": {
+            "A": "Evaluación inicial.",
+            "B": "Evaluación sumativa.",
+            "C": "Evaluación extraordinaria.",
+            "D": "Evaluación formativa."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-51",
+        "num": 51,
+        "question": "¿Qué agente evaluador fomenta la autorregulación y la reflexión crítica del estudiante?",
+        "options": {
+            "A": "Coevaluación.",
+            "B": "Evaluación colegiada.",
+            "C": "Heteroevaluación.",
+            "D": "Autoevaluación."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-52",
+        "num": 52,
+        "question": "¿En qué documento oficial se refleja la regulación de la evaluación en los ciclos formativos de la Comunitat Valenciana?",
+        "options": {
+            "A": "Orden 8/2025.",
+            "B": "Ley Orgánica 3/2022.",
+            "C": "Orden 9/2024.",
+            "D": "Orden 79/2010."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-53",
+        "num": 53,
+        "question": "Una característica de una evaluación de calidad es:",
+        "options": {
+            "A": "Ser únicamente sumativa y centrada en la nota.",
+            "B": "Aplicarse solo al final del curso.",
+            "C": "Ignorar diferencias individuales.",
+            "D": "Ser objetiva, transparente y orientada a la mejora del aprendizaje."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-54",
+        "num": 54,
+        "question": "¿Qué es la coevaluación?",
+        "options": {
+            "A": "El profesorado califica el trabajo del alumnado.",
+            "B": "El alumnado realiza exámenes a sus compañeros sin criterios.",
+            "C": "El alumnado evalúa el trabajo de sus compañeros según criterios predefinidos.",
+            "D": "El equipo educativo adopta decisiones sin tutor."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-55",
+        "num": 55,
+        "question": "¿Cuál de las siguientes finalidades se corresponde con la evaluación educativa?",
+        "options": {
+            "A": "Únicamente certificar resultados y otorgar titulaciones.",
+            "B": "Medir únicamente conocimientos teóricos.",
+            "C": "Favorecer la autorregulación y la motivación del alumnado.",
+            "D": "Controlar la disciplina en el aula."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-56",
+        "num": 56,
+        "question": "Las sesiones de evaluación son reuniones colegiadas. ¿Qué significa esto?",
+        "options": {
+            "A": "Que las decisiones sobre calificaciones se toman de forma conjunta por el equipo educativo.",
+            "B": "Que cada profesor evalúa su módulo de forma independiente y solo comunica la nota.",
+            "C": "Que solo puede asistir profesorado con título de colegiado.",
+            "D": "Que las actas deben revisarlas colegios profesionales externos."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-57",
+        "num": 57,
+        "question": "¿Cuál describe mejor la perspectiva integral y actual de la evaluación en FP según la Orden 8/2025?",
+        "options": {
+            "A": "Es un proceso continuo, formativo y colegiado, centrado en competencias.",
+            "B": "Es principalmente sumativa y basada en pruebas escritas.",
+            "C": "Es diagnóstica y orienta la promoción académica.",
+            "D": "Involucra exclusivamente profesorado y tutor de empresa para certificar conocimientos."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-58",
+        "num": 58,
+        "question": "¿Qué técnica es más adecuada para valorar actitudes y comportamientos en situaciones reales?",
+        "options": {
+            "A": "Test escrito.",
+            "B": "Examen tipo test.",
+            "C": "Observación sistemática.",
+            "D": "Prueba objetiva."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-59",
+        "num": 59,
+        "question": "¿Qué ventaja aporta la evaluación basada en proyectos (ABP/ABR)?",
+        "options": {
+            "A": "Evalúa solo contenidos conceptuales.",
+            "B": "Permite observar competencias aplicadas en contextos reales y trabajo colaborativo.",
+            "C": "No requiere criterios de evaluación.",
+            "D": "Evita la necesidad de rúbricas."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCEI-repaso-1-60",
+        "num": 60,
+        "question": "¿Cuál resume mejor el enfoque moderno de la evaluación?",
+        "options": {
+            "A": "Evaluar es calificar.",
+            "B": "Evaluar es repetir instrumentos tradicionales cada año.",
+            "C": "Evaluar es medir para seleccionar a los mejores.",
+            "D": "Evaluar es acompañar, comprender y mejorar el aprendizaje y la enseñanza."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    }
+]

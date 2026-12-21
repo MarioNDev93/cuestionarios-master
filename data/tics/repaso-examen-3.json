@@ -1,0 +1,158 @@
+[
+    {
+        "id": "TICS-repaso-3-01",
+        "num": 1,
+        "question": "¿Qué tipo de tecnologías se utilizan en el aula inmersiva?",
+        "options": {
+            "A": "Realidad Virtual",
+            "B": "Realidad aumentada",
+            "C": "video 360º",
+            "D": "Todas las anteriores son correctas."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-02",
+        "num": 2,
+        "question": "Señala la opción correcta acerca del aula invertida:",
+        "options": {
+            "A": "Tiene como objetivo que el estudiantado obtenga una introducción al material en casa",
+            "B": "Usa generalmente recursos que no sean digitales",
+            "C": "Se pretende que el estudiantado utilice el tiempo en aula para actividades más participativas y colaborativas",
+            "D": "Se realiza para que el profesor descanse"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-03",
+        "num": 3,
+        "question": "Señala la opción incorrecta acerca de los MOOCs:",
+        "options": {
+            "A": "Se trata de un curso a distancia",
+            "B": "Es accesible por internet",
+            "C": "Tiene límites de participantes",
+            "D": "El formato de los materiales puede ser video, cuestionarios, etc."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-04",
+        "num": 4,
+        "question": "Indique la respuesta incorrecta de cómo debe ser un discurso divulgativo en redes sociales:",
+        "options": {
+            "A": "Claro y simple",
+            "B": "Extenso y detallado",
+            "C": "Que use un lenguaje accesible",
+            "D": "Visualmente atractivo"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-05",
+        "num": 5,
+        "question": "Indique la respuesta correcta de fuentes confiables en la busqueda de informacion verificada",
+        "options": {
+            "A": "Bases de datos académicas",
+            "B": "Redes sociales",
+            "C": "Libros y revistas no académicas",
+            "D": "Sitios web"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-06",
+        "num": 6,
+        "question": "Indique la respuesta incorrecta acerca de cómo trabajar con las RRSS:",
+        "options": {
+            "A": "Abarcar toda la audiencia posible sin identificar.",
+            "B": "Tratar de generar contenido atractivo",
+            "C": "Se debe publicar de manera regular",
+            "D": "Interactuar con la audiencia"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-07",
+        "num": 7,
+        "question": "La curación de contenidos consiste en:(indique la respuesta incorrecta)",
+        "options": {
+            "A": "En una forma racionalizada de buscar y filtrar información",
+            "B": "En caracterizar la información",
+            "C": "Añadirle valor",
+            "D": "Crear contenido propio"
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-08",
+        "num": 8,
+        "question": "Indique la respuesta incorrecta acerca de las habilidades y competencias del curador de contenidos:",
+        "options": {
+            "A": "Conocimientos actualizados",
+            "B": "Capacidad de investigación",
+            "C": "Pensamiento crítico",
+            "D": "Organización no necesariamente categorizada."
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-09",
+        "num": 9,
+        "question": "Que tipo de metodología educativa incorpora coherentemente puntuación, insignias, etc.",
+        "options": {
+            "A": "Aula invertida",
+            "B": "Realidad aumentada",
+            "C": "Gamificación",
+            "D": "Realidad virtual"
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-10",
+        "num": 10,
+        "question": "Indique la respuesta incorrecta sobre los principales beneficios de gamificar en el proceso de enseñanza aprendizaje",
+        "options": {
+            "A": "Mayor motivación",
+            "B": "retroalimentación a posteriori",
+            "C": "Competencias saludable",
+            "D": "Reduccion del estres"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-11",
+        "num": 11,
+        "question": "Indique cuál de las siguiente Aplicación de la IA en la educación es incorrecta:",
+        "options": {
+            "A": "Evaluación automatizada",
+            "B": "Análisis de datos",
+            "C": "Traducción y accesibilidad",
+            "D": "Proporciona información fiable en todo momento"
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "TICS-repaso-3-12",
+        "num": 12,
+        "question": "Indique cuál de las siguientes respuestas no es un tipo de nube:",
+        "options": {
+            "A": "Públicas",
+            "B": "Privadas",
+            "C": "Híbridas",
+            "D": "On premise"
+        },
+        "correct": "D",
+        "justification": "Respuesta verificada por examen"
+    }
+]
