@@ -1,0 +1,266 @@
+[
+    {
+        "id": "BICE-repaso-5-01",
+        "num": 1,
+        "question": "Cuando en la escala de medida el 0 sí indica ausencia del atributo, ¿qué tipo de escala es?",
+        "options": {
+            "A": "Una escala ordinal.",
+            "B": "Una escala de intervalo.",
+            "C": "Una escala de razón."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-02",
+        "num": 2,
+        "question": "¿Cuál es la diferencia entre la hipótesis nula y la hipótesis alternativa?",
+        "options": {
+            "A": "La hipótesis nula representa la ausencia de efecto, relación o diferencia mientras la hipótesis alternativa propone que sí existe un efecto, relación o diferencia.",
+            "B": "Que la hipótesis alternativa expresa que no hay efecto o relación entre las variables de estudio y la hipótesis nula que sí hay efecto.",
+            "C": "La hipótesis alternativa sirve para refutar o negar la hipótesis de investigación."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-03",
+        "num": 3,
+        "question": "Si en una investigación educativa no es posible manipular la variable independiente, pero se desea observar su evolución durante el proceso de desarrollo evolutivo de los participantes, ¿qué diseño sería el más adecuado?",
+        "options": {
+            "A": "Diseño experimental.",
+            "B": "Diseño correlacional.",
+            "C": "Diseño longitudinal."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-04",
+        "num": 4,
+        "question": "Durante el proceso de generar la pregunta de investigación, si esta se expresa con conceptos de la jerga propia de cada área de investigación, ¿en qué nivel del proceso estamos?",
+        "options": {
+            "A": "Nivel básico.",
+            "B": "Nivel avanzado.",
+            "C": "Nivel experto."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-05",
+        "num": 5,
+        "question": "¿Cuál es el método en investigación de la ciencia moderna?",
+        "options": {
+            "A": "El método hipotético-inductivo.",
+            "B": "El método deductivo.",
+            "C": "El método hipotético-deductivo."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-06",
+        "num": 6,
+        "question": "Cuando evaluamos el grado con que los elementos que configuran un instrumento representan todos los aspectos del constructo que se pretende registrar, ¿qué tipo de validez se está analizando?",
+        "options": {
+            "A": "La validez aparente.",
+            "B": "La validez de contenido.",
+            "C": "La validez de constructo."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-07",
+        "num": 7,
+        "question": "¿Cuál de los siguientes gráficos permite representar el primer cuartil, la mediana y el tercer cuartil?",
+        "options": {
+            "A": "El diagrama de cajas o bigotes.",
+            "B": "El histograma.",
+            "C": "La tabla de contingencias."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-08",
+        "num": 8,
+        "question": "El muestreo intencional ¿qué tipo de muestreo es?",
+        "options": {
+            "A": "Muestreo probabilístico.",
+            "B": "Muestreo no probabilístico.",
+            "C": "Muestreo semi-probabilístico."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-09",
+        "num": 9,
+        "question": "Cuando el valor del coeficiente de contingencia C es 1, ¿qué nos está indicando?",
+        "options": {
+            "A": "Ausencia total de asociación entre dos variables.",
+            "B": "Asociación perfecta entre dos variables.",
+            "C": "El coeficiente V de Cramer no indica el grado de asociación entre variables."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-10",
+        "num": 10,
+        "question": "La selección de los individuos en una investigación debe cumplir tres requisitos. ¿A qué hace referencia la idoneidad?",
+        "options": {
+            "A": "A que sean similares al resto de la población a la que pertenece.",
+            "B": "A que los participantes sean adecuados en relación con la naturaleza de los fenómenos que se van a estudiar.",
+            "C": "A la importancia de considerar las limitaciones espacio-temporales de la investigación."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-11",
+        "num": 11,
+        "question": "Cuando evaluamos el grado de coherencia entre los ítems que representan un constructo, ¿qué tipo de fiabilidad se está analizando?",
+        "options": {
+            "A": "La estabilidad temporal.",
+            "B": "La consistencia interna.",
+            "C": "El acuerdo interjueces."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-12",
+        "num": 12,
+        "question": "La mejora en el rendimiento académico se hipotetiza que está relacionada con el uso de pizarras electrónicas en los estudiantes de secundaria. ¿Cuál es la variable independiente de nuestro ejemplo?",
+        "options": {
+            "A": "La mejora en el rendimiento académico.",
+            "B": "El uso de pizarras electrónicas.",
+            "C": "Los estudiantes de secundaria."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-13",
+        "num": 13,
+        "question": "¿Qué variables son las que están detrás de las variables independientes, varían al mismo tiempo que ellas y pueden influir sobre la variable dependiente en el mismo sentido que la variable independiente?",
+        "options": {
+            "A": "Las variables enmascaradas.",
+            "B": "Las variables controladas.",
+            "C": "Las variables aleatorias."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-14",
+        "num": 14,
+        "question": "Cuando en los datos recogidos observamos algún valor en alguna variable muy diferente al resto, ¿de qué tipo de dato se trata?",
+        "options": {
+            "A": "De datos perdidos.",
+            "B": "De datos atípicos.",
+            "C": "Ambas opciones son correctas."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-15",
+        "num": 15,
+        "question": "En la pregunta de investigación “¿en estudiantes de secundaria, se asocia el uso de manuales de estudio con un mayor estrés académico?”, según las preguntas PICO, ¿cuál es la comparación?",
+        "options": {
+            "A": "El uso de los manuales de estudio.",
+            "B": "El no uso de los manuales de estudio.",
+            "C": "El estrés académico."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-16",
+        "num": 16,
+        "question": "¿Cuál es una de las ventajas de los diseños cuasi-experimentales?",
+        "options": {
+            "A": "Permiten controlar todas las variables confusas.",
+            "B": "Son aplicables en entornos donde no es posible asignar aleatoriamente los sujetos a las condiciones o grupos.",
+            "C": "Tienen un bajo impacto en las investigaciones en educación debido su dificultad a la hora de generalizar los resultados, al realizarse en entonos controlados."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-17",
+        "num": 17,
+        "question": "Si quiero realizar una búsqueda que recoja trabajos sobre la inteligencia emocional, la empatía o el acoso escolar, ¿cuál debería ser mi ecuación de búsqueda?",
+        "options": {
+            "A": "(\"emotional intelligence\") AND (\"empathy\" OR \"empathic\") AND (\"bullying\" OR \"peer aggression\").",
+            "B": "(\"emotional intelligence\") OR (\"empathy\" OR \"empathic\") OR (\"bullying\" OR \"peer aggression\").",
+            "C": "(\"emotional intelligence\") NOT (\"empathy\" OR \"empathic\") NOT (\"bullying\" AND \"peer aggression\")."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-18",
+        "num": 18,
+        "question": "¿Qué tiempo verbal se debe usar cuando redactamos el apartado de resultados en nuestro informe de investigación?",
+        "options": {
+            "A": "El pasado.",
+            "B": "El presente.",
+            "C": "El futuro."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-19",
+        "num": 19,
+        "question": "En relación con los principios básicos de la investigación ética, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+        "options": {
+            "A": "Los participantes no tienen necesariamente el derecho de conocer el propósito de la investigación, aunque sí debemos decir cómo se usarán, se citarán y se almacenarán los datos generados. Además, podemos ser parcialmente honestos a la hora de reportar los hallazgos y métodos.",
+            "B": "Los participantes tienen el derecho de conocer el propósito de la investigación y de qué modo van a implicarse, pero no necesariamente tenemos que decir cómo se usarán, se citarán y se almacenarán los datos generados. Además, debemos ser honestos a la hora de reportar los hallazgos y métodos.",
+            "C": "Los participantes tienen el derecho de conocer el propósito de la investigación, de qué modo van a implicarse y cómo se usarán, se citarán y se almacenarán los datos generados. Además, debemos ser honestos a la hora de reportar los hallazgos y métodos."
+        },
+        "correct": "C",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-21",
+        "num": 21,
+        "question": "Cuando estamos redactando nuestro informe de investigación según las normas APA séptima edición, ¿cómo debemos ordenar las referencias?",
+        "options": {
+            "A": "Las debemos ordenar alfabéticamente.",
+            "B": "Las debemos ordenar por años.",
+            "C": "Las debemos ordenar según su orden de aparición en el texto."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-22",
+        "num": 22,
+        "question": "En el contexto de una medición, los instrumentos de medida aplicados deben cumplir con una serie de criterios ¿A qué hace referencia la fiabilidad?",
+        "options": {
+            "A": "A la capacidad del instrumento de producir resultados estables y coherentes a lo largo del tiempo.",
+            "B": "Se refiere al grado de exactitud con la que el instrumento capta aquello que pretende medir.",
+            "C": "A la capacidad del instrumento de producir resultados estables y coherentes sin importar el tiempo que pase entre las aplicaciones de la prueba."
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "BICE-repaso-5-23",
+        "num": 23,
+        "question": "Señale la opción VERDADERA de las siguientes:",
+        "options": {
+            "A": "Chi cuadrado es un índice de asociación entre dos variables cuantitativas nominales.",
+            "B": "Chi cuadrado es un índice de asociación entre dos variables categóricas.",
+            "C": "Chi cuadrado es un índice de dispersión entre dos variables cualitativas nominales."
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    }
+]

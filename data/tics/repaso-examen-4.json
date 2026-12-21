@@ -1,0 +1,392 @@
+[
+    {
+        "id": "TICS-repaso-4-01",
+        "num": 1,
+        "question": "Si se inserta la imagen del logotipo de ChatGPT en un documento educativo, ¿cuál es la forma más adecuada de redactar su texto alternativo (alt text) para que sea accesible?",
+        "options": {
+            "A": "chatgpt_png",
+            "B": "Logo de ChatGPT",
+            "C": "imagen1.jpg",
+            "D": "Haz clic aquí para ver ChatGPT"
+        },
+        "correct": "B",
+        "justification": "El texto alternativo debe describir de forma breve y clara la función o el contenido de la imagen para que los lectores de pantalla transmitan el mismo significado. Los nombres de archivo con extensiones o guiones bajos y las frases genéricas no son accesibles."
+    },
+    {
+        "id": "TICS-repaso-4-02",
+        "num": 2,
+        "question": "¿Cuáles son los cuatro principios generales en los que se organizan las pautas de accesibilidad web WCAG (siglas POCR)?",
+        "options": {
+            "A": "Práctico, organizado, creativo y responsable",
+            "B": "Público, objetivo, claro y rápido",
+            "C": "Perceptible, operable, comprensible y robusto",
+            "D": "Portátil, oficial, compatible y revisable"
+        },
+        "correct": "C",
+        "justification": "Según los apuntes del Tema 2, las WCAG se estructuran en cuatro principios fundamentales: perceptible, operable, comprensible y robusto. El resto de combinaciones no corresponden a los principios oficiales del W3C."
+    },
+    {
+        "id": "TICS-repaso-4-03",
+        "num": 3,
+        "question": "¿Cuál de las siguientes opciones representa la peor forma de escribir un enlace desde el punto de vista de la accesibilidad digital?",
+        "options": {
+            "A": "Pincha aquí",
+            "B": "Calendario oficial del Máster de Profesorado (PDF)",
+            "C": "Normativa de accesibilidad en el BOE",
+            "D": "Guía de uso del aula virtual"
+        },
+        "correct": "A",
+        "justification": "Los apuntes indican que un documento accesible necesita enlaces descriptivos que permitan entender el destino sin depender del contexto. Expresiones genéricas como 'Pincha aquí' resultan inútiles para quienes navegan con lectores de pantalla."
+    },
+    {
+        "id": "TICS-repaso-4-04",
+        "num": 4,
+        "question": "¿Qué norma estatal española aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, citada en el tema de accesibilidad?",
+        "options": {
+            "A": "Decreto 195/2022, de 11 de noviembre",
+            "B": "Ley Orgánica 3/2020, de 29 de diciembre",
+            "C": "Real Decreto Legislativo 1/2013, de 29 de noviembre",
+            "D": "Ley Orgánica 2/2006, de 3 de mayo"
+        },
+        "correct": "C",
+        "justification": "El glosario del Tema 2 recoge el Real Decreto Legislativo 1/2013 como el texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social. Las otras leyes corresponden a la LOMLOE, al decreto valenciano de igualdad y convivencia y a la LOE."
+    },
+    {
+        "id": "TICS-repaso-4-05",
+        "num": 5,
+        "question": "¿En qué consiste principalmente el modelo pedagógico de aula invertida (flipped classroom)?",
+        "options": {
+            "A": "Toda la asignatura se desarrolla en línea sin ningún tipo de interacción presencial ni práctica",
+            "B": "El profesor imparte toda la teoría en el aula y envía exclusivamente exámenes tipo test para realizar en casa",
+            "C": "Los estudiantes sustituyen al docente impartiendo lecciones magistrales sin preparación previa",
+            "D": "El alumnado trabaja los contenidos teóricos en casa antes de la sesión y en clase se dedican a la práctica y resolución de dudas"
+        },
+        "correct": "D",
+        "justification": "El aula invertida traslada la instrucción directa o revisión de materiales al espacio individual (casa) para aprovechar el tiempo de clase en actividades prácticas, cooperativas y de resolución de dudas."
+    },
+    {
+        "id": "TICS-repaso-4-06",
+        "num": 6,
+        "question": "¿Qué define a un aula inmersiva en el contexto educativo?",
+        "options": {
+            "A": "Una clase tradicional en la que se prohíbe el uso de pantallas para fomentar la lectura silenciosa",
+            "B": "Un entorno educativo que emplea tecnologías como realidad virtual (VR), realidad aumentada (AR) o vídeo 360",
+            "C": "Una plataforma exclusivamente administrativa destinada a subir calificaciones y controlar la asistencia",
+            "D": "Un repositorio de documentos PDF descargables sin elementos interactivos ni sensoriales"
+        },
+        "correct": "B",
+        "justification": "Un aula inmersiva integra tecnologías inmersivas como la realidad virtual, la realidad aumentada o el vídeo 360 para situar al alumnado dentro de experiencias educativas interactivas."
+    },
+    {
+        "id": "TICS-repaso-4-07",
+        "num": 7,
+        "question": "¿Cuál de las siguientes afirmaciones describe correctamente la diferencia entre gamificación y juego serio (serious game)?",
+        "options": {
+            "A": "No existe diferencia alguna entre ambos conceptos; son sinónimos exactos en el ámbito educativo",
+            "B": "La gamificación solo se utiliza en marketing y el juego serio se limita exclusivamente a la educación infantil",
+            "C": "El juego serio añade puntos e insignias a un examen tradicional, mientras que la gamificación es un simulador médico",
+            "D": "La gamificación añade elementos de juego a una actividad educativa habitual; el juego serio es un juego diseñado íntegramente con finalidad formativa"
+        },
+        "correct": "D",
+        "justification": "Según los apuntes, la gamificación incorpora dinámicas, mecánicas y componentes de juego a una tarea habitual para aumentar la motivación, mientras que el juego serio es un juego en sí mismo creado para aprender practicando decisiones y habilidades en un entorno controlado."
+    },
+    {
+        "id": "TICS-repaso-4-08",
+        "num": 8,
+        "question": "De acuerdo con la teoría de la gamificación, ¿cuál de los siguientes NO es uno de sus beneficios o propósitos principales?",
+        "options": {
+            "A": "Reforzar el aprendizaje con retroalimentación inmediata y nuevos intentos",
+            "B": "Mantener el interés mediante desafíos, misiones e historias con sentido",
+            "C": "Sustituir por completo la evaluación de competencias curriculares por la entrega automática de puntos",
+            "D": "Favorecer la progresión con niveles, logros y retos de dificultad creciente"
+        },
+        "correct": "C",
+        "justification": "Los apuntes destacan que el valor de la gamificación depende de que facilite comprender y aplicar los contenidos curriculares, sin sustituir el aprendizaje real por simples puntos."
+    },
+    {
+        "id": "TICS-repaso-4-09",
+        "num": 9,
+        "question": "Señala la afirmación INCORRECTA sobre el uso de las TIC en la educación:",
+        "options": {
+            "A": "Las TIC son la solución definitiva para cualquier problema educativo por sí solas",
+            "B": "La tecnología no garantiza por sí sola la inclusión; hay que atender a la brecha digital",
+            "C": "Las herramientas tecnológicas deben elegirse según la necesidad y la barrera que se quiera eliminar",
+            "D": "Es necesario cuidar la privacidad de los datos al integrar recursos digitales en el aula"
+        },
+        "correct": "A",
+        "justification": "Los apuntes del Tema 2 recalcan que la tecnología no garantiza por sí sola la inclusión ni resuelve todos los problemas educativos; requiere un diseño pedagógico adecuado, atención a la brecha digital y protección de datos."
+    },
+    {
+        "id": "TICS-repaso-4-10",
+        "num": 10,
+        "question": "¿Cuál de las siguientes afirmaciones describe correctamente en qué consiste la nube híbrida?",
+        "options": {
+            "A": "Obliga a que todos los datos públicos y privados se alojen exclusivamente en redes sociales abiertas",
+            "B": "Almacena todos los archivos únicamente en discos duros externos sin conexión a internet",
+            "C": "Permite acceder a los archivos solo desde ordenadores de una misma marca de fabricante",
+            "D": "Aloja las aplicaciones críticas en servidores propios para mayor control y las secundarias en un proveedor de nube externa"
+        },
+        "correct": "D",
+        "justification": "La nube híbrida combina infraestructura local privada (para datos y aplicaciones críticas con mayor control y seguridad) con servicios de nube pública externa (para cargas secundarias o flexibles)."
+    },
+    {
+        "id": "TICS-repaso-4-11",
+        "num": 11,
+        "question": "¿Qué diferencia fundamental existe entre integración e inclusión educativa según los apuntes?",
+        "options": {
+            "A": "Ambos términos significan exactamente lo mismo y no implican diferencias metodológicas",
+            "B": "En la inclusión el alumno realiza siempre tareas separadas en otra aula, mientras que en la integración comparte el mismo diseño universal",
+            "C": "La integración solo se aplica en la universidad y la inclusión únicamente en educación primaria",
+            "D": "En la integración el alumno está en el grupo pero puede permanecer aislado; en la inclusión participa y las actividades se diseñan para todos desde el inicio"
+        },
+        "correct": "D",
+        "justification": "Según el Tema 2, la integración sitúa físicamente al alumno dentro del grupo pudiendo mantener una dinámica paralela, mientras que la inclusión garantiza su participación y relación diseñando las actividades para la diversidad desde el principio."
+    },
+    {
+        "id": "TICS-repaso-4-12",
+        "num": 12,
+        "question": "¿Qué es GIMP?",
+        "options": {
+            "A": "Una plataforma LMS de gestión de cursos universitarios",
+            "B": "Un editor de audio y pódcast de pago exclusivo para dispositivos móviles",
+            "C": "Un software de edición y retoque de imágenes gratuito y de código abierto",
+            "D": "Una herramienta en línea para crear rúbricas de evaluación automatizadas"
+        },
+        "correct": "C",
+        "justification": "GIMP es un programa libre, gratuito y de código abierto orientado a la edición y retoque de imágenes digitales."
+    },
+    {
+        "id": "TICS-repaso-4-13",
+        "num": 13,
+        "question": "¿Qué software gratuito y de código abierto se utiliza específicamente para grabar, editar y producir audio?",
+        "options": {
+            "A": "Audacity",
+            "B": "Canva",
+            "C": "Pixton",
+            "D": "GIMP"
+        },
+        "correct": "A",
+        "justification": "Los apuntes de generación de contenidos señalan que Audacity es la herramienta para editar audio (mientras que Spotify for Creators sirve para difundirlo). Canva se orienta a diseño gráfico e infografías, Pixton a cómics y GIMP a retoque de imágenes."
+    },
+    {
+        "id": "TICS-repaso-4-14",
+        "num": 14,
+        "question": "¿Cuál de las siguientes herramientas se caracteriza por permitir la creación de presentaciones interactivas y recursos visuales dinámicos?",
+        "options": {
+            "A": "Audacity",
+            "B": "Genially",
+            "C": "Slack",
+            "D": "Trello"
+        },
+        "correct": "B",
+        "justification": "Genially está especializada en presentaciones e infografías interactivas. Audacity es para audio, Slack para debate por canales y Trello para organización mediante tarjetas."
+    },
+    {
+        "id": "TICS-repaso-4-15",
+        "num": 15,
+        "question": "Según los apuntes sobre diseño de contenidos y storytelling en el aula, ¿qué herramienta sirve para crear historias interactivas donde el lector decide cómo continuar?",
+        "options": {
+            "A": "Inklewriter",
+            "B": "Powtoon",
+            "C": "Pixton",
+            "D": "Issuu"
+        },
+        "correct": "A",
+        "justification": "Los apuntes definen Inklewriter como una herramienta gratuita para escribir y publicar historias interactivas al estilo 'Elige tu propia aventura'. Powtoon crea historias animadas, Pixton cómics e Issuu publica documentos."
+    },
+    {
+        "id": "TICS-repaso-4-16",
+        "num": 16,
+        "question": "En el ámbito de la evaluación educativa con TIC, ¿cuál de estas herramientas está orientada específicamente a la creación de rúbricas?",
+        "options": {
+            "A": "Spotify for Creators",
+            "B": "Rubistar",
+            "C": "Poll Everywhere",
+            "D": "Inklewriter"
+        },
+        "correct": "B",
+        "justification": "Rubistar (junto con otras como CoRubrics o Edutekalab) se emplea para crear rúbricas de evaluación. Las otras opciones sirven para difundir pódcast, realizar consultas al grupo o escribir relatos interactivos."
+    },
+    {
+        "id": "TICS-repaso-4-17",
+        "num": 17,
+        "question": "Respecto a la norma WCAG 2.2 (la versión más reciente recogida en los apuntes corregidos), ¿cuántos principios, pautas y criterios de conformidad incluye en total?",
+        "options": {
+            "A": "4 principios, 13 pautas y 86 criterios de conformidad",
+            "B": "5 principios, 10 pautas y 78 criterios de conformidad",
+            "C": "3 principios, 12 pautas y 50 criterios de conformidad",
+            "D": "4 principios, 8 pautas y 31 criterios de conformidad"
+        },
+        "correct": "A",
+        "justification": "El glosario del Tema 2 actualiza expresamente los datos de WCAG 2.2 a 4 principios, 13 pautas y 86 criterios de conformidad (con recuentos acumulados de 31 para A, 55 para AA y 86 para AAA)."
+    },
+    {
+        "id": "TICS-repaso-4-18",
+        "num": 18,
+        "question": "En las dimensiones de la accesibilidad digital, ¿qué tres tipos de diversidad deben contemplarse según los apuntes?",
+        "options": {
+            "A": "Diversidad económica, lingüística y geográfica",
+            "B": "Diversidad humana, tecnológica y ambiental",
+            "C": "Diversidad artística, deportiva y musical",
+            "D": "Diversidad histórica, jurídica y política"
+        },
+        "correct": "B",
+        "justification": "El Tema 2 establece que la accesibilidad debe atender la diversidad humana (capacidades y necesidades), la tecnológica (dispositivos y conexión) y la ambiental (condiciones físicas del entorno)."
+    },
+    {
+        "id": "TICS-repaso-4-19",
+        "num": 19,
+        "question": "Según la norma ISO 9241-11:2018 citada en los apuntes, ¿qué tres dimensiones permiten valorar la usabilidad de un sistema o recurso?",
+        "options": {
+            "A": "Velocidad, precio y diseño gráfico",
+            "B": "Efectividad, eficiencia y satisfacción",
+            "C": "Compatibilidad, tamaño y color",
+            "D": "Privacidad, gratuidad y popularidad"
+        },
+        "correct": "B",
+        "justification": "La norma ISO 9241-11:2018 define la usabilidad mediante la efectividad (completitud y precisión), la eficiencia (recursos empleados) y la satisfacción del usuario en un contexto concreto."
+    },
+    {
+        "id": "TICS-repaso-4-20",
+        "num": 20,
+        "question": "En el Diseño Universal para el Aprendizaje (DUA), ¿cuáles son los tres grandes principios en los que se organizan sus directrices?",
+        "options": {
+            "A": "Memorización, repetición y calificación numérica",
+            "B": "Múltiples exámenes, tareas escritas y controles de asistencia",
+            "C": "Múltiples medios de compromiso, representación y acción y expresión",
+            "D": "Accesibilidad física, económica y administrativa"
+        },
+        "correct": "C",
+        "justification": "Los apuntes recogen que las directrices DUA (CAST 3.0) se organizan en múltiples medios de compromiso, de representación y de acción y expresión para anticipar la variabilidad del alumnado desde el diseño."
+    },
+    {
+        "id": "TICS-repaso-4-21",
+        "num": 21,
+        "question": "En el diseño de una actividad gamificada, ¿qué diferencia existe entre dinámicas, mecánicas y componentes?",
+        "options": {
+            "A": "Son tres nombres distintos para referirse exclusivamente al sistema de calificaciones",
+            "B": "Las dinámicas son los puntos y niveles; las mecánicas son las emociones; los componentes son las leyes educativas",
+            "C": "Los componentes son las narrativas generales y las dinámicas son únicamente los avatares digitales",
+            "D": "Las dinámicas son lo que vive el alumno; las mecánicas organizan cómo funciona la actividad; los componentes son los elementos visibles como puntos o insignias"
+        },
+        "correct": "D",
+        "justification": "El Tema de gamificación distingue dinámicas (emociones, narrativa, progresión), mecánicas (retos, cooperación, competición) y componentes (puntos, insignias, niveles y avatares)."
+    },
+    {
+        "id": "TICS-repaso-4-22",
+        "num": 22,
+        "question": "¿Cuál de las siguientes herramientas de colaboración virtual sirve específicamente para organizar el trabajo en equipo mediante tarjetas?",
+        "options": {
+            "A": "Issuu",
+            "B": "Slack",
+            "C": "Trello",
+            "D": "Poll Everywhere"
+        },
+        "correct": "C",
+        "justification": "Según los apuntes, Trello sirve para organizar el trabajo con tarjetas; Slack para debatir por canales; Issuu para publicar el resultado; y Poll Everywhere para consultar al grupo."
+    },
+    {
+        "id": "TICS-repaso-4-23",
+        "num": 23,
+        "question": "En las redes de aprendizaje docente, ¿qué diferencia existe entre el PLE (Entorno Personal de Aprendizaje) y la PLN (Red Personal de Aprendizaje)?",
+        "options": {
+            "A": "La PLN incluye solo software de código abierto y el PLE únicamente libros en papel",
+            "B": "El PLE es exclusivamente una plataforma de correo electrónico y la PLN es un editor de vídeo",
+            "C": "El PLE engloba fuentes, herramientas y hábitos para aprender; la PLN se refiere a las personas e instituciones con las que se aprende",
+            "D": "No existe ninguna diferencia: ambos términos definen únicamente un aula virtual institucional"
+        },
+        "correct": "C",
+        "justification": "Los apuntes definen el PLE como el conjunto de fuentes, herramientas y hábitos (como repositorios o RSS), mientras que la PLN está formada por las personas e instituciones con las que se comparte y construye aprendizaje."
+    },
+    {
+        "id": "TICS-repaso-4-24",
+        "num": 24,
+        "question": "¿Qué indica la licencia Creative Commons BY-ND en un material educativo publicado en Internet?",
+        "options": {
+            "A": "Obliga a compartir cualquier modificación bajo la misma licencia original",
+            "B": "No se puede utilizar con fines comerciales (NC) pero sí se puede modificar libremente",
+            "C": "El material es de dominio público y no requiere citar al autor bajo ninguna circunstancia",
+            "D": "Se debe reconocer la autoría (BY) y no se permiten obras derivadas o ediciones del material (ND)"
+        },
+        "correct": "D",
+        "justification": "En Creative Commons, BY significa atribución (reconocer la autoría) y ND significa sin obras derivadas (no se permite editar ni transformar el material original)."
+    },
+    {
+        "id": "TICS-repaso-4-25",
+        "num": 25,
+        "question": "Señala la afirmación INCORRECTA respecto a la Inteligencia Artificial Generativa y la Inteligencia Artificial General (AGI):",
+        "options": {
+            "A": "El problema de alineamiento busca que los sistemas de IA actúen de forma segura y acorde a los valores humanos",
+            "B": "Los modelos actuales de IA generativa se basan en arquitecturas como los Transformers con mecanismos de autoatención",
+            "C": "Un prompt es la instrucción o consulta en lenguaje natural que el usuario introduce para guiar a la IA",
+            "D": "La AGI (Inteligencia Artificial General) es el nivel que ya han alcanzado herramientas actuales como ChatGPT"
+        },
+        "correct": "D",
+        "justification": "ChatGPT y los modelos lingüísticos actuales son sistemas de IA estrecha o generativa, no una AGI (Inteligencia Artificial General), que sigue siendo un objetivo teórico futuro no alcanzado."
+    },
+    {
+        "id": "TICS-repaso-4-26",
+        "num": 26,
+        "question": "¿Qué caracteriza a la arquitectura Transformer utilizada en los modelos actuales de lenguaje (LLM)?",
+        "options": {
+            "A": "Es un programa informático exclusivo para editar imágenes vectoriales en alta resolución",
+            "B": "Es un tipo de red neuronal profunda que domina el mecanismo de autoatención",
+            "C": "Es un protocolo de seguridad del correo electrónico para filtrar el spam",
+            "D": "Es una base de datos física diseñada únicamente para almacenar calificaciones escolares"
+        },
+        "correct": "B",
+        "justification": "Los Transformers son arquitecturas de redes neuronales profundas basadas en el mecanismo de autoatención, fundamentales para comprender el contexto en los grandes modelos de lenguaje."
+    },
+    {
+        "id": "TICS-repaso-4-27",
+        "num": 27,
+        "question": "¿Qué es un 'prompt' cuando se trabaja con herramientas de Inteligencia Artificial generativa?",
+        "options": {
+            "A": "La instrucción, pregunta o contexto que se le proporciona al modelo para obtener una respuesta",
+            "B": "El fallo técnico que impide encender el ordenador en el aula",
+            "C": "Un tipo de licencia de software libre para publicar apuntes en PDF",
+            "D": "Una extensión de archivo utilizada para guardar proyectos de audio en Audacity"
+        },
+        "correct": "A",
+        "justification": "En IA generativa, el prompt es la entrada o instrucción redactada por el usuario que orienta al modelo sobre la tarea, el tono o el formato deseado."
+    },
+    {
+        "id": "TICS-repaso-4-28",
+        "num": 28,
+        "question": "¿Cuál de las siguientes funciones SÍ ofrece Gmail para gestionar el correo electrónico docente?",
+        "options": {
+            "A": "Etiquetar correos como destacados, crear etiquetas personalizadas y cancelar el envío durante un breve margen de tiempo",
+            "B": "Editar directamente archivos de audio multipista sin salir de la bandeja de entrada",
+            "C": "Sustituir automáticamente a Moodle como plataforma LMS oficial de evaluación",
+            "D": "Garantizar al 100% que un texto ha sido escrito por un ser humano sin ayuda de IA"
+        },
+        "correct": "A",
+        "justification": "Gmail permite organizar mensajes mediante destacados y etiquetas, así como deshacer el envío durante un corto intervalo configurable tras pulsar enviar."
+    },
+    {
+        "id": "TICS-repaso-4-29",
+        "num": 29,
+        "question": "¿Cuál es una de las habilidades clave que necesita un docente al realizar curación o filtrado de contenidos digitales?",
+        "options": {
+            "A": "Evitar contrastar distintas fuentes para no confundir al alumnado",
+            "B": "Compartir automáticamente cualquier enlace sin revisarlo previamente para ahorrar tiempo",
+            "C": "Priorizar únicamente los contenidos más populares en redes sociales aunque carezcan de rigor",
+            "D": "Aplicar el pensamiento crítico para verificar la fiabilidad y adecuación de las fuentes"
+        },
+        "correct": "D",
+        "justification": "La curación de contenidos requiere pensamiento crítico para seleccionar, contrastar y validar la calidad, precisión y pertinencia educativa de los recursos digitales."
+    },
+    {
+        "id": "TICS-repaso-4-30",
+        "num": 30,
+        "question": "En el contexto de las herramientas de IA en educación, ¿para qué se utilizan aplicaciones como ZeroGPT o QuillBot (en su función de detector)?",
+        "options": {
+            "A": "Para diseñar rúbricas de evaluación exportables a hojas de cálculo",
+            "B": "Para crear historias animadas con personajes virtuales sin experiencia previa",
+            "C": "Para estimar si un texto ha sido generado mediante inteligencia artificial",
+            "D": "Para gestionar los canales de comunicación interna de un departamento"
+        },
+        "correct": "C",
+        "justification": "Herramientas como ZeroGPT o el detector de IA de QuillBot analizan patrones textuales para estimar la probabilidad de que un escrito haya sido generado por inteligencia artificial."
+    }
+]

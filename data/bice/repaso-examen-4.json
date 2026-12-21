@@ -1,0 +1,522 @@
+[
+  {
+    "id": "BICE-repaso-4-01",
+    "num": 1,
+    "question": "En un estudio educativo se registra la edad de los estudiantes en años cumplidos. Según la naturaleza de la información que recoge, ¿qué tipo de variable es la edad?",
+    "options": {
+      "A": "Cualitativa nominal",
+      "B": "Cuantitativa",
+      "C": "Cuasicuantitativa",
+      "D": "Cualitativa ordinal"
+    },
+    "correct": "B",
+    "justification": "La edad mide una cantidad numérica, por lo que es una variable cuantitativa. Las cualitativas nominales y ordinales clasifican u ordenan categorías no numéricas."
+  },
+  {
+    "id": "BICE-repaso-4-02",
+    "num": 2,
+    "question": "Al observar un histograma de las puntuaciones de un examen, la cola de la distribución se alarga hacia la derecha (valores altos) y la mayoría de los datos se concentran a la izquierda (valores bajos). ¿Cómo se denomina este tipo de asimetría?",
+    "options": {
+      "A": "Distribución simétrica",
+      "B": "Asimetría negativa",
+      "C": "Asimetría positiva",
+      "D": "Distribución leptocúrtica"
+    },
+    "correct": "C",
+    "justification": "Una asimetría positiva (sesgo a la derecha) ocurre cuando la cola se extiende hacia los valores más altos. En la asimetría negativa la cola se extiende hacia los valores bajos."
+  },
+  {
+    "id": "BICE-repaso-4-03",
+    "num": 3,
+    "question": "En un diagrama de cajas y bigotes (boxplot), ¿qué representa habitualmente el símbolo del asterisco (*) situado muy lejos de los bigotes?",
+    "options": {
+      "A": "Un caso perdido",
+      "B": "Un caso extremo",
+      "C": "La mediana de la distribución",
+      "D": "El rango intercuartílico"
+    },
+    "correct": "B",
+    "justification": "En los diagramas de cajas y bigotes estándar (como los de SPSS), los círculos suelen representar casos atípicos moderados y los asteriscos (*) señalan casos extremos, muy alejados del resto de la distribución."
+  },
+  {
+    "id": "BICE-repaso-4-04",
+    "num": 4,
+    "question": "¿Cómo se denomina en análisis de datos a una observación que presenta un valor muy alejado del resto de los datos de la muestra?",
+    "options": {
+      "A": "Dato atípico",
+      "B": "Dato sesgado",
+      "C": "Dato perdido",
+      "D": "Dato dicotómico"
+    },
+    "correct": "A",
+    "justification": "Un dato atípico (outlier) es un valor que se aparta drásticamente de la tendencia general de la muestra. Un dato perdido indica ausencia de registro."
+  },
+  {
+    "id": "BICE-repaso-4-05",
+    "num": 5,
+    "question": "Cuando hablamos de las propiedades psicométricas de un instrumento de medida, ¿a qué hace referencia la validez?",
+    "options": {
+      "A": "A la exactitud con la que el instrumento mide el constructo que pretende medir",
+      "B": "A la consistencia y estabilidad de las puntuaciones a lo largo del tiempo",
+      "C": "A la rapidez con la que se pueden recoger y procesar los datos",
+      "D": "A la ausencia total de datos perdidos en la muestra analizada"
+    },
+    "correct": "A",
+    "justification": "Según los apuntes, la validez se refiere a la evidencia de que las puntuaciones representan el concepto o constructo que se pretende medir, y a la solidez de sus interpretaciones. La consistencia o estabilidad temporal corresponde a la fiabilidad."
+  },
+  {
+    "id": "BICE-repaso-4-06",
+    "num": 6,
+    "question": "¿Qué es MeSH en el contexto de las búsquedas bibliográficas en biomedicina y salud?",
+    "options": {
+      "A": "Un sistema informático para validar automáticamente artículos científicos",
+      "B": "Un gestor de referencias bibliográficas similar a Zotero o Mendeley",
+      "C": "Un programa estadístico para evaluar protocolos de investigación clínica",
+      "D": "Un vocabulario controlado de descriptores que permite normalizar conceptos"
+    },
+    "correct": "D",
+    "justification": "Según el glosario de búsquedas bibliográficas, MeSH es un vocabulario controlado de descriptores que permite normalizar conceptos y utilizar subdescriptores en las búsquedas."
+  },
+  {
+    "id": "BICE-repaso-4-07",
+    "num": 7,
+    "question": "¿Para qué tipo de variables está indicado específicamente el coeficiente de correlación Phi?",
+    "options": {
+      "A": "Variables cuantitativas continuas",
+      "B": "Variables binarias o dicotómicas",
+      "C": "Variables ordinales con más de tres categorías",
+      "D": "Variables de razón con distribución normal"
+    },
+    "correct": "B",
+    "justification": "El coeficiente Phi se utiliza para medir el grado de asociación entre dos variables cualitativas binarias o dicotómicas (tablas de contingencia 2x2)."
+  },
+  {
+    "id": "BICE-repaso-4-08",
+    "num": 8,
+    "question": "Según las normas APA (7.ª edición), ¿cómo debe ordenarse la lista de referencias bibliográficas al final de un informe científico?",
+    "options": {
+      "A": "Por año de publicación, de la más reciente a la más antigua",
+      "B": "Por orden alfabético según el apellido del primer autor",
+      "C": "Por orden de aparición en el texto",
+      "D": "Por tipo de documento (primero libros y después artículos)"
+    },
+    "correct": "B",
+    "justification": "En el estilo APA 7, el listado de referencias se ordena alfabéticamente por el apellido del primer autor o autora de cada obra."
+  },
+  {
+    "id": "BICE-repaso-4-09",
+    "num": 9,
+    "question": "¿Qué ecuación de búsqueda booleana permite recuperar todos los artículos que traten simultáneamente sobre depresión, acoso (escolar o estudiantil) y fracaso (o fracaso escolar)?",
+    "options": {
+      "A": "depresión OR (acoso escolar AND acoso estudiantil) OR (fracaso AND fracaso escolar)",
+      "B": "depresión NOT (acoso escolar OR acoso estudiantil) AND (fracaso OR fracaso escolar)",
+      "C": "depresión AND (acoso escolar OR acoso estudiantil) AND (fracaso OR fracaso escolar)",
+      "D": "(depresión AND fracaso) NOT (acoso escolar OR acoso estudiantil)"
+    },
+    "correct": "C",
+    "justification": "Según los apuntes, AND combina conceptos obligatorios, OR añade sinónimos o alternativas y NOT excluye términos. Por tanto, los sinónimos van agrupados con OR y los tres bloques temáticos se unen con AND."
+  },
+  {
+    "id": "BICE-repaso-4-10",
+    "num": 10,
+    "question": "En el análisis de una tabla de contingencia con variables cualitativas, si el coeficiente V de Cramer toma un valor de 1, ¿qué indica?",
+    "options": {
+      "A": "Ausencia total de relación entre las variables",
+      "B": "Asociación perfecta entre las variables",
+      "C": "Error en el cálculo de las frecuencias esperadas",
+      "D": "Asociación negativa moderada"
+    },
+    "correct": "B",
+    "justification": "El coeficiente V de Cramer oscila entre 0 (independencia o ausencia de asociación) y 1 (asociación perfecta entre las variables cualitativas)."
+  },
+  {
+    "id": "BICE-repaso-4-11",
+    "num": 11,
+    "question": "¿En qué tiempo verbal deben redactarse principalmente los apartados de método y resultados en un informe de investigación científica?",
+    "options": {
+      "A": "En presente",
+      "B": "En futuro",
+      "C": "En pasado",
+      "D": "En condicional"
+    },
+    "correct": "C",
+    "justification": "El método y los resultados describen acciones que ya se llevaron a cabo y hallazgos obtenidos en la muestra estudiada, por lo que se redactan en tiempo pasado."
+  },
+  {
+    "id": "BICE-repaso-4-12",
+    "num": 12,
+    "question": "En relación con los principios éticos de la investigación, ¿cuál de las siguientes afirmaciones es correcta?",
+    "options": {
+      "A": "Nunca es necesario informar a los participantes sobre cómo se almacenarán sus datos",
+      "B": "Es obligatorio informar de todos los detalles de la hipótesis aunque eso invalide por completo el estudio",
+      "C": "Si los resultados contradicen la hipótesis del investigador, pueden omitirse en el informe final",
+      "D": "Se debe ocasionar la menor molestia posible a los participantes y ser honesto al reportar los hallazgos"
+    },
+    "correct": "D",
+    "justification": "La ética investigadora exige proteger a los participantes minimizando las molestias, respetar su derecho a conocer el propósito y el uso/almacenamiento de los datos, y reportar los resultados con honestidad."
+  },
+  {
+    "id": "BICE-repaso-4-13",
+    "num": 13,
+    "question": "Si en una encuesta educativa se pregunta al profesorado por su sexo y por su edad en años, ¿de qué tipo de variables se trata respectivamente?",
+    "options": {
+      "A": "Cuantitativa y cualitativa",
+      "B": "Ambas son variables ordinales",
+      "C": "Cualitativa y cuantitativa",
+      "D": "Ambas son variables de razón"
+    },
+    "correct": "C",
+    "justification": "El sexo clasifica en categorías no numéricas (variable cualitativa), mientras que la edad mide una cantidad numérica en años (variable cuantitativa)."
+  },
+  {
+    "id": "BICE-repaso-4-14",
+    "num": 14,
+    "question": "Cuando un instrumento de medida correlaciona adecuadamente con las variables con las que teóricamente debe relacionarse y NO correlaciona con aquellas con las que no tiene relación, ¿de qué tipo de validez se habla?",
+    "options": {
+      "A": "Validez de contenido",
+      "B": "Validez aparente",
+      "C": "Validez ecológica",
+      "D": "Validez de constructo"
+    },
+    "correct": "D",
+    "justification": "La validez de constructo evalúa si el instrumento se comporta conforme a la teoría, relacionándose con variables afines (convergente) y diferenciándose de variables no relacionadas (discriminante)."
+  },
+  {
+    "id": "BICE-repaso-4-15",
+    "num": 15,
+    "question": "En la siguiente pregunta de investigación estructurada según el formato PICO: '¿En estudiantes de secundaria, se asocia el uso de juegos de gamificación con un mayor rendimiento académico?', ¿cuál es el elemento Resultado (O)?",
+    "options": {
+      "A": "Estudiantes de secundaria",
+      "B": "Uso de juegos de gamificación",
+      "C": "Ausencia de gamificación",
+      "D": "Mayor rendimiento académico"
+    },
+    "correct": "D",
+    "justification": "Según los apuntes, en la pregunta de investigación el Resultado es la variable o efecto que se pretende medir (en este caso, el rendimiento académico), mientras que los estudiantes son la Población y la gamificación es la Intervención."
+  },
+  {
+    "id": "BICE-repaso-4-16",
+    "num": 16,
+    "question": "En la selección de participantes de una investigación, ¿a qué hace referencia el requisito de idoneidad?",
+    "options": {
+      "A": "A que los participantes se parezcan a los demás individuos de la población objeto de estudio",
+      "B": "A que el tamaño de la muestra sea lo más grande posible para evitar errores",
+      "C": "A que los participantes sean adecuados en relación con la naturaleza del fenómeno que se estudia",
+      "D": "A considerar únicamente las limitaciones económicas y temporales del estudio"
+    },
+    "correct": "C",
+    "justification": "La idoneidad se refiere a que las personas seleccionadas sean apropiadas para el fenómeno que se va a investigar. El parecido con la población general corresponde a la representatividad."
+  },
+  {
+    "id": "BICE-repaso-4-17",
+    "num": 17,
+    "question": "En un informe científico, ¿en qué apartado se realiza la valoración e interpretación de los resultados relacionándolos con las hipótesis planteadas y la literatura previa?",
+    "options": {
+      "A": "En el método",
+      "B": "En los resultados",
+      "C": "En la discusión",
+      "D": "En las referencias"
+    },
+    "correct": "C",
+    "justification": "Según los apuntes, el apartado de resultados presenta los hallazgos y su precisión estadística, mientras que la discusión los interpreta, los relaciona con las hipótesis y analiza explicaciones alternativas y límites."
+  },
+  {
+    "id": "BICE-repaso-4-18",
+    "num": 18,
+    "question": "¿Cuál es la definición más precisa de medición en investigación educativa?",
+    "options": {
+      "A": "El proceso por el cual se asignan valores o números a objetos o sucesos según determinadas reglas",
+      "B": "El proceso de formular hipótesis contrastables a partir de una teoría previa",
+      "C": "La selección aleatoria de los sujetos que formarán parte del grupo de control",
+      "D": "La redacción de las conclusiones finales tras el análisis estadístico de los datos"
+    },
+    "correct": "A",
+    "justification": "Medir consiste en asignar valores o símbolos numéricos a propiedades de objetos, sujetos o sucesos siguiendo unas reglas preestablecidas y coherentes."
+  },
+  {
+    "id": "BICE-repaso-4-19",
+    "num": 19,
+    "question": "¿Cuál es el método propio de la ciencia moderna que conecta teorías y datos mediante un ciclo de formulación de hipótesis, predicción, contraste y revisión?",
+    "options": {
+      "A": "Método hipotético-deductivo",
+      "B": "Método puramente inductivo",
+      "C": "Método hermenéutico",
+      "D": "Método etnográfico"
+    },
+    "correct": "A",
+    "justification": "Según los apuntes, el método hipotético-deductivo organiza la ciencia moderna en pasos que van desde el problema y la hipótesis hasta la recogida de datos, el contraste y la revisión crítica."
+  },
+  {
+    "id": "BICE-repaso-4-20",
+    "num": 20,
+    "question": "En el contraste de hipótesis estadísticas, ¿qué diferencia fundamental existe entre la hipótesis nula y la hipótesis alternativa?",
+    "options": {
+      "A": "La hipótesis alternativa indica ausencia de efecto y la nula indica una correlación perfecta",
+      "B": "La hipótesis nula solo se usa en estudios cualitativos y la alternativa en cuantitativos",
+      "C": "La hipótesis nula siempre es verdadera y la alternativa nunca puede aceptarse",
+      "D": "La hipótesis nula plantea ausencia de relación o diferencia, mientras que la alternativa sí la plantea"
+    },
+    "correct": "D",
+    "justification": "La hipótesis nula (H0) establece que no existe relación o diferencia real entre las variables o grupos; la hipótesis alternativa (H1) sostiene que sí existe dicha relación o diferencia."
+  },
+  {
+    "id": "BICE-repaso-4-21",
+    "num": 21,
+    "question": "En una encuesta se pide valorar una afirmación con las opciones: 1 'en desacuerdo', 2 'parcialmente de acuerdo', 3 'de acuerdo', 4 'muy de acuerdo'. ¿Qué tipo de escala de medida se utiliza?",
+    "options": {
+      "A": "Ordinal",
+      "B": "Nominal",
+      "C": "De razón",
+      "D": "Dicotómica"
+    },
+    "correct": "A",
+    "justification": "Esta escala ordena las respuestas de menor a mayor grado de acuerdo, pero no garantiza que la distancia psicológica entre categorías sea exactamente igual, por lo que es una escala ordinal."
+  },
+  {
+    "id": "BICE-repaso-4-22",
+    "num": 22,
+    "question": "En una escala cuantitativa en la que el valor 0 es absoluto e indica la ausencia real de la magnitud medida, ¿de qué tipo de escala se trata?",
+    "options": {
+      "A": "De razón",
+      "B": "De intervalo",
+      "C": "Ordinal",
+      "D": "Nominal"
+    },
+    "correct": "A",
+    "justification": "En una escala de razón el cero representa la ausencia total del atributo (por ejemplo, el peso o el tiempo), permitiendo establecer proporciones. En la de intervalo el cero es arbitrario."
+  },
+  {
+    "id": "BICE-repaso-4-23",
+    "num": 23,
+    "question": "¿A qué se denomina variable enmascarada (o extraña/confusora) en un diseño de investigación?",
+    "options": {
+      "A": "A la variable que el investigador manipula intencionadamente para observar su efecto",
+      "B": "A una variable no controlada que puede modificar el resultado y confundir la interpretación del efecto",
+      "C": "A la variable dependiente que se mide al final de la intervención educativa",
+      "D": "A cualquier variable cualitativa que se codifica con números en la base de datos"
+    },
+    "correct": "B",
+    "justification": "Una variable enmascarada o extraña es aquella ajena a la relación principal estudiada que influye en la variable dependiente, pudiendo alterar los resultados si no se controla."
+  },
+  {
+    "id": "BICE-repaso-4-24",
+    "num": 24,
+    "question": "¿Qué estadísticos se utilizan específicamente para analizar la dispersión o variabilidad de un conjunto de datos numéricos?",
+    "options": {
+      "A": "La media, la mediana y la moda",
+      "B": "La curtosis y la asimetría",
+      "C": "La varianza y la desviación típica",
+      "D": "La frecuencia absoluta y el porcentaje"
+    },
+    "correct": "C",
+    "justification": "La varianza y la desviación típica miden cuánto se alejan las puntuaciones respecto al centro. La media/mediana/moda miden tendencia central y la curtosis/asimetría miden forma."
+  },
+  {
+    "id": "BICE-repaso-4-25",
+    "num": 25,
+    "question": "Según los apuntes sobre diseños de investigación educativa, ¿cuál es la diferencia central entre un experimento puro y un cuasi-experimento?",
+    "options": {
+      "A": "El uso exclusivo de datos cualitativos en el cuasi-experimento",
+      "B": "La asignación aleatoria de los participantes a los grupos",
+      "C": "La ausencia de variable dependiente en el experimento puro",
+      "D": "Que el cuasi-experimento nunca puede realizarse en un centro escolar"
+    },
+    "correct": "B",
+    "justification": "Los apuntes destacan que la diferencia central entre experimento y cuasi-experimento es la asignación aleatoria de los sujetos a las condiciones experimentales."
+  },
+  {
+    "id": "BICE-repaso-4-26",
+    "num": 26,
+    "question": "¿Cuál de las siguientes características define a un diseño mixto en investigación educativa?",
+    "options": {
+      "A": "Basta con añadir una única pregunta abierta al final de una encuesta cuantitativa",
+      "B": "Sustituye el análisis estadístico por la observación participante",
+      "C": "Exige siempre aplicar primero la fase cualitativa y luego la cuantitativa",
+      "D": "Requiere integrar de forma planificada los datos cuantitativos y cualitativos"
+    },
+    "correct": "D",
+    "justification": "Según los apuntes, un diseño mixto exige integrar ambos tipos de datos (en diseño concurrente o secuencial); añadir una pregunta abierta aislada a una encuesta no basta."
+  },
+  {
+    "id": "BICE-repaso-4-27",
+    "num": 27,
+    "question": "En un diseño mixto secuencial explicativo, ¿en qué orden se recogen y analizan los datos?",
+    "options": {
+      "A": "Primero CUAN y después CUAL",
+      "B": "Primero CUAL y después CUAN",
+      "C": "CUAN y CUAL de forma simultánea",
+      "D": "Solo CUAN con una breve revisión bibliográfica previa"
+    },
+    "correct": "A",
+    "justification": "El diseño secuencial explicativo parte de medir y analizar datos cuantitativos (CUAN) para después realizar una fase cualitativa (CUAL) que ayude a explicar esos resultados."
+  },
+  {
+    "id": "BICE-repaso-4-28",
+    "num": 28,
+    "question": "¿Qué guía internacional recoge una lista de verificación y un diagrama de flujo para presentar de forma transparente las revisiones sistemáticas?",
+    "options": {
+      "A": "APA 7",
+      "B": "CASP",
+      "C": "ORCID iD",
+      "D": "PRISMA 2020"
+    },
+    "correct": "D",
+    "justification": "PRISMA 2020 es la guía estándar citada en los apuntes para informar de revisiones sistemáticas mediante checklist y diagrama de flujo."
+  },
+  {
+    "id": "BICE-repaso-4-29",
+    "num": 29,
+    "question": "En la elaboración de un manuscrito según las normas APA (7.ª edición), ¿qué medidas de formato general indican los apuntes?",
+    "options": {
+      "A": "Márgenes de 3 cm, sin sangría inicial e interlineado de 1,5",
+      "B": "Márgenes de 1,5 cm, texto justificado e interlineado sencillo",
+      "C": "Márgenes de 2,54 cm, sangría inicial de 1,27 cm e interlineado doble",
+      "D": "Márgenes de 2 cm, sangría francesa en todos los párrafos y fuente Comic Sans"
+    },
+    "correct": "C",
+    "justification": "La tabla de APA 7 en los apuntes recoge explícitamente márgenes de 2,54 cm, alineación a la izquierda, sangría inicial habitual de 1,27 cm e interlineado general doble."
+  },
+  {
+    "id": "BICE-repaso-4-30",
+    "num": 30,
+    "question": "¿Qué diferencia principal existe entre el identificador ORCID iD y el código DOI en la difusión científica?",
+    "options": {
+      "A": "El DOI identifica a la universidad y el ORCID es el número de ISSN de la revista",
+      "B": "El ORCID identifica a la persona investigadora y el DOI permite localizar la obra mediante un enlace",
+      "C": "El ORCID solo se usa en libros y el DOI exclusivamente en tesis doctorales",
+      "D": "Ambos son sinónimos que designan el código de barras de un artículo impreso"
+    },
+    "correct": "B",
+    "justification": "Según el glosario de los apuntes sobre el informe de investigación, el ORCID iD identifica a la persona autora, mientras que el DOI permite localizar y compartir la obra digital."
+  },
+  {
+    "id": "BICE-repaso-4-31",
+    "num": 31,
+    "question": "Si una pregunta de investigación se formula en términos específicos de una disciplina (por ejemplo, psicología o educación) para ser respondida consultando la documentación general del área, ¿a qué nivel pertenece según los apuntes?",
+    "options": {
+      "A": "Nivel básico",
+      "B": "Nivel experto",
+      "C": "Nivel avanzado",
+      "D": "Nivel exploratorio"
+    },
+    "correct": "C",
+    "justification": "Según los apuntes del Tema 3, el nivel avanzado utiliza lenguaje específico de la materia y consulta documentación que abarca el área (como educación o psicología). El nivel básico usa lenguaje coloquial y el experto emplea terminología muy especializada."
+  },
+  {
+    "id": "BICE-repaso-4-32",
+    "num": 32,
+    "question": "Cuando los conceptos de un estudio se expresan en la jerga técnica propia de un área de investigación especializada y buscan responder a una cuestión científica no resuelta, ¿a qué nivel corresponden?",
+    "options": {
+      "A": "Nivel básico",
+      "B": "Nivel avanzado",
+      "C": "Nivel descriptivo",
+      "D": "Nivel experto"
+    },
+    "correct": "D",
+    "justification": "Según la tabla de los tres niveles de preguntas del Tema 3, el nivel experto emplea conceptos y terminología propios del área de investigación y recurre a documentación científica especializada."
+  },
+  {
+    "id": "BICE-repaso-4-33",
+    "num": 33,
+    "question": "En el glosario de selección de participantes de los apuntes, ¿qué tipo de muestreo es el muestreo intencional?",
+    "options": {
+      "A": "No probabilístico",
+      "B": "Probabilístico estratificado",
+      "C": "Probabilístico aleatorio simple",
+      "D": "Por conglomerados"
+    },
+    "correct": "A",
+    "justification": "El glosario del Tema 3 clasifica el muestreo por conveniencia, el intencional y el de bola de nieve como ejemplos de muestreo no probabilístico, ya que no pretenden asegurar la representación poblacional."
+  },
+  {
+    "id": "BICE-repaso-4-34",
+    "num": 34,
+    "question": "En la selección de los individuos de una investigación, ¿a qué hace referencia el requisito de representatividad?",
+    "options": {
+      "A": "A que los participantes sean adecuados en relación con la naturaleza del fenómeno que se estudia",
+      "B": "A que los participantes seleccionados se parezcan a los demás individuos de la población objeto de estudio",
+      "C": "A que el equipo investigador pueda acceder fácilmente a los sujetos en el tiempo disponible",
+      "D": "A que el tamaño de la muestra sea superior a cien personas en cualquier estudio educativo"
+    },
+    "correct": "B",
+    "justification": "La representatividad exige que las características de la muestra reflejen o se parezcan a las de la población de referencia. La adecuación al fenómeno es la idoneidad y las limitaciones espacio-temporales corresponden a la accesibilidad."
+  },
+  {
+    "id": "BICE-repaso-4-35",
+    "num": 35,
+    "question": "¿Para qué se utiliza principalmente la prueba de Chi-cuadrado en el análisis de datos?",
+    "options": {
+      "A": "Para determinar el grado de asimetría de un histograma",
+      "B": "Para calcular la media aritmética de una variable de razón",
+      "C": "Para medir la fiabilidad test-retest de un cuestionario Likert",
+      "D": "Para contrastar si existe relación o asociación entre variables cualitativas"
+    },
+    "correct": "D",
+    "justification": "La prueba de Chi-cuadrado evalúa la independencia o asociación estadística entre variables cualitativas (nominales, binarias o dicotómicas) comparando frecuencias observadas y esperadas."
+  },
+  {
+    "id": "BICE-repaso-4-36",
+    "num": 36,
+    "question": "¿Cuál es la principal utilidad del diagrama de cajas y bigotes (boxplot) dentro del análisis exploratorio de datos (EDA)?",
+    "options": {
+      "A": "Calcular el coeficiente de correlación Phi entre dos variables dicotómicas",
+      "B": "Comprobar si una hipótesis nula debe rechazarse en un estudio cualitativo",
+      "C": "Visualizar la distribución, los cuartiles y detectar valores atípicos o extremos",
+      "D": "Sustituir a la tabla de frecuencias en variables nominales sin orden"
+    },
+    "correct": "C",
+    "justification": "El diagrama de cajas y bigotes resume gráficamente una variable cuantitativa mediante su mediana, cuartiles, dispersión e identificación visual de valores atípicos y extremos."
+  },
+  {
+    "id": "BICE-repaso-4-37",
+    "num": 37,
+    "question": "¿Qué mide el estadístico denominado covarianza en relación con dos variables cuantitativas?",
+    "options": {
+      "A": "El grado de variación conjunta entre dos variables (si tienden a aumentar o disminuir juntas)",
+      "B": "La frecuencia absoluta con la que aparece la categoría más repetida",
+      "C": "El porcentaje de datos perdidos que tiene la base de datos de un estudio",
+      "D": "La estabilidad temporal de un instrumento al repetirlo en dos momentos distintos"
+    },
+    "correct": "A",
+    "justification": "La covarianza indica la dirección de la relación lineal entre dos variables cuantitativas: es positiva si ambas aumentan a la vez, negativa si una aumenta cuando la otra disminuye, y cercana a cero si no covarían linealmente."
+  },
+  {
+    "id": "BICE-repaso-4-38",
+    "num": 38,
+    "question": "Según los apuntes, ¿qué distingue específicamente a una variable enmascarada de una variable extraña en general?",
+    "options": {
+      "A": "La variable enmascarada solo aparece en estudios cualitativos etnográficos",
+      "B": "La variable enmascarada covaría con la variable independiente y puede afectar a la dependiente en el mismo sentido",
+      "C": "La variable enmascarada nunca puede ser detectada ni controlada por el investigador",
+      "D": "La variable enmascarada es siempre la variable que el investigador manipula deliberadamente"
+    },
+    "correct": "B",
+    "justification": "Según el Tema 3, una variable extraña puede no estar correlacionada con la VI, mientras que la variable enmascarada covaría con la VI y ejerce un efecto paralelo sobre la VD, dificultando su detección."
+  },
+  {
+    "id": "BICE-repaso-4-39",
+    "num": 39,
+    "question": "En la evaluación de las propiedades de un registro, ¿qué diferencia fundamental existe entre fiabilidad y validez?",
+    "options": {
+      "A": "La fiabilidad mide la consistencia o estabilidad del registro, y la validez que refleje lo que se quería medir",
+      "B": "La validez se refiere solo a estudios cuantitativos y la fiabilidad solo a estudios cualitativos",
+      "C": "La fiabilidad garantiza automáticamente que el instrumento tiene validez de constructo",
+      "D": "La validez mide la consistencia entre jueces y la fiabilidad la ausencia de datos atípicos"
+    },
+    "correct": "A",
+    "justification": "Los apuntes resumen la diferencia señalando que fiabilidad es consistencia de la medida y validez es que la medida refleje la cualidad que se quería medir; la consistencia por sí sola no garantiza validez."
+  },
+  {
+    "id": "BICE-repaso-4-40",
+    "num": 40,
+    "question": "En el diseño de una investigación científica, ¿qué diferencia al estadístico de un parámetro?",
+    "options": {
+      "A": "El estadístico representa el valor verdadero de todo el universo y el parámetro solo una estimación",
+      "B": "El estadístico se aplica solo a variables cualitativas y el parámetro a cuantitativas",
+      "C": "El parámetro se calcula siempre en Excel y el estadístico en programas específicos de pago",
+      "D": "El parámetro describe una medida de la población y el estadístico describe una medida de la muestra"
+    },
+    "correct": "D",
+    "justification": "Según la tabla de los apuntes, el parámetro describe a la población (por ejemplo, la media poblacional) y el estadístico describe a la muestra seleccionada y observada (por ejemplo, la media muestral)."
+  }
+]

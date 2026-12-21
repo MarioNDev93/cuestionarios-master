@@ -1,0 +1,392 @@
+[
+    {
+        "id": "BICE-repaso-3-01",
+        "num": 1,
+        "question": "¿Qué se entiende por medición en el contexto de la investigación científica?",
+        "options": {
+            "A": "La interpretación subjetiva de las experiencias personales de los participantes.",
+            "B": "El proceso de asignar números o categorías a propiedades de objetos o fenómenos siguiendo reglas establecidas.",
+            "C": "La manipulación deliberada de una variable para comprobar si altera a otra.",
+            "D": "La selección aleatoria de una muestra representativa a partir de una población."
+        },
+        "correct": "B",
+        "justification": "La medición consiste en asignar valores o categorías a atributos observables o latentes siguiendo reglas precisas para poder registrarlos y analizarlos. La manipulación de variables corresponde al diseño experimental, la selección al muestreo y la interpretación subjetiva al enfoque cualitativo."
+    },
+    {
+        "id": "BICE-repaso-3-02",
+        "num": 2,
+        "question": "Señala la afirmación correcta respecto al diseño cuasi-experimental:",
+        "options": {
+            "A": "No permite realizar comparaciones entre diferentes grupos de estudiantes.",
+            "B": "Presenta mayor posibilidad de sesgo y menor control de variables extrañas al carecer de asignación aleatoria.",
+            "C": "Garantiza siempre que el cambio observado se debe exclusivamente a la intervención aplicada.",
+            "D": "Consiste únicamente en observar fenómenos sin ningún tipo de intervención del investigador."
+        },
+        "correct": "B",
+        "justification": "La diferencia central entre un experimento y un cuasi-experimento es la ausencia de asignación aleatoria, lo que impide separar por completo el efecto de la intervención de las diferencias previas entre grupos. Sí permite comparar grupos (como en Asio y Jimenez, 2020) y sí implica intervención, a diferencia del diseño no experimental."
+    },
+    {
+        "id": "BICE-repaso-3-03",
+        "num": 3,
+        "question": "¿Qué define a la validez en el registro de variables e instrumentos de investigación?",
+        "options": {
+            "A": "La estabilidad o consistencia de las puntuaciones cuando se repite la medida en las mismas condiciones.",
+            "B": "La facilidad y rapidez con la que un cuestionario puede aplicarse en el aula.",
+            "C": "El porcentaje de participantes que responden correctamente a todos los ítems de una prueba.",
+            "D": "La solidez de las interpretaciones y la evidencia de que el instrumento mide realmente el concepto pretendido."
+        },
+        "correct": "D",
+        "justification": "En los apuntes, la validez se refiere a la solidez de las interpretaciones y a la evidencia de que las puntuaciones representan el concepto que se pretende medir. La consistencia de las medidas corresponde a la definición de fiabilidad."
+    },
+    {
+        "id": "BICE-repaso-3-04",
+        "num": 4,
+        "question": "¿Qué tipo de validez evalúa el grado en que los ítems de un instrumento representan de forma adecuada y completa todo el dominio del concepto que se pretende medir?",
+        "options": {
+            "A": "Validez aparente.",
+            "B": "Validez de constructo.",
+            "C": "Validez ecológica.",
+            "D": "Validez de contenido."
+        },
+        "correct": "D",
+        "justification": "La validez de contenido comprueba que las preguntas o indicadores del instrumento cubren adecuadamente todas las facetas relevantes del constructo. La validez aparente se centra en si el test parece medir lo que dice a primera vista y la de constructo en su relación con la teoría y otras variables."
+    },
+    {
+        "id": "BICE-repaso-3-05",
+        "num": 5,
+        "question": "¿En qué representación gráfica se pueden observar directamente los cuartiles Q1, Q2 (mediana) y Q3 de una distribución?",
+        "options": {
+            "A": "Diagrama de cajas o bigotes.",
+            "B": "Diagrama de sectores.",
+            "C": "Diagrama de dispersión.",
+            "D": "Polígono de frecuencias."
+        },
+        "correct": "A",
+        "justification": "El diagrama de cajas y bigotes representa el resumen de cinco números, donde los bordes de la caja señalan el primer (Q1) y tercer cuartil (Q3) y la línea interior marca la mediana (Q2). El de dispersión muestra la relación entre dos variables cuantitativas y el de sectores se usa para categorías."
+    },
+    {
+        "id": "BICE-repaso-3-06",
+        "num": 6,
+        "question": "En un diagrama de cajas y bigotes generado por un software estadístico, ¿qué indica habitualmente un asterisco situado muy lejos del extremo del bigote?",
+        "options": {
+            "A": "Un dato perdido sin registrar en la matriz.",
+            "B": "La media aritmética de la muestra.",
+            "C": "Un valor extremo o atípico severo.",
+            "D": "El valor mínimo teórico de la escala de medida."
+        },
+        "correct": "C",
+        "justification": "En los diagramas de caja y bigotes convencionales (por ejemplo, en SPSS), los puntos alejados se marcan como atípicos y los asteriscos señalan valores extremos que se desvían considerablemente del rango intercuartílico. Los datos perdidos no se representan como puntos en la distribución."
+    },
+    {
+        "id": "BICE-repaso-3-07",
+        "num": 7,
+        "question": "Si en una matriz de datos aparece un valor registrado que se aleja enormemente del resto de puntuaciones del grupo, ¿cómo se denomina?",
+        "options": {
+            "A": "Dato perdido.",
+            "B": "Dato atípico.",
+            "C": "Valor imputado.",
+            "D": "Error estándar."
+        },
+        "correct": "B",
+        "justification": "Los apuntes distinguen claramente entre dato perdido (un valor sin registrar) y dato atípico (un valor que sí está registrado pero se aleja mucho del resto). La imputación consiste en estimar una casilla vacía y el error estándar mide la incertidumbre de una estimación."
+    },
+    {
+        "id": "BICE-repaso-3-08",
+        "num": 8,
+        "question": "¿Cuál de las siguientes afirmaciones refleja mejor lo que caracteriza a una buena investigación educativa actual?",
+        "options": {
+            "A": "Demostrar que la metodología cualitativa es siempre superior a la cuantitativa.",
+            "B": "Garantizar que absolutamente todos los resultados puedan generalizarse estadísticamente a cualquier población.",
+            "C": "Evitar el uso de hipótesis para no condicionar los resultados del estudio.",
+            "D": "Ser sistemática, ética, metodológicamente clara, transparente y susceptible de revisión o replicación."
+        },
+        "correct": "D",
+        "justification": "Según los apuntes, una buena investigación educativa debe ser sistemática, ética, contextualizada, metodológicamente clara y transparente, permitiendo su evaluación y posible replicación. Ni un enfoque es superior al otro de forma absoluta ni todos los estudios (por ejemplo, los cualitativos) persiguen la generalización estadística."
+    },
+    {
+        "id": "BICE-repaso-3-09",
+        "num": 9,
+        "question": "En el marco del método hipotético-deductivo, ¿cómo debe formularse una hipótesis antes de recoger los datos?",
+        "options": {
+            "A": "Como una verdad absoluta que no admite refutación.",
+            "B": "Como una solución tentativa que sea contrastable mediante evidencia empírica.",
+            "C": "Como una opinión personal del investigador basada en su experiencia docente.",
+            "D": "Como una pregunta abierta sin ninguna expectativa sobre el resultado."
+        },
+        "correct": "B",
+        "justification": "El método hipotético-deductivo define la hipótesis como una solución tentativa a un problema que debe formularse de manera contrastable para poder ponerse a prueba con datos empíricos. Incluso si no es refutada, solo queda aceptada de forma provisional, nunca como verdad absoluta."
+    },
+    {
+        "id": "BICE-repaso-3-10",
+        "num": 10,
+        "question": "Un docente desea investigar al alumnado de un instituto; primero divide la población por cursos (1.º a 4.º de ESO) y después selecciona aleatoriamente a varios estudiantes de cada curso. ¿Qué tipo de muestreo está utilizando?",
+        "options": {
+            "A": "Muestreo intencional o por conveniencia.",
+            "B": "Muestreo por bola de nieve.",
+            "C": "Muestreo aleatorio estratificado.",
+            "D": "Muestreo accidental."
+        },
+        "correct": "C",
+        "justification": "En el muestreo aleatorio estratificado se divide primero a la población en subgrupos homogéneos o estratos (aquí, los distintos cursos) y luego se realiza una selección aleatoria dentro de cada estrato. Los muestreos intencional, accidental y por bola de nieve son no probabilísticos."
+    },
+    {
+        "id": "BICE-repaso-3-11",
+        "num": 11,
+        "question": "Señala la afirmación verdadera sobre la relación estadística entre variables:",
+        "options": {
+            "A": "La correlación se utiliza para medir la fuerza y dirección de la relación lineal entre dos variables cuantitativas.",
+            "B": "La covarianza se emplea específicamente para medir el tamaño del efecto entre dos variables cualitativas nominales.",
+            "C": "La existencia de una correlación alta demuestra automáticamente que una variable es la causa de la otra.",
+            "D": "Un diagrama de dispersión es la herramienta adecuada para resumir la relación entre dos variables categóricas."
+        },
+        "correct": "A",
+        "justification": "Los apuntes establecen que la correlación evalúa la relación entre variables cuantitativas y que correlación no implica causalidad. Para variables categóricas se utilizan tablas de contingencia, mientras que el diagrama de dispersión se usa para variables cuantitativas."
+    },
+    {
+        "id": "BICE-repaso-3-12",
+        "num": 12,
+        "question": "¿Cómo se clasifican habitualmente las variables ordinales (por ejemplo, nivel de estudios o grado de satisfacción)?",
+        "options": {
+            "A": "Variables cuantitativas continuas.",
+            "B": "Variables cualitativas (o cuasicuantitativas) ordenables.",
+            "C": "Variables cuantitativas discretas de razón.",
+            "D": "Variables de intervalo con cero absoluto."
+        },
+        "correct": "B",
+        "justification": "Las variables ordinales clasifican categorías que mantienen un orden lógico entre sí, sin que la distancia entre niveles sea necesariamente idéntica; por ello se consideran cualitativas ordinales (también llamadas cuasicuantitativas). No permiten los mismos cálculos aritméticos que las escalas de intervalo o de razón."
+    },
+    {
+        "id": "BICE-repaso-3-13",
+        "num": 13,
+        "question": "Al analizar una tabla de contingencia entre dos variables cualitativas, si se obtiene un coeficiente C de contingencia igual a 0, ¿qué significa?",
+        "options": {
+            "A": "Existe una asociación perfecta entre las dos variables.",
+            "B": "Existe una asociación lineal positiva muy fuerte.",
+            "C": "El tamaño de la muestra es insuficiente para calcular el estadístico.",
+            "D": "No existe asociación entre las dos variables (son independientes)."
+        },
+        "correct": "D",
+        "justification": "Tanto en el coeficiente C de contingencia como en la V de Cramer, un valor de 0 indica ausencia total de asociación (independencia entre las variables), mientras que valores cercanos a 1 (o igual a 1 en la V de Cramer) reflejan una asociación máxima o perfecta."
+    },
+    {
+        "id": "BICE-repaso-3-14",
+        "num": 14,
+        "question": "¿Para qué tipo de variables se utiliza principalmente el coeficiente Phi?",
+        "options": {
+            "A": "Para comparar las medias de tres o más grupos independientes.",
+            "B": "Para analizar la asociación entre dos variables cualitativas dicotómicas.",
+            "C": "Para medir la correlación lineal entre dos variables cuantitativas continuas.",
+            "D": "Para evaluar el grado de asimetría de una distribución de notas."
+        },
+        "correct": "B",
+        "justification": "El coeficiente Phi es una medida de asociación específica para tablas de contingencia de 2x2, es decir, para dos variables cualitativas categóricas dicotómicas. Para comparar medias se emplean pruebas como t o ANOVA, y para cuantitativas continuas la correlación de Pearson."
+    },
+    {
+        "id": "BICE-repaso-3-15",
+        "num": 15,
+        "question": "En un estudio educativo se obtiene una correlación de Pearson r = 0,90 con un p-valor = 0,03 (trabajando con un nivel de significación de 0,05). ¿Cuál es la interpretación correcta?",
+        "options": {
+            "A": "Existe una correlación muy débil y estadísticamente significativa.",
+            "B": "Existe una probabilidad del 3% de que la hipótesis nula sea cierta.",
+            "C": "Existe una correlación fuerte, pero no es estadísticamente significativa.",
+            "D": "Existe una correlación fuerte y estadísticamente significativa."
+        },
+        "correct": "D",
+        "justification": "Un valor de r = 0,90 está muy próximo a 1, lo que indica una relación lineal positiva fuerte, y como p = 0,03 es menor que 0,05, el resultado es estadísticamente significativo. Además, los apuntes aclaran que el p-valor no expresa la probabilidad de que la hipótesis nula sea cierta."
+    },
+    {
+        "id": "BICE-repaso-3-16",
+        "num": 16,
+        "question": "Desde el punto de vista de la ética en la investigación educativa, ¿qué implica el principio del consentimiento informado?",
+        "options": {
+            "A": "Informar con transparencia a los participantes sobre el propósito del estudio, el tratamiento de sus datos y su participación voluntaria.",
+            "B": "Ocultar siempre el uso que se dará a los datos para evitar respuestas deseables.",
+            "C": "Informar a los participantes únicamente después de haber publicado el artículo científico.",
+            "D": "Exigir que todos los alumnos de una clase participen obligatoriamente para garantizar el tamaño muestral."
+        },
+        "correct": "A",
+        "justification": "El consentimiento informado exige explicar de forma clara y comprensible en qué consiste el estudio, cómo se recogerán y tratarán los datos (confidencialidad y anonimato) y garantizar que la participación es voluntaria y revocable."
+    },
+    {
+        "id": "BICE-repaso-3-17",
+        "num": 17,
+        "question": "Si el histograma de las calificaciones de una clase muestra la mayoría de las puntuaciones agrupadas a la izquierda y una cola alargada hacia la derecha, ¿cómo se describe su forma?",
+        "options": {
+            "A": "Asimetría negativa (sesgada a la izquierda).",
+            "B": "Distribución bimodal invertida.",
+            "C": "Distribución perfectamente simétrica.",
+            "D": "Asimetría positiva (sesgada a la derecha)."
+        },
+        "correct": "D",
+        "justification": "Cuando la cola de la distribución se alarga hacia los valores altos (la derecha), la distribución presenta asimetría positiva o sesgo a la derecha. Por el contrario, si la cola se extiende hacia la izquierda, la asimetría es negativa."
+    },
+    {
+        "id": "BICE-repaso-3-18",
+        "num": 18,
+        "question": "En un experimento sobre comprensión lectora, el investigador se asegura de que todos los participantes dispongan exactamente del mismo tiempo para leer el texto y responder. ¿Qué papel cumple el tiempo en este estudio?",
+        "options": {
+            "A": "Variable dependiente.",
+            "B": "Variable independiente.",
+            "C": "Variable controlada.",
+            "D": "Variable enmascarada."
+        },
+        "correct": "C",
+        "justification": "Según los apuntes del Tema 3, una variable controlada es una variable extraña cuya influencia se conoce y se mantiene constante (o se controla) para que no altere los resultados sobre la variable dependiente."
+    },
+    {
+        "id": "BICE-repaso-3-19",
+        "num": 19,
+        "question": "Dada la pregunta de investigación formulada con el esquema PICO: '¿Usar manuales de texto tradicionales en estudiantes de instituto genera más estrés académico?', ¿cuál corresponde al resultado (Outcome)?",
+        "options": {
+            "A": "El estrés académico.",
+            "B": "El uso de manuales de texto tradicionales.",
+            "C": "Los estudiantes de instituto.",
+            "D": "El centro educativo."
+        },
+        "correct": "A",
+        "justification": "En el formato PICO (Población, Intervención, Comparación, Resultado), la población (P) son los estudiantes de instituto, la intervención (I) es el uso de manuales de texto y el resultado u Outcome (O) que se mide es el estrés académico."
+    },
+    {
+        "id": "BICE-repaso-3-20",
+        "num": 20,
+        "question": "En el planteamiento 'El rendimiento académico puede aumentar utilizando tabletas en estudiantes universitarios', ¿cuál es la variable dependiente (VD)?",
+        "options": {
+            "A": "El rendimiento académico.",
+            "B": "El uso de tabletas.",
+            "C": "Los estudiantes universitarios.",
+            "D": "La universidad en la que se realiza el estudio."
+        },
+        "correct": "A",
+        "justification": "Los apuntes definen la variable dependiente (VD) como el resultado cuya variación se desea explicar y en el que se esperan cambios asociados a la variable independiente (en este caso, el uso de tabletas)."
+    },
+    {
+        "id": "BICE-repaso-3-21",
+        "num": 21,
+        "question": "¿Qué son los términos MeSH utilizados en bases de datos científicas como PubMed?",
+        "options": {
+            "A": "Un índice estadístico para calcular la fiabilidad interna de un cuestionario.",
+            "B": "Una norma de estilo para ordenar alfabéticamente las referencias en psicología.",
+            "C": "Un vocabulario controlado y jerarquizado de descriptores médicos que facilita búsquedas bibliográficas precisas.",
+            "D": "Un tipo de diseño cualitativo centrado en la experiencia subjetiva."
+        },
+        "correct": "C",
+        "justification": "MeSH (Medical Subject Headings) es el tesauro o vocabulario controlado de la National Library of Medicine utilizado en PubMed para indexar artículos y recuperar literatura científica de forma sistemática y precisa."
+    },
+    {
+        "id": "BICE-repaso-3-22",
+        "num": 22,
+        "question": "Si en una escala de medida cuantitativa el valor 0 es arbitrario y NO indica ausencia absoluta del atributo (como ocurre con la temperatura en grados Celsius), ¿de qué escala se trata?",
+        "options": {
+            "A": "Escala nominal.",
+            "B": "Escala ordinal.",
+            "C": "Escala de intervalo.",
+            "D": "Escala de razón."
+        },
+        "correct": "C",
+        "justification": "En la escala de intervalo las distancias entre valores son iguales, pero el cero es convencional y no implica ausencia de la característica medida. En cambio, en la escala de razón sí existe un cero absoluto."
+    },
+    {
+        "id": "BICE-repaso-3-23",
+        "num": 23,
+        "question": "Señala la afirmación verdadera respecto a las medidas estadísticas descriptivas:",
+        "options": {
+            "A": "La desviación típica es una medida de dispersión.",
+            "B": "La curtosis y la asimetría son medidas de tendencia central.",
+            "C": "La media, la mediana y la moda son medidas de dispersión.",
+            "D": "El rango intercuartílico es una medida de forma."
+        },
+        "correct": "A",
+        "justification": "La desviación típica (DT) describe la dispersión o variabilidad de los datos respecto a la media. Media, mediana y moda son medidas de tendencia central, mientras que asimetría y curtosis describen la forma de la distribución."
+    },
+    {
+        "id": "BICE-repaso-3-24",
+        "num": 24,
+        "question": "Para buscar literatura científica en inglés que combine inteligencia emocional, empatía (o empático) y acoso escolar (o agresión entre iguales), ¿qué ecuación de búsqueda booleana está correctamente estructurada con paréntesis?",
+        "options": {
+            "A": "'emotional intelligence' OR empathy AND bullying OR 'peer aggression'",
+            "B": "'emotional intelligence' NOT empathy AND (bullying OR 'peer aggression')",
+            "C": "'emotional intelligence' AND (empathy OR empathic) AND (bullying OR 'peer aggression')",
+            "D": "('emotional intelligence' AND empathy) NOT (bullying OR 'peer aggression')"
+        },
+        "correct": "C",
+        "justification": "Los paréntesis agrupan los sinónimos unidos por OR (empathy OR empathic; bullying OR 'peer aggression') para que después el operador AND exija que aparezcan los tres conceptos principales simultáneamente. El operador NOT excluiría términos necesarios."
+    },
+    {
+        "id": "BICE-repaso-3-25",
+        "num": 25,
+        "question": "Según la normativa APA 7.ª edición recogida en los apuntes, ¿cómo debe ordenarse la lista final de referencias bibliográficas?",
+        "options": {
+            "A": "Por orden de aparición en el texto.",
+            "B": "Por orden cronológico, de la publicación más reciente a la más antigua.",
+            "C": "Agrupando primero todos los libros y después todos los artículos de revista.",
+            "D": "Por orden alfabético del apellido del primer autor, usando sangría francesa de 1,27 cm."
+        },
+        "correct": "D",
+        "justification": "En APA 7 la lista de referencias se ordena alfabéticamente y se aplica sangría francesa de 1,27 cm, diferenciando con letras (a, b...) las obras distintas de la misma autoría y año."
+    },
+    {
+        "id": "BICE-repaso-3-26",
+        "num": 26,
+        "question": "En los criterios para la selección de participantes de una investigación, ¿a qué hace referencia el requisito de idoneidad?",
+        "options": {
+            "A": "A que la muestra esté formada obligatoriamente por más de mil personas.",
+            "B": "A que los participantes sean adecuados en relación con la naturaleza de los fenómenos que se van a estudiar.",
+            "C": "A que todos los sujetos pertenezcan al mismo centro educativo por comodidad del investigador.",
+            "D": "A que los participantes hayan participado previamente en otros estudios similares."
+        },
+        "correct": "B",
+        "justification": "El criterio de idoneidad exige que los individuos seleccionados posean las características pertinentes para aportar información válida respecto al fenómeno educativo que se investiga."
+    },
+    {
+        "id": "BICE-repaso-3-27",
+        "num": 27,
+        "question": "¿Qué evalúa la consistencia interna dentro del estudio de la fiabilidad de un instrumento (por ejemplo, un cuestionario)?",
+        "options": {
+            "A": "El grado de acuerdo entre distintos jueces externos sobre el diseño gráfico del test.",
+            "B": "Si los participantes comprenden el significado literal de las instrucciones.",
+            "C": "La correlación entre la puntuación del test y una calificación obtenida cinco años después.",
+            "D": "El grado en que los distintos ítems de un mismo instrumento o escala miden de forma coherente y homogénea el mismo constructo."
+        },
+        "correct": "D",
+        "justification": "La consistencia interna comprueba si los diferentes ítems que componen una escala o test están correlacionados entre sí y funcionan de manera coherente al medir un mismo rasgo o variable."
+    },
+    {
+        "id": "BICE-repaso-3-28",
+        "num": 28,
+        "question": "¿Para qué se utiliza principalmente la prueba de chi-cuadrado (χ²) en el análisis de datos educativos?",
+        "options": {
+            "A": "Para comparar las medias de dos muestras relacionadas medidas en escala de razón.",
+            "B": "Para calcular la pendiente de una recta de regresión lineal.",
+            "C": "Para contrastar si existe independencia o asociación entre dos variables cualitativas recogidas en una tabla de contingencia.",
+            "D": "Para determinar el valor de la mediana en una distribución asimétrica."
+        },
+        "correct": "C",
+        "justification": "La prueba de chi-cuadrado (χ²) se aplica a tablas de contingencia para comparar frecuencias observadas y esperadas y comprobar si dos variables categóricas son independientes o están asociadas."
+    },
+    {
+        "id": "BICE-repaso-3-29",
+        "num": 29,
+        "question": "Según los apuntes sobre diseños mixtos, ¿en qué consiste un diseño secuencial explicativo?",
+        "options": {
+            "A": "En recoger datos cualitativos y cuantitativos de forma simultánea y no integrarlos nunca.",
+            "B": "En realizar entrevistas primero para construir después un cuestionario estandarizado.",
+            "C": "En recoger y analizar primero datos cuantitativos (CUAN) y después emplear datos cualitativos (CUAL) para explicar dichos resultados.",
+            "D": "En añadir una única pregunta abierta al final de una encuesta cuantitativa."
+        },
+        "correct": "C",
+        "justification": "En el diseño secuencial explicativo (CUAN -> CUAL) primero se miden y analizan los datos cuantitativos y posteriormente se realizan entrevistas u otras técnicas cualitativas para profundizar en su explicación. El orden inverso (CUAL -> CUAN) corresponde al secuencial exploratorio."
+    },
+    {
+        "id": "BICE-repaso-3-30",
+        "num": 30,
+        "question": "En el informe de investigación bajo formato APA 7, ¿cuál es la diferencia funcional principal entre el uso de una tabla y el de una figura?",
+        "options": {
+            "A": "La tabla permite consultar valores exactos, mientras que la figura hace visibles patrones, asociaciones, distribuciones o evoluciones.",
+            "B": "Las figuras solo se usan en artículos cualitativos y las tablas en los cuantitativos.",
+            "C": "Las tablas deben incluir siempre cuadrícula completa y las figuras no llevan numeración.",
+            "D": "El texto debe repetir todas las cifras exactas contenidas en la tabla."
+        },
+        "correct": "A",
+        "justification": "Según los apuntes, la tabla sirve para consultar valores exactos y la figura para reconocer patrones, evoluciones o procesos. Además, APA 7 evita la cuadrícula completa en las tablas y el texto destaca el hallazgo principal sin repetir todas sus cifras."
+    }
+]
