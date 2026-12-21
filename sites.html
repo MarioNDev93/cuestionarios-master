@@ -1105,7 +1105,7 @@
         const label = unanswered === 1 ? "pregunta sin responder" : "preguntas sin responder";
         showConfirmModal({
           title: state.mode === "exam" ? "¿Entregar examen con preguntas sin responder?" : "¿Finalizar cuestionario?",
-          message: `Todavía tienes ${unanswered} ${label}. Las preguntas en blanco contarán como no acertadas en la calificación final.`,
+          message: `Todavía tienes ${unanswered} ${label}. Las preguntas en blanco no suman ni restan, pero cuentan en el total de preguntas.`,
           confirmText: state.mode === "exam" ? "Entregar examen" : "Ver resultados",
           cancelText: "Seguir respondiendo",
           variant: "warning",
@@ -1711,6 +1711,9 @@
               </div>
             </button>
           </div>
+          <p class="mt-4 text-sm text-slate-600">
+            En ambas modalidades, cada fallo resta ⅓ de acierto. Las preguntas en blanco no penalizan.
+          </p>
         </div>
 
         <!-- Casilla opcional: Barajar orden de las preguntas -->
@@ -2154,7 +2157,10 @@
 
       const notCorrectCount = failedCount + unansweredCount;
       const percentage = Math.round((correctCount / total) * 100);
-      const gradeOver10 = ((correctCount / total) * 10).toFixed(2).replace(".", ",");
+      // Calculamos en tercios de acierto para redondear solo al mostrar la nota.
+      const netThirds = 3 * correctCount - failedCount;
+      const gradeOver10 = (10 * Math.max(0, netThirds) / (3 * total)).toFixed(2).replace(".", ",");
+      const penalty = (failedCount / 3).toLocaleString("es-ES", { maximumFractionDigits: 2 });
 
       const filteredQuestions = state.activeQuestions.filter((q) => {
         if (state.reviewFilter === "failed") {
@@ -2291,7 +2297,7 @@
 
               <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div class="bg-white/15 border border-white/20 rounded-2xl p-4">
-                  <span class="text-xs text-blue-100 block">Nota sobre 10</span>
+                  <span class="text-xs text-blue-100 block">Nota final con penalización</span>
                   <span class="text-2xl sm:text-3xl font-extrabold text-white mt-1 block">
                     ${gradeOver10} <span class="text-base font-medium text-blue-100">/ 10</span>
                   </span>
@@ -2303,12 +2309,20 @@
                   </span>
                 </div>
                 <div class="bg-white/15 border border-white/20 rounded-2xl p-4">
-                  <span class="text-xs text-blue-100 block">Aciertos totales</span>
+                  <span class="text-xs text-blue-100 block">Penalización por fallos</span>
                   <span class="text-2xl sm:text-3xl font-extrabold text-white mt-1 block">
-                    ${correctCount} <span class="text-base font-medium text-blue-100">/ ${total}</span>
+                    ${failedCount ? "−" : ""}${penalty} <span class="text-base font-medium text-blue-100">${failedCount === 3 ? "acierto" : "aciertos"}</span>
                   </span>
                 </div>
               </div>
+              <p class="mt-4 text-sm text-blue-50">
+                Cada fallo resta ⅓ de acierto. Tres fallos restan un acierto completo.
+                Las preguntas en blanco no penalizan.
+              </p>
+              <p class="mt-1 text-sm font-semibold">
+                (${correctCount} − ${failedCount} ÷ 3) ÷ ${total} × 10
+                ${netThirds < 0 ? "→ Se aplica la nota mínima de 0" : "= " + gradeOver10}
+              </p>
             </div>
 
             <div class="p-6 sm:p-8">
