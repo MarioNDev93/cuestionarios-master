@@ -1,0 +1,652 @@
+[
+    {
+        "id": "BICE-repaso-7-01",
+        "num": 1,
+        "question": "¿Cuál es la diferencia fundamental entre el razonamiento inductivo y el deductivo en la investigación científica?",
+        "options": {
+            "A": "La inducción parte de casos concretos para generar conclusiones generales con incertidumbre, mientras que la deducción parte de premisas generales hacia conclusiones particulares necesarias.",
+            "B": "La inducción parte de premisas generales para obtener conclusiones necesarias, mientras que la deducción parte de casos concretos.",
+            "C": "La inducción solo se utiliza en estudios experimentales y la deducción exclusivamente en estudios etnográficos.",
+            "D": "La inducción demuestra verdades absolutas sin necesidad de contraste empírico, mientras que la deducción solo ofrece apoyo provisional."
+        },
+        "correct": "A",
+        "justification": "Según los apuntes del Tema 1, la inducción parte de casos concretos y genera conclusiones generales que siempre conllevan incertidumbre. En cambio, la deducción parte de premisas generales para obtener conclusiones particulares que se siguen necesariamente si las premisas son verdaderas y el razonamiento es válido."
+    },
+    {
+        "id": "BICE-repaso-7-02",
+        "num": 2,
+        "question": "¿Qué secuencia recoge correctamente los pasos del método hipotético-deductivo?",
+        "options": {
+            "A": "Recogida de datos, formulación de la teoría, discusión, problema y análisis estadístico.",
+            "B": "Problema, preguntas o hipótesis, recogida de datos, análisis, discusión o conclusiones e informe.",
+            "C": "Hipótesis, elección de la revista, análisis de datos, informe y planteamiento del problema.",
+            "D": "Informe preliminar, análisis cualitativo, formulación del problema, discusión y cierre."
+        },
+        "correct": "B",
+        "justification": "En el Tema 2 se establece que el método hipotético-deductivo sigue un hilo conductor sistemático de seis pasos: problema, preguntas/hipótesis, recogida de datos, análisis, discusión/conclusiones e informe."
+    },
+    {
+        "id": "BICE-repaso-7-03",
+        "num": 3,
+        "question": "Según el enfoque del falsacionismo, ¿qué ocurre cuando una hipótesis supera un contraste empírico sin ser refutada?",
+        "options": {
+            "A": "Se convierte en una ley científica definitiva e inmutable.",
+            "B": "Queda demostrada con certeza absoluta para cualquier contexto educativo.",
+            "C": "Debe descartarse inmediatamente porque la falsación exige refutar toda hipótesis.",
+            "D": "Se considera provisionalmente aceptada, nunca como una verdad absoluta."
+        },
+        "correct": "D",
+        "justification": "El Tema 2 indica que el contraste puede orientarse a la confirmación o a la falsación, y que una hipótesis no refutada solo queda provisionalmente aceptada, sin llegar a considerarse nunca una verdad absoluta."
+    },
+    {
+        "id": "BICE-repaso-7-04",
+        "num": 4,
+        "question": "En el marco de la epistemología de la investigación, ¿qué corriente precede al positivismo lógico y se caracteriza por basar el conocimiento en la experiencia y la observación?",
+        "options": {
+            "A": "La fenomenología hermenéutica.",
+            "B": "La teoría fundamentada (Grounded Theory).",
+            "C": "La investigación-acción participativa.",
+            "D": "El empirismo lógico o positivismo clásico."
+        },
+        "correct": "D",
+        "justification": "En los apuntes del Tema 1 se mencionan el positivismo lógico, el empirismo lógico y el falsacionismo como formas de entender la relación entre teoría, experiencia y contraste. El positivismo clásico y el empirismo constituyen el antecedente histórico del positivismo lógico."
+    },
+    {
+        "id": "BICE-repaso-7-05",
+        "num": 5,
+        "question": "¿Cuál de las siguientes afirmaciones describe correctamente la relación entre la perspectiva cuantitativa y la cualitativa en investigación educativa?",
+        "options": {
+            "A": "Son enfoques incompatibles que nunca pueden combinarse en un mismo proyecto.",
+            "B": "Son complementarias: la cuantitativa mide y analiza datos numéricos, mientras que la cualitativa interpreta experiencias y significados.",
+            "C": "La cualitativa es siempre previa y carece de rigor, por lo que solo sirve como borrador de la cuantitativa.",
+            "D": "La cuantitativa es un proceso abierto y revisable donde no se puede separar la recogida del análisis de datos."
+        },
+        "correct": "B",
+        "justification": "Según el Tema 5-7, el enfoque cuantitativo mide y analiza datos numéricos y el cualitativo interpreta experiencias y significados, pudiendo integrarse ambos de forma complementaria en diseños mixtos."
+    },
+    {
+        "id": "BICE-repaso-7-06",
+        "num": 6,
+        "question": "¿Cómo define el material docente al 'plan de investigación'?",
+        "options": {
+            "A": "El conjunto de técnicas y cuestionarios concretos para recoger datos en el aula.",
+            "B": "La estructura general del estudio que abarca objetivos, preguntas, metodología y diseño.",
+            "C": "La perspectiva teórica que determina la lógica con la que el investigador concibe su tarea.",
+            "D": "El procesamiento estadístico e interpretación final de los datos recopilados."
+        },
+        "correct": "B",
+        "justification": "El glosario del Tema 2 distingue el plan de investigación (estructura general: objetivos, preguntas, metodología y diseño) de la epistemología (perspectiva teórica), las técnicas (herramientas para recoger datos) y el análisis de datos."
+    },
+    {
+        "id": "BICE-repaso-7-07",
+        "num": 7,
+        "question": "¿A qué elemento metodológico corresponde la definición 'métodos y herramientas para recoger datos empíricos'?",
+        "options": {
+            "A": "Epistemología.",
+            "B": "Análisis de datos.",
+            "C": "Hipótesis nula.",
+            "D": "Técnicas."
+        },
+        "correct": "D",
+        "justification": "Según el glosario del Tema 2, las técnicas son los métodos y herramientas empleados para recoger datos empíricos, mientras que la epistemología es la perspectiva teórica."
+    },
+    {
+        "id": "BICE-repaso-7-08",
+        "num": 8,
+        "question": "¿Qué componente del proceso de investigación se define como la perspectiva teórica que determina la lógica con la que el investigador concibe su tarea?",
+        "options": {
+            "A": "Definición operacional.",
+            "B": "Epistemología.",
+            "C": "Diseño cuasiexperimental.",
+            "D": "Muestreo por conglomerados."
+        },
+        "correct": "B",
+        "justification": "El Tema 2 define la epistemología como la perspectiva teórica que determina la lógica con la que el investigador concibe su tarea."
+    },
+    {
+        "id": "BICE-repaso-7-09",
+        "num": 9,
+        "question": "En el planteamiento de una pregunta de investigación estructurada con el formato PICO, ¿qué representa cada sigla?",
+        "options": {
+            "A": "Población, Intervención, Comparación y Resultado (Outcome).",
+            "B": "Problema, Instrumento, Control y Objetivo.",
+            "C": "Participantes, Inducción, Correlación y Observación.",
+            "D": "Paradigma, Hipótesis, Contexto y Operacionalización."
+        },
+        "correct": "A",
+        "justification": "El formato PICO descompone la pregunta de investigación en Población (o pacientes/alumnado), Intervención (o exposición), Comparación y Resultado (Outcome), como se ilustra en el ejemplo del Tema 4."
+    },
+    {
+        "id": "BICE-repaso-7-10",
+        "num": 10,
+        "question": "¿Cuál es la definición correcta de una hipótesis científica en el ámbito educativo?",
+        "options": {
+            "A": "Una opinión personal del docente basada en su experiencia en el aula.",
+            "B": "Una verdad demostrada previamente por la revisión bibliográfica.",
+            "C": "Una solución tentativa a un problema que debe formularse de forma contrastable.",
+            "D": "Un conjunto de leyes universales que explican todo un ámbito de estudio."
+        },
+        "correct": "C",
+        "justification": "El Tema 2 define la hipótesis como una solución tentativa a un problema que debe ser contrastable empíricamente, diferenciándola de una teoría (conjunto de soluciones tentativas)."
+    },
+    {
+        "id": "BICE-repaso-7-11",
+        "num": 11,
+        "question": "¿Qué tres criterios fundamentales se señalan para elegir a los participantes de una investigación educativa?",
+        "options": {
+            "A": "Voluntariedad, anonimato y tamaño elevado.",
+            "B": "Consentimiento, fiabilidad y validez externa.",
+            "C": "Aleatoriedad, homogeneidad y bajo coste.",
+            "D": "Representatividad, idoneidad y accesibilidad."
+        },
+        "correct": "D",
+        "justification": "Según el Tema 3, los participantes se eligen atendiendo a tres criterios: representatividad, idoneidad y accesibilidad; además, la forma de muestreo limita cuánto se pueden generalizar los resultados."
+    },
+    {
+        "id": "BICE-repaso-7-12",
+        "num": 12,
+        "question": "¿En qué consiste el muestreo por 'bola de nieve'?",
+        "options": {
+            "A": "Dividir la población en subgrupos homogéneos y seleccionar al azar dentro de cada uno.",
+            "B": "Seleccionar grupos naturales completos, como aulas o centros escolares enteros.",
+            "C": "Localizar a unos pocos participantes iniciales que a su vez ponen al investigador en contacto con otros sujetos de características similares.",
+            "D": "Elegir a los participantes estrictamente en función de una tabla de números aleatorios."
+        },
+        "correct": "C",
+        "justification": "El muestreo por bola de nieve es una técnica no probabilística en la que los participantes iniciales recomiendan o facilitan el acceso a nuevos participantes de la misma población, útil en grupos de difícil acceso."
+    },
+    {
+        "id": "BICE-repaso-7-13",
+        "num": 13,
+        "question": "¿Qué diferencia al muestreo estratificado del muestreo por conglomerados?",
+        "options": {
+            "A": "El estratificado divide la población en subgrupos (estratos) homogéneos y muestrea dentro de todos ellos; el de conglomerados selecciona al azar grupos naturales enteros (como aulas o colegios).",
+            "B": "El estratificado no es probabilístico y el de conglomerados sí.",
+            "C": "El de conglomerados exige que todos los participantes sean voluntarios y el estratificado es obligatorio.",
+            "D": "No existe ninguna diferencia: ambos términos designan el mismo procedimiento."
+        },
+        "correct": "A",
+        "justification": "En el muestreo estratificado se extrae una muestra de cada subgrupo o estrato definido por una variable relevante, mientras que en el muestreo por conglomerados se seleccionan grupos naturales completos (unidades grupales)."
+    },
+    {
+        "id": "BICE-repaso-7-14",
+        "num": 14,
+        "question": "¿Qué caracteriza a un dato seudoanonimizado frente a un dato completamente anonimizado?",
+        "options": {
+            "A": "El dato seudoanonimizado sustituye la identidad por un código que permite volver a identificar al participante mediante una clave guardada aparte; en el anonimizado el vínculo se rompe de forma irreversible.",
+            "B": "El dato seudoanonimizado es público y el anonimizado solo lo conoce el director del centro.",
+            "C": "El dato seudoanonimizado no requiere consentimiento informado bajo ninguna circunstancia.",
+            "D": "El dato anonimizado permite contactar de nuevo con el alumno en cualquier momento."
+        },
+        "correct": "A",
+        "justification": "En la seudoanonimización se utiliza un código o identificador reversible si se posee la tabla de equivalencias o clave de reidentificación, mientras que en la anonimización completa no es posible recuperar la identidad."
+    },
+    {
+        "id": "BICE-repaso-7-15",
+        "num": 15,
+        "question": "En relación con el consentimiento informado y la participación voluntaria, ¿qué afirmación es INCORRECTA?",
+        "options": {
+            "A": "La persona debe conocer el propósito de la investigación y cómo se usarán y almacenarán los datos.",
+            "B": "La participación debe ser voluntaria y abandonable en cualquier momento sin consecuencias negativas.",
+            "C": "Una vez firmado el formulario de consentimiento, el participante pierde el derecho a retirarse de la investigación.",
+            "D": "En el aula conviene separar la participación en el estudio de la evaluación académica y ofrecer una alternativa educativa equivalente."
+        },
+        "correct": "C",
+        "justification": "Según el Tema 3, el consentimiento es un proceso de información y decisión, no solo una firma, y el participante puede abandonar la investigación en cualquier momento sin consecuencias negativas."
+    },
+    {
+        "id": "BICE-repaso-7-16",
+        "num": 16,
+        "question": "Según el anexo del Tema 3 sobre menores y protección de datos, ¿a partir de qué edad pueden los menores consentir por sí mismos el tratamiento de sus datos cuando se basa en el consentimiento?",
+        "options": {
+            "A": "A los 12 años.",
+            "B": "A los 18 años.",
+            "C": "A los 16 años.",
+            "D": "A los 14 años."
+        },
+        "correct": "D",
+        "justification": "El Tema 3 indica expresamente que, cuando el tratamiento se basa en el consentimiento, los datos de menores de 14 años deben ser consentidos por padres o tutores."
+    },
+    {
+        "id": "BICE-repaso-7-17",
+        "num": 17,
+        "question": "¿Qué diferencia a una variable enmascarada de una variable extraña general?",
+        "options": {
+            "A": "La variable enmascarada es siempre manipulada por el investigador.",
+            "B": "La variable extraña solo aparece en estudios cualitativos.",
+            "C": "La variable enmascarada está asociada o covaría con la variable independiente y ejerce un efecto paralelo sobre la variable dependiente, confundiendo el efecto real.",
+            "D": "La variable enmascarada solo introduce ruido aleatorio sin relación con la variable independiente."
+        },
+        "correct": "C",
+        "justification": "Según el Tema 3, la variable extraña no tiene por qué estar correlacionada con la VI, mientras que la enmascarada covaría con la VI y produce un efecto paralelo sobre la VD, pudiendo confundir la interpretación causal."
+    },
+    {
+        "id": "BICE-repaso-7-18",
+        "num": 18,
+        "question": "¿Qué escala de medida corresponde a la variable 'temperatura en grados Celsius' y qué relaciones matemáticas permite?",
+        "options": {
+            "A": "Escala nominal; relaciones de igualdad y desigualdad.",
+            "B": "Escala de intervalo; igualdad o desigualdad de diferencias.",
+            "C": "Escala ordinal; relaciones de orden (mayor o menor).",
+            "D": "Escala de razón; igualdad o desigualdad de razones con cero absoluto."
+        },
+        "correct": "B",
+        "justification": "El Tema 3 clasifica la temperatura en grados Celsius y la inteligencia en la escala cuantitativa de intervalo, que posee unidad de medida común e igualdad/desigualdad de diferencias, pero no un cero absoluto."
+    },
+    {
+        "id": "BICE-repaso-7-19",
+        "num": 19,
+        "question": "¿Qué característica distintiva define a una escala de medida de razón frente a una de intervalo?",
+        "options": {
+            "A": "Posee un cero absoluto que indica ausencia del atributo medido.",
+            "B": "Solo permite clasificar en categorías mutuamente excluyentes.",
+            "C": "No permite calcular diferencias ni proporciones.",
+            "D": "Sus valores son siempre cualitativos y dicotómicos."
+        },
+        "correct": "A",
+        "justification": "Según la tabla del Tema 3, la escala de razón tiene un cero absoluto que indica ausencia del atributo (por ejemplo, longitud, peso, altura o tiempo de reacción), permitiendo comparar razones."
+    },
+    {
+        "id": "BICE-repaso-7-20",
+        "num": 20,
+        "question": "¿Cómo se clasifica una variable cuantitativa que únicamente puede tomar valores aislados o enteros (por ejemplo, el número de suspensos en un curso)?",
+        "options": {
+            "A": "Continua.",
+            "B": "Discreta.",
+            "C": "Nominal dicotómica.",
+            "D": "Ordinal politómica."
+        },
+        "correct": "B",
+        "justification": "El Tema 3 señala que, según el número de valores posibles, las variables cuantitativas (de intervalo o razón) pueden ser discretas (valores separados/contables) o continuas."
+    },
+    {
+        "id": "BICE-repaso-7-21",
+        "num": 21,
+        "question": "¿Cuál es la diferencia entre la fiabilidad y la validez de un registro o instrumento de medida?",
+        "options": {
+            "A": "La fiabilidad se refiere a la consistencia y estabilidad del registro; la validez exige evidencias de que el registro refleja la cualidad que se pretende medir.",
+            "B": "La fiabilidad evalúa si el instrumento mide lo que pretende medir; la validez evalúa su estabilidad temporal.",
+            "C": "Si un instrumento es fiable, automáticamente queda demostrada su validez.",
+            "D": "La fiabilidad solo se aplica a pruebas cualitativas y la validez a pruebas cuantitativas."
+        },
+        "correct": "A",
+        "justification": "Tanto el Tema 3 como el Tema 5-7 definen la fiabilidad como la consistencia o estabilidad de la medida y la validez como el grado en que refleja el concepto que se pretende medir. Una medida puede ser consistente y estar midiendo otro rasgo."
+    },
+    {
+        "id": "BICE-repaso-7-22",
+        "num": 22,
+        "question": "¿Qué evalúa el tipo de fiabilidad denominado 'acuerdo interjueces' o 'interevaluadores'?",
+        "options": {
+            "A": "La consistencia de los resultados a lo largo del tiempo al repetir el test.",
+            "B": "La coherencia interna entre los ítems de un mismo cuestionario.",
+            "C": "La consistencia de la información obtenida por diferentes jueces o evaluadores.",
+            "D": "La equivalencia entre dos versiones paralelas de una prueba."
+        },
+        "correct": "C",
+        "justification": "Según la tabla del Tema 3, el acuerdo interjueces evalúa la consistencia de la información registrada por diferentes evaluadores o jueces."
+    },
+    {
+        "id": "BICE-repaso-7-23",
+        "num": 23,
+        "question": "¿A qué hace referencia la 'validez predictiva' de un instrumento de evaluación educativa?",
+        "options": {
+            "A": "A que la muestra esté compuesta exclusivamente por participantes voluntarios.",
+            "B": "A que los ítems del cuestionario parezcan claros y bien redactados a simple vista.",
+            "C": "A que dos versiones del mismo examen produzcan la misma media.",
+            "D": "A la capacidad de las puntuaciones de la prueba para pronosticar un desempeño o criterio futuro relevante."
+        },
+        "correct": "D",
+        "justification": "La validez predictiva es un tipo de validez referida a criterio que comprueba hasta qué punto las puntuaciones obtenidas en un instrumento anticipan un resultado o conducta futura."
+    },
+    {
+        "id": "BICE-repaso-7-24",
+        "num": 24,
+        "question": "En una búsqueda bibliográfica, ¿qué operador booleano se utiliza para ampliar la sensibilidad y recuperar documentos que contengan al menos uno de dos sinónimos (por ejemplo, 'adolescente' o 'joven')?",
+        "options": {
+            "A": "OR.",
+            "B": "AND.",
+            "C": "NOT.",
+            "D": "NEAR."
+        },
+        "correct": "A",
+        "justification": "El operador OR une sinónimos o términos equivalentes ampliando los resultados (sensibilidad), mientras que AND restringe la búsqueda a los documentos que contienen ambos términos y NOT excluye términos."
+    },
+    {
+        "id": "BICE-repaso-7-25",
+        "num": 25,
+        "question": "¿Para qué sirven los truncadores (como el asterisco '*') en la sintaxis de las bases de datos científicas?",
+        "options": {
+            "A": "Para excluir artículos anteriores a una fecha determinada.",
+            "B": "Para sustituir a los operadores booleanos en revisiones sistemáticas.",
+            "C": "Para buscar únicamente el texto que aparece en el título del artículo.",
+            "D": "Para recuperar simultáneamente distintas variantes morfológicas o terminaciones a partir de una misma raíz léxica."
+        },
+        "correct": "D",
+        "justification": "Los truncadores permiten buscar a partir de la raíz de una palabra todas sus variantes (singular, plural, derivaciones), por ejemplo 'educa*' para recuperar educación, educativo o educar."
+    },
+    {
+        "id": "BICE-repaso-7-26",
+        "num": 26,
+        "question": "¿Cuál es la diferencia central entre un diseño experimental puro y un diseño cuasiexperimental?",
+        "options": {
+            "A": "En el diseño experimental se manipula la variable independiente y en el cuasiexperimental no.",
+            "B": "La asignación aleatoria de los participantes a los grupos, presente en el experimental y ausente en el cuasiexperimental.",
+            "C": "El diseño cuasiexperimental no utiliza nunca grupo de control.",
+            "D": "El diseño experimental solo recoge datos cualitativos."
+        },
+        "correct": "B",
+        "justification": "Según el Tema 5-7, la diferencia central entre experimento y cuasiexperimento es la asignación aleatoria. El diseño no experimental es el que observa sin manipular variables."
+    },
+    {
+        "id": "BICE-repaso-7-27",
+        "num": 27,
+        "question": "¿Qué caracteriza a un diseño de investigación no experimental?",
+        "options": {
+            "A": "Manipula deliberadamente varias variables independientes en un laboratorio.",
+            "B": "Requiere obligatoriamente la asignación aleatoria a grupo experimental y de control.",
+            "C": "Demuestra siempre relaciones de causa y efecto directas.",
+            "D": "Observa y mide las variables tal como se presentan en el contexto real, sin manipularlas."
+        },
+        "correct": "D",
+        "justification": "El Tema 5-7 establece que el diseño no experimental carece de manipulación de variables y se orienta al estudio de asociaciones o descripciones en contextos naturalistas."
+    },
+    {
+        "id": "BICE-repaso-7-28",
+        "num": 28,
+        "question": "¿Cuál de los siguientes NO es uno de los diseños cualitativos principales mencionados en los apuntes?",
+        "options": {
+            "A": "Estudio de caso.",
+            "B": "Etnografía.",
+            "C": "Ensayo controlado aleatorizado (RCT).",
+            "D": "Teoría fundamentada (Grounded Theory)."
+        },
+        "correct": "C",
+        "justification": "El Tema 5-7 enumera como diseños cualitativos principales el estudio de caso, la etnografía, la fenomenología, la teoría fundamentada y la investigación-acción. El RCT es el diseño experimental de referencia."
+    },
+    {
+        "id": "BICE-repaso-7-29",
+        "num": 29,
+        "question": "¿Qué condición resulta imprescindible para considerar que un estudio utiliza verdaderamente un enfoque mixto?",
+        "options": {
+            "A": "Añadir una única pregunta abierta al final de un cuestionario cuantitativo.",
+            "B": "Aplicar dos encuestas distintas en dos momentos diferentes del curso.",
+            "C": "Utilizar únicamente grupos focales grabados en vídeo.",
+            "D": "Integrar de forma real y coherente los datos cuantitativos y cualitativos."
+        },
+        "correct": "D",
+        "justification": "Según el Tema 5-7, un diseño mixto exige integrar ambos tipos de datos; añadir simplemente una pregunta abierta a una encuesta no basta para que sea un diseño mixto."
+    },
+    {
+        "id": "BICE-repaso-7-30",
+        "num": 30,
+        "question": "¿Qué son los grupos focales en el contexto de la investigación educativa?",
+        "options": {
+            "A": "Un tipo de muestreo probabilístico utilizado en encuestas nacionales.",
+            "B": "El grupo de control que no recibe la intervención en un experimento puro.",
+            "C": "Una prueba estadística para comparar tres o más medias independientes.",
+            "D": "Una técnica cualitativa de recogida de datos basada en una entrevista o discusión grupal moderada sobre un tema concreto."
+        },
+        "correct": "D",
+        "justification": "Los grupos focales son una técnica cualitativa de recogida de datos (citada en el Tema 5-7 dentro de la flexibilidad metodológica de estudios no experimentales) que promueve la interacción grupal."
+    },
+    {
+        "id": "BICE-repaso-7-31",
+        "num": 31,
+        "question": "¿Qué diferencia a la validez interna de la validez externa de un diseño de investigación?",
+        "options": {
+            "A": "La validez interna indica hasta qué punto el cambio en la VD se debe a la VI y no a factores extraños; la externa indica si los resultados son generalizables a otras poblaciones y contextos.",
+            "B": "La validez interna evalúa la consistencia del test y la externa su fiabilidad interjueces.",
+            "C": "Un alto control experimental suele mejorar la validez externa y perjudicar la interna.",
+            "D": "La validez externa solo se exige en estudios de caso únicos."
+        },
+        "correct": "A",
+        "justification": "Según el Tema 5-7, la validez interna garantiza la atribución causal (el cambio en la VD se debe a la VI) y la validez externa se refiere a la generalización a otras poblaciones, centros o momentos. Puede existir tensión entre ambas."
+    },
+    {
+        "id": "BICE-repaso-7-32",
+        "num": 32,
+        "question": "¿Qué diferencia a un estudio transversal de un estudio longitudinal?",
+        "options": {
+            "A": "El longitudinal no permite estudiar cambios evolutivos.",
+            "B": "El transversal es experimental y el longitudinal es exclusivamente cualitativo.",
+            "C": "El transversal recoge datos en un único momento temporal; el longitudinal sigue y mide a las mismas personas a lo largo del tiempo.",
+            "D": "El transversal requiere siempre más de cinco años de seguimiento."
+        },
+        "correct": "C",
+        "justification": "Tal como recoge el material complementario del Tema 4/diseños, el estudio transversal observa en un momento determinado, mientras que el longitudinal sigue a las mismas personas a lo largo del tiempo."
+    },
+    {
+        "id": "BICE-repaso-7-33",
+        "num": 33,
+        "question": "¿Cuál es la principal diferencia visual y de uso entre un histograma y un diagrama de barras?",
+        "options": {
+            "A": "El histograma tiene forma circular y el diagrama de barras es rectangular.",
+            "B": "El diagrama de barras se usa para variables cualitativas o discretas con barras separadas; el histograma se usa para variables cuantitativas continuas agrupadas en intervalos con barras contiguas.",
+            "C": "En el diagrama de barras la altura representa siempre la mediana.",
+            "D": "No existe ninguna diferencia: ambos se utilizan indistintamente para datos nominales."
+        },
+        "correct": "B",
+        "justification": "El diagrama de barras representa categorías independientes (barras separadas), mientras que el histograma representa frecuencias de intervalos numéricos continuos (barras pegadas entre sí)."
+    },
+    {
+        "id": "BICE-repaso-7-34",
+        "num": 34,
+        "question": "¿Para qué tipo de variable resulta más adecuado un diagrama de sectores (o gráfico circular)?",
+        "options": {
+            "A": "Para variables cuantitativas continuas con muchos decimales.",
+            "B": "Para identificar valores atípicos mediante cuartiles.",
+            "C": "Para representar la correlación entre dos variables numéricas.",
+            "D": "Para variables cualitativas o categóricas con un número reducido de categorías, mostrando la proporción respecto al total."
+        },
+        "correct": "D",
+        "justification": "El diagrama de sectores representa proporciones o porcentajes de un todo en variables categóricas (nominales u ordinales) con pocas categorías."
+    },
+    {
+        "id": "BICE-repaso-7-35",
+        "num": 35,
+        "question": "¿Qué índice de tendencia central es el más robusto y menos sensible a la presencia de valores extremos (outliers) en una distribución cuantitativa muy asimétrica?",
+        "options": {
+            "A": "La media aritmética.",
+            "B": "La mediana.",
+            "C": "La desviación típica.",
+            "D": "El rango total."
+        },
+        "correct": "B",
+        "justification": "La media aritmética se ve muy afectada por los valores extremos, mientras que la mediana divide la distribución ordenada en dos mitades iguales y resulta mucho más resistente a puntuaciones atípicas."
+    },
+    {
+        "id": "BICE-repaso-7-36",
+        "num": 36,
+        "question": "Si un histograma presenta una cola más larga estirada hacia la derecha (valores altos) y la mayor parte de los datos se concentran a la izquierda, ¿qué tipo de asimetría tiene?",
+        "options": {
+            "A": "Simetría perfecta.",
+            "B": "Asimetría negativa (sesgo a la izquierda).",
+            "C": "Asimetría positiva (sesgo a la derecha).",
+            "D": "Distribución bimodal uniforme."
+        },
+        "correct": "C",
+        "justification": "La asimetría se nombra según el lado hacia el que se extiende la cola de la distribución: una cola larga hacia la derecha indica asimetría positiva."
+    },
+    {
+        "id": "BICE-repaso-7-37",
+        "num": 37,
+        "question": "En un diagrama de cajas (boxplot), ¿qué representan respectivamente los cuartiles Q1, Q2 y Q3?",
+        "options": {
+            "A": "Q1 es la media, Q2 la moda y Q3 la desviación típica.",
+            "B": "Q1 es el valor mínimo, Q2 el máximo y Q3 el rango intercuartílico.",
+            "C": "Q1 deja por debajo el 25% de los datos, Q2 es la mediana (50%) y Q3 deja por debajo el 75% de los datos.",
+            "D": "Q1, Q2 y Q3 dividen la muestra en tres partes iguales del 33%."
+        },
+        "correct": "C",
+        "justification": "Los cuartiles dividen la distribución ordenada en cuatro partes iguales: Q1 corresponde al percentil 25, Q2 a la mediana (percentil 50) y Q3 al percentil 75."
+    },
+    {
+        "id": "BICE-repaso-7-38",
+        "num": 38,
+        "question": "¿Para qué se utiliza principalmente la prueba de chi-cuadrado (χ²) en el análisis de datos educativos?",
+        "options": {
+            "A": "Para estudiar la dependencia o independencia entre dos variables categóricas analizando las discrepancias entre frecuencias observadas y esperadas.",
+            "B": "Para comparar las medias de tres grupos en una variable continua.",
+            "C": "Para calcular la consistencia interna de un test Likert.",
+            "D": "Para predecir la puntuación exacta de un alumno mediante regresión lineal."
+        },
+        "correct": "A",
+        "justification": "La prueba de chi-cuadrado se aplica sobre tablas de contingencia de variables categóricas y evalúa si existe asociación (dependencia) midiendo la discrepancia entre las frecuencias observadas y las esperadas bajo independencia."
+    },
+    {
+        "id": "BICE-repaso-7-39",
+        "num": 39,
+        "question": "En un contraste de hipótesis estadístico, ¿en qué consiste el Error Tipo I?",
+        "options": {
+            "A": "En no rechazar la hipótesis nula cuando en realidad es falsa.",
+            "B": "En seleccionar una muestra demasiado pequeña para el estudio.",
+            "C": "En rechazar la hipótesis nula (H0) cuando en realidad es verdadera (falso positivo).",
+            "D": "En confundir la variable independiente con la variable dependiente."
+        },
+        "correct": "C",
+        "justification": "El Error Tipo I (cuya probabilidad máxima se fija en el nivel de significación alfa) ocurre al rechazar una hipótesis nula que en realidad es cierta."
+    },
+    {
+        "id": "BICE-repaso-7-40",
+        "num": 40,
+        "question": "¿Cuándo se plantea un contraste de hipótesis bilateral (bidireccional) frente a uno unilateral (direccional)?",
+        "options": {
+            "A": "El bilateral se plantea cuando se espera una diferencia en cualquier sentido (distinto de, ≠); el unilateral cuando la hipótesis especifica la dirección del efecto (mayor que o menor que).",
+            "B": "El bilateral solo se usa con muestras pequeñas y el unilateral con muestras grandes.",
+            "C": "El unilateral se utiliza cuando no existe ninguna teoría previa.",
+            "D": "El bilateral requiere siempre utilizar la prueba de chi-cuadrado."
+        },
+        "correct": "A",
+        "justification": "En un contraste bilateral la hipótesis alternativa no especifica dirección (μ1 ≠ μ2), mientras que en uno unilateral (izquierda o derecha) se predice explícitamente si un parámetro será mayor o menor que el otro."
+    },
+    {
+        "id": "BICE-repaso-7-41",
+        "num": 41,
+        "question": "¿Qué coeficiente de correlación resulta adecuado cuando las variables son ordinales o no cumplen los supuestos de normalidad y linealidad necesarios para Pearson?",
+        "options": {
+            "A": "El estadístico de chi-cuadrado.",
+            "B": "La prueba t de Student para muestras independientes.",
+            "C": "La correlación por rangos de Spearman (rho).",
+            "D": "La media geométrica."
+        },
+        "correct": "C",
+        "justification": "El coeficiente de correlación por rangos de Spearman es la alternativa no paramétrica a la correlación de Pearson para evaluar relaciones monótonas entre variables ordinales o cuantitativas sin normalidad."
+    },
+    {
+        "id": "BICE-repaso-7-42",
+        "num": 42,
+        "question": "Si se desea comparar las medias de una variable cuantitativa continua entre dos categorías o grupos independientes (por ejemplo, grupo experimental frente a grupo de control), ¿qué prueba estadística paramétrica se emplea habitualmente?",
+        "options": {
+            "A": "Prueba de chi-cuadrado.",
+            "B": "Prueba t de Student para muestras independientes.",
+            "C": "Coeficiente alfa de Cronbach.",
+            "D": "Correlación de Spearman."
+        },
+        "correct": "B",
+        "justification": "Para comparar dos medias de grupos distintos de personas (dos categorías en la VI y una variable cuantitativa en la VD) la prueba de referencia es la t de Student para muestras independientes."
+    },
+    {
+        "id": "BICE-repaso-7-43",
+        "num": 43,
+        "question": "Al interpretar los resultados de un contraste estadístico, ¿qué información complementaria aporta el tamaño del efecto respecto al valor p?",
+        "options": {
+            "A": "El valor p evalúa la compatibilidad de los datos con la hipótesis nula, mientras que el tamaño del efecto cuantifica la intensidad o magnitud real de la diferencia o relación.",
+            "B": "El valor p indica la magnitud práctica de la diferencia y el tamaño del efecto indica si hay sesgo de publicación.",
+            "C": "Si el valor p es menor de 0,05, el tamaño del efecto es obligatoriamente grande.",
+            "D": "El tamaño del efecto sustituye por completo a la desviación típica."
+        },
+        "correct": "A",
+        "justification": "El Tema 8 recomienda interpretar el tamaño del efecto (intensidad/magnitud) junto con su intervalo de confianza y el p-valor, ya que un p-valor pequeño no implica necesariamente un efecto relevante en la práctica."
+    },
+    {
+        "id": "BICE-repaso-7-44",
+        "num": 44,
+        "question": "Según la clasificación de escalas de medida del Tema 3, ¿cómo se denomina una variable cualitativa nominal que solo admite dos categorías mutuamente excluyentes (por ejemplo, aprobado/suspenso)?",
+        "options": {
+            "A": "De intervalo.",
+            "B": "Politómica.",
+            "C": "Ordinal continua.",
+            "D": "Dicotómica."
+        },
+        "correct": "D",
+        "justification": "La tabla del Tema 3 especifica que las variables cualitativas nominales son dicotómicas si tienen dos categorías y politómicas si tienen más de dos."
+    },
+    {
+        "id": "BICE-repaso-7-45",
+        "num": 45,
+        "question": "¿Qué estructura estándar en formato IMRyD (más el apartado final) organiza habitualmente un artículo científico?",
+        "options": {
+            "A": "Portada, índice, dedicatoria, resumen y anexos.",
+            "B": "Introducción, Método, Resultados, Discusión y Referencias.",
+            "C": "Hipótesis, Bibliografía, Muestra, Gráficos y Conclusión.",
+            "D": "Teoría, Legislación, Presupuesto, Evaluación y Referencias."
+        },
+        "correct": "B",
+        "justification": "La estructura clásica de un artículo científico empírico sigue las cinco secciones: Introducción, Método, Resultados, Discusión y Referencias (siguiendo el formato IMRyD más referencias)."
+    },
+    {
+        "id": "BICE-repaso-7-46",
+        "num": 46,
+        "question": "Según la normativa APA (7.ª edición), ¿qué elemento debe ir en cursiva en la referencia bibliográfica de un artículo de revista científica?",
+        "options": {
+            "A": "El título del artículo.",
+            "B": "El nombre de la revista y el número de volumen.",
+            "C": "El número de fascículo (entre paréntesis) y las páginas.",
+            "D": "Los apellidos e iniciales de los autores."
+        },
+        "correct": "B",
+        "justification": "En APA 7.ª edición, en la referencia de un artículo de revista van en cursiva el título de la revista y el volumen (no el título del artículo ni el número entre paréntesis ni las páginas)."
+    },
+    {
+        "id": "BICE-repaso-7-47",
+        "num": 47,
+        "question": "Según la normativa APA (7.ª edición), ¿qué elemento va en cursiva en la referencia de un libro completo?",
+        "options": {
+            "A": "El título del libro.",
+            "B": "El año de publicación.",
+            "C": "El nombre de la editorial.",
+            "D": "La ciudad de publicación."
+        },
+        "correct": "A",
+        "justification": "En APA 7.ª edición, en un libro completo se escribe en cursiva el título del libro (y en la 7.ª edición ya no se incluye la ciudad de publicación)."
+    },
+    {
+        "id": "BICE-repaso-7-48",
+        "num": 48,
+        "question": "En la normativa APA (7.ª edición), al referenciar un capítulo de un libro editado, ¿qué dato se escribe en cursiva?",
+        "options": {
+            "A": "El título del capítulo.",
+            "B": "El título del libro que contiene el capítulo.",
+            "C": "El nombre de los editores del libro.",
+            "D": "El rango de páginas del capítulo."
+        },
+        "correct": "B",
+        "justification": "En la referencia de un capítulo de libro según APA 7.ª edición, el título del capítulo va en letra redonda y el título del libro completo (donde se inserta el capítulo) va en cursiva."
+    },
+    {
+        "id": "BICE-repaso-7-49",
+        "num": 49,
+        "question": "Según la normativa APA (7.ª edición), ¿cómo se cita dentro del texto un trabajo que tiene tres o más autores desde la primera vez que se menciona?",
+        "options": {
+            "A": "Se escribe el apellido del primer autor seguido de 'et al.' y el año desde la primera cita.",
+            "B": "Se listan todos los apellidos la primera vez y se abrevia en las siguientes.",
+            "C": "Se incluye únicamente el apellido del último autor.",
+            "D": "Se cita únicamente el año de publicación entre paréntesis."
+        },
+        "correct": "A",
+        "justification": "En APA 7.ª edición, las obras con tres o más autores se citan en el texto desde la primera aparición con el apellido del primer autor seguido de 'et al.' y el año."
+    },
+    {
+        "id": "BICE-repaso-7-50",
+        "num": 50,
+        "question": "¿Cuál es la principal finalidad de realizar una prueba piloto antes de lanzar el estudio principal?",
+        "options": {
+            "A": "Demostrar de forma definitiva la eficacia causal de la intervención.",
+            "B": "Sustituir a la muestra definitiva si el tiempo de investigación es escaso.",
+            "C": "Comprobar la viabilidad y detectar problemas en instrumentos y procedimientos antes de la recogida masiva de datos.",
+            "D": "Garantizar la validez externa en todos los centros educativos del país."
+        },
+        "correct": "C",
+        "justification": "Según el Tema 5-7, el pilotaje comprueba la viabilidad y permite detectar problemas en instrumentos y procedimientos, pero no demuestra la eficacia de la intervención."
+    }
+]

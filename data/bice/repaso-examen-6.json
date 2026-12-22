@@ -1,0 +1,366 @@
+[
+    {
+        "id": "BICE-repaso-6-01",
+        "num": 1,
+        "question": "Si un investigador formula una regla general a partir de varias observaciones concretas, ¿qué tipo de razonamiento está empleando?",
+        "options": {
+            "A": "Abducción (formulación de la mejor explicación)",
+            "B": "Deductivo",
+            "C": "Inductivo",
+            "D": "Hipotético-deductivo"
+        },
+        "correct": "C",
+        "justification": "La inducción parte de casos u observaciones concretas para generar conclusiones o reglas generales, siempre con cierto grado de incertidumbre. La deducción, en cambio, parte de premisas generales para obtener conclusiones particulares necesarias."
+    },
+    {
+        "id": "BICE-repaso-6-02",
+        "num": 2,
+        "question": "Según la postura falsacionista, ¿qué requisito básico debe tener una teoría científica?",
+        "options": {
+            "A": "Haber sido verificada por la mayoría de los estudios previos",
+            "B": "No depender de ninguna observación empírica",
+            "C": "Ser susceptible de ser refutada por observaciones posibles",
+            "D": "Demostrar de forma absoluta que no existen variables extrañas"
+        },
+        "correct": "C",
+        "justification": "El falsacionismo busca pruebas críticas y contraejemplos capaces de refutar una teoría o hipótesis. Si supera estas pruebas exigentes, la teoría queda corroborada provisionalmente, pero nunca demostrada como una verdad absoluta."
+    },
+    {
+        "id": "BICE-repaso-6-03",
+        "num": 3,
+        "question": "Si un centro quiere medir mejora en comprensión lectora pero solo pregunta si la actividad fue 'agradable', ¿cuál es el principal problema metodológico?",
+        "options": {
+            "A": "Es un problema de validez",
+            "B": "Es un problema de fiabilidad",
+            "C": "No es realmente un problema, ya que que sea agradable puede hacer que los alumnos mejoren",
+            "D": "Es un problema de consistencia interna entre los ítems del cuestionario"
+        },
+        "correct": "A",
+        "justification": "La validez se refiere a que la medida refleje realmente la cualidad o constructo que se pretende medir, mientras que la fiabilidad alude a la consistencia del registro. Preguntar si la actividad fue agradable no mide la comprensión lectora."
+    },
+    {
+        "id": "BICE-repaso-6-04",
+        "num": 4,
+        "question": "¿Cuál de estas formulaciones constituye una pregunta PICO adecuadamente acotada para un estudio empírico?",
+        "options": {
+            "A": "En estudiantes de 1.º de ESO, ¿se mejora la comprensión lectora con tutoría entre iguales frente a trabajo individual en seis semanas?",
+            "B": "¿Por qué algunos alumnos aprenden más rápido y cuáles son los factores que les hacen aprender más rápido?",
+            "C": "¿Es buena la tutoría entre iguales?",
+            "D": "¿Cómo valoran los docentes de secundaria el uso de metodologías cooperativas en el aula?"
+        },
+        "correct": "A",
+        "justification": "La estructura PICO concreta la Población (estudiantes de 1.º de ESO), la Intervención (tutoría entre iguales), la Comparación (trabajo individual) y el Resultado (comprensión lectora), además de delimitar el tiempo."
+    },
+    {
+        "id": "BICE-repaso-6-05",
+        "num": 5,
+        "question": "Al contrastar si dos metodologías producen distintas medias poblacionales, ¿qué plantea normalmente la hipótesis nula H0?",
+        "options": {
+            "A": "Que la metodología nueva siempre produce una media mayor",
+            "B": "Que no existe diferencia entre las medias poblacionales",
+            "C": "Que cualquier diferencia muestral indica efecto real",
+            "D": "Que ambas muestras tienen exactamente la misma variabilidad"
+        },
+        "correct": "B",
+        "justification": "La hipótesis nula (H0) plantea la ausencia de efecto, relación o diferencias entre los grupos o condiciones estudiadas, frente a la hipótesis alternativa (H1), que sugiere que sí existen."
+    },
+    {
+        "id": "BICE-repaso-6-06",
+        "num": 6,
+        "question": "Un investigador selecciona deliberadamente docentes rurales con experiencia para explorar sus dificultades. ¿Qué tipo de muestreo está usando?",
+        "options": {
+            "A": "Muestreo por conglomerados",
+            "B": "Muestreo aleatorio simple",
+            "C": "Muestreo estratificado",
+            "D": "Muestreo intencional"
+        },
+        "correct": "D",
+        "justification": "El muestreo intencional es un tipo de muestreo no probabilístico habitual en investigación cualitativa que selecciona deliberadamente casos informativos y con características concretas para comprender el fenómeno, no para asegurar representatividad estadística."
+    },
+    {
+        "id": "BICE-repaso-6-07",
+        "num": 7,
+        "question": "Si se investiga si la tutoría entre iguales, en centros públicos y privados, modifica la comprensión lectora, ¿qué variable es la dependiente?",
+        "options": {
+            "A": "La modalidad de tutoría aplicada",
+            "B": "La comprensión lectora",
+            "C": "El centro educativo, si es público o privado",
+            "D": "El nivel socioeconómico del alumnado"
+        },
+        "correct": "B",
+        "justification": "La variable dependiente (VD) es la variable respuesta cuyo cambio se pretende explicar o medir en función de la variable independiente (VI) o explicativa, que en este caso es la modalidad de tutoría."
+    },
+    {
+        "id": "BICE-repaso-6-08",
+        "num": 8,
+        "question": "Una escala con categorías 'nada, poco, bastante, mucho' sin asumir distancias iguales corresponde a una escala:",
+        "options": {
+            "A": "Ordinal",
+            "B": "De razón",
+            "C": "Nominal sin orden",
+            "D": "De intervalo"
+        },
+        "correct": "A",
+        "justification": "La escala ordinal clasifica y ordena las categorías según grado o jerarquía, pero no permite asumir que las distancias numéricas entre categorías consecutivas sean iguales, a diferencia de las escalas de intervalo o razón."
+    },
+    {
+        "id": "BICE-repaso-6-09",
+        "num": 9,
+        "question": "Un panel de expertos verifica que los ítems de una prueba cubren todas las dimensiones previstas. ¿Qué tipo de validez están evaluando principalmente?",
+        "options": {
+            "A": "Validez test-retest",
+            "B": "Validez de contenido",
+            "C": "Validez convergente",
+            "D": "Consistencia interna"
+        },
+        "correct": "B",
+        "justification": "La validez de contenido comprueba que los elementos o ítems del instrumento representen y cubran adecuadamente todas las dimensiones del constructo que se quiere evaluar, habitualmente mediante juicio de expertos."
+    },
+    {
+        "id": "BICE-repaso-6-10",
+        "num": 10,
+        "question": "Para recuperar estudios sobre aprendizaje cooperativo y comprensión lectora incluyendo sinónimos, ¿qué operador booleano conecta equivalentes dentro de cada concepto?",
+        "options": {
+            "A": "NOT",
+            "B": "OR",
+            "C": "AND",
+            "D": "NEAR"
+        },
+        "correct": "B",
+        "justification": "El operador booleano OR se utiliza para agrupar sinónimos, descriptores y variantes equivalentes dentro de un mismo concepto, ampliando la sensibilidad de la búsqueda. AND combina conceptos distintos y NOT excluye términos."
+    },
+    {
+        "id": "BICE-repaso-6-11",
+        "num": 11,
+        "question": "Si una búsqueda devuelve muy pocos resultados pertinentes, ¿qué estrategia suele aumentar la sensibilidad?",
+        "options": {
+            "A": "Añadir más términos con AND",
+            "B": "Restringir los años y los idiomas",
+            "C": "Añadir sinónimos con OR y quitar filtros",
+            "D": "Eliminar los descriptores del tesauro y usar solo un término exacto"
+        },
+        "correct": "C",
+        "justification": "La sensibilidad consiste en no perder estudios relevantes; para aumentarla se amplía la ecuación incluyendo sinónimos y variantes con OR y se eliminan filtros restrictivos como rangos de fechas o idiomas."
+    },
+    {
+        "id": "BICE-repaso-6-12",
+        "num": 12,
+        "question": "¿Qué diferencia esencial tiene una revisión sistemática respecto a una revisión narrativa?",
+        "options": {
+            "A": "Solo selecciona artículos realmente relevantes",
+            "B": "Incluye obligatoriamente metaanálisis",
+            "C": "Describe y justifica explícitamente los métodos de búsqueda, selección y síntesis",
+            "D": "No requiere evaluar la calidad ni el riesgo de sesgo de los estudios incluidos"
+        },
+        "correct": "C",
+        "justification": "Una revisión sistemática responde a una pregunta concreta aplicando un método explícito, reproducible y previamente definido para buscar, seleccionar, evaluar y sintetizar la literatura disponible."
+    },
+    {
+        "id": "BICE-repaso-6-13",
+        "num": 13,
+        "question": "¿Cuál es la función principal de la guía PRISMA en revisiones sistemáticas?",
+        "options": {
+            "A": "Orientar la transparencia en la comunicación del proceso de la revisión",
+            "B": "Sustituir la evaluación subjetiva de cada estudio y servir de checklist para asegurar que los estudios incluidos deben incluirse",
+            "C": "Garantizar que los estudios incluidos no tienen sesgo",
+            "D": "Realizar automáticamente el cálculo estadístico del metaanálisis"
+        },
+        "correct": "A",
+        "justification": "La guía PRISMA sirve para estandarizar y asegurar la transparencia en el informe de la revisión sistemática, detallando cómo se identificaron, cribaron e incluyeron los estudios, sin garantizar por sí sola la ausencia de sesgo."
+    },
+    {
+        "id": "BICE-repaso-6-14",
+        "num": 14,
+        "question": "Si un centro asigna mediante sorteo aulas completas a intervención o control, ¿cómo se clasifica la aleatorización?",
+        "options": {
+            "A": "Aleatorización por conglomerados (por aulas)",
+            "B": "Cuasiexperimental por el simple hecho de sortear",
+            "C": "No experimental por usar aulas existentes",
+            "D": "Muestreo intencional estratificado"
+        },
+        "correct": "A",
+        "justification": "Cuando la unidad asignada aleatoriamente a las condiciones no son individuos aislados sino grupos completos ya formados (como aulas o centros educativos), se trata de una aleatorización por conglomerados."
+    },
+    {
+        "id": "BICE-repaso-6-15",
+        "num": 15,
+        "question": "¿Cuál es el propósito principal de asignar unidades aleatoriamente a condiciones en un experimento?",
+        "options": {
+            "A": "Asegurar que los grupos sean idénticos en todos los rasgos",
+            "B": "Garantizar que la muestra sea representativa del país",
+            "C": "Eliminar por completo la necesidad de evaluar variables extrañas",
+            "D": "Reducir el sesgo de asignación y equilibrar factores previos en promedio"
+        },
+        "correct": "D",
+        "justification": "La asignación aleatoria es la característica clave del experimento y su objetivo es minimizar el sesgo de selección o asignación, tendiendo a equilibrar en promedio las características previas entre los grupos."
+    },
+    {
+        "id": "BICE-repaso-6-16",
+        "num": 16,
+        "question": "Si se elige una clase para el programa y otra para control sin sorteo, con mediciones antes y después, ¿qué diseño se describe?",
+        "options": {
+            "A": "Experimental aleatorizado con pretest",
+            "B": "Estudio descriptivo no experimental únicamente",
+            "C": "Cuasiexperimental con grupos no equivalentes",
+            "D": "Estudio de caso único cualitativo"
+        },
+        "correct": "C",
+        "justification": "Al existir intervención y comparación con medidas pretest-postest pero sin asignación aleatoria de los participantes o grupos, el diseño se clasifica como cuasiexperimental con grupos no equivalentes."
+    },
+    {
+        "id": "BICE-repaso-6-17",
+        "num": 17,
+        "question": "Al medir motivación y rendimiento sin intervenir, ¿qué conclusión permite ese diseño correlacional por sí solo?",
+        "options": {
+            "A": "Que el rendimiento causa la motivación si la muestra es grande",
+            "B": "Que existe asociación entre variables si la correlación es significativa",
+            "C": "Que la motivación causa el rendimiento si la correlación es significativa",
+            "D": "Que las variables extrañas están completamente controladas"
+        },
+        "correct": "B",
+        "justification": "En un diseño no experimental correlacional no se manipulan variables, por lo que únicamente permite detectar el grado de asociación o cambio conjunto entre ellas; la correlación nunca implica causalidad."
+    },
+    {
+        "id": "BICE-repaso-6-18",
+        "num": 18,
+        "question": "Un estudio que evalúa a los mismos estudiantes al inicio, al final y un año después sin intervención se considera:",
+        "options": {
+            "A": "Experimental con test, re-test y seguimiento",
+            "B": "Cuasiexperimental de series temporales",
+            "C": "Transversal y no experimental",
+            "D": "Longitudinal y no experimental"
+        },
+        "correct": "D",
+        "justification": "Al no haber manipulación ni intervención del investigador es un estudio no experimental, y al realizar mediciones repetidas a los mismos participantes a lo largo del tiempo se clasifica como longitudinal."
+    },
+    {
+        "id": "BICE-repaso-6-19",
+        "num": 19,
+        "question": "Para explorar cómo viven los docentes noveles sus primeros conflictos en el aula, ¿qué método de investigación es más adecuado?",
+        "options": {
+            "A": "Cuantitativo",
+            "B": "Cualitativo",
+            "C": "Experimental aleatorizado",
+            "D": "Cuasicuantitativo"
+        },
+        "correct": "B",
+        "justification": "La investigación cualitativa busca comprender fenómenos complejos a partir de las experiencias subjetivas, percepciones y significados que las personas atribuyen a su realidad en un contexto concreto."
+    },
+    {
+        "id": "BICE-repaso-6-20",
+        "num": 20,
+        "question": "¿Qué se entiende por triangulación en investigación cualitativa?",
+        "options": {
+            "A": "Dividir la muestra en tres subgrupos de características similares",
+            "B": "Aplicar al menos tres entrevistas en diferentes momentos",
+            "C": "Calcular la media de las respuestas cualitativas para establecer una línea base",
+            "D": "Uso de múltiples fuentes o métodos para aumentar la credibilidad de los hallazgos"
+        },
+        "correct": "D",
+        "justification": "La triangulación combina distintas fuentes de datos, métodos, investigadores o técnicas para contrastar la información obtenida y reforzar la credibilidad e interpretación de los hallazgos cualitativos."
+    },
+    {
+        "id": "BICE-repaso-6-21",
+        "num": 21,
+        "question": "Cuando evaluamos el grado de coherencia entre los ítems que representan un constructo, ¿qué tipo de fiabilidad se está analizando?",
+        "options": {
+            "A": "La consistencia interna",
+            "B": "La estabilidad temporal",
+            "C": "El acuerdo interjueces",
+            "D": "La validez de contenido"
+        },
+        "correct": "A",
+        "justification": "La consistencia interna analiza en qué medida los distintos ítems de una misma escala o prueba miden de forma coherente y homogénea el mismo constructo."
+    },
+    {
+        "id": "BICE-repaso-6-22",
+        "num": 22,
+        "question": "¿Cuál es el objetivo principal del cegamiento (blinding) en un estudio experimental?",
+        "options": {
+            "A": "Aumentar artificialmente el tamaño del efecto",
+            "B": "Reducir el sesgo de medición o de comportamiento por conocimiento de la condición",
+            "C": "Garantizar la asignación aleatoria",
+            "D": "Evitar que sea necesario el consentimiento informado"
+        },
+        "correct": "B",
+        "justification": "El cegamiento oculta a participantes o evaluadores la condición asignada para evitar que las expectativas o el conocimiento del grupo alteren el comportamiento o la evaluación de los resultados."
+    },
+    {
+        "id": "BICE-repaso-6-23",
+        "num": 23,
+        "question": "¿Cuál es el propósito principal de un estudio piloto antes de un ensayo principal?",
+        "options": {
+            "A": "Obtener resultados definitivos para ir publicando",
+            "B": "Reducir la necesidad de consentimiento informado, pues ya sabemos que funciona",
+            "C": "Probar procedimientos, logística y estimar parámetros preliminares",
+            "D": "Demostrar estadísticamente la eficacia definitiva de la intervención"
+        },
+        "correct": "C",
+        "justification": "El pilotaje sirve para comprobar la viabilidad del diseño, probar procedimientos y logística y detectar posibles problemas en los instrumentos, pero no se utiliza para demostrar eficacia definitiva."
+    },
+    {
+        "id": "BICE-repaso-6-24",
+        "num": 24,
+        "question": "Al operacionalizar una variable cualitativa como 'participación en clase', ¿qué tarea corresponde a esa fase?",
+        "options": {
+            "A": "Transformarla directamente en números",
+            "B": "Elegir el software estadístico para definir la variable",
+            "C": "Comprobar la representatividad estadística de la muestra",
+            "D": "Definir indicadores observables y cómo se medirán"
+        },
+        "correct": "D",
+        "justification": "Definir operacionalmente una variable consiste en traducir un concepto abstracto o general a operaciones e indicadores observables y registrables que permitan medirlo con instrumentos adecuados."
+    },
+    {
+        "id": "BICE-repaso-6-25",
+        "num": 25,
+        "question": "Si solo disponemos de una variable cualitativa nominal, ¿podemos convertirla en cuantitativa simplemente asignando números a sus categorías?",
+        "options": {
+            "A": "Sí, porque asignar números permite conocer tanto el orden como la distancia entre las categorías",
+            "B": "No, pero podemos convertirla siempre en cuasicuantitativa, porque cualquier conjunto de categorías tiene un orden propio",
+            "C": "Sí, siempre que los números asignados sean consecutivos y partan del cero absoluto",
+            "D": "No, porque los números solo identifican las categorías; sí podemos hacer el proceso inverso, agrupando valores cuantitativos en categorías"
+        },
+        "correct": "D",
+        "justification": "En una escala nominal los números actúan únicamente como etiquetas de identificación sin propiedades aritméticas de orden ni distancia. En cambio, sí es posible categorizar o agrupar una variable cuantitativa en intervalos."
+    },
+    {
+        "id": "BICE-repaso-6-26",
+        "num": 26,
+        "question": "¿Qué utilidad tiene la prueba de fiabilidad test-retest?",
+        "options": {
+            "A": "Medir la validez del contenido de los ítems en dos momentos temporales",
+            "B": "Determinar el acuerdo entre dos observadores en el mismo momento",
+            "C": "Evaluar la estabilidad temporal de una medida replicando la misma prueba en distinto momento",
+            "D": "Comprobar si los ítems de un cuestionario guardan coherencia entre sí"
+        },
+        "correct": "C",
+        "justification": "El procedimiento test-retest evalúa la fiabilidad como estabilidad temporal, aplicando el mismo instrumento a los mismos participantes en dos momentos distintos para comprobar si las puntuaciones son consistentes."
+    },
+    {
+        "id": "BICE-repaso-6-27",
+        "num": 27,
+        "question": "Cuando en la escala de medida el 0 no indica ausencia del atributo, ¿qué tipo de escala es?",
+        "options": {
+            "A": "Una escala de intervalo",
+            "B": "Una escala ordinal",
+            "C": "Una escala de razón",
+            "D": "Una escala nominal"
+        },
+        "correct": "A",
+        "justification": "La escala de intervalo mantiene unidades y diferencias iguales entre valores, pero su cero es arbitrario (no indica ausencia del atributo), a diferencia de la escala de razón, que posee un cero absoluto."
+    },
+    {
+        "id": "BICE-repaso-6-28",
+        "num": 28,
+        "question": "¿Cuál de las siguientes búsquedas bibliográficas sería la más específica al buscar artículos sobre inteligencia emocional, empatía y acoso entre pares?",
+        "options": {
+            "A": "('emotional intelligence' OR 'empathy' OR 'empathic') AND ('bullying' OR 'peer aggression')",
+            "B": "('emotional intelligence') OR ('empathy' OR 'empathic') OR ('bullying' OR 'peer aggression')",
+            "C": "('emotional intelligence' OR 'bullying') OR ('empathy' OR 'peer aggression')",
+            "D": "('emotional intelligence') AND ('empathy' OR 'empathic') AND ('bullying' OR 'peer aggression')"
+        },
+        "correct": "D",
+        "justification": "El uso de AND entre los tres conceptos distintos obliga a que los artículos recuperados traten simultáneamente sobre inteligencia emocional, empatía y acoso entre pares, aumentando así la precisión o especificidad de la búsqueda."
+    }
+]

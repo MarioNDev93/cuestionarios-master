@@ -2,261 +2,547 @@
     {
         "id": "DIDA-repaso-1-01",
         "num": 1,
-        "question": "¿Qué requisitos son indispensables para que el trabajo en grupo se considere realmente aprendizaje cooperativo?",
+        "question": "¿Trabajar en grupo significa necesariamente trabajar de forma cooperativa?",
         "options": {
-            "A": "Dividir la tarea en partes iguales y reunirlas al final sin interacción previa.",
-            "B": "Establecer interdependencia positiva, responsabilidad individual y objetivos comunes.",
-            "C": "Agrupar al alumnado por niveles homogéneos de rendimiento y evaluar únicamente el producto final.",
-            "D": "Permitir que cada estudiante trabaje de forma autónoma y obtenga la misma calificación grupal."
+            "A": "Sí, siempre que los estudiantes se organicen libremente para repartir las tareas por escrito.",
+            "B": "No. Requiere interdependencia positiva, responsabilidad individual y objetivos comunes.",
+            "C": "Sí, porque la simple interacción en un mismo espacio garantiza la construcción compartida del aprendizaje.",
+            "D": "No. Solo se considera cooperativo cuando el docente asigna una nota grupal idéntica sin evaluación individual."
         },
         "correct": "B",
-        "justification": "El aprendizaje cooperativo no equivale a trabajar en grupo sin más: requiere interdependencia positiva, responsabilidad individual y objetivos comunes. Las demás opciones omiten la corresponsabilidad o promueven un reparto mecánico."
+        "justification": "El aprendizaje cooperativo va más allá de agrupar alumnos; exige que todos dependan entre sí para lograr una meta común y que cada uno responda por su propio aprendizaje."
     },
     {
         "id": "DIDA-repaso-1-02",
         "num": 2,
-        "question": "¿Cómo se denomina la metodología en la que el alumnado estudia los contenidos antes de la clase para aplicarlos posteriormente en el aula?",
+        "question": "¿Qué metodología estamos utilizando cuando los estudiantes estudian los contenidos antes de acudir al aula y posteriormente los aplican en clase?",
         "options": {
-            "A": "Clase invertida (Flipped Classroom).",
+            "A": "Aprendizaje basado en problemas.",
             "B": "Estudio de casos.",
-            "C": "Aprendizaje basado en juegos (ABJ).",
-            "D": "Aprendizaje-servicio (ApS)."
+            "C": "Aprendizaje-servicio (ApS).",
+            "D": "Clase invertida (Flipped Classroom)."
         },
-        "correct": "A",
-        "justification": "En la clase invertida (Flipped Classroom), los estudiantes revisan los contenidos previamente y aprovechan el tiempo presencial para su aplicación activa. Las otras opciones se centran en el juego, el análisis de casos o el servicio comunitario."
+        "correct": "D",
+        "justification": "La clase invertida traslada la instrucción o el estudio previo de contenidos fuera del aula para dedicar el tiempo presencial a la aplicación práctica y al aprendizaje activo."
     },
     {
         "id": "DIDA-repaso-1-03",
         "num": 3,
-        "question": "¿Qué técnica o metodología incorpora puntos, niveles, retos y recompensas en una experiencia educativa no lúdica?",
+        "question": "¿Cómo se denomina la incorporación de puntos, niveles, retos y recompensas a una experiencia educativa?",
         "options": {
-            "A": "Simulación didáctica.",
-            "B": "Aprendizaje basado en juegos (ABJ).",
-            "C": "Gamificación.",
-            "D": "Design Thinking."
+            "A": "Aprendizaje basado en juegos.",
+            "B": "Simulación didáctica.",
+            "C": "Design Thinking.",
+            "D": "Gamificación."
         },
-        "correct": "C",
-        "justification": "La gamificación introduce elementos propios del juego (puntos, niveles, retos, recompensas) en un contexto educativo. A diferencia del ABJ, no utiliza un juego completo como herramienta central de aprendizaje."
+        "correct": "D",
+        "justification": "La gamificación consiste en integrar mecánicas y elementos propios del juego (como puntos, retos o recompensas) en un contexto educativo para potenciar la motivación y la implicación."
     },
     {
         "id": "DIDA-repaso-1-04",
         "num": 4,
-        "question": "¿Qué metodología combina explícitamente la adquisición de objetivos de aprendizaje curriculares con un servicio real a la comunidad?",
+        "question": "¿Qué metodología combina el aprendizaje con un servicio a la comunidad?",
         "options": {
-            "A": "Voluntariado escolar.",
+            "A": "Aprendizaje-servicio (ApS).",
             "B": "Estudio de casos.",
-            "C": "Técnica del puzle (Jigsaw).",
-            "D": "Aprendizaje-servicio (ApS)."
+            "C": "Aprendizaje cooperativo.",
+            "D": "Clase invertida (Flipped Classroom)."
         },
-        "correct": "D",
-        "justification": "El aprendizaje-servicio (ApS) integra un servicio a la comunidad con objetivos de aprendizaje curriculares. El voluntariado, por su parte, no exige necesariamente esa vinculación curricular."
+        "correct": "A",
+        "justification": "El aprendizaje-servicio (ApS) une de forma intencionada el desarrollo de aprendizajes curriculares con la realización de un servicio solidario orientado a una necesidad real de la comunidad."
     },
     {
         "id": "DIDA-repaso-1-05",
         "num": 5,
-        "question": "¿Cuál es la metodología que busca diseñar soluciones innovadoras partiendo de las necesidades de las personas?",
+        "question": "¿Qué metodología busca diseñar soluciones innovadoras partiendo de las necesidades de las personas?",
         "options": {
-            "A": "Estudio de casos.",
-            "B": "Simulación.",
-            "C": "Clase invertida.",
-            "D": "Design Thinking."
+            "A": "Design Thinking.",
+            "B": "Aprendizaje basado en retos.",
+            "C": "Gamificación.",
+            "D": "Simulación."
         },
-        "correct": "D",
-        "justification": "El Design Thinking se orienta a diseñar soluciones innovadoras a partir de la comprensión de las necesidades de los destinatarios. Las otras metodologías persiguen fines distintos como analizar situaciones reales, practicar roles o reorganizar el tiempo de clase."
+        "correct": "A",
+        "justification": "El Design Thinking es una metodología centrada en las personas que sigue fases iterativas para comprender sus necesidades y diseñar soluciones creativas e innovadoras."
     },
     {
         "id": "DIDA-repaso-1-06",
         "num": 6,
-        "question": "¿Cuál es la diferencia fundamental entre un estudio de caso y una simulación?",
+        "question": "¿Qué metodología presenta situaciones reales o verosímiles para que el alumnado las analice y tome decisiones fundamentadas?",
         "options": {
-            "A": "En el estudio de caso se analiza una situación; en la simulación se representa y experimenta activamente.",
-            "B": "El estudio de caso requiere obligatoriamente tecnología digital y la simulación no.",
-            "C": "En el estudio de caso siempre existe una única respuesta correcta y en la simulación no.",
-            "D": "El estudio de caso solo sirve para educación infantil y la simulación para educación superior."
+            "A": "Aprendizaje-servicio (ApS).",
+            "B": "Técnica del puzle (Jigsaw).",
+            "C": "Clase invertida (Flipped Classroom).",
+            "D": "Estudio de casos."
         },
-        "correct": "A",
-        "justification": "La diferencia esencial es que en el estudio de caso el alumnado analiza una situación real o verosímil para tomar decisiones, mientras que en la simulación la representa y experimenta en un entorno seguro."
+        "correct": "D",
+        "justification": "El estudio de casos plantea situaciones concretas, reales o plausibles, para que el estudiante analice la información, valore alternativas y justifique sus decisiones."
     },
     {
         "id": "DIDA-repaso-1-07",
         "num": 7,
-        "question": "¿Cómo se denomina el principio del aprendizaje cooperativo por el que cada integrante necesita de los demás para lograr el objetivo común?",
+        "question": "¿Qué metodología permite experimentar situaciones profesionales en un entorno seguro antes de enfrentarse a ellas en la realidad?",
         "options": {
-            "A": "Responsabilidad individual.",
-            "B": "Coevaluación entre iguales.",
-            "C": "Interdependencia positiva.",
-            "D": "Heterogeneidad grupal."
+            "A": "Estudio de casos.",
+            "B": "Design Thinking.",
+            "C": "Gamificación.",
+            "D": "Simulación."
         },
-        "correct": "C",
-        "justification": "La interdependencia positiva implica que el éxito de cada miembro está ligado al del resto del equipo para alcanzar una meta compartida. La responsabilidad individual asegura que nadie delegue todo su trabajo en los demás."
+        "correct": "D",
+        "justification": "La simulación recrea escenarios profesionales para que el alumnado actúe y practique de forma activa sin asumir los riesgos de un entorno real."
     },
     {
         "id": "DIDA-repaso-1-08",
         "num": 8,
-        "question": "Si un estudiante realiza todo el trabajo del grupo y el resto obtiene la misma calificación, ¿qué principio del aprendizaje cooperativo se está incumpliendo?",
+        "question": "¿Cómo se denomina el principio por el que cada integrante necesita de los demás para alcanzar el objetivo común?",
         "options": {
-            "A": "La interdependencia positiva.",
-            "B": "La técnica del puzle (Jigsaw).",
-            "C": "La responsabilidad individual.",
-            "D": "La heterogeneidad del grupo."
+            "A": "Interdependencia positiva.",
+            "B": "Interacción promotora.",
+            "C": "Responsabilidad individual.",
+            "D": "Autoevaluación grupal."
         },
-        "correct": "C",
-        "justification": "Cuando un solo miembro asume todo el trabajo sin rendición de cuentas personal, falla la responsabilidad individual. Para evitarlo, el docente debe evaluar también de forma individual a cada integrante."
+        "correct": "A",
+        "justification": "La interdependencia positiva implica que el éxito del equipo requiere la contribución de todos sus miembros, vinculando el progreso individual al logro colectivo."
     },
     {
         "id": "DIDA-repaso-1-09",
         "num": 9,
-        "question": "¿Qué dos procesos cognitivos básicos de la taxonomía de Bloom suelen trabajarse antes de acudir a una sesión de clase invertida?",
+        "question": "¿Enviar un vídeo para visualizar en casa convierte automáticamente una clase en invertida?",
         "options": {
-            "A": "Analizar y evaluar.",
-            "B": "Recordar y comprender.",
-            "C": "Crear y aplicar.",
-            "D": "Sintetizar y criticar."
+            "A": "Sí, porque cualquier recurso audiovisual enviado previamente garantiza el aprendizaje autónomo.",
+            "B": "Sí, siempre que el vídeo dure menos de diez minutos y se acompañe de un resumen escrito.",
+            "C": "No. Es necesario aprovechar el tiempo presencial para aplicar los conocimientos mediante aprendizaje activo.",
+            "D": "No. Solo se considera clase invertida si el alumnado graba después su propio vídeo explicativo."
         },
-        "correct": "B",
-        "justification": "En el modelo de clase invertida, el trabajo previo en casa se enfoca en los niveles básicos (recordar y comprender) para reservar el aula presencial a procesos superiores de aplicación y resolución de problemas."
+        "correct": "C",
+        "justification": "La clave de la clase invertida no está únicamente en el material previo, sino en transformar el tiempo de aula en un espacio de aplicación práctica y participación activa."
     },
     {
         "id": "DIDA-repaso-1-10",
         "num": 10,
-        "question": "¿Cuál de las siguientes afirmaciones sobre la clase invertida es INCORRECTA?",
+        "question": "¿Cuál es la diferencia fundamental entre gamificación y aprendizaje basado en juegos?",
         "options": {
-            "A": "Enviar un vídeo para verlo en casa convierte automáticamente la sesión en clase invertida.",
-            "B": "Puede desarrollarse utilizando lecturas y materiales impresos, sin necesidad de vídeos.",
-            "C": "El tiempo presencial debe priorizar actividades prácticas, cooperativas y de resolución de problemas.",
-            "D": "La clave del método es aprovechar la presencia docente para guiar el aprendizaje activo."
+            "A": "La gamificación requiere siempre tecnología digital; el aprendizaje basado en juegos es exclusivamente analógico.",
+            "B": "La gamificación incorpora elementos del juego a una actividad educativa; el aprendizaje basado en juegos utiliza el propio juego como herramienta de aprendizaje.",
+            "C": "La gamificación se limita a la educación primaria; el aprendizaje basado en juegos se aplica en secundaria y universidad.",
+            "D": "La gamificación solo evalúa resultados finales; el aprendizaje basado en juegos carece de objetivos curriculares."
         },
-        "correct": "A",
-        "justification": "Enviar un vídeo no basta por sí solo: si luego en el aula no se realiza aprendizaje activo y aplicación de lo estudiado, no hay clase invertida. Las demás opciones sí reflejan características válidas de esta metodología."
+        "correct": "B",
+        "justification": "Mientras la gamificación traslada mecánicas lúdicas (puntos, niveles, retos) a tareas no lúdicas, el aprendizaje basado en juegos emplea un juego completo como medio didáctico."
     },
     {
         "id": "DIDA-repaso-1-11",
         "num": 11,
-        "question": "¿En qué se diferencian fundamentalmente la gamificación y el aprendizaje basado en juegos (ABJ)?",
+        "question": "¿Organizar una recogida de juguetes en Navidad constituye necesariamente aprendizaje-servicio?",
         "options": {
-            "A": "La gamificación exige siempre dispositivos digitales y el ABJ solo usa juegos de mesa.",
-            "B": "La gamificación incorpora elementos del juego a una actividad educativa; el ABJ usa el propio juego como herramienta de aprendizaje.",
-            "C": "La gamificación prohíbe la competición y el ABJ se basa exclusivamente en ella.",
-            "D": "No existe diferencia real; ambos términos son sinónimos exactos en didáctica."
+            "A": "Sí, porque toda acción solidaria organizada desde un centro educativo es aprendizaje-servicio.",
+            "B": "No. Debe estar vinculada a objetivos de aprendizaje y a una necesidad real.",
+            "C": "Sí, siempre que participe todo el alumnado del centro y sea una actividad evaluable.",
+            "D": "No. Solo es aprendizaje-servicio si se realiza fuera del horario escolar y sin intervención docente."
         },
         "correct": "B",
-        "justification": "La gamificación añade mecánicas lúdicas (puntos, retos, insignias) a una tarea no lúdica, mientras que el ABJ emplea un juego completo diseñado o adaptado para aprender. Además, la gamificación no requiere tecnología ni competición obligatoria."
+        "justification": "Una acción solidaria aislada sin conexión curricular ni análisis de una necesidad real corresponde más al voluntariado que al aprendizaje-servicio (ApS)."
     },
     {
         "id": "DIDA-repaso-1-12",
         "num": 12,
-        "question": "Un docente reparte puntos y premios en clase sin vincularlos a ningún objetivo de aprendizaje. ¿Qué elemento fundamental está descuidando?",
+        "question": "¿Cuál es la primera fase del Design Thinking?",
         "options": {
-            "A": "El uso obligatorio de plataformas digitales.",
-            "B": "La evaluación sumativa.",
-            "C": "La intencionalidad pedagógica.",
-            "D": "La competición entre equipos."
+            "A": "Empatizar.",
+            "B": "Idear.",
+            "C": "Definir.",
+            "D": "Prototipar."
         },
-        "correct": "C",
-        "justification": "Sin objetivos de aprendizaje claros, los puntos y premios carecen de intencionalidad pedagógica y pierden su sentido educativo en la gamificación."
+        "correct": "A",
+        "justification": "El proceso de Design Thinking comienza empatizando para comprender a fondo las necesidades, el contexto y la perspectiva de las personas destinatarias."
     },
     {
         "id": "DIDA-repaso-1-13",
         "num": 13,
-        "question": "¿Cuál es el orden correcto de las cinco fases del Design Thinking?",
+        "question": "¿Debe existir siempre una única respuesta correcta en un estudio de caso?",
         "options": {
-            "A": "Definir, empatizar, idear, probar y prototipar.",
-            "B": "Empatizar, definir, idear, prototipar y probar.",
-            "C": "Empatizar, idear, definir, prototipar y probar.",
-            "D": "Idear, empatizar, definir, probar y prototipar."
+            "A": "Sí, para garantizar la objetividad en la calificación mediante una rúbrica cerrada.",
+            "B": "Sí, porque el docente debe demostrar previamente cuál es la decisión óptima según la teoría.",
+            "C": "No. Pueden existir diferentes soluciones adecuadamente fundamentadas.",
+            "D": "No. Lo único relevante es la originalidad de la propuesta, aunque carezca de argumentos."
         },
-        "correct": "B",
-        "justification": "La secuencia del Design Thinking comienza comprendiendo al usuario (empatizar), concreta el problema (definir), genera alternativas (idear), construye una versión inicial (prototipar) y la evalúa con los destinatarios (probar)."
+        "correct": "C",
+        "justification": "El estudio de casos busca desarrollar el pensamiento crítico y la argumentación; por ello, suele admitir varias soluciones válidas siempre que estén bien justificadas."
     },
     {
         "id": "DIDA-repaso-1-14",
         "num": 14,
-        "question": "Tras probar un prototipo en Design Thinking y comprobar que no responde a las necesidades de los destinatarios, ¿qué se debe hacer?",
+        "question": "¿Cómo se denomina el proceso de reflexión y análisis que se realiza después de una simulación?",
         "options": {
-            "A": "Descartar el proyecto completo y cambiar de metodología.",
-            "B": "Iterar: recoger feedback, revisar, mejorar el prototipo y volver a probarlo.",
-            "C": "Presentarlo igualmente para cumplir con el calendario previsto.",
-            "D": "Reducir las exigencias de los destinatarios para que el prototipo encaje."
+            "A": "Debriefing.",
+            "B": "Feedback positivo.",
+            "C": "Ideación.",
+            "D": "Prototipado."
         },
-        "correct": "B",
-        "justification": "La iteración es propia del Design Thinking: el feedback obtenido al probar permite ajustar y perfeccionar el prototipo antes de volver a testarlo."
+        "correct": "A",
+        "justification": "El debriefing es la fase posterior a la simulación en la que se analiza lo ocurrido, se reflexiona sobre las decisiones tomadas y se consolidan los aprendizajes."
     },
     {
         "id": "DIDA-repaso-1-15",
         "num": 15,
-        "question": "¿Cuál debe ser el papel principal del docente durante la discusión de un estudio de caso?",
+        "question": "Un estudiante realiza todo el trabajo y los demás obtienen la misma nota. ¿Qué principio del aprendizaje cooperativo no se está respetando?",
         "options": {
-            "A": "Actuar como guía y facilitador, promoviendo la reflexión y el debate sin imponer una solución.",
-            "B": "Indicar desde el inicio cuál es la única solución correcta para evitar errores.",
-            "C": "Evaluar únicamente si la respuesta final coincide con la suya.",
-            "D": "Mantenerse completamente ausente del debate sin orientar el análisis."
+            "A": "La heterogeneidad de los agrupamientos.",
+            "B": "La interdependencia de recursos.",
+            "C": "La técnica del puzle o rompecabezas.",
+            "D": "La responsabilidad individual."
         },
-        "correct": "A",
-        "justification": "En el estudio de casos no tiene por qué existir una única respuesta correcta; el docente guía el debate y valora que el alumnado justifique adecuadamente sus decisiones con argumentos y evidencias."
+        "correct": "D",
+        "justification": "La responsabilidad individual exige que cada miembro del grupo responda de su parte del trabajo y de su propio aprendizaje, evitando que unos trabajen por otros."
     },
     {
         "id": "DIDA-repaso-1-16",
         "num": 16,
-        "question": "¿Cómo se denomina el proceso de reflexión y análisis que se realiza después de una simulación?",
+        "question": "Según la taxonomía de Bloom, ¿qué dos procesos cognitivos básicos suelen trabajarse antes de acudir a una clase invertida?",
         "options": {
-            "A": "Debriefing.",
-            "B": "Prototipado.",
-            "C": "Brainstorming.",
-            "D": "Jigsaw."
+            "A": "Analizar y evaluar.",
+            "B": "Aplicar y crear.",
+            "C": "Recordar y comprender.",
+            "D": "Evaluar y crear."
         },
-        "correct": "A",
-        "justification": "El debriefing es la fase posterior a la simulación en la que se reflexiona sobre lo ocurrido, los aciertos y los errores cometidos en un entorno seguro sin consecuencias reales."
+        "correct": "C",
+        "justification": "En el modelo de clase invertida, el alumnado aborda en casa los niveles cognitivos más básicos (recordar y comprender) para reservar el aula a procesos superiores como aplicar, analizar, evaluar y crear."
     },
     {
         "id": "DIDA-repaso-1-17",
         "num": 17,
-        "question": "¿Cómo se denomina la técnica cooperativa en la que cada estudiante domina una parte del contenido y luego se la enseña a sus compañeros?",
+        "question": "¿Puede gamificarse una asignatura sin utilizar dispositivos electrónicos?",
         "options": {
-            "A": "Estudio de casos.",
-            "B": "Simulación didáctica.",
-            "C": "Clase magistral participativa.",
-            "D": "Técnica del puzle o rompecabezas (Jigsaw)."
+            "A": "No, porque las plataformas digitales son indispensables para registrar los puntos y niveles.",
+            "B": "No, ya que sin tecnología se convierte automáticamente en una clase magistral tradicional.",
+            "C": "Sí. La gamificación no requiere necesariamente tecnología.",
+            "D": "Sí, pero únicamente en asignaturas que no requieren evaluación sumativa."
         },
-        "correct": "D",
-        "justification": "En la técnica del puzle o rompecabezas (Jigsaw), cada integrante se especializa en una parte del tema y es responsable de enseñarla al resto del grupo, fomentando la interdependencia positiva."
+        "correct": "C",
+        "justification": "La gamificación depende de la incorporación de dinámicas y elementos lúdicos con intención pedagógica, lo que puede hacerse perfectamente con materiales analógicos en el aula."
     },
     {
         "id": "DIDA-repaso-1-18",
         "num": 18,
-        "question": "Un grupo de estudiantes diseña una guía digital y enseña a personas mayores a usar el teléfono móvil. ¿Qué metodología ejemplifica mejor esta actividad si se vincula a objetivos curriculares?",
+        "question": "¿Cuál es la principal diferencia entre el voluntariado y el aprendizaje-servicio?",
         "options": {
-            "A": "Método algorítmico.",
-            "B": "Gamificación.",
-            "C": "Aprendizaje-servicio (ApS).",
-            "D": "Simulación didáctica."
+            "A": "El voluntariado se realiza en grupo y el aprendizaje-servicio es siempre individual.",
+            "B": "El aprendizaje-servicio integra el servicio a la comunidad con objetivos de aprendizaje curriculares.",
+            "C": "El voluntariado atiende necesidades reales y el aprendizaje-servicio solo simula situaciones ficticias.",
+            "D": "El aprendizaje-servicio no requiere reflexión posterior sobre la actividad realizada."
         },
-        "correct": "C",
-        "justification": "Al combinar un servicio real a la comunidad (formar a personas mayores) con aprendizajes curriculares y reflexión crítica, se trata de un proyecto de aprendizaje-servicio (ApS)."
+        "correct": "B",
+        "justification": "Mientras el voluntariado se centra exclusivamente en la ayuda solidaria, el aprendizaje-servicio vincula esa acción comunitaria con objetivos de aprendizaje y competencias curriculares."
     },
     {
         "id": "DIDA-repaso-1-19",
         "num": 19,
-        "question": "En el estudio de los enfoques didácticos, ¿qué afirmación describe correctamente la diferencia entre deducción e inducción?",
+        "question": "Ordenad estas cinco fases: probar, idear, empatizar, prototipar y definir.",
         "options": {
-            "A": "La deducción parte de casos concretos para extraer la regla; la inducción parte de la regla hacia el caso.",
-            "B": "Ambas se refieren a la misma secuencia lineal de memorización repetitiva.",
-            "C": "La deducción solo se usa en aprendizaje activo y la inducción solo en clases magistrales.",
-            "D": "La deducción va de la regla al caso; la inducción va de los casos concretos a la regla."
+            "A": "Empatizar, definir, idear, prototipar y probar.",
+            "B": "Empatizar, idear, definir, prototipar y probar.",
+            "C": "Definir, empatizar, idear, probar y prototipar.",
+            "D": "Idear, empatizar, definir, probar y prototipar."
         },
-        "correct": "D",
-        "justification": "Según los apuntes del Tema 5, en la deducción el principio o regla guía la ejecución de casos concretos, mientras que en la inducción se parte de casos o problemas para llegar al concepto o regla."
+        "correct": "A",
+        "justification": "La secuencia clásica del Design Thinking parte de empatizar con los usuarios, definir el problema, idear soluciones, prototipar una propuesta y probarla con los destinatarios."
     },
     {
         "id": "DIDA-repaso-1-20",
         "num": 20,
-        "question": "En la distinción de los apuntes sobre el modelo de enseñanza, ¿qué diferencia al enfoque transmisivo del constructivista?",
+        "question": "¿Cuál debería ser el papel principal del profesor durante la discusión de un caso?",
         "options": {
-            "A": "En el transmisivo el docente es mediador y la evaluación es formativa; en el constructivista el alumno es receptor.",
-            "B": "Ambos modelos plantean exactamente el mismo papel para el docente y el mismo tipo de evaluación.",
-            "C": "En el transmisivo predomina el aprendizaje por proyectos; en el constructivista predomina la repetición.",
-            "D": "En el transmisivo el docente es fuente principal y el alumno receptor; en el constructivista el docente es mediador y el alumno protagonista activo."
+            "A": "Indicar la respuesta correcta desde el principio para ahorrar tiempo de debate.",
+            "B": "Exponer de forma magistral los fundamentos teóricos antes de escuchar al alumnado.",
+            "C": "Mantenerse al margen sin intervenir ni formular preguntas al grupo.",
+            "D": "Actuar como guía y facilitador, promoviendo la reflexión y el debate sin imponer una solución."
         },
         "correct": "D",
-        "justification": "De acuerdo con los apuntes del Tema 2, en el modelo transmisivo el profesor es la fuente principal y se usa evaluación sumativa, mientras que en el constructivista el profesor actúa como mediador/guía con evaluación formativa y auténtica."
+        "justification": "En el estudio de casos el docente adopta un rol mediador: orienta el análisis, formula preguntas que profundicen el razonamiento y fomenta la participación sin dictar la solución."
+    },
+    {
+        "id": "DIDA-repaso-1-21",
+        "num": 21,
+        "question": "¿Cuál es una de las principales ventajas de cometer errores durante una simulación?",
+        "options": {
+            "A": "Permite calificar negativamente al alumnado para fomentar la competitividad.",
+            "B": "Demuestra que la simulación es ineficaz y debe sustituirse por una lectura teórica.",
+            "C": "Aprender de los errores en un entorno seguro, sin consecuencias reales.",
+            "D": "Evita la necesidad de realizar una reflexión posterior o debriefing."
+        },
+        "correct": "C",
+        "justification": "Al recrear la realidad de forma controlada, la simulación convierte el error en una oportunidad formativa sin que existan daños o consecuencias reales."
+    },
+    {
+        "id": "DIDA-repaso-1-22",
+        "num": 22,
+        "question": "Cada estudiante aprende una parte del contenido y posteriormente se la enseña a sus compañeros. ¿Cómo se denomina esta técnica?",
+        "options": {
+            "A": "Clase invertida (Flipped Classroom).",
+            "B": "Estudio de casos.",
+            "C": "Simulación didáctica.",
+            "D": "Técnica del puzle o rompecabezas (Jigsaw)."
+        },
+        "correct": "D",
+        "justification": "En la técnica del puzle (Jigsaw), cada integrante se convierte en experto de una fracción del temario y la enseña al resto de su equipo, fomentando la interdependencia positiva."
+    },
+    {
+        "id": "DIDA-repaso-1-23",
+        "num": 23,
+        "question": "¿Qué actividades deberían predominar durante el tiempo presencial de una clase invertida?",
+        "options": {
+            "A": "La lectura silenciosa de los manuales y la toma de apuntes al dictado.",
+            "B": "Actividades prácticas, resolución de problemas, trabajo cooperativo y aplicación de conocimientos.",
+            "C": "La repetición exacta de los vídeos que el alumnado ya ha visualizado en casa.",
+            "D": "La realización exclusiva de exámenes tipo test sin espacio para resolver dudas."
+        },
+        "correct": "B",
+        "justification": "El tiempo presencial de la clase invertida se reserva para el aprendizaje activo: resolver dudas, cooperar, debatir y aplicar los contenidos estudiados previamente."
+    },
+    {
+        "id": "DIDA-repaso-1-24",
+        "num": 24,
+        "question": "¿Es imprescindible que exista competición entre estudiantes para gamificar una actividad?",
+        "options": {
+            "A": "Sí, porque sin competición y un único ganador se pierde la motivación extrínseca.",
+            "B": "Sí, la clasificación competitiva es el único elemento definitorio de la gamificación.",
+            "C": "No. También puede basarse en la cooperación y la superación personal.",
+            "D": "No, aunque solo puede aplicarse de forma individual y sin retos."
+        },
+        "correct": "C",
+        "justification": "La gamificación no se limita a la competición; puede diseñarse en torno a metas cooperativas, retos colectivos o la propia superación personal del estudiante."
+    },
+    {
+        "id": "DIDA-repaso-1-25",
+        "num": 25,
+        "question": "Un grupo de estudiantes diseña una guía digital y enseña a personas mayores a utilizar sus teléfonos móviles. ¿Qué metodología podría estar desarrollando?",
+        "options": {
+            "A": "Simulación didáctica.",
+            "B": "Aprendizaje-servicio (ApS).",
+            "C": "Estudio de casos.",
+            "D": "Gamificación."
+        },
+        "correct": "B",
+        "justification": "Es un ejemplo de aprendizaje-servicio (ApS) porque aplica competencias digitales y comunicativas para atender una necesidad real de un colectivo de la comunidad."
+    },
+    {
+        "id": "DIDA-repaso-1-26",
+        "num": 26,
+        "question": "¿En qué fase del Design Thinking se generan múltiples alternativas de solución?",
+        "options": {
+            "A": "Empatizar.",
+            "B": "Ideación.",
+            "C": "Definir.",
+            "D": "Probar."
+        },
+        "correct": "B",
+        "justification": "La fase de ideación está orientada al pensamiento divergente para proponer una amplia variedad de ideas y alternativas antes de seleccionar y prototipar la mejor."
+    },
+    {
+        "id": "DIDA-repaso-1-27",
+        "num": 27,
+        "question": "Un profesor presenta un conflicto entre dos estudiantes y pide analizar sus causas y proponer soluciones. ¿Qué metodología está utilizando?",
+        "options": {
+            "A": "Aprendizaje-servicio (ApS).",
+            "B": "Técnica del puzle (Jigsaw).",
+            "C": "Estudio de casos.",
+            "D": "Clase invertida (Flipped Classroom)."
+        },
+        "correct": "C",
+        "justification": "Plantear un conflicto concreto para que el alumnado analice el contexto, identifique sus causas y proponga respuestas fundamentadas es propio del estudio de casos."
+    },
+    {
+        "id": "DIDA-repaso-1-28",
+        "num": 28,
+        "question": "¿Qué metodología habéis utilizado al representar el papel de docentes ante vuestros compañeros y grabar vuestra intervención?",
+        "options": {
+            "A": "Estudio de casos.",
+            "B": "Simulación didáctica.",
+            "C": "Gamificación.",
+            "D": "Design Thinking."
+        },
+        "correct": "B",
+        "justification": "Asumir el rol docente en un entorno controlado y registrar la actuación para analizarla posteriormente constituye una simulación didáctica."
+    },
+    {
+        "id": "DIDA-repaso-1-29",
+        "num": 29,
+        "question": "¿Es preferible, como criterio general, formar grupos cooperativos homogéneos o heterogéneos?",
+        "options": {
+            "A": "Homogéneos, para evitar que el alumnado con mayor ritmo de aprendizaje tenga que ayudar a otros.",
+            "B": "Homogéneos, porque garantizan una nota idéntica sin necesidad de evaluación individual.",
+            "C": "Heterogéneos, para favorecer la diversidad y el aprendizaje entre iguales.",
+            "D": "Indiferentemente, ya que la composición del grupo no influye en la dinámica cooperativa."
+        },
+        "correct": "C",
+        "justification": "Los grupos heterogéneos enriquecen la interacción, aprovechan distintas fortalezas y promueven la ayuda mutua y la inclusión en el aula."
+    },
+    {
+        "id": "DIDA-repaso-1-30",
+        "num": 30,
+        "question": "¿Es imprescindible utilizar vídeos o tecnologías digitales para desarrollar una clase invertida?",
+        "options": {
+            "A": "Sí, sin plataformas en línea no es posible controlar el estudio previo.",
+            "B": "No. Pueden utilizarse lecturas, libros y otros materiales no digitales.",
+            "C": "Sí, porque la metodología exige obligatoriamente que el contenido previo sea audiovisual.",
+            "D": "No, aunque requiere siempre que el profesor envíe correos electrónicos diarios con resúmenes."
+        },
+        "correct": "B",
+        "justification": "Lo esencial de la clase invertida es la inversión de los tiempos de estudio y práctica, no el formato digital; las lecturas o materiales impresos cumplen igualmente esa función."
+    },
+    {
+        "id": "DIDA-repaso-1-31",
+        "num": 31,
+        "question": "Un profesor concede puntos y premios, pero no establece objetivos de aprendizaje. ¿Qué elemento pedagógico fundamental está olvidando?",
+        "options": {
+            "A": "La creación de un prototipo digital para registrar las puntuaciones.",
+            "B": "La intencionalidad pedagógica: vincular la gamificación con los objetivos de aprendizaje.",
+            "C": "La heterogeneidad de los equipos en la competición.",
+            "D": "La fase de debriefing previa a la entrega de premios."
+        },
+        "correct": "B",
+        "justification": "Los recursos y mecánicas del juego son solo un medio; sin objetivos de aprendizaje claros que les den sentido, pierden su valor didáctico y se quedan en mero entretenimiento."
+    },
+    {
+        "id": "DIDA-repaso-1-32",
+        "num": 32,
+        "question": "Antes de diseñar un proyecto de aprendizaje-servicio, ¿qué debemos conocer de la comunidad?",
+        "options": {
+            "A": "Únicamente su disponibilidad para financiar los materiales escolares.",
+            "B": "La lista de premios que otorga el ayuntamiento a los proyectos solidarios.",
+            "C": "Solamente el nivel académico de las personas que recibirán el servicio.",
+            "D": "Sus necesidades reales, su contexto y sus recursos."
+        },
+        "correct": "D",
+        "justification": "Para que un proyecto de ApS sea pertinente y significativo, debe partir del diagnóstico de las necesidades reales, el contexto y los recursos de la comunidad implicada."
+    },
+    {
+        "id": "DIDA-repaso-1-33",
+        "num": 33,
+        "question": "¿Cómo se denomina la representación inicial de una solución que permite comprobar su funcionamiento antes de desarrollarla completamente?",
+        "options": {
+            "A": "Prototipo.",
+            "B": "Rúbrica.",
+            "C": "Portafolios.",
+            "D": "Debriefing."
+        },
+        "correct": "A",
+        "justification": "En Design Thinking, el prototipo es una versión preliminar y tangible de la idea que sirve para testarla, recoger feedback y mejorarla antes de su versión definitiva."
+    },
+    {
+        "id": "DIDA-repaso-1-34",
+        "num": 34,
+        "question": "¿Qué tres procesos deberían realizar los estudiantes antes de tomar una decisión sobre un caso?",
+        "options": {
+            "A": "Memorizar el caso, copiar la solución del manual y exponerla sin debate.",
+            "B": "Prototipar una maqueta, competir por puntos y realizar un examen individual.",
+            "C": "Analizar la información, identificar alternativas y valorar sus consecuencias.",
+            "D": "Empatizar con el docente, definir la rúbrica y autoevaluar el resultado."
+        },
+        "correct": "C",
+        "justification": "La toma de decisiones fundamentada en un estudio de caso exige analizar los datos disponibles, plantear posibles opciones y sopesar el impacto de cada una."
+    },
+    {
+        "id": "DIDA-repaso-1-35",
+        "num": 35,
+        "question": "¿Cuál es la diferencia fundamental entre un estudio de caso y una simulación?",
+        "options": {
+            "A": "La simulación carece de fase de reflexión y el estudio de caso se evalúa mediante debriefing.",
+            "B": "El estudio de caso exige siempre tecnología digital y la simulación es solo teórica.",
+            "C": "En el estudio de caso se analiza una situación; en la simulación se representa y experimenta activamente.",
+            "D": "En la simulación el alumnado solo lee un texto y en el estudio de caso interpreta un papel."
+        },
+        "correct": "C",
+        "justification": "Aunque ambos parten de situaciones verosímiles, el estudio de caso se centra en el análisis reflexivo de la situación, mientras que la simulación implica vivirla y representarla activamente."
+    },
+    {
+        "id": "DIDA-repaso-1-36",
+        "num": 36,
+        "question": "¿Qué debería hacer un profesor para comprobar que todos los integrantes de un grupo han aprendido?",
+        "options": {
+            "A": "Evaluar individualmente a cada integrante, garantizando la responsabilidad individual.",
+            "B": "Evaluar únicamente al portavoz elegido por el equipo.",
+            "C": "Asignar la misma calificación grupal a todos sin realizar comprobaciones adicionales.",
+            "D": "Dejar que el grupo decida de forma anónima quién debe aprobar la asignatura."
+        },
+        "correct": "A",
+        "justification": "La evaluación individual asegura que cada estudiante haya alcanzado los objetivos previstos y evita que el esfuerzo de unos oculte la falta de aprendizaje de otros."
+    },
+    {
+        "id": "DIDA-repaso-1-37",
+        "num": 37,
+        "question": "¿Qué metodología habéis experimentado al visualizar los vídeos de la mochila didáctica y aplicar posteriormente sus contenidos en clase?",
+        "options": {
+            "A": "Aprendizaje-servicio (ApS).",
+            "B": "Clase invertida (Flipped Classroom).",
+            "C": "Design Thinking.",
+            "D": "Técnica del puzle (Jigsaw)."
+        },
+        "correct": "B",
+        "justification": "Visualizar previamente los contenidos en vídeo fuera del aula para aplicarlos después de forma práctica en clase es la estructura característica de la clase invertida."
+    },
+    {
+        "id": "DIDA-repaso-1-38",
+        "num": 38,
+        "question": "En el concurso que estamos realizando ahora, identificad cuatro elementos propios de la gamificación.",
+        "options": {
+            "A": "Puntos, competición entre equipos, retos y clasificación.",
+            "B": "Empatía, definición, ideación y prototipado.",
+            "C": "Autoevaluación, coevaluación, heteroevaluación y rúbrica.",
+            "D": "Interdependencia positiva, responsabilidad individual, grupos homogéneos y lectura."
+        },
+        "correct": "A",
+        "justification": "Los puntos, los retos, la clasificación y la dinámica entre equipos son mecánicas y elementos clásicos que la gamificación toma de los juegos para dinamizar el aprendizaje."
+    },
+    {
+        "id": "DIDA-repaso-1-39",
+        "num": 39,
+        "question": "¿Qué proceso permite al estudiante conectar el servicio realizado con los conocimientos y competencias adquiridos?",
+        "options": {
+            "A": "La competición entre equipos.",
+            "B": "El prototipado rápido.",
+            "C": "La clase magistral.",
+            "D": "Reflexión crítica."
+        },
+        "correct": "D",
+        "justification": "La reflexión crítica da sentido educativo al aprendizaje-servicio, ayudando al alumnado a relacionar su experiencia práctica con los saberes y competencias del currículo."
+    },
+    {
+        "id": "DIDA-repaso-1-40",
+        "num": 40,
+        "question": "Si después de probar un prototipo descubrimos que no responde a las necesidades de sus destinatarios, ¿qué debemos hacer?",
+        "options": {
+            "A": "Iterar: recoger feedback, revisar, mejorar el prototipo y volver a probarlo.",
+            "B": "Mantener el prototipo original sin cambios para no retrasar la entrega final.",
+            "C": "Abandonar el proyecto de forma definitiva y cambiar de metodología didáctica.",
+            "D": "Pasar directamente a la evaluación sumativa sin consultar de nuevo a los usuarios."
+        },
+        "correct": "A",
+        "justification": "El Design Thinking es un proceso iterativo: si una prueba detecta fallos, se aprovecha el feedback obtenido para ajustar la solución y volver a testarla."
+    },
+    {
+        "id": "DIDA-repaso-1-41",
+        "num": 41,
+        "question": "¿Qué es más importante en un estudio de caso: coincidir con la solución del profesor o justificar adecuadamente la decisión?",
+        "options": {
+            "A": "Coincidir exactamente con la opinión del profesor, aunque no se expliquen los motivos.",
+            "B": "Evitar tomar una postura concreta para no generar debate entre compañeros.",
+            "C": "Elegir la solución más breve para agilizar la puesta en común en el aula.",
+            "D": "Justificar adecuadamente la decisión mediante argumentos y evidencias."
+        },
+        "correct": "D",
+        "justification": "En el estudio de casos se valora la solidez del razonamiento, por lo que fundamentar la postura con argumentos y evidencias pesa más que acertar una única respuesta predefinida."
+    },
+    {
+        "id": "DIDA-repaso-1-42",
+        "num": 42,
+        "question": "¿Qué tres procedimientos de evaluación habéis utilizado en vuestra simulación didáctica para analizar y mejorar la intervención?",
+        "options": {
+            "A": "Diagnóstica, sumativa y normativa.",
+            "B": "Empatizar, prototipar y probar.",
+            "C": "Rúbrica cerrada, examen escrito y clasificación.",
+            "D": "Autoevaluación, coevaluación y heteroevaluación."
+        },
+        "correct": "D",
+        "justification": "Combinar la autoevaluación (uno mismo), la coevaluación (entre iguales) y la heteroevaluación (el docente) ofrece una visión más completa y enriquece el feedback de la simulación."
     }
 ]
