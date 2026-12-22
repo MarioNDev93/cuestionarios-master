@@ -358,5 +358,70 @@
         },
         "correct": "A",
         "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "PCE-repaso-31",
+        "num": 31,
+        "question": "Un centro educativo decide reorganizar el plan de convivencia, modificar el Proyecto Educativo de Centro (PEC) para incorporar medidas de accesibilidad física y establecer protocolos comunes de actuación contra el acoso para toda la comunidad educativa. ¿A qué nivel de respuesta educativa para la inclusión corresponde esta medida?",
+        "options": {
+            "A": "Nivel I",
+            "B": "Nivel II",
+            "C": "Nivel III",
+            "D": "Nivel IV"
+        },
+        "correct": "A",
+        "justification": "El Nivel I corresponde a la respuesta de centro dirigida a toda la comunidad educativa y al entorno. El Nivel II se centra en el grupo o aula, mientras que los niveles III y IV son respuestas individualizadas (ordinaria y extraordinaria, respectivamente)."
+    },
+    {
+        "id": "PCE-repaso-32",
+        "num": 32,
+        "question": "Un docente de secundaria detecta que en su grupo de 2º de ESO varios estudiantes tienen dificultades para comprender el texto escrito y participar en clase. Decide aplicar el Diseño Universal para el Aprendizaje (DUA) en esa clase, ofreciendo el contenido en formato de audio, vídeo y texto, y permitiendo distintas formas de entregar la tarea final. ¿A qué nivel de respuesta educativa corresponde esta actuación?",
+        "options": {
+            "A": "Nivel I",
+            "B": "Nivel II",
+            "C": "Nivel III",
+            "D": "Nivel IV"
+        },
+        "correct": "B",
+        "justification": "El Nivel II abarca las medidas de respuesta educativa dirigidas a un grupo o aula concreta. En este caso no se trata de una medida global de centro (Nivel I) ni de un apoyo individualizado adicional o especializado (niveles III y IV)."
+    },
+    {
+        "id": "PCE-repaso-33",
+        "num": 33,
+        "question": "Un alumno requiere apoyos adicionales de carácter ordinario para seguir el ritmo de la clase, por lo que el equipo docente realiza un ajuste individualizado de medidas ordinarias sin necesidad de apoyos especializados de máxima complejidad. ¿En qué nivel de respuesta educativa se sitúa esta intervención?",
+        "options": {
+            "A": "Nivel I",
+            "B": "Nivel II",
+            "C": "Nivel III",
+            "D": "Nivel IV"
+        },
+        "correct": "C",
+        "justification": "El Nivel III se define como una respuesta individualizada ordinaria destinada al alumnado que requiere apoyos adicionales mediante el ajuste de medidas ordinarias. Se sitúa por encima de las medidas de grupo-clase (Nivel II) y por debajo de la respuesta extraordinaria especializada (Nivel IV)."
+    },
+    {
+        "id": "PCE-repaso-34",
+        "num": 34,
+        "question": "Una estudiante con Necesidades Específicas de Apoyo Educativo (NEAE) precisa apoyos especializados y una respuesta individualizada extraordinaria para garantizar su acceso, participación y progreso. Según los cuatro niveles de respuesta educativa para la inclusión, ¿a qué nivel pertenece esta medida?",
+        "options": {
+            "A": "Nivel I",
+            "B": "Nivel II",
+            "C": "Nivel III",
+            "D": "Nivel IV"
+        },
+        "correct": "D",
+        "justification": "El Nivel IV corresponde a la respuesta individualizada extraordinaria, asociada al alumnado con NEAE que necesita apoyos especializados. Es el nivel de mayor especialización dentro de la progresión desde el centro hacia la persona."
+    },
+    {
+        "id": "PCE-repaso-35",
+        "num": 35,
+        "question": "Respecto a la aplicación de los cuatro niveles de respuesta educativa para la inclusión en un centro escolar, ¿cuál de las siguientes afirmaciones es INCORRECTA?",
+        "options": {
+            "A": "Los niveles son progresivos y sumatorios, por lo que se añaden apoyos sin perder las medidas anteriores.",
+            "B": "Se debe comenzar diseñando medidas generales que cubran el mayor número posible de necesidades.",
+            "C": "Cuando un alumno recibe medidas del Nivel IV, se sustituyen y eliminan las medidas de centro y de aula.",
+            "D": "Para identificar el nivel de una medida hay que fijarse primero en su destinatario y después en si es ordinaria o extraordinaria."
+        },
+        "correct": "C",
+        "justification": "La respuesta educativa es progresiva y sumatoria: las medidas de centro (Nivel I) y de aula (Nivel II) se mantienen al añadir apoyos ordinarios o especializados (niveles III y IV). Por tanto, es incorrecto afirmar que se sustituyen o eliminan las medidas previas."
     }
 ]

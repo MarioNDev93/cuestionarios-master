@@ -1,0 +1,262 @@
+[
+    {
+        "id": "SFE-repaso-4-01",
+        "num": 1,
+        "question": "Según el planteamiento de la Sociología de la Educación estudiado en la asignatura, ¿cuál es su naturaleza principal?",
+        "options": {
+            "A": "Es una ciencia prescriptiva que busca dictar leyes para resolver los problemas del aula.",
+            "B": "Es una disciplina clínica centrada en diagnosticar trastornos de aprendizaje en el alumnado.",
+            "C": "Es una ciencia descriptiva que estudia la estructura, el funcionamiento y la realidad social de la educación.",
+            "D": "Es una rama filosófica dedicada exclusivamente a formular el ideal moral del docente."
+        },
+        "correct": "C",
+        "justification": "La sociología es una ciencia social que estudia la estructura y el funcionamiento de las sociedades humanas y de las relaciones humanas en la realidad actual. No se limita a dar recetas o soluciones normativas como una ciencia prescriptiva ni a realizar diagnósticos clínicos."
+    },
+    {
+        "id": "SFE-repaso-4-02",
+        "num": 2,
+        "question": "¿Cuál de las siguientes afirmaciones describe correctamente la socialización primaria?",
+        "options": {
+            "A": "Tiene lugar en la edad adulta cuando la persona se incorpora por primera vez al mercado laboral.",
+            "B": "Se desarrolla durante la infancia, principalmente en el entorno familiar, e interioriza las normas básicas de convivencia.",
+            "C": "Consiste en un proceso de resocialización profunda que ocurre al cambiar de país o de cultura.",
+            "D": "Es la etapa educativa en la que el individuo aprende exclusivamente las competencias técnicas de un oficio."
+        },
+        "correct": "B",
+        "justification": "La socialización primaria ocurre en la infancia en el seno de la familia, donde se adquieren los valores, normas y el 'otro generalizado' (Berger y Luckmann). La incorporación laboral pertenece a la socialización secundaria y la readaptación profunda a nuevas pautas, a la terciaria o resocialización."
+    },
+    {
+        "id": "SFE-repaso-4-03",
+        "num": 3,
+        "question": "En el marco de la educación por competencias, ¿qué se entiende por competencia y cuáles son sus elementos principales?",
+        "options": {
+            "A": "La memorización fiel de contenidos teóricos, compuesta únicamente por datos, fechas y definiciones.",
+            "B": "La habilidad innata del estudiante para destacar en actividades deportivas y artísticas sin necesidad de instrucción.",
+            "C": "La calificación numérica obtenida en los exámenes finales, integrada por el rendimiento cognitivo y la asistencia.",
+            "D": "La capacidad para movilizar de forma integrada conocimientos, destrezas y actitudes para resolver problemas en distintos contextos."
+        },
+        "correct": "D",
+        "justification": "El enfoque competencial busca que las personas adquieran y movilicen capacidades (conocimientos, habilidades o destrezas y actitudes o valores) para adaptarse a los cambios, sostener su desarrollo personal y profesional y participar en la sociedad."
+    },
+    {
+        "id": "SFE-repaso-4-04",
+        "num": 4,
+        "question": "En los debates recientes sobre los informes educativos internacionales como PISA y la situación del sistema escolar, ¿qué tres ejes destacan como aspectos clave de mejora?",
+        "options": {
+            "A": "La supresión de la evaluación continua, el retorno al libro de texto único y la privatización de la etapa obligatoria.",
+            "B": "La reducción de la jornada escolar, la eliminación de los idiomas extranjeros y el aumento de la memorización.",
+            "C": "La capacidad lectora, la vigencia de los currículos actuales y el impacto de la digitalización.",
+            "D": "El descenso de la inversión en tecnología, la uniformidad total del aula y la prohibición del trabajo cooperativo."
+        },
+        "correct": "C",
+        "justification": "En las cuestiones de reflexión de la asignatura vinculadas al currículo y los informes educativos se señala específicamente la necesidad de analizar y mejorar la capacidad lectora, la actualización o vigencia de los currículos y el impacto de la digitalización."
+    },
+    {
+        "id": "SFE-repaso-4-05",
+        "num": 5,
+        "question": "Dentro de las nuevas formas familiares contemporáneas, ¿qué caracteriza a una pareja LAT (Living Apart Together)?",
+        "options": {
+            "A": "Una pareja estable que decide residir en domicilios separados de forma voluntaria y consciente.",
+            "B": "Dos personas que comparten vivienda y gastos económicos, pero no mantienen ningún vínculo afectivo ni sexual.",
+            "C": "Una familia reconstituida en la que ambos cónyuges aportan hijos de matrimonios anteriores al mismo hogar.",
+            "D": "Un matrimonio tradicional que se separa temporalmente por motivos exclusivamente judiciales."
+        },
+        "correct": "A",
+        "justification": "Las siglas LAT (Living Apart Together) hacen referencia a parejas con una relación estable y duradera que, por decisión propia o circunstancias vitales, eligen vivir en casas diferentes manteniendo su vínculo."
+    },
+    {
+        "id": "SFE-repaso-4-06",
+        "num": 6,
+        "question": "Según el estudio clásico de Dan Lortie (1975) sobre el atractivo de la profesión docente, ¿qué factor suele tener un peso decisivo en la elección de esta carrera?",
+        "options": {
+            "A": "La ausencia total de incertidumbre laboral y la mínima carga emocional del trabajo diario.",
+            "B": "La expectativa de alcanzar altos salarios y grandes beneficios económicos a corto plazo.",
+            "C": "El elevado prestigio social indiscutible que garantiza la profesión en todas las sociedades.",
+            "D": "Las recompensas psíquicas o intrínsecas, como la satisfacción de trabajar con personas y contribuir a su aprendizaje."
+        },
+        "correct": "D",
+        "justification": "Lortie (1975) destaca que el atractivo de la docencia se apoya sobre todo en el deseo de trabajar con niños o jóvenes, el servicio social y las recompensas psíquicas derivadas de ver progresar al alumnado, frente a unas recompensas extrínsecas o económicas más limitadas."
+    },
+    {
+        "id": "SFE-repaso-4-07",
+        "num": 7,
+        "question": "¿Cuál de los siguientes ejemplos representa una motivación intrínseca hacia la profesión docente?",
+        "options": {
+            "A": "Elegir la docencia principalmente por la estabilidad del puesto de trabajo y el sueldo fijo mensual.",
+            "B": "Dedicarse a la enseñanza por la vocación de ayudar al alumnado a crecer y el interés genuino por transmitir el saber.",
+            "C": "Optar por ser profesor por el disfrute del calendario de vacaciones escolares y el horario laboral.",
+            "D": "Estudiar el máster de profesorado únicamente para evitar el desempleo tras terminar el grado universitario."
+        },
+        "correct": "B",
+        "justification": "La motivación intrínseca nace del propio valor, disfrute y sentido de la actividad en sí misma (como la vocación, el interés por enseñar y el crecimiento del alumnado). Las otras opciones corresponden a motivaciones extrínsecas o instrumentales."
+    },
+    {
+        "id": "SFE-repaso-4-08",
+        "num": 8,
+        "question": "En el ámbito de las habilidades sociales, ¿cómo se define la conducta agresiva frente a la conducta pasiva?",
+        "options": {
+            "A": "La conducta agresiva impone los propios intereses vulnerando los derechos ajenos de forma directa o indirecta, mientras que la pasiva evita expresarlos para no generar conflicto.",
+            "B": "La conducta agresiva defiende los propios derechos respetando siempre a los demás, mientras que la pasiva busca el diálogo.",
+            "C": "La conducta agresiva consiste únicamente en el silencio prolongado y la pasiva en el uso de insultos y amenazas.",
+            "D": "Ambas conductas se consideran estilos asertivos saludables que favorecen la resolución constructiva de conflictos."
+        },
+        "correct": "A",
+        "justification": "En el aprendizaje de habilidades sociales, la conducta agresiva implica defender los propios intereses a costa de los derechos de los demás (de forma directa, como gritos o insultos, o indirecta, como sarcasmo o rumores), mientras que la pasiva cede y oculta los propios deseos para evitar el enfrentamiento."
+    },
+    {
+        "id": "SFE-repaso-4-09",
+        "num": 9,
+        "question": "Según Émile Durkheim, en las sociedades modernas o complejas, ¿qué función principal cumple la escuela para prevenir la anomia?",
+        "options": {
+            "A": "Sustituir la educación familiar eliminando cualquier contacto de la infancia con sus progenitores.",
+            "B": "Reforzar la religión tradicional como único mecanismo válido de integración social.",
+            "C": "Garantizar que todas las personas ocupen exactamente el mismo puesto laboral sin diferenciación social.",
+            "D": "Transmitir una moral cívica y colectiva compartida que cohesione a la sociedad ante la división del trabajo."
+        },
+        "correct": "D",
+        "justification": "Durkheim sostiene que, ante la diversidad y la división del trabajo de las sociedades modernas, la escuela sustituye parcialmente a la religión transmitiendo una moral cívica común para mantener la cohesión y evitar la anomia (ausencia de moralidad común que oriente la conducta)."
+    },
+    {
+        "id": "SFE-repaso-4-10",
+        "num": 10,
+        "question": "En el análisis funcionalista de Talcott Parsons sobre la escuela como subsistema social, ¿qué dos tipos de criterios utiliza esta para seleccionar y diferenciar al alumnado?",
+        "options": {
+            "A": "Criterios cognitivos y criterios morales o de conducta.",
+            "B": "Criterios económicos y criterios de origen familiar.",
+            "C": "Criterios físicos y criterios de afiliación política.",
+            "D": "Criterios lingüísticos y criterios de proximidad geográfica."
+        },
+        "correct": "A",
+        "justification": "Parsons señala que la clasificación escolar se basa en criterios cognitivos (resultados en el aprendizaje de contenidos curriculares) y criterios morales o de conducta (responsabilidad, disciplina y comportamiento)."
+    },
+    {
+        "id": "SFE-repaso-4-11",
+        "num": 11,
+        "question": "En la distinción que recoge el temario sobre Robert K. Merton, ¿qué diferencia existe entre las funciones manifiestas y las funciones latentes de la escuela?",
+        "options": {
+            "A": "Las manifiestas son declaradas y reconocibles en los objetivos oficiales, mientras que las latentes son efectos indirectos o no declarados.",
+            "B": "Las manifiestas son exclusivas de la educación privada y las latentes de la educación pública.",
+            "C": "Las manifiestas se producen únicamente en la infancia y las latentes en la edad adulta.",
+            "D": "Las manifiestas perjudican a la sociedad y las latentes siempre garantizan la igualdad de oportunidades."
+        },
+        "correct": "A",
+        "justification": "Según Merton, las funciones manifiestas son aquellas previstas, declaradas y reconocidas oficialmente, mientras que las latentes son consecuencias indirectas, no previstas o no declaradas, lo cual se relaciona con la distinción entre currículo oficial y currículo oculto."
+    },
+    {
+        "id": "SFE-repaso-4-12",
+        "num": 12,
+        "question": "¿Cuál de las siguientes opciones define correctamente el concepto de 'currículo nulo', atribuido a E. W. Eisner (1979)?",
+        "options": {
+            "A": "Las leyes, decretos y programaciones didácticas redactadas oficialmente por las administraciones educativas.",
+            "B": "Los contenidos o perspectivas relevantes que quedan fuera y NO se enseñan en la escuela.",
+            "C": "Las normas y valores implícitos que el docente transmite en el aula sin estar escritos en ningún documento.",
+            "D": "La adaptación práctica que el profesorado realiza en el aula ante los imprevistos del grupo clase."
+        },
+        "correct": "B",
+        "justification": "El currículo nulo abarca los contenidos, temas o perspectivas (como referentes femeninos en la ciencia o la vida cotidiana) que se omiten en la enseñanza. No debe confundirse con el formal (planificado), el real (adaptado en clase) ni el oculto (transmitido implícitamente)."
+    },
+    {
+        "id": "SFE-repaso-4-13",
+        "num": 13,
+        "question": "Si un docente escucha primero sistemáticamente al alumnado que levanta la mano más rápido, transmitiendo de forma no consciente que la rapidez vale más que la reflexión, ¿de qué tipo de currículo se trata?",
+        "options": {
+            "A": "Currículo formal.",
+            "B": "Currículo real.",
+            "C": "Currículo nulo.",
+            "D": "Currículo oculto."
+        },
+        "correct": "D",
+        "justification": "El currículo oculto comprende conocimientos, valores, normas y expectativas que se transmiten de forma implícita sin estar escritos ni ser siempre conscientes para el profesorado o la institución."
+    },
+    {
+        "id": "SFE-repaso-4-14",
+        "num": 14,
+        "question": "¿Qué teoría de la reproducción sostiene que la escuela trata como neutral una cultura escolar que en realidad resulta más familiar para determinados grupos sociales?",
+        "options": {
+            "A": "La teoría del capital humano de Becker.",
+            "B": "El enfoque de Bourdieu y Passeron sobre el capital cultural.",
+            "C": "La teoría funcionalista de la cohesión social de Durkheim.",
+            "D": "El modelo de la doble red escolar de Baudelot y Establet."
+        },
+        "correct": "B",
+        "justification": "Bourdieu y Passeron explican que la escuela reproduce desigualdades sociales al presentar como neutral una cultura y un capital cultural que están distribuidos desigualmente y son más cercanos a las clases acomodadas."
+    },
+    {
+        "id": "SFE-repaso-4-15",
+        "num": 15,
+        "question": "¿A qué se refiere el concepto de 'doble red' de escolarización propuesto por Baudelot y Establet?",
+        "options": {
+            "A": "A la duplicación de materias troncales para garantizar la igualdad de oportunidades en primaria.",
+            "B": "A la combinación obligatoria de enseñanza presencial y enseñanza virtual en la educación secundaria.",
+            "C": "A la coexistencia de dos itinerarios escolares diferenciados: uno más profesional y corto, y otro más intelectual y largo.",
+            "D": "Al sistema de evaluación dual basado en pruebas escritas y exposiciones orales."
+        },
+        "correct": "C",
+        "justification": "Baudelot y Establet analizan la escuela capitalista señalando la existencia de una doble red con dos itinerarios escolares diferenciados (uno más corto y profesional, y otro más largo e intelectual) vinculados a la posición social."
+    },
+    {
+        "id": "SFE-repaso-4-16",
+        "num": 16,
+        "question": "Según el análisis contemporáneo sobre educación y empleo, ¿qué significa la metáfora de la persona trabajadora como 'empresa para sí misma'?",
+        "options": {
+            "A": "Que la legislación laboral actual obliga a todo estudiante a fundar una sociedad mercantil antes de graduarse.",
+            "B": "Que las empresas asumen íntegramente el riesgo y la responsabilidad de la formación permanente de la ciudadanía.",
+            "C": "Que el Estado garantiza un empleo estable para toda la vida a cambio de obtener un único título universitario.",
+            "D": "Que el individuo debe actualizar continuamente su atractivo profesional para evitar la depreciación de sus competencias en un mercado inestable."
+        },
+        "correct": "D",
+        "justification": "Ante la pérdida de peso de los empleos para toda la vida y las trayectorias laborales discontinuas, la persona debe gestionar y actualizar de forma continua sus competencias y títulos como una inversión para mantenerse atractiva en el mercado."
+    },
+    {
+        "id": "SFE-repaso-4-17",
+        "num": 17,
+        "question": "En el ámbito de las normas educativas españolas vigentes recogidas en los apuntes, ¿qué norma regula expresamente la ordenación, las enseñanzas mínimas, las ocho competencias clave y el Perfil de salida de la ESO?",
+        "options": {
+            "A": "La Ley de Ordenación General del Sistema Educativo de 1990.",
+            "B": "El Informe Delors de 1996.",
+            "C": "El Real Decreto 217/2022, de 29 de marzo.",
+            "D": "La Recomendación de la Comisión Europea de 2004."
+        },
+        "correct": "C",
+        "justification": "Aunque la LOMLOE (LO 3/2020) modifica la LOE (LO 2/2006), la concreción curricular de la Educación Secundaria Obligatoria, incluyendo las ocho competencias clave y el Perfil de salida, se recoge expresamente en el artículo 11 y anexo I del Real Decreto 217/2022."
+    },
+    {
+        "id": "SFE-repaso-4-18",
+        "num": 18,
+        "question": "¿Cuál de las siguientes opciones describe correctamente el aprendizaje no formal?",
+        "options": {
+            "A": "El aprendizaje que surge de forma espontánea en actividades cotidianas de la familia o el ocio, sin planificación.",
+            "B": "El aprendizaje planificado, con objetivos y apoyo, que se realiza fuera del sistema educativo formal.",
+            "C": "El aprendizaje organizado y estructurado dentro del sistema educativo reglado que conduce a títulos oficiales.",
+            "D": "El aprendizaje exclusivamente autodidacta que se adquiere mediante la lectura individual sin guía."
+        },
+        "correct": "B",
+        "justification": "El aprendizaje no formal está planificado y cuenta con objetivos y apoyo, pero ocurre fuera del sistema reglado (por ejemplo, un curso de una asociación). El formal es el reglado que da títulos y el informal ocurre en la vida cotidiana sin planificación."
+    },
+    {
+        "id": "SFE-repaso-4-19",
+        "num": 19,
+        "question": "En el estudio de las aportaciones clásicas a la sociología, ¿qué autor distinguió entre 'clase ociosa' y 'clase trabajadora' e introdujo el análisis de las desigualdades de género?",
+        "options": {
+            "A": "Émile Durkheim.",
+            "B": "Max Weber.",
+            "C": "Thorstein Veblen.",
+            "D": "Talcott Parsons."
+        },
+        "correct": "C",
+        "justification": "Thorstein Veblen analizó la distinción entre la clase ociosa y la clase trabajadora con culturas contrapuestas, y vinculó la industrialización con el debilitamiento del orden patriarcal y las desigualdades de género."
+    },
+    {
+        "id": "SFE-repaso-4-20",
+        "num": 20,
+        "question": "Según los apuntes sobre las funciones actuales del profesorado, ¿qué cambio metodológico principal exige pasar del esquema de 'explicar y examinar' al de 'aprender a aprender'?",
+        "options": {
+            "A": "Fomentar la autonomía del alumnado mediante actividades críticas e interdisciplinares, iniciativa, creatividad y trabajo en equipo.",
+            "B": "Limitar el uso de las tecnologías de la información para evitar distracciones en el aula.",
+            "C": "Sustituir las pruebas de evaluación por la asistencia obligatoria sin tareas prácticas.",
+            "D": "Separar estrictamente las asignaturas para impedir que los estudiantes relacionen conocimientos."
+        },
+        "correct": "A",
+        "justification": "Dado que la escuela comparte el acceso al saber con otras fuentes, pasar de explicar y examinar a enseñar a aprender a aprender implica desarrollar la autonomía, la iniciativa, la creatividad, el manejo de TIC, la resolución de problemas y el trabajo en equipo."
+    }
+]

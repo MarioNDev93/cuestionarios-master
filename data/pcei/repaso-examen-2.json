@@ -1,0 +1,197 @@
+[
+    {
+        "id": "PCEI-repaso-2-01",
+        "num": 1,
+        "question": "¿Qué enseñanzas conforman la educación básica según la normativa educativa española?",
+        "options": {
+            "A": "Educación Primaria, Educación Secundaria Obligatoria y Ciclos Formativos de Grado Básico",
+            "B": "Educación Infantil, Educación Primaria y Educación Secundaria Obligatoria",
+            "C": "Educación Primaria, Educación Secundaria Obligatoria y Bachillerato",
+            "D": "Educación Secundaria Obligatoria, Formación Profesional de Grado Medio y Formación Profesional de Grado Superior"
+        },
+        "correct": "A",
+        "justification": "La educación básica obligatoria y gratuita comprende la Educación Primaria, la Educación Secundaria Obligatoria (ESO) y los Ciclos Formativos de Grado Básico (FP Básica). Ni la Educación Infantil, ni el Bachillerato, ni la FP de grado medio o superior forman parte de esta etapa básica."
+    },
+    {
+        "id": "PCEI-repaso-2-02",
+        "num": 2,
+        "question": "En el marco de la propuesta pedagógica de departamento en ESO y Bachillerato, ¿quién coordina y dirige su elaboración y quién se encarga de su supervisión y seguimiento?",
+        "options": {
+            "A": "La dirige el director del centro y la supervisa el claustro de profesores",
+            "B": "La coordina y dirige la jefatura del departamento y la supervisa la inspección educativa",
+            "C": "La coordina el jefe o jefa de departamento y la supervisa el consejo escolar",
+            "D": "La elabora el equipo docente de forma individual y la aprueba la COCOPE"
+        },
+        "correct": "B",
+        "justification": "Cada departamento didáctico, coordinado y dirigido por su jefatura, elabora y evalúa la propuesta pedagógica de sus materias. La inspección educativa es la encargada de supervisar y realizar el seguimiento de la concreción curricular a través de dichas propuestas y de las programaciones de aula."
+    },
+    {
+        "id": "PCEI-repaso-2-03",
+        "num": 3,
+        "question": "En la Comunitat Valenciana, ¿cuál de los siguientes elementos forma parte de la plantilla ilustrativa de una propuesta pedagógica de departamento?",
+        "options": {
+            "A": "Los criterios de calificación cualitativa y cuantitativa junto con los instrumentos de recogida de información",
+            "B": "El informe de admisión y la reserva del 5% de plazas para alumnado con discapacidad",
+            "C": "El plan formativo personalizado de cada estudiante con necesidades educativas especiales",
+            "D": "La secuenciación de las unidades de trabajo y el plan de formación en empresa"
+        },
+        "correct": "A",
+        "justification": "La propuesta pedagógica incluye la concreción curricular por nivel, competencias específicas, criterios de evaluación, saberes básicos, instrumentos de recogida de información, criterios de calificación cualitativa y cuantitativa y medidas de respuesta educativa para la inclusión. El plan formativo personalizado y el informe de admisión pertenecen al ámbito de la atención a la diversidad en FP."
+    },
+    {
+        "id": "PCEI-repaso-2-04",
+        "num": 4,
+        "question": "Para superar un módulo profesional en Formación Profesional, ¿qué ocurre con los Resultados de Aprendizaje (RA) y qué diferencia existe respecto a la titulación en Bachillerato?",
+        "options": {
+            "A": "En FP basta con aprobar la media de los RA del módulo, mientras que en Bachillerato es obligatorio aprobar todas las materias",
+            "B": "Tanto en FP como en Bachillerato se permite titular con una asignatura o módulo pendiente si la nota media supera el cinco",
+            "C": "En FP es necesario superar todos los RA del módulo para aprobarlo, mientras que en Bachillerato existen casuísticas para titular con una materia no superada",
+            "D": "En FP se puede compensar un RA suspenso con otro sobresaliente, pero en Bachillerato no se admite ninguna materia suspensa"
+        },
+        "correct": "C",
+        "justification": "Para superar un módulo de FP es obligatorio aprobar todos sus Resultados de Aprendizaje (RA), ya que son prescriptivos. En cambio, en Bachillerato existen casuísticas excepcionales que permiten obtener el título teniendo una materia no superada."
+    },
+    {
+        "id": "PCEI-repaso-2-05",
+        "num": 5,
+        "question": "En el diseño curricular competencial, ¿qué tres elementos se integran para concretar una competencia mediante la fórmula A + O + C?",
+        "options": {
+            "A": "Actividad, objetivo y calificación",
+            "B": "Acción, objeto de aprendizaje y contexto",
+            "C": "Actitud, orientación y criterio de evaluación",
+            "D": "Adaptación, organización y contenido"
+        },
+        "correct": "B",
+        "justification": "El diseño competencial integra acción, objeto de aprendizaje y contexto (A + O + C) para que el alumnado movilice sus saberes en situaciones reales o cercanas. Las otras opciones mezclan términos de evaluación o de planificación general."
+    },
+    {
+        "id": "PCEI-repaso-2-06",
+        "num": 6,
+        "question": "¿Cuál es la principal diferencia entre la concreción curricular de centro y la programación de aula?",
+        "options": {
+            "A": "La concreción curricular organiza las situaciones de aprendizaje diarias, mientras que la programación de aula fija la línea pedagógica del centro",
+            "B": "La concreción curricular la aprueba el claustro y forma parte del PEC, mientras que la programación de aula la elabora cada docente para su grupo",
+            "C": "La concreción curricular solo afecta a FP y la programación de aula es exclusiva de ESO y Bachillerato",
+            "D": "La concreción curricular es un documento cerrado del ministerio y la programación de aula la redacta la inspección educativa"
+        },
+        "correct": "B",
+        "justification": "La concreción curricular de centro recoge las propuestas pedagógicas de los departamentos, forma parte del Proyecto educativo y la aprueba y evalúa el claustro. La programación de aula la elabora cada docente para un nivel y grupo concreto, concretando las intenciones en situaciones de aprendizaje."
+    },
+    {
+        "id": "PCEI-repaso-2-07",
+        "num": 7,
+        "question": "Según la normativa de atribución docente en la Comunitat Valenciana, ¿cuál es la prelación de especialidades para impartir Digitalización en 4.º de ESO y las optativas PIAR y Taller de Relaciones Digitales Responsables?",
+        "options": {
+            "A": "Tecnología tiene preferencia en todas ellas y después Informática",
+            "B": "Las tres materias se atribuyen exclusivamente a Sistemas y Aplicaciones Informáticas",
+            "C": "Matemáticas tiene prelación sobre Informática en PIAR y Tecnología en Digitalización",
+            "D": "Informática tiene preferencia sobre Tecnología en Digitalización y en las optativas citadas"
+        },
+        "correct": "D",
+        "justification": "En ESO, si el centro dispone de profesorado de la especialidad de Informática, esta tiene preferencia sobre Tecnología para impartir Digitalización (4.º ESO), y en las optativas Taller de Relaciones Digitales Responsables (1.º ESO) y PIAR (2.º y 3.º ESO) el orden de prelación es Informática y después Tecnología."
+    },
+    {
+        "id": "PCEI-repaso-2-08",
+        "num": 8,
+        "question": "¿Qué cambio introduce el Decreto 103/2026 en el currículo de Bachillerato de la Comunitat Valenciana?",
+        "options": {
+            "A": "Elimina la materia de Digitalización en 4.º de ESO para trasladarla a 1.º de Bachillerato",
+            "B": "Reduce la carga lectiva de las optativas informáticas de 4 a 2 horas semanales en ambos cursos",
+            "C": "Sustituye Programación, Redes y Sistemas Informáticos I y II por Informática I y II, de 4 horas semanales",
+            "D": "Establece que las materias optativas de Bachillerato sean asignadas directamente por el Real Decreto 286/2023"
+        },
+        "correct": "C",
+        "justification": "El Decreto 103/2026, de 26 de junio, sustituye Programación, Redes y Sistemas Informáticos I y II por Informática I y II (4 horas semanales cada una), con implantación en 1.º desde el curso 2026-2027 y en 2.º desde 2027-2028."
+    },
+    {
+        "id": "PCEI-repaso-2-09",
+        "num": 9,
+        "question": "Tras la integración regulada por el Real Decreto 800/2022, ¿qué afirmación es INCORRECTA respecto a la especialidad de Sistemas y Aplicaciones Informáticas y los currículos de FP?",
+        "options": {
+            "A": "La denominación Profesor Técnico de FP (PT) queda desactualizada y se emplea la de Profesor de Secundaria (PS)",
+            "B": "Los resultados de aprendizaje (RA) y criterios de evaluación (CE) son elementos curriculares prescriptivos",
+            "C": "En la Comunitat Valenciana, la secuenciación y horarios de GM y GS se consultan en el Decreto 114/2025",
+            "D": "Los contenidos curriculares en FP son estrictamente prescriptivos y el equipo educativo no puede adaptarlos"
+        },
+        "correct": "D",
+        "justification": "En FP los elementos prescriptivos para programar y evaluar son los resultados de aprendizaje (RA) y los criterios de evaluación (CE), mientras que los contenidos ya no son prescriptivos y son adaptados por los equipos educativos."
+    },
+    {
+        "id": "PCEI-repaso-2-10",
+        "num": 10,
+        "question": "En el ámbito de la evaluación educativa, ¿qué diferencia correctamente los conceptos de criterio, técnica e instrumento?",
+        "options": {
+            "A": "El criterio es el referente del juicio, la técnica es el procedimiento para obtener información y el instrumento es el medio para registrarla y conservarla",
+            "B": "El criterio es el soporte físico, la técnica es el referente del juicio y el instrumento es la calificación numérica",
+            "C": "La técnica se aplica solo al final del curso, el instrumento solo en la evaluación diagnóstica y el criterio únicamente en FP",
+            "D": "El instrumento y el criterio son sinónimos en ESO y solo se diferencian en los ciclos de grado superior"
+        },
+        "correct": "A",
+        "justification": "En evaluación, el criterio actúa como referente del juicio, la técnica es el procedimiento empleado para obtener información y el instrumento es el medio concreto que permite registrarla y conservarla."
+    },
+    {
+        "id": "PCEI-repaso-2-11",
+        "num": 11,
+        "question": "¿Cómo se caracteriza legalmente la evaluación en ESO, Bachillerato y Formación Profesional?",
+        "options": {
+            "A": "En ESO es continua, formativa e integradora; en Bachillerato continua, diferenciada y formativa; en FP continua e integradora",
+            "B": "En las tres etapas la evaluación es exclusivamente sumativa y diferenciada por materias o módulos",
+            "C": "En ESO es diferenciada, en Bachillerato integradora y en FP únicamente diagnóstica y final",
+            "D": "En Bachillerato se evalúa por resultados de aprendizaje y en FP por competencias específicas y saberes básicos"
+        },
+        "correct": "A",
+        "justification": "Según los apuntes, la evaluación en ESO es continua, formativa e integradora; en Bachillerato es continua, diferenciada y formativa; y en FP es continua e integradora, tomando como referencia los resultados de aprendizaje y sus criterios."
+    },
+    {
+        "id": "PCEI-repaso-2-12",
+        "num": 12,
+        "question": "Respecto a la formación en empresa en Formación Profesional y a la normativa de evaluación autonómica citada en el tema, ¿cuál es la respuesta correcta?",
+        "options": {
+            "A": "La tutoría de empresa califica los RA y el docente únicamente los valida al final del curso",
+            "B": "Los RA trabajados en la empresa no se evalúan ni se tienen en cuenta en la calificación del módulo",
+            "C": "La Orden 79/2010 sustituye a la Orden 8/2025 como marco vigente de evaluación en FP en la Comunitat Valenciana",
+            "D": "La tutoría de empresa valora los RA trabajados allí y el docente es quien los califica"
+        },
+        "correct": "D",
+        "justification": "En la formación en empresa de FP, la tutoría de empresa se encarga de valorar los RA trabajados en el entorno laboral y es el docente quien los califica. Además, la Orden 8/2025 sustituye al régimen anterior de la Orden 79/2010."
+    },
+    {
+        "id": "PCEI-repaso-2-13",
+        "num": 13,
+        "question": "En atención a la diversidad en ESO, ¿en qué nivel de respuesta educativa se sitúa la adecuación personalizada de la programación cuando se planifica para todo el grupo-clase y en qué nivel cuando requiere una respuesta diferenciada?",
+        "options": {
+            "A": "Nivel I para todo el grupo y nivel II para la respuesta diferenciada",
+            "B": "Nivel III para todo el grupo y nivel IV para cualquier medida de refuerzo ordinario",
+            "C": "Nivel II para todo el grupo y nivel III cuando se necesita una respuesta diferenciada con apoyos ordinarios adicionales",
+            "D": "Nivel IV para todo el grupo y nivel I para el alumnado con necesidades educativas especiales"
+        },
+        "correct": "C",
+        "justification": "La adecuación personalizada de la programación es una medida curricular ordinaria de nivel II cuando se integra en la planificación de todo el grupo-clase y de nivel III cuando exige una respuesta diferenciada con apoyos ordinarios adicionales."
+    },
+    {
+        "id": "PCEI-repaso-2-14",
+        "num": 14,
+        "question": "¿Qué tres documentos específicos se utilizan en Formación Profesional para gestionar la atención a la diversidad y el seguimiento del alumnado con necesidades educativas especiales?",
+        "options": {
+            "A": "Proyecto educativo, programación de aula y acta de evaluación final",
+            "B": "Dictamen de escolarización, boletín de notas y memoria anual del departamento",
+            "C": "Concreción curricular, propuesta pedagógica y unidad de trabajo",
+            "D": "Informe de admisión, plan formativo personalizado e informe final de evaluación"
+        },
+        "correct": "D",
+        "justification": "En FP se emplean tres documentos clave para la respuesta inclusiva: el informe de admisión, el plan formativo personalizado (con seguimiento trimestral de RA) y el informe final de evaluación."
+    },
+    {
+        "id": "PCEI-repaso-2-15",
+        "num": 15,
+        "question": "¿Cómo se aborda la transversalidad en ESO y en los ciclos formativos de Grado D de Formación Profesional?",
+        "options": {
+            "A": "En ESO solo se trabaja en la materia de Valores Cívicos y Éticos, y en FP únicamente en el módulo de idiomas",
+            "B": "En ESO se integra en todas las materias, mientras que en FP las competencias transversales se concretan en módulos, en el proyecto intermodular y en contenidos comunes",
+            "C": "En ambas etapas los elementos transversales son opcionales y dependen exclusivamente del profesorado tutor",
+            "D": "En ESO se vinculan solo a la orientación laboral y en FP únicamente al fomento de la lectura"
+        },
+        "correct": "B",
+        "justification": "En ESO todas las materias trabajan de forma transversal los elementos del art. 6.5 del Real Decreto 217/2022 (y valores cívicos y éticos en el currículo valenciano). En FP, las competencias transversales se concretan en los módulos, en el proyecto intermodular y en contenidos comunes vinculados a orientación laboral, emprendimiento, madurez profesional, digitalización e IA."
+    }
+]

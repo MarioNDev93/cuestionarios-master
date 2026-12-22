@@ -1,0 +1,522 @@
+[
+    {
+        "id": "TICS-repaso-5-01",
+        "num": 1,
+        "question": "¿Qué define principalmente a un nativo digital frente a un inmigrante digital?",
+        "options": {
+            "A": "El nativo digital no necesita formación en seguridad digital, mientras que el inmigrante digital requiere supervisión continua.",
+            "B": "El nativo digital domina siempre los lenguajes de programación avanzada, mientras que el inmigrante digital solo usa correo electrónico.",
+            "C": "El nativo digital utiliza exclusivamente dispositivos móviles, mientras que el inmigrante digital solo emplea ordenadores de sobremesa.",
+            "D": "El nativo digital ha nacido y crecido rodeado de tecnología digital, mientras que el inmigrante digital se ha adaptado a ella en etapas posteriores de su vida."
+        },
+        "correct": "D",
+        "justification": "Según la distinción clásica, el nativo digital nace y crece inmerso en entornos digitales, mientras que el inmigrante digital nace antes de su expansión y debe adaptarse a ellos. No implica que el nativo domine la programación ni que carezca de necesidades formativas."
+    },
+    {
+        "id": "TICS-repaso-5-02",
+        "num": 2,
+        "question": "¿Cuál es la diferencia fundamental entre integración e inclusión en el entorno educativo?",
+        "options": {
+            "A": "La integración sitúa al alumno dentro del grupo pero puede mantenerlo aislado con actividades distintas, mientras que la inclusión busca su participación y relación diseñando las actividades desde el principio para la diversidad.",
+            "B": "La integración exige que el alumno esté físicamente en otro aula, mientras que la inclusión lo mantiene siempre con un profesor de apoyo individual.",
+            "C": "La integración se aplica solo a la discapacidad física, mientras que la inclusión se centra únicamente en la accesibilidad digital.",
+            "D": "La integración consiste en utilizar herramientas digitales en clase, mientras que la inclusión prescinde de la tecnología para evitar la brecha digital."
+        },
+        "correct": "A",
+        "justification": "La diferencia no reside en la presencia física, sino en el grado de participación y relación con el grupo. En la inclusión la diversidad se considera algo normal y se prevé en el diseño común de las actividades."
+    },
+    {
+        "id": "TICS-repaso-5-03",
+        "num": 3,
+        "question": "¿Qué es un modelo multimodal en inteligencia artificial?",
+        "options": {
+            "A": "Un algoritmo que únicamente puede entrenarse mediante aprendizaje por refuerzo en entornos virtuales.",
+            "B": "Un sistema capaz de procesar, comprender y generar información combinando distintos tipos de datos como texto, imagen, audio o vídeo.",
+            "C": "Una base de datos tradicional que almacena registros exclusivamente en tablas numéricas.",
+            "D": "Un programa diseñado para funcionar sin conexión a internet en dispositivos de baja potencia."
+        },
+        "correct": "B",
+        "justification": "Un modelo multimodal integra y relaciona diferentes modalidades de entrada y salida (texto, audio, imagen, vídeo) en un mismo sistema, a diferencia de los modelos centrados en un único tipo de dato."
+    },
+    {
+        "id": "TICS-repaso-5-04",
+        "num": 4,
+        "question": "¿Cuál es la relación jerárquica correcta entre Inteligencia Artificial (IA), Machine Learning (ML) y Deep Learning (DL)?",
+        "options": {
+            "A": "Machine Learning engloba a la Inteligencia Artificial, y esta a su vez engloba al Deep Learning.",
+            "B": "Deep Learning es un concepto independiente que no forma parte de la Inteligencia Artificial.",
+            "C": "La Inteligencia Artificial engloba al Machine Learning, y dentro de este se encuentra el Deep Learning.",
+            "D": "Los tres términos son sinónimos exactos que se usan indistintamente según la década."
+        },
+        "correct": "C",
+        "justification": "La IA es el campo general que busca simular la inteligencia humana; el Machine Learning es una rama de la IA basada en el aprendizaje a partir de datos; y el Deep Learning es un subconjunto del Machine Learning que utiliza redes neuronales profundas."
+    },
+    {
+        "id": "TICS-repaso-5-05",
+        "num": 5,
+        "question": "¿En qué consiste el aprendizaje supervisado dentro del Machine Learning?",
+        "options": {
+            "A": "Un docente revisa manualmente cada cálculo matemático del algoritmo antes de mostrarlo en pantalla.",
+            "B": "El modelo agrupa datos sin etiquetas buscando patrones o similitudes ocultas por su cuenta.",
+            "C": "El modelo aprende mediante ensayo y error interactuando con un entorno y recibiendo recompensas o penalizaciones.",
+            "D": "El modelo aprende a partir de datos etiquetados previamente con la respuesta correcta para poder predecir resultados en nuevos datos."
+        },
+        "correct": "D",
+        "justification": "En el aprendizaje supervisado el algoritmo se entrena con pares de entrada y salida conocida (datos etiquetados). Agrupar sin etiquetas corresponde al no supervisado, y aprender con recompensas corresponde al aprendizaje por refuerzo."
+    },
+    {
+        "id": "TICS-repaso-5-06",
+        "num": 6,
+        "question": "¿Qué caracteriza al aprendizaje no supervisado en inteligencia artificial?",
+        "options": {
+            "A": "Trabaja con datos sin etiquetar para descubrir estructuras, agrupaciones o patrones internos de forma autónoma.",
+            "B": "Utiliza exclusivamente conjuntos de datos etiquetados por expertos humanos.",
+            "C": "Se basa en un sistema de puntos y castigos por cada acción correcta o incorrecta.",
+            "D": "Solo sirve para generar imágenes fotorrealistas a partir de descripciones de texto."
+        },
+        "correct": "A",
+        "justification": "El aprendizaje no supervisado analiza datos no etiquetados para encontrar relaciones, clústeres o anomalías sin que se le indique previamente cuál es la respuesta esperada."
+    },
+    {
+        "id": "TICS-repaso-5-07",
+        "num": 7,
+        "question": "¿Cómo funciona el aprendizaje por refuerzo?",
+        "options": {
+            "A": "Mediante la repetición mecánica de preguntas tipo test hasta memorizarlas.",
+            "B": "Mediante la compresión de archivos multimedia para que ocupen menos espacio en disco.",
+            "C": "Mediante la traducción literal de textos de un idioma a otro usando diccionarios estáticos.",
+            "D": "Mediante un agente que toma decisiones en un entorno y ajusta su comportamiento en función de las recompensas y penalizaciones recibidas."
+        },
+        "correct": "D",
+        "justification": "El aprendizaje por refuerzo entrena a un agente por ensayo y error: maximiza una señal de recompensa acumulada según las acciones que realiza en un entorno determinado."
+    },
+    {
+        "id": "TICS-repaso-5-08",
+        "num": 8,
+        "question": "¿Qué diferencia principalmente a la IA generativa de los sistemas tradicionales de clasificación?",
+        "options": {
+            "A": "La IA generativa solo funciona con datos numéricos en hojas de cálculo.",
+            "B": "La IA generativa crea contenido nuevo y original (texto, imágenes, audio o código) a partir de los patrones aprendidos.",
+            "C": "La IA generativa no requiere datos de entrenamiento previos para funcionar.",
+            "D": "La IA generativa se limita a ordenar alfabéticamente documentos existentes."
+        },
+        "correct": "B",
+        "justification": "A diferencia de los modelos discriminativos o de clasificación que asignan etiquetas a datos existentes, la IA generativa produce nuevas salidas coherentes con la distribución de los datos con los que fue entrenada."
+    },
+    {
+        "id": "TICS-repaso-5-09",
+        "num": 9,
+        "question": "Respecto a las dos formas de almacenar información contrastadas en el estudio de la IA (en tablas frente a en pesos), ¿cuál es la diferencia clave?",
+        "options": {
+            "A": "En tablas se almacena únicamente audio y vídeo; en pesos se almacena únicamente texto plano.",
+            "B": "En tablas la información se guarda de forma explícita y estructurada en filas y columnas; en pesos se almacena de forma distribuida como parámetros numéricos ajustados durante el entrenamiento.",
+            "C": "En tablas la información no se puede consultar nunca; en pesos cada dato ocupa una casilla con nombre propio.",
+            "D": "Ambas formas son idénticas y solo cambia el tamaño de la fuente tipográfica empleada."
+        },
+        "correct": "B",
+        "justification": "Las bases de datos tradicionales almacenan hechos explícitos en tablas; las redes neuronales modernas codifican el conocimiento aprendido de manera implícita y distribuida en los pesos numéricos de sus conexiones."
+    },
+    {
+        "id": "TICS-repaso-5-10",
+        "num": 10,
+        "question": "¿Cuáles son los cuatro principios en los que se organizan las pautas de accesibilidad web WCAG?",
+        "options": {
+            "A": "Participativo, Organizado, Creativo y Rápido.",
+            "B": "Práctico, Objetivo, Claro y Responsivo.",
+            "C": "Público, Opcional, Colaborativo y Reutilizable.",
+            "D": "Perceptible, Operable, Comprensible y Robusto."
+        },
+        "correct": "D",
+        "justification": "Las WCAG 2.2 se estructuran en cuatro principios: perceptible, operable, comprensible y robusto, que agrupan un total de 13 pautas."
+    },
+    {
+        "id": "TICS-repaso-5-11",
+        "num": 11,
+        "question": "Dentro de las WCAG 2.2, ¿a qué principio pertenece la pauta 1.3 Adaptable?",
+        "options": {
+            "A": "Operable.",
+            "B": "Comprensible.",
+            "C": "Robusto.",
+            "D": "Perceptible."
+        },
+        "correct": "D",
+        "justification": "La pauta 1.3 Adaptable forma parte del principio 1 (Perceptible) y consiste en permitir distintas presentaciones del contenido sin perder información ni estructura."
+    },
+    {
+        "id": "TICS-repaso-5-12",
+        "num": 12,
+        "question": "¿Qué exige específicamente la pauta 1.3 Adaptable de las WCAG 2.2?",
+        "options": {
+            "A": "Que el contenido pueda presentarse de diferentes formas (por ejemplo, una disposición más simple) sin perder información ni estructura.",
+            "B": "Que el contenido incluya animaciones automáticas para mantener la atención del usuario.",
+            "C": "Que toda la página web sea compatible exclusivamente con el ratón.",
+            "D": "Que el usuario pueda cambiar el idioma de la interfaz sin utilizar menús desplegables."
+        },
+        "correct": "A",
+        "justification": "La pauta 1.3 Adaptable busca que el contenido admita distintas presentaciones (como cambios de diseño o lectura mediante tecnologías de apoyo) sin que se pierda ni la información ni la estructura."
+    },
+    {
+        "id": "TICS-repaso-5-13",
+        "num": 13,
+        "question": "¿Cuál de las siguientes pautas pertenece al principio Operable de las WCAG 2.2?",
+        "options": {
+            "A": "2.1 Accesible por teclado.",
+            "B": "1.1 Alternativas textuales.",
+            "C": "3.1 Legible.",
+            "D": "4.1 Compatible."
+        },
+        "correct": "A",
+        "justification": "El principio Operable incluye 2.1 Accesible por teclado, 2.2 Tiempo suficiente, 2.3 Convulsiones, 2.4 Navegable y 2.5 Formas de entrada de datos. Las otras opciones pertenecen a Perceptible, Comprensible y Robusto."
+    },
+    {
+        "id": "TICS-repaso-5-14",
+        "num": 14,
+        "question": "¿Qué busca el principio Comprensible en las pautas WCAG 2.2?",
+        "options": {
+            "A": "Que el código sea compatible únicamente con navegadores antiguos.",
+            "B": "Que el contenido no provoque convulsiones ni espasmos por destellos rápidos.",
+            "C": "Que los textos sean legibles, que las páginas funcionen de forma predecible y que se ayude a evitar, identificar y corregir errores en la entrada de datos.",
+            "D": "Que todo el audio disponga de subtítulos sincronizados en tiempo real."
+        },
+        "correct": "C",
+        "justification": "El principio Comprensible agrupa las pautas 3.1 Legible, 3.2 Predecible y 3.3 Entrada de datos asistida. Los destellos corresponden a Operable (2.3) y los subtítulos a Perceptible (1.2)."
+    },
+    {
+        "id": "TICS-repaso-5-15",
+        "num": 15,
+        "question": "¿Qué significa el principio Robusto en las pautas WCAG 2.2?",
+        "options": {
+            "A": "Que el contenido siga estándares para maximizar su compatibilidad con los agentes de usuario y los productos de apoyo actuales y futuros.",
+            "B": "Que el servidor web soporte un número ilimitado de visitas simultáneas.",
+            "C": "Que el diseño visual utilice tipografías en negrita y colores oscuros.",
+            "D": "Que el documento esté protegido con contraseña para evitar ediciones."
+        },
+        "correct": "A",
+        "justification": "El principio Robusto contiene la pauta 4.1 Compatible, orientada a garantizar que las ayudas técnicas y navegadores actuales y futuros puedan interpretar correctamente el contenido."
+    },
+    {
+        "id": "TICS-repaso-5-16",
+        "num": 16,
+        "question": "¿Cuál es la diferencia principal entre WCAG y la norma EN 301 549?",
+        "options": {
+            "A": "WCAG es de obligado cumplimiento en toda la industria automotriz, mientras que EN 301 549 solo aplica a redes sociales.",
+            "B": "EN 301 549 se aplica únicamente a documentos PDF impresos, mientras que WCAG regula los edificios públicos.",
+            "C": "WCAG se centra en la accesibilidad del contenido web, mientras que EN 301 549 tiene un alcance más amplio e incluye contenidos web, software, hardware y servicios TIC.",
+            "D": "Son dos normas idénticas e intercambiables publicadas por el mismo organismo con distinto nombre."
+        },
+        "correct": "C",
+        "justification": "WCAG es una referencia importante dentro de EN 301 549, pero no son intercambiables: WCAG trata el contenido web y EN 301 549 abarca productos y servicios TIC en general."
+    },
+    {
+        "id": "TICS-repaso-5-17",
+        "num": 17,
+        "question": "Según la norma ISO 9241-11:2018, ¿qué tres dimensiones permiten valorar la usabilidad?",
+        "options": {
+            "A": "Velocidad, precio y diseño gráfico.",
+            "B": "Autonomía, competencia y relación.",
+            "C": "Perceptibilidad, operatividad y robustez.",
+            "D": "Efectividad, eficiencia y satisfacción."
+        },
+        "correct": "D",
+        "justification": "ISO 9241-11:2018 define la usabilidad en función de la efectividad, la eficiencia y la satisfacción con que usuarios específicos alcanzan objetivos específicos en un contexto concreto."
+    },
+    {
+        "id": "TICS-repaso-5-18",
+        "num": 18,
+        "question": "Un estudiante con lector de pantalla logra encontrar el verso que buscaba en un libro electrónico, pero como el archivo carece de secciones debe recorrerlo desde el principio empleando mucho tiempo. ¿Qué dimensión de la usabilidad está fallando principalmente?",
+        "options": {
+            "A": "Eficiencia.",
+            "B": "Efectividad.",
+            "C": "Compatibilidad hardware.",
+            "D": "Accesibilidad física."
+        },
+        "correct": "A",
+        "justification": "El estudiante logra completar la tarea (hay efectividad), pero necesita una cantidad excesiva de tiempo y esfuerzo por falta de estructura, lo que reduce la eficiencia."
+    },
+    {
+        "id": "TICS-repaso-5-19",
+        "num": 19,
+        "question": "¿Cuál de las siguientes afirmaciones sobre la accesibilidad física, cognitiva y digital es CORRECTA?",
+        "options": {
+            "A": "La accesibilidad cognitiva consiste en instalar rampas y ascensores en los edificios.",
+            "B": "La accesibilidad física facilita la comprensión mediante lectura fácil y apoyos visuales.",
+            "C": "La accesibilidad digital solo afecta a los ordenadores de escritorio y no a las aplicaciones móviles.",
+            "D": "La accesibilidad digital permite acceder y utilizar recursos digitales con independencia de las capacidades y condiciones de cada persona."
+        },
+        "correct": "D",
+        "justification": "La accesibilidad física elimina barreras arquitectónicas, la cognitiva facilita la comprensión (lenguaje sencillo, lectura fácil, imágenes) y la digital permite usar plataformas, webs y apps independientemente de las capacidades."
+    },
+    {
+        "id": "TICS-repaso-5-20",
+        "num": 20,
+        "question": "¿Qué tres principios organizan las propuestas del Diseño Universal para el Aprendizaje (DUA) según las Directrices CAST 3.0 (2024)?",
+        "options": {
+            "A": "Múltiples medios de lectura, escritura y memorización.",
+            "B": "Múltiples medios de compromiso, representación y acción y expresión.",
+            "C": "Múltiples medios de calificación, sanción y competición.",
+            "D": "Múltiples medios de hardware, software y conectividad."
+        },
+        "correct": "B",
+        "justification": "El DUA anticipa la variabilidad del alumnado al planificar currículo, enseñanza y evaluación mediante múltiples medios de compromiso, representación y acción y expresión."
+    },
+    {
+        "id": "TICS-repaso-5-21",
+        "num": 21,
+        "question": "¿Cuál de los siguientes elementos NO es un requisito de accesibilidad para un documento digital?",
+        "options": {
+            "A": "Ser únicamente visualmente atractivo aunque carezca de etiquetas o estructura.",
+            "B": "Incluir texto alternativo pertinente para las imágenes.",
+            "C": "Ofrecer enlaces descriptivos y contraste suficiente.",
+            "D": "Tener estructura y un orden de lectura lógico."
+        },
+        "correct": "A",
+        "justification": "Un documento accesible necesita estructura, orden de lectura, texto alternativo, enlaces descriptivos y buen contraste; no basta con que resulte visualmente atractivo."
+    },
+    {
+        "id": "TICS-repaso-5-22",
+        "num": 22,
+        "question": "¿Cuál de las siguientes leyes educativas citadas en el temario corresponde al Texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social?",
+        "options": {
+            "A": "Ley Orgánica 3/2020 (LOMLOE).",
+            "B": "Ley Orgánica 2/2006 (LOE).",
+            "C": "Real Decreto Legislativo 1/2013.",
+            "D": "Decreto 195/2022."
+        },
+        "correct": "C",
+        "justification": "El RDL 1/2013, de 29 de noviembre, es el Texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social. Las demás corresponden a la LOE, la LOMLOE y el decreto valenciano de igualdad y convivencia."
+    },
+    {
+        "id": "TICS-repaso-5-23",
+        "num": 23,
+        "question": "¿Cómo se define la gamificación en el ámbito educativo?",
+        "options": {
+            "A": "Sustituir todas las clases magistrales por videojuegos comerciales de entretenimiento.",
+            "B": "Evaluar al alumnado exclusivamente mediante exámenes tipo test cronometrados.",
+            "C": "Integrar elementos y técnicas de diseño de juegos en una actividad educativa para aumentar la motivación, el compromiso y el aprendizaje.",
+            "D": "Obligar al alumnado a competir en clasificaciones públicas para poder aprobar la asignatura."
+        },
+        "correct": "C",
+        "justification": "Gamificar consiste en integrar elementos y técnicas del diseño de juegos en tareas educativas buscando mejorar la motivación, el compromiso y el aprendizaje."
+    },
+    {
+        "id": "TICS-repaso-5-24",
+        "num": 24,
+        "question": "Respecto a los objetivos de la gamificación educativa, ¿cuál de las siguientes afirmaciones es INCORRECTA?",
+        "options": {
+            "A": "Busca mantener el interés con desafíos, misiones e historias que den sentido a la tarea.",
+            "B": "Exige en todo momento una valoración numérica de puntos para compararse obligatoriamente con el compañero de al lado.",
+            "C": "Persigue reforzar el aprendizaje mediante retroalimentación inmediata y nuevos intentos.",
+            "D": "Fomenta la participación con decisiones propias, cooperación y metas comunes."
+        },
+        "correct": "B",
+        "justification": "En la gamificación educativa competir es opcional y las clasificaciones públicas pueden excluir. Los cuatro fines reales son mantener el interés, favorecer la progresión, reforzar el aprendizaje y fomentar la participación."
+    },
+    {
+        "id": "TICS-repaso-5-25",
+        "num": 25,
+        "question": "¿Qué diferencia la motivación intrínseca de la motivación extrínseca?",
+        "options": {
+            "A": "La intrínseca depende de un premio, una nota o puntos; la extrínseca surge cuando interesa la actividad en sí misma.",
+            "B": "La intrínseca aparece cuando interesa la actividad en sí misma; la extrínseca depende de un premio, una nota o puntos.",
+            "C": "La intrínseca solo existe en actividades individuales; la extrínseca solo se da en juegos cooperativos.",
+            "D": "No existe diferencia real entre ambas, pues las dos requieren siempre recompensas materiales."
+        },
+        "correct": "B",
+        "justification": "La motivación intrínseca nace del propio interés o disfrute por realizar la actividad, mientras que la extrínseca está condicionada por recompensas externas como puntos, premios o calificaciones."
+    },
+    {
+        "id": "TICS-repaso-5-26",
+        "num": 26,
+        "question": "Dentro de los elementos de la gamificación, ¿qué ejemplo corresponde a un componente y no a una dinámica o mecánica?",
+        "options": {
+            "A": "Emociones y narrativa.",
+            "B": "Cooperación y competición.",
+            "C": "Relaciones y progresión.",
+            "D": "Puntos, insignias, niveles y avatares."
+        },
+        "correct": "D",
+        "justification": "Los componentes son los elementos concretos que hacen visible el juego (puntos, insignias, niveles, avatares). Emociones, relaciones, progresión y narrativa son dinámicas; cooperación y competición son mecánicas."
+    },
+    {
+        "id": "TICS-repaso-5-27",
+        "num": 27,
+        "question": "Según la teoría de la autodeterminación (SDT) de Deci y Ryan, ¿qué tres factores son clave para la motivación?",
+        "options": {
+            "A": "Puntos, insignias y clasificaciones.",
+            "B": "Autonomía, competencia y relación.",
+            "C": "Dificultad, azar y recompensa.",
+            "D": "Efectividad, eficiencia y satisfacción."
+        },
+        "correct": "B",
+        "justification": "La teoría de la autodeterminación destaca la importancia de elegir (autonomía), sentirse capaz (competencia) y pertenecer al grupo (relación)."
+    },
+    {
+        "id": "TICS-repaso-5-28",
+        "num": 28,
+        "question": "Según el concepto de estado de flujo propuesto por Csíkszentmihályi (1975), ¿cuándo se favorece la inmersión del alumnado?",
+        "options": {
+            "A": "Cuando el reto es sumamente sencillo y no exige ningún esfuerzo.",
+            "B": "Cuando el desafío se ajusta y equilibra con las habilidades del estudiante.",
+            "C": "Cuando el reto es imposible de alcanzar para fomentar la competitividad.",
+            "D": "Cuando se eliminan todos los objetivos y las reglas de la actividad."
+        },
+        "correct": "B",
+        "justification": "El estado de flujo se favorece al equilibrar el nivel de dificultad del reto con la habilidad real de la persona, evitando tanto el aburrimiento como la frustración."
+    },
+    {
+        "id": "TICS-repaso-5-29",
+        "num": 29,
+        "question": "¿Cuál es la diferencia entre un juego serio y la gamificación?",
+        "options": {
+            "A": "El juego serio se diseña desde el principio para aprender mientras se juega, mientras que la gamificación incorpora elementos del juego a una tarea educativa.",
+            "B": "El juego serio no tiene ninguna finalidad formativa y la gamificación solo se usa en educación primaria.",
+            "C": "La gamificación requiere siempre gafas de realidad virtual y el juego serio únicamente papel y lápiz.",
+            "D": "El juego serio está prohibido en entornos formales de aprendizaje."
+        },
+        "correct": "A",
+        "justification": "Un juego serio es un juego completo creado con finalidad formativa; la gamificación toma elementos o técnicas de los juegos para integrarlos en una actividad educativa convencional."
+    },
+    {
+        "id": "TICS-repaso-5-30",
+        "num": 30,
+        "question": "En el diseño de actividades gamificadas, ¿qué diferencia a la meta educativa de la meta del juego?",
+        "options": {
+            "A": "Ambas metas son independientes y no deben relacionarse para no confundir al alumnado.",
+            "B": "La meta del juego se centra en aprobar el examen final, mientras que la meta educativa consiste en acumular avatares.",
+            "C": "La meta educativa indica qué hay que aprender, mientras que la meta del juego plantea una misión que solo se supera aplicando ese aprendizaje.",
+            "D": "La meta educativa solo la conoce el alumnado y la meta del juego solo el profesorado."
+        },
+        "correct": "C",
+        "justification": "La meta educativa define el objetivo de aprendizaje y la meta del juego crea una misión o desafío cuya superación exige demostrar dicho aprendizaje."
+    },
+    {
+        "id": "TICS-repaso-5-31",
+        "num": 31,
+        "question": "¿Qué herramienta colaborativa es la más adecuada si se desea organizar el trabajo de un grupo mediante tarjetas visuales?",
+        "options": {
+            "A": "Slack.",
+            "B": "Trello.",
+            "C": "Issuu.",
+            "D": "Poll Everywhere."
+        },
+        "correct": "B",
+        "justification": "Trello sirve para organizar el trabajo con tarjetas. Slack se orienta a debatir por canales, Issuu a publicar resultados y Poll Everywhere a consultar al grupo."
+    },
+    {
+        "id": "TICS-repaso-5-32",
+        "num": 32,
+        "question": "¿Para qué función se recomienda principalmente la herramienta Poll Everywhere en una comunidad virtual o clase?",
+        "options": {
+            "A": "Para editar archivos de audio en código abierto.",
+            "B": "Para redactar textos en común en formato wiki.",
+            "C": "Para publicar revistas digitales maquetadas.",
+            "D": "Para consultar al grupo mediante encuestas o votaciones interactivas."
+        },
+        "correct": "D",
+        "justification": "Poll Everywhere facilita consultar al grupo. El debate por canales corresponde a Slack, la redacción colaborativa a una wiki y la publicación digital a Issuu."
+    },
+    {
+        "id": "TICS-repaso-5-33",
+        "num": 33,
+        "question": "Respecto al aprendizaje móvil (mobile learning), ¿qué afirmación es correcta?",
+        "options": {
+            "A": "Amplía cuándo y dónde aprender mediante el uso de dispositivos móviles.",
+            "B": "Impide el trabajo colaborativo porque cada dispositivo solo puede usarse de forma aislada.",
+            "C": "Sustituye por completo la necesidad de comunidades virtuales de aprendizaje.",
+            "D": "Se define como la prohibición de teléfonos inteligentes en cualquier etapa educativa."
+        },
+        "correct": "A",
+        "justification": "El aprendizaje móvil utiliza dispositivos móviles para aprender en cualquier lugar y momento, ampliando los tiempos y espacios educativos."
+    },
+    {
+        "id": "TICS-repaso-5-34",
+        "num": 34,
+        "question": "En los 14 pasos para crear contenido visual educativo, ¿qué caracteriza a la prueba piloto?",
+        "options": {
+            "A": "Es obligatoria antes de elegir los objetivos de aprendizaje.",
+            "B": "Consiste en poner la calificación definitiva al alumnado al terminar el trimestre.",
+            "C": "Es opcional y consiste en probar el recurso con un grupo reducido antes de usarlo en clase para ajustarlo según sus comentarios.",
+            "D": "Se realiza únicamente cuando ya se ha actualizado el currículo oficial."
+        },
+        "correct": "C",
+        "justification": "La prueba piloto (paso 11) es opcional y previa al uso en el aula; no debe confundirse con la evaluación de resultados (paso 13), que comprueba si se lograron los objetivos."
+    },
+    {
+        "id": "TICS-repaso-5-35",
+        "num": 35,
+        "question": "¿Cuál de las siguientes parejas de herramientas de edición de imagen y sonido son gratuitas y de código abierto?",
+        "options": {
+            "A": "Photoshop y Spotify for Creators.",
+            "B": "Canva y Prezi.",
+            "C": "GIMP y Audacity.",
+            "D": "Powtoon y Loom."
+        },
+        "correct": "C",
+        "justification": "GIMP (edición de imagen) y Audacity (edición de sonido) son herramientas gratuitas y de código abierto. Photoshop es comercial y Canva funciona bajo modelo freemium."
+    },
+    {
+        "id": "TICS-repaso-5-36",
+        "num": 36,
+        "question": "¿Para qué sirve principalmente la herramienta Inklewriter dentro del storytelling educativo?",
+        "options": {
+            "A": "Para montar vídeos automáticamente a partir de fotos y música.",
+            "B": "Para grabar la pantalla del ordenador con la voz del docente.",
+            "C": "Para crear cómics en viñetas sin posibilidad de bifurcaciones.",
+            "D": "Para escribir y publicar historias interactivas donde el lector decide cómo continuar."
+        },
+        "correct": "D",
+        "justification": "Inklewriter permite crear historias interactivas al estilo de 'Elige tu propia aventura'. Los cómics corresponden a Pixton, grabar pantalla a Loom y montar clips con música a Animoto."
+    },
+    {
+        "id": "TICS-repaso-5-37",
+        "num": 37,
+        "question": "¿Qué diferencia a Prezi de Genially en la creación de presentaciones educativas?",
+        "options": {
+            "A": "Prezi permite presentaciones no lineales cambiando el recorrido entre ideas, mientras que Genially destaca por la interacción con el contenido.",
+            "B": "Prezi solo edita audio en pistas separadas y Genially solo crea podcasts.",
+            "C": "Genially es una herramienta de código abierto sin versión de pago y Prezi solo funciona en papel.",
+            "D": "Prezi sirve para crear historias en cómic y Genially para gestionar tareas con tarjetas."
+        },
+        "correct": "A",
+        "justification": "En el temario se destaca que Prezi permite un recorrido no lineal entre ideas y Genially sobresale por la interactividad del contenido."
+    },
+    {
+        "id": "TICS-repaso-5-38",
+        "num": 38,
+        "question": "¿Qué permite hacer la herramienta ThingLink en un entorno educativo?",
+        "options": {
+            "A": "Gestionar canales de debate organizados por temas en equipos de trabajo.",
+            "B": "Elaborar únicamente encuestas rápidas de opción múltiple en tiempo real.",
+            "C": "Crear un entorno inmersivo que integra imagen, vídeo y etiquetas interactivas que abren contenido multimedia.",
+            "D": "Realizar edición no destructiva de fotografías mediante capas y máscaras."
+        },
+        "correct": "C",
+        "justification": "ThingLink permite crear entornos inmersivos integrando imagen, vídeo, apoyo a la lectura y etiquetas interactivas que despliegan contenido multimedia."
+    },
+    {
+        "id": "TICS-repaso-5-39",
+        "num": 39,
+        "question": "¿Qué diferencia existe entre el PLE (Entorno Personal de Aprendizaje) y la PLN (Red Personal de Aprendizaje)?",
+        "options": {
+            "A": "El PLE está formado únicamente por libros en papel; la PLN solo incluye plataformas de pago.",
+            "B": "El PLE comprende las fuentes, herramientas y hábitos con los que se aprende; la PLN reúne a las personas e instituciones con las que se aprende.",
+            "C": "El PLE se refiere a las personas del entorno familiar; la PLN se refiere exclusivamente a los navegadores web.",
+            "D": "No existe ninguna diferencia, ambos términos designan lo mismo."
+        },
+        "correct": "B",
+        "justification": "El PLE abarca los recursos, herramientas y hábitos personales (como repositorios o RSS), mientras que la PLN se centra en las personas e instituciones con las que se comparte y construye el aprendizaje."
+    },
+    {
+        "id": "TICS-repaso-5-40",
+        "num": 40,
+        "question": "Según los principios de la evaluación inclusiva y el DUA, si en una actividad NO se evalúa específicamente la escritura, ¿qué práctica es recomendable?",
+        "options": {
+            "A": "Exigir únicamente una redacción manuscrita de al menos tres páginas.",
+            "B": "Penalizar con la mitad de la nota el uso de subtítulos o lectura en voz alta.",
+            "C": "Admitir distintos formatos de entrega como texto, audio, vídeo, esquema o exposición oral.",
+            "D": "Ocultar los criterios de evaluación hasta después de publicar las calificaciones."
+        },
+        "correct": "C",
+        "justification": "La evaluación inclusiva recomienda compartir criterios y modelos y, cuando no se evalúa la escritura, admitir múltiples formatos (texto, audio, vídeo, esquema o exposición oral) además de adaptar tiempos e instrumentos."
+    }
+]

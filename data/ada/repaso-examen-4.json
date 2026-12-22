@@ -358,5 +358,60 @@
         },
         "correct": "A",
         "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-4-31",
+        "num": 31,
+        "question": "El Modelo Ecológico del Desarrollo Humano (MEDH) de Urie Bronfenbrenner entiende a la persona integrada en una red de contextos formada por el microsistema, mesosistema, exosistema, macrosistema y cronosistema.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-4-32",
+        "num": 32,
+        "question": "La pubertad es un período psico-sociológico y cultural, mientras que la adolescencia es un fenómeno físico universal en la especie humana.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-4-33",
+        "num": 33,
+        "question": "En los trastornos de la conducta alimentaria (TCA), el trastorno por atracones se caracteriza por la presencia de episodios de atracones acompañados de conductas compensatorias.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-4-34",
+        "num": 34,
+        "question": "En la teoría cognitiva de Jean Piaget, el proceso de acomodación consiste en modificar los esquemas cognitivos previos para incorporar la nueva información.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "A",
+        "justification": "Respuesta verificada por examen"
+    },
+    {
+        "id": "ADA-repaso-4-35",
+        "num": 35,
+        "question": "En la teoría del desarrollo moral de Lawrence Kohlberg, el estadio 4 (responsabilidad ciudadana) pertenece al nivel postconvencional, en el que los derechos y valores humanos prevalecen sobre las reglas.",
+        "options": {
+            "A": "Verdadero",
+            "B": "Falso"
+        },
+        "correct": "B",
+       "justification": "Respuesta verificada por examen"
     }
 ]
