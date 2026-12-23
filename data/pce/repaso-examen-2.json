@@ -1,0 +1,236 @@
+[
+    {
+        "id": "PCE-repaso-2-01",
+        "num": 1,
+        "question": "En relación con el enfoque curricular. Señala la CORRECTA:",
+        "options": {
+            "A": "Las competencias clave se relacionan con las competencias específicas de cada materia.",
+            "B": "Las competencias clave no se relacionan con las competencias específicas.",
+            "C": "Las competencias específicas son las mismas para todas las áreas del curriculum.",
+            "D": "Las competencias específicas y las competencias claves son definidas por los Centros Educativos."
+        },
+        "correct": "A",
+        "justification": "En el enfoque curricular actual de la LOMLOE, las competencias clave se conectan y desarrollan a través de las competencias específicas propias de cada materia o ámbito, las cuales son definidas en la normativa oficial y concretadas por el centro."
+    },
+    {
+        "id": "PCE-repaso-2-02",
+        "num": 2,
+        "question": "Señale la opción VERDADERA de las siguientes:",
+        "options": {
+            "A": "El Proyecto Educativo de Centro tiene como finalidad facilitar el aprendizaje hacia el logro de las competencias.",
+            "B": "El Proyecto Educativo de Centro es un documento que determina la Consellería de Educación.",
+            "C": "En el Proyecto Educativo de Centro se determina las intenciones que determina en exclusiva el equipo directivo.",
+            "D": "Los Proyectos Educativos de los Centros son documentos legislativos que definen la contextualización económica y social del municipio donde se ubica el centro educativo."
+        },
+        "correct": "A",
+        "justification": "El Proyecto Educativo de Centro (PEC) es un documento de autonomía del centro (no un documento legislativo ni impuesto en exclusiva por la Consellería o el equipo directivo) que concreta su enfoque y organización para facilitar el aprendizaje y el logro de las competencias."
+    },
+    {
+        "id": "PCE-repaso-2-03",
+        "num": 3,
+        "question": "Las competencias clave se definen como:",
+        "options": {
+            "A": "Logros esperados.",
+            "B": "Las actividades que se generan en las situaciones de Aprendizaje",
+            "C": "Conocimientos y saberes.",
+            "D": "Desempeños que se consideran imprescindibles."
+        },
+        "correct": "D",
+        "justification": "Según la normativa curricular vigente (LOMLOE), las competencias clave se definen como los desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo y afrontar los principales retos del siglo XXI."
+    },
+    {
+        "id": "PCE-repaso-2-04",
+        "num": 4,
+        "question": "El enfoque basado en competencias (EBC) se relaciona con:",
+        "options": {
+            "A": "Es un enfoque metodológico que se propuso en la Ley General de Educación (1970)",
+            "B": "Metodologías tradicionales de transmisión unidireccional.",
+            "C": "Transmisión de contenidos básicos.",
+            "D": "Transformación de procesos de enseñanza-aprendizaje y adopción de metodologías activas."
+        },
+        "correct": "D",
+        "justification": "Los apuntes contraponen la enseñanza mecánica y cerrada asociada a la LGE (1970) con la apertura, el aprendizaje constructivista y las metodologías activas propias de la evolución hacia el enfoque competencial actual (iniciado con la LOE y desarrollado en la LOMLOE)."
+    },
+    {
+        "id": "PCE-repaso-2-05",
+        "num": 5,
+        "question": "El sistema educativo se organiza en:",
+        "options": {
+            "A": "Etapas, ciclos, grados, cursos y niveles.",
+            "B": "Etapas, grados y cursos.",
+            "C": "Etapas y niveles.",
+            "D": "Presenta una organización flexible en función de criterios establecidos por el Ministerio y las Comunidades Autónomas."
+        },
+        "correct": "A",
+        "justification": "Según el Tema 1 de los apuntes, el sistema educativo español se ordena en etapas, ciclos, grados, cursos y niveles para facilitar la transición entre enseñanzas y dentro de cada una."
+    },
+    {
+        "id": "PCE-repaso-2-06",
+        "num": 6,
+        "question": "El perfil de salida es la herramienta que concreta los principios y fines del sistema educativo español. Señala la respuesta CORRECTA.",
+        "options": {
+            "A": "Cada comunidad autónoma con competencias delegadas elabora su perfil de salida.",
+            "B": "Cada centro educativo, a través de su Proyecto Educativo elabora su propio perfil de salida.",
+            "C": "Es único y el mismo para todo el territorio nacional.",
+            "D": "Las Comunidades Autónomas en colaboración con el Ministerio de Educación elaboran el suyo propio"
+        },
+        "correct": "C",
+        "justification": "El Perfil de salida del alumnado al término de la enseñanza básica es único y el mismo para todo el territorio nacional, fijado por la normativa estatal (LOMLOE) para garantizar la equidad y la cohesión del sistema."
+    },
+    {
+        "id": "PCE-repaso-2-07",
+        "num": 7,
+        "question": "El Decreto 252/2019 plantea:",
+        "options": {
+            "A": "Las Instrucciones de Inicio de Curso para los centros educativos.",
+            "B": "La Organización y funcionamiento de los centros públicos que imparten enseñanzas de ESO, Bachillerato y Formación Profesional.",
+            "C": "La regulación de la convivencia en los centros educativos.",
+            "D": "El modelo inclusivo del DUA."
+        },
+        "correct": "B",
+        "justification": "El Decreto 252/2019 del Consell (en la Comunitat Valenciana) regula el reglamento orgánico y funcional (ROF) de los institutos de educación secundaria que imparten ESO, Bachillerato y Formación Profesional."
+    },
+    {
+        "id": "PCE-repaso-2-08",
+        "num": 8,
+        "question": "Los equipos educativos que actúan como órganos de coordinación docente",
+        "options": {
+            "A": "Actúan bajo la supervisión de la Jefatura de Estudios.",
+            "B": "Están formados por todo el profesorado que imparte docencia en el centro.",
+            "C": "Los constituyen los/as tutores/as de los diferentes grupos.",
+            "D": "Se conforman para los niveles y etapas de la Enseñanza Obligatoria, excluyendo al Bachiller o la FP."
+        },
+        "correct": "A",
+        "justification": "Según la normativa de organización y funcionamiento de los centros de secundaria (ROF), los equipos educativos están formados por el profesorado que imparte docencia a un mismo grupo (no a todo el centro) y actúan coordinados por la persona tutora bajo la supervisión de la Jefatura de Estudios."
+    },
+    {
+        "id": "PCE-repaso-2-09",
+        "num": 9,
+        "question": "En relación a las competencias de los Departamentos de Orientación académica y profesional, señala la opción VERDADERA",
+        "options": {
+            "A": "Asesorar y colaborar principalmente con los órganos unipersonales de gobierno.",
+            "B": "El proceso de identificación de barreras a la inclusión en el contexto escolar, familiar y social en cada uno de los niveles de respuesta a la inclusión.",
+            "C": "Los elementos que configuran las programaciones didácticas de aula del profesorado.",
+            "D": "La elaboración de los Planes de Convivencia."
+        },
+        "correct": "B",
+        "justification": "De acuerdo con el Decreto 72/2021 y el enfoque de los apuntes sobre orientación educativa, los Departamentos de Orientación Educativa y Profesional (DOEP) tienen entre sus funciones clave la detección e identificación de barreras a la inclusión en los distintos contextos y niveles de respuesta."
+    },
+    {
+        "id": "PCE-repaso-2-10",
+        "num": 10,
+        "question": "El Plan Actuación para la Mejora (PAM) es considerado:",
+        "options": {
+            "A": "Un documento que realiza el equipo directivo en colaboración con la Inspección Educativa.",
+            "B": "Un documento proyectivo en el que se recogen los principios de la inclusión educativa.",
+            "C": "Es considerada la parte pedagógica de la Programación General Anual",
+            "D": "Ninguna de las anteriores"
+        },
+        "correct": "C",
+        "justification": "En el marco normativo de la Comunitat Valenciana, el Plan de Actuación para la Mejora (PAM) constituye la parte pedagógica de la Programación General Anual (PGA) y concreta la planificación de las medidas educativas orientadas a la mejora y la inclusión."
+    },
+    {
+        "id": "PCE-repaso-2-11",
+        "num": 11,
+        "question": "Son órganos colegiados de coordinación docente:",
+        "options": {
+            "A": "El equipo directivo y las personas que ejercen la función de tutoría.",
+            "B": "La comisión de coordinación pedagógica, equipos educativos, departamentos didácticos y de familia profesional y departamento de orientación académica y profesional.",
+            "C": "El equipo docente y las personas que ejercen la función de la tutoría.",
+            "D": "Todos los equipos docentes y la persona que ejerce la dirección del centro."
+        },
+        "correct": "B",
+        "justification": "La comisión de coordinación pedagógica (COCOPE), los equipos educativos, los departamentos didácticos y de familia profesional, y el departamento de orientación conforman los órganos colegiados de coordinación docente en los institutos de secundaria."
+    },
+    {
+        "id": "PCE-repaso-2-12",
+        "num": 12,
+        "question": "Una de las principales competencias del Consejo Escolar es:",
+        "options": {
+            "A": "Elegir a la persona que ostente la Dirección del Centro Educativo",
+            "B": "Representar al centro educativo ante la Administración",
+            "C": "Proponer directrices para la elaboración del proyecto educativo, del proyecto de gestión, de las normas de organización y funcionamiento, de la programación general anual, y de todos los planes y programas del centro",
+            "D": "Seleccionar al profesorado que pertenecerá a las diferentes comisiones del Consejo Escolar"
+        },
+        "correct": "C",
+        "justification": "Según la LOMLOE, el Consejo Escolar aprueba y evalúa los proyectos y normas del centro (como el PEC, la PGA y las normas de organización y funcionamiento), además de participar en su orientación mediante la propuesta de directrices; representar al centro ante la Administración corresponde a la Dirección."
+    },
+    {
+        "id": "PCE-repaso-2-13",
+        "num": 13,
+        "question": "Según la LOMLOE en relación a las funciones del profesorado tutor, señala la respuesta VERDADERA:",
+        "options": {
+            "A": "La elaboración de los informes especializados para alumnado con necesidades educativas especiales",
+            "B": "La evaluación externa e interna del centro educativo.",
+            "C": "La tutoría de los alumnos, la dirección y la orientación de su aprendizaje y el apoyo en su proceso educativo, en colaboración con las familias.",
+            "D": "La elaboración de los informes socio pedagógicos que precisa el alumnado con necesidades específicas de apoyo educativo."
+        },
+        "correct": "C",
+        "justification": "Conforme al artículo 91 de la LOE/LOMLOE (citado en el Tema 3 de los apuntes) y al apartado de tutoría, la función tutorial abarca la dirección y orientación del aprendizaje del alumnado y el apoyo a su proceso educativo en colaboración con las familias."
+    },
+    {
+        "id": "PCE-repaso-2-14",
+        "num": 14,
+        "question": "En relación con las áreas de intervención en el asesoramiento psicopedagógico señala la respuesta CORRECTA",
+        "options": {
+            "A": "Son tres: la orientación para el desarrollo personal, la educación formal y la orientación profesional",
+            "B": "Son cuatro: la orientación laboral, la orientación al alumnado con necesidades de apoyo educativo, la orientación personal y la educación informal",
+            "C": "Son tres: la orientación personal, la profesional y la académica",
+            "D": "Son cuatro: la orientación profesional, la orientación en los procesos de enseñanza-aprendizaje, la atención a la diversidad y la orientación para la prevención y desarrollo."
+        },
+        "correct": "D",
+        "justification": "Tradicionalmente en psicopedagogía se establecen cuatro grandes áreas de intervención en la orientación: la orientación profesional, la orientación en los procesos de enseñanza-aprendizaje, la atención a la diversidad y la orientación para la prevención y el desarrollo."
+    },
+    {
+        "id": "PCE-repaso-2-15",
+        "num": 15,
+        "question": "Con la finalidad de dar respuesta a las nuevas necesidades educativas y a la orientación, se propone un modelo orgánico y funcional basado en tres niveles. Señala la respuesta CORRECTA:",
+        "options": {
+            "A": "La acción tutorial. Equipos docentes. Comisión Coordinación Pedagógica.",
+            "B": "La acción tutorial. Departamento de orientación. Los equipos de sector.",
+            "C": "La acción tutorial. Jefes de Departamentos. Comisión Coordinación Pedagógica.",
+            "D": "La acción tutorial. Equipo directivo. Consejo Escolar."
+        },
+        "correct": "B",
+        "justification": "El modelo clásico de organización de la orientación educativa se estructura en tres niveles de intervención progresiva: primer nivel en el aula (acción tutorial), segundo nivel en el centro (departamento de orientación) y tercer nivel externo o especializado (equipos de sector)."
+    },
+    {
+        "id": "PCE-repaso-2-16",
+        "num": 16,
+        "question": "¿Cuáles son las líneas estratégicas de la orientación educativa y profesional? Señala la respuesta CORRECTA",
+        "options": {
+            "A": "Enseñanza-aprendizaje. Igualdad y convivencia. Transición y acogida. Orientación académica y profesional",
+            "B": "Procesos de enseñanza. Acción Tutorial. Plan Atención a la diversidad.",
+            "C": "Igualdad y convivencia. Transición y acogida. Orientación para el desarrollo personal.",
+            "D": "Enseñanza-aprendizaje. Transición y acogida. Atención a la diversidad. Plan de Igualdad."
+        },
+        "correct": "A",
+        "justification": "Conforme al Decreto 72/2021 de la Comunitat Valenciana (citado en el Tema 3 de los apuntes), las cuatro líneas estratégicas de la orientación educativa y profesional son el apoyo al proceso de enseñanza-aprendizaje, la igualdad y la convivencia, la transición y la acogida, y la orientación académica y profesional."
+    },
+    {
+        "id": "PCE-repaso-2-17",
+        "num": 17,
+        "question": "Qué factores esenciales para la mejora educativa señala Michael Fullan en relación con el aprendizaje profesional colaborativo (Señala la CORRECTA)",
+        "options": {
+            "A": "Aprendizaje individual y personal de cada estudiante con el apoyo del docente.",
+            "B": "Trabajo internivelar de los estudiantes y redes colaborativas externas del profesorado.",
+            "C": "Aprendizaje basado en proyectos y enseñanza individualizada.",
+            "D": "Aprendizaje entre iguales y el trabajo colaborativo de los docentes."
+        },
+        "correct": "D",
+        "justification": "En el glosario del Tema 4 de los apuntes, el aprendizaje profesional colaborativo se define precisamente como el aprendizaje entre iguales, el intercambio de experiencias y estrategias y las comunidades de práctica entre docentes para mejorar el centro y el aprendizaje del alumnado."
+    },
+    {
+        "id": "PCE-repaso-2-18",
+        "num": 18,
+        "question": "El Plan Actuación Personalizado (PAP) es un documento (señala la CORRECTA):",
+        "options": {
+            "A": "Tiene carácter trimestral, se evalúa por los equipos docentes y se emite al finalizar cada curso escolar.",
+            "B": "Que concreta las medidas de nivel IV, tiene carácter anual y forma parte del expediente académico del alumnado",
+            "C": "Concreta las medidas de los niveles III y IV, y está coordinado por la Jefatura de Estudios con la colaboración del Tutor/a.",
+            "D": "Se realiza a partir de la propuesta hecha en el informe sociopsicopedagógico con el objetivo de aplicar medidas de convivencia y prácticas restaurativas."
+        },
+        "correct": "B",
+        "justification": "Según la Orden 20/2019 de la Comunitat Valenciana (sobre respuesta educativa para la inclusión), el Plan de Actuación Personalizado (PAP) tiene carácter anual, forma parte del expediente académico del alumno o alumna y concreta las medidas de respuesta educativa de nivel IV propuestas tras la evaluación sociopsicopedagógica."
+    }
+]
