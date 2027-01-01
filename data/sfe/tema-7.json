@@ -2,157 +2,391 @@
     {
         "id": "SFE-T7-01",
         "num": 1,
-        "question": "¿En qué posición socioeconómica sitúa el análisis sociológico al conjunto del profesorado?",
+        "question": "Marca la afirmación CORRECTA sobre la posición social del profesorado:",
         "options": {
-            "A": "En los estratos intermedios.",
-            "B": "En los estratos sociales más bajos.",
-            "C": "En los estratos superiores tradicionales.",
-            "D": "En una clase social independiente."
+            "A": "El profesorado de Primaria se sitúa en el tramo superior de los estratos intermedios.",
+            "B": "El profesorado de Secundaria se sitúa en el tramo superior de los estratos intermedios.",
+            "C": "El profesorado de Secundaria se sitúa en los estratos altos gracias a su abanico retributivo.",
+            "D": "El profesorado de Primaria se sitúa en los estratos bajos por su rápida incorporación laboral."
         },
-        "correct": "A",
-        "justification": "El profesorado ocupa niveles socioeconómicos intermedios: el profesorado de Primaria en su tramo inferior y el de enseñanza media y superior en el superior."
+        "correct": "B",
+        "justification": "El profesorado ocupa los estratos socioeconómicos intermedios: la enseñanza Primaria se sitúa en su tramo inferior, mientras que la enseñanza media (Secundaria) y superior se ubican en el tramo superior. Además, la profesión se caracteriza por un abanico retributivo estrecho."
     },
     {
         "id": "SFE-T7-02",
         "num": 2,
-        "question": "Si una persona desea ejercer como docente de Secundaria, ¿cuándo cursa su preparación pedagógica inicial?",
+        "question": "Un graduado en Física quiere ejercer como docente en Secundaria. ¿Cómo se organiza su preparación pedagógica inicial?",
         "options": {
-            "A": "Integrada dentro de su grado.",
-            "B": "Después de la titulación de acceso.",
-            "C": "Antes de iniciar los estudios universitarios.",
-            "D": "Simultáneamente al primer año laboral."
+            "A": "Se integra obligatoriamente dentro de los créditos de su grado.",
+            "B": "Se sustituye por un periodo de prácticas tras la oposición.",
+            "C": "Se realiza de forma simultánea durante los dos últimos cursos.",
+            "D": "Se cursa de manera posterior a su titulación de acceso."
         },
-        "correct": "B",
-        "justification": "En Secundaria, la formación pedagógica se cursa después de la titulación de acceso, a diferencia de Primaria, donde se integra en el propio grado."
+        "correct": "D",
+        "justification": "En Educación Secundaria la preparación pedagógica se cursa después de obtener la titulación de acceso. La opción A describe el modelo de Educación Primaria, donde dicha preparación está integrada dentro del propio grado."
     },
     {
         "id": "SFE-T7-03",
         "num": 3,
-        "question": "Un estudiante de Magisterio de Educación Primaria aprende didáctica y pedagogía durante sus estudios universitarios. ¿Qué característica define este modelo de formación inicial?",
+        "question": "Sobre la composición demográfica del profesorado en España, marca la afirmación INCORRECTA:",
         "options": {
-            "A": "Requiere experiencia docente previa.",
-            "B": "Es posterior a la titulación.",
-            "C": "Se realiza solo en centros escolares.",
-            "D": "Se integra en el grado."
+            "A": "Proporcionalmente, hay más profesoras que profesores menores de 40 años en sus grupos.",
+            "B": "El tramo de edad más numeroso en ambos cuerpos es el de 40-49 años.",
+            "C": "Los centros públicos presentan un perfil docente más joven que los centros privados.",
+            "D": "El envejecimiento de la plantilla anticipa un relevo importante en la próxima década."
         },
-        "correct": "D",
-        "justification": "En Educación Primaria, la preparación pedagógica está integrada en el grado universitario, mientras que en Secundaria se realiza tras obtener la titulación de acceso."
+        "correct": "C",
+        "justification": "La afirmación A es falsa porque son los centros privados los que presentan un perfil docente más joven que los públicos. El resto de afirmaciones son verdaderas: el tramo mayoritario es el de 40-49 años, hay proporcionalmente más profesoras menores de 40 y un tercio del profesorado tiene 50 años o más, lo que prevé un relevo relevante."
     },
     {
         "id": "SFE-T7-04",
         "num": 4,
-        "question": "¿Qué dos elementos principales configuran la identidad docente según el análisis del trabajo del profesorado?",
+        "question": "Marca la afirmación CORRECTA sobre la percepción social y las condiciones de la profesión docente:",
         "options": {
-            "A": "El salario y los años de antigüedad.",
-            "B": "La experiencia laboral y el reconocimiento social.",
-            "C": "La titulación y el tipo de centro.",
-            "D": "La edad y el género del profesional."
+            "A": "El fracaso escolar y el paro juvenil son responsabilidad exclusiva del centro educativo.",
+            "B": "La profesión docente se caracteriza por una progresión lenta y un amplio abanico retributivo.",
+            "C": "La escuela comparte con familias y sociedad la responsabilidad ante el abandono temprano.",
+            "D": "La satisfacción laboral y el desgaste docente se evalúan mediante los mismos indicadores."
         },
-        "correct": "B",
-        "justification": "La experiencia laboral y el reconocimiento social son los dos factores clave que configuran la identidad docente en una carrera descrita como poco escalonada."
+        "correct": "C",
+        "justification": "Ante indicadores como el abandono temprano, los resultados PISA y el paro juvenil, se plantea una responsabilidad compartida entre la escuela, las familias y la sociedad. Por el contrario, la incorporación a responsabilidades es rápida, el abanico retributivo es estrecho y la satisfacción y el desgaste se estudian con indicadores distintos."
     },
     {
         "id": "SFE-T7-05",
         "num": 5,
-        "question": "Un profesor lleva quince años impartiendo clase y siente que su trayectoria profesional apenas tiene niveles de ascenso definidos. ¿Con qué rasgo de la carrera docente se corresponde?",
+        "question": "¿Por qué se describe la docencia como una «ocupación relativamente sin carrera»?",
         "options": {
-            "A": "Una alta movilidad socioeconómica ascendente.",
-            "B": "Un abanico retributivo muy amplio.",
-            "C": "Una incorporación lenta a las responsabilidades.",
-            "D": "Una carrera poco escalonada."
+            "A": "Porque tiene entrada inmediata y escasa progresión gradual de responsabilidades.",
+            "B": "Porque impide acceder a puestos directivos o de coordinación pedagógica.",
+            "C": "Porque exige una especialización técnica muy alta desde el inicio.",
+            "D": "Porque carece de estabilidad laboral y de reconocimiento institucional formal."
         },
-        "correct": "D",
-        "justification": "La carrera docente se describe como poco escalonada, con una incorporación rápida a las responsabilidades y un abanico retributivo estrecho."
+        "correct": "A",
+        "justification": "La docencia se caracteriza como una ocupación relativamente sin carrera por su acceso masivo y de facilidad relativa, su desempeño generalista, la entrada inmediata a las responsabilidades y la escasa progresión gradual a lo largo de la vida laboral."
     },
     {
         "id": "SFE-T7-06",
         "num": 6,
-        "question": "Al evaluar la posición y las condiciones de trabajo del profesorado, marca la afirmación INCORRECTA:",
+        "question": "Tras varios años en un instituto sin incentivos ligados al esfuerzo ni opciones de promoción, un docente se limita a repetir cada año lo mínimo exigido. ¿Qué fenómeno ilustra este caso?",
         "options": {
-            "A": "El profesorado de Primaria ocupa el tramo superior intermedio.",
-            "B": "Cuenta con un abanico retributivo estrecho.",
-            "C": "La composición por sexo y edad varía según la enseñanza.",
-            "D": "Presenta una incorporación rápida a las responsabilidades."
+            "A": "La intensificación laboral provocada por la atención a NEE.",
+            "B": "La falta de autonomía impuesta por las demandas familiares.",
+            "C": "El cumplimiento rutinario derivado de una carrera poco escalonada.",
+            "D": "El desgaste físico asociado a la compatibilidad horaria docente."
         },
-        "correct": "A",
-        "justification": "El profesorado de Primaria se sitúa en el tramo inferior de los estratos intermedios, mientras que el de enseñanza media y superior ocupa el tramo superior."
+        "correct": "C",
+        "justification": "Cuando una ocupación ofrece pocos escalones de progreso y recompensas débilmente ligadas al esfuerzo, pueden aparecer el abandono, el conformismo o el cumplimiento rutinario en el desempeño profesional."
     },
     {
         "id": "SFE-T7-07",
         "num": 7,
-        "question": "¿Cómo se analiza el tiempo y el malestar docente en el estudio sociológico del profesorado?",
+        "question": "En relación con la identidad profesional docente y su reconocimiento, marca la afirmación INCORRECTA:",
         "options": {
-            "A": "La carga incluye docencia directa y trabajo fuera del aula.",
-            "B": "La satisfacción y el desgaste usan los mismos indicadores.",
-            "C": "El trabajo docente se limita únicamente al horario lectivo.",
-            "D": "El desgaste solo depende del salario percibido."
+            "A": "Se inicia durante la formación inicial y se reconstruye en el ejercicio.",
+            "B": "Algunos estudios recogen que las familias valoran los estudios y la docencia.",
+            "C": "Existen testimonios docentes sobre pérdida de autoridad y escaso reconocimiento social.",
+            "D": "Permanece estable una vez superada la oposición, sin depender del entorno."
         },
-        "correct": "A",
-        "justification": "La carga de trabajo docente abarca tanto la docencia directa como el trabajo fuera del aula; además, la satisfacción laboral y el desgaste se estudian con indicadores distintos."
+        "correct": "D",
+        "justification": "La identidad profesional no permanece inmutable tras el acceso: se forma desde la preparación inicial y se reconstruye continuamente en el ejercicio, influida por la satisfacción e insatisfacción, la valoración social y los cambios sociales, económicos y culturales."
     },
     {
         "id": "SFE-T7-08",
         "num": 8,
-        "question": "Una docente guía a su grupo para que investigue de forma autónoma y desarrolle habilidades sociales y metodológicas. ¿A qué nuevo rol docente responde esta práctica?",
+        "question": "Una estudiante que siempre se sintió muy a gusto en el colegio y el instituto decide hacerse profesora para seguir vinculada a ese ambiente. ¿Qué atractivo de la docencia refleja?",
         "options": {
-            "A": "Transmisor exclusivo de contenidos disciplinares.",
-            "B": "Evaluador único de la conducta escolar.",
-            "C": "Mediador del aprendizaje e integrador de competencias.",
-            "D": "Gestor administrativo de los recursos del centro."
+            "A": "El altruismo.",
+            "B": "La continuidad institucional.",
+            "C": "El trato con jóvenes.",
+            "D": "Los beneficios materiales."
         },
-        "correct": "C",
-        "justification": "Entre los nuevos roles, el docente actúa como mediador en el aprendizaje, enseña a aprender con autonomía e integra competencias disciplinares, metodológicas, sociales y personales."
+        "correct": "B",
+        "justification": "La continuidad institucional consiste en el deseo de permanecer en el entorno escolar cuando se siente afinidad por él. Se diferencia del altruismo (contribuir a la sociedad) y del trato con jóvenes (atractivo interpersonal)."
     },
     {
         "id": "SFE-T7-09",
         "num": 9,
-        "question": "Marca la afirmación CORRECTA sobre la elección profesional y la motivación del profesorado:",
+        "question": "Un profesional elige la enseñanza porque su calendario le permite compaginar el trabajo con el cuidado familiar y otras actividades. ¿Qué atractivo de la docencia corresponde?",
         "options": {
-            "A": "Responde únicamente a motivos económicos o extrínsecos.",
-            "B": "Excluye los motivos altruistas en las nuevas generaciones.",
-            "C": "Depende exclusivamente del reconocimiento social previo.",
-            "D": "Puede combinar motivos altruistas, intrínsecos y extrínsecos."
+            "A": "La continuidad institucional.",
+            "B": "El atractivo interpersonal.",
+            "C": "Los beneficios materiales.",
+            "D": "La compatibilidad horaria."
         },
         "correct": "D",
-        "justification": "La elección de la docencia es compleja y puede combinar motivos altruistas, intrínsecos y extrínsecos."
+        "justification": "La compatibilidad horaria se refiere a la posibilidad de compaginar la enseñanza con otras actividades, un factor que también se ha analizado históricamente en relación con la división patriarcal del trabajo doméstico."
     },
     {
         "id": "SFE-T7-10",
         "num": 10,
-        "question": "¿Por qué se afirma que el alumnado de Educación Secundaria presenta una doble condición?",
+        "question": "Marca la afirmación CORRECTA sobre el desarrollo profesional y la autonomía del profesorado:",
         "options": {
-            "A": "Porque pertenece a la infancia y a la adultez.",
-            "B": "Porque cursa enseñanzas obligatorias y universitarias.",
-            "C": "Porque es a la vez escolar y adolescente.",
-            "D": "Porque es simultáneamente estudiante y trabajador."
+            "A": "El profesorado antepone las recompensas salariales a la formación permanente y crítica.",
+            "B": "La falta de coordinación entre áreas es el principal obstáculo para formarse.",
+            "C": "El profesorado prioriza la formación permanente y señala la falta de tiempo.",
+            "D": "Los docentes españoles se perciben más autónomos que los de países comparados."
         },
         "correct": "C",
-        "justification": "El estudiante de Secundaria es a la vez escolar y adolescente, y sus problemas estructurales y generacionales requieren respuestas adaptadas al contexto."
+        "justification": "El profesorado prioriza la formación permanente, la actualización de conocimientos y la capacidad crítica por delante de mejoras organizativas y recompensas externas, siendo la falta de tiempo el principal obstáculo. Además, los docentes españoles se perciben menos autónomos que los de otros países comparados."
     },
     {
         "id": "SFE-T7-11",
         "num": 11,
-        "question": "Ante indicadores educativos como el abandono temprano, los resultados PISA o el paro juvenil, ¿qué planteamiento se defiende respecto a la responsabilidad?",
+        "question": "Una profesora recién incorporada se siente desconectada de su labor por los continuos cambios legislativos, la burocracia y una formación poco ajustada al aula. ¿A qué grupo afecta más este distanciamiento?",
         "options": {
-            "A": "Recae exclusivamente en el profesorado.",
-            "B": "Corresponde únicamente a las familias del alumnado.",
-            "C": "Es compartida entre escuela, familias y sociedad.",
-            "D": "Depende solo de la gestión económica estatal."
+            "A": "Al profesorado próximo a jubilarse.",
+            "B": "Al profesorado con menor antigüedad.",
+            "C": "Al profesorado de centros privados.",
+            "D": "Al profesorado con cargos directivos."
         },
-        "correct": "C",
-        "justification": "Se plantea una responsabilidad compartida entre la escuela, las familias y la sociedad para afrontar indicadores como el abandono temprano, PISA y el paro juvenil."
+        "correct": "B",
+        "justification": "El distanciamiento profesional, vinculado a los cambios legislativos continuos, la formación poco ajustada al aula, la carrera poco definida, la burocracia, la rendición de cuentas y las exigencias de atención a la diversidad, es más marcado entre el profesorado con menor antigüedad."
     },
     {
         "id": "SFE-T7-12",
         "num": 12,
-        "question": "En el análisis del profesorado y el alumnado, marca la afirmación INCORRECTA:",
+        "question": "¿Cómo caracteriza la Organización Mundial de la Salud el síndrome de desgaste ocupacional o burnout?",
         "options": {
-            "A": "La satisfacción laboral y el desgaste usan indicadores distintos.",
-            "B": "La carrera docente presenta un abanico retributivo muy amplio.",
-            "C": "El docente actual enseña a aprender con autonomía.",
-            "D": "Los cambios generacionales influyen en la vida escolar."
+            "A": "Como resultado del estrés crónico laboral que se gestiona sin éxito.",
+            "B": "Como la pérdida temporal de vocación propia del primer año docente.",
+            "C": "Como un trastorno afectivo causado por conflictos familiares externos al centro.",
+            "D": "Como la sobrecarga administrativa derivada de la rendición de cuentas institucional."
+        },
+        "correct": "A",
+        "justification": "La OMS caracteriza el desgaste ocupacional o burnout como el resultado del estrés crónico en el lugar de trabajo que no ha sido gestionado con éxito, afectando con especial vulnerabilidad a profesiones asistenciales y de servicio público como la docencia."
+    },
+    {
+        "id": "SFE-T7-13",
+        "num": 13,
+        "question": "Un profesor que antes se implicaba mucho empieza a tratar a su alumnado con frialdad, cinismo y distancia impersonal. ¿Qué dimensión del burnout manifiesta?",
+        "options": {
+            "A": "Agotamiento emocional.",
+            "B": "Baja realización personal.",
+            "C": "Despersonalización.",
+            "D": "Intensificación laboral."
+        },
+        "correct": "C",
+        "justification": "La despersonalización consiste en adoptar una actitud distante o impersonal hacia las personas que reciben la atención. Se distingue del agotamiento emocional (sentir consumidos los recursos emocionales) y de la baja realización personal (percibir poca eficacia)."
+    },
+    {
+        "id": "SFE-T7-14",
+        "num": 14,
+        "question": "Una docente siente de forma persistente que su trabajo en el aula no sirve para nada y que resulta poco eficaz con sus estudiantes. ¿Qué dimensión del burnout refleja?",
+        "options": {
+            "A": "Agotamiento emocional.",
+            "B": "Baja realización personal.",
+            "C": "Despersonalización.",
+            "D": "Desarraigo institucional."
         },
         "correct": "B",
-        "justification": "La carrera docente se caracteriza precisamente por un abanico retributivo estrecho, además de ser poco escalonada y con rápida incorporación a las responsabilidades."
+        "justification": "La baja realización personal es la dimensión del burnout caracterizada por percibir que se consigue poco o que se es poco eficaz en el trabajo. No debe confundirse con la despersonalización ni con el agotamiento emocional."
+    },
+    {
+        "id": "SFE-T7-15",
+        "num": 15,
+        "question": "Sobre el síndrome de burnout y las fuentes de estrés en la docencia, marca la afirmación INCORRECTA:",
+        "options": {
+            "A": "El agotamiento emocional consiste en adoptar una actitud distante hacia el alumnado.",
+            "B": "Las profesiones asistenciales y de servicio público presentan especial vulnerabilidad al desgaste.",
+            "C": "Las demandas familiares y mantener la disciplina constituyen fuentes habituales de estrés.",
+            "D": "Adaptar clases a NEE y atender el bienestar socioemocional generan estrés docente."
+        },
+        "correct": "A",
+        "justification": "La opción A es incorrecta porque intercambia dos dimensiones: adoptar una actitud distante o impersonal corresponde a la despersonalización, mientras que el agotamiento emocional significa sentir que se han consumido los recursos emocionales para afrontar el trabajo."
+    },
+    {
+        "id": "SFE-T7-16",
+        "num": 16,
+        "question": "En lugar de limitarse a exponer contenidos y poner exámenes, una profesora diseña proyectos interdisciplinares críticos para fomentar la autonomía de sus estudiantes. ¿Qué cambio de enfoque aplica?",
+        "options": {
+            "A": "De la tutoría individual a la gestión administrativa del centro.",
+            "B": "De la formación permanente a la especialización disciplinar estricta.",
+            "C": "De la educación obligatoria a la continuidad institucional escolar.",
+            "D": "De explicar y examinar a enseñar a aprender a aprender."
+        },
+        "correct": "D",
+        "justification": "Dado que la escuela comparte el acceso al saber con otras fuentes, se pasa del esquema tradicional de explicar y examinar a enseñar a aprender a aprender, promoviendo la autonomía y el desarrollo cognitivo y personal mediante actividades críticas e interdisciplinares."
+    },
+    {
+        "id": "SFE-T7-17",
+        "num": 17,
+        "question": "¿Qué caracteriza al docente entendido como mediador del aprendizaje?",
+        "options": {
+            "A": "Fija metas, regula el proceso, atiende diferencias y estimula novedades.",
+            "B": "Transmite contenidos cerrados y delega la evaluación en herramientas externas.",
+            "C": "Evita intervenir en el aula para garantizar una autonomía absoluta.",
+            "D": "Se centra exclusivamente en los contenidos científicos y la normativa."
+        },
+        "correct": "A",
+        "justification": "Como mediador del aprendizaje, el docente domina los contenidos, fija metas, regula y evalúa el proceso, estimula la búsqueda de novedades, enseña qué hacer, cómo, cuándo y dónde, atiende las diferencias individuales y fomenta actitudes positivas."
+    },
+    {
+        "id": "SFE-T7-18",
+        "num": 18,
+        "question": "En el modelo de los cuatro ámbitos del perfil profesional, ¿en qué consiste la competencia docente?",
+        "options": {
+            "A": "En dominar los contenidos científicos por encima del resto de ámbitos.",
+            "B": "En aplicar cada ámbito por separado según la asignatura impartida.",
+            "C": "En acumular años de experiencia hasta superar la etapa inicial.",
+            "D": "En movilizar y coordinar los cuatro ámbitos ante situaciones nuevas."
+        },
+        "correct": "D",
+        "justification": "La competencia docente no consiste en dominar un ámbito aislado ni en aplicarlos por separado, sino en movilizar y coordinar los cuatro ámbitos (saber, saber hacer, saber estar y saber ser) a la vez cuando surge una situación nueva."
+    },
+    {
+        "id": "SFE-T7-19",
+        "num": 19,
+        "question": "Un profesor actualiza sus conocimientos científicos, integra las TIC y aplica estrategias innovadoras para organizar el aprendizaje de su materia. ¿Qué ámbito de competencia docente pone en juego?",
+        "options": {
+            "A": "Saber hacer (competencia metodológica).",
+            "B": "Saber ser (competencia personal).",
+            "C": "Saber estar (competencia social).",
+            "D": "Saber (competencia disciplinar)."
+        },
+        "correct": "D",
+        "justification": "El ámbito del «saber» (competencia disciplinar) implica dominar los contenidos científicos actualizados y su metodología de investigación, organizar el aprendizaje, dominar las TIC, poseer competencia lingüística y conocer estrategias innovadoras."
+    },
+    {
+        "id": "SFE-T7-20",
+        "num": 20,
+        "question": "Una tutora gestiona la convivencia en el aula, interpreta la diversidad de su grupo, resuelve un conflicto entre alumnos y elabora materiales didácticos propios. ¿Qué ámbito de competencia ejerce?",
+        "options": {
+            "A": "Saber (competencia disciplinar).",
+            "B": "Saber ser (competencia personal).",
+            "C": "Saber hacer (competencia metodológica).",
+            "D": "Saber estar (competencia social)."
+        },
+        "correct": "C",
+        "justification": "El ámbito del «saber hacer» (competencia metodológica) comprende gestionar el aula, interpretar su diversidad, ejercer la tutoría, resolver conflictos y elaborar materiales didácticos. La opción D corresponde a la normativa y la colaboración profesional."
+    },
+    {
+        "id": "SFE-T7-21",
+        "num": 21,
+        "question": "Un docente promueve la participación y la actitud crítica en el instituto, aplica la normativa vigente y colabora activamente con otros profesionales. ¿Qué ámbito de competencia docente desarrolla?",
+        "options": {
+            "A": "Saber ser (competencia personal).",
+            "B": "Saber (competencia disciplinar).",
+            "C": "Saber hacer (competencia metodológica).",
+            "D": "Saber estar (competencia social)."
+        },
+        "correct": "D",
+        "justification": "El ámbito del «saber estar» (competencia social) abarca promover la participación y la actitud crítica, respetar y aplicar la normativa y colaborar con otros profesionales. Se diferencia del «saber ser», centrado en el autoconocimiento y la identidad."
+    },
+    {
+        "id": "SFE-T7-22",
+        "num": 22,
+        "question": "Una profesora reflexiona sobre sí misma para tomar decisiones coherentes, construye su identidad profesional y comparte valores con su alumnado. ¿A qué ámbito de competencia docente corresponde?",
+        "options": {
+            "A": "Saber estar (competencia social).",
+            "B": "Saber ser (competencia personal).",
+            "C": "Saber hacer (competencia metodológica).",
+            "D": "Saber (competencia disciplinar)."
+        },
+        "correct": "B",
+        "justification": "El ámbito del «saber ser» (competencia personal) consiste en conocerse, tomar decisiones, construir la identidad profesional y compartir y construir valores con el alumnado."
+    },
+    {
+        "id": "SFE-T7-23",
+        "num": 23,
+        "question": "Respecto a las funciones actuales del profesorado, marca la afirmación INCORRECTA:",
+        "options": {
+            "A": "Incluyen diagnosticar necesidades, motivar y centrar la docencia en el estudiante.",
+            "B": "Se amplían con la didáctica de las TIC y la diversidad cultural.",
+            "C": "Excluyen la investigación en el aula y la colaboración en la gestión.",
+            "D": "Abarcan preparar materiales, ofrecer tutoría y dar ejemplo en valores educativos."
+        },
+        "correct": "C",
+        "justification": "La afirmación B es falsa porque entre las ocho funciones docentes se incluyen explícitamente investigar en el aula con el alumnado y colaborar en la gestión del centro, junto con la atención a la diversidad, la tutoría y la preparación de clases y materiales."
+    },
+    {
+        "id": "SFE-T7-24",
+        "num": 24,
+        "question": "¿Qué caracterizó la evolución juvenil durante el primer tercio del siglo XX, tras la Primera Guerra Mundial?",
+        "options": {
+            "A": "El impulso de asociaciones juveniles con fines sociales, políticos o culturales.",
+            "B": "La expansión de la cultura del teenager impulsada por el cine.",
+            "C": "El auge de contraculturas como el movimiento hippy y el punk.",
+            "D": "La irrupción de redes sociales digitales y la movilidad educativa global."
+        },
+        "correct": "A",
+        "justification": "Tras la Primera Guerra Mundial, el impacto del conflicto sobre la juventud favoreció asociaciones con fines sociales, políticos, culturales o religiosos en distintos países, como los Boy Scouts, Hitlerjugend, Boy's Brigade, Opera Nazionale Balilla o Komsomol."
+    },
+    {
+        "id": "SFE-T7-25",
+        "num": 25,
+        "question": "Nace en Estados Unidos tras la posguerra, se difunde por el cine y los medios de masas y se asocia con consumo, música, vaqueros y desafío a los adultos. ¿Qué fenómeno es?",
+        "options": {
+            "A": "La cultura juvenil del teenager.",
+            "B": "La contracultura del movimiento punk.",
+            "C": "La cultura digital de los noventa.",
+            "D": "El asociacionismo juvenil de entreguerras."
+        },
+        "correct": "A",
+        "justification": "Desde los años cincuenta surge en Estados Unidos la cultura del teenager, difundida por el cine y los medios de masas y vinculada al consumo, la vida urbana, el ocio, la música y el baile, los vaqueros, el desafío a los adultos y espacios como la high school y las fraternidades."
+    },
+    {
+        "id": "SFE-T7-26",
+        "num": 26,
+        "question": "Marca la afirmación CORRECTA sobre las contraculturas juveniles surgidas en la generación del baby boom:",
+        "options": {
+            "A": "El movimiento hippy se caracteriza por el nihilismo, el pesimismo y la estética transgresora.",
+            "B": "El movimiento punk combina inconformismo, estética transgresora, nihilismo y pesimismo ante el futuro.",
+            "C": "El movimiento punk reivindica el pacifismo, la libertad sexual y el uso de psicodélicos.",
+            "D": "Los movimientos hippy y punk surgen en los años noventa junto con internet."
+        },
+        "correct": "B",
+        "justification": "El movimiento punk se caracteriza por el inconformismo, una estética transgresora, la cercanía al anarquismo, el nihilismo y el pesimismo (no future). Las opciones A y C intercambian estos rasgos con los del movimiento hippy (pacifismo, libertad sexual, diversidad y drogas psicodélicas)."
+    },
+    {
+        "id": "SFE-T7-27",
+        "num": 27,
+        "question": "Sobre las generaciones juveniles surgidas desde los años noventa (X, Y, Z y Alpha), marca la afirmación INCORRECTA:",
+        "options": {
+            "A": "Se vinculan con internet, globalización, redes sociales y movilidad educativa.",
+            "B": "Muestran compromiso con la igualdad de género, el clima y la ecología.",
+            "C": "Disfrutan de plena estabilidad laboral y fácil emancipación económica.",
+            "D": "Se ven afectadas por la precariedad y las restricciones de la COVID-19."
+        },
+        "correct": "C",
+        "justification": "La opción C es incorrecta porque sobre estas generaciones inciden crisis económicas, precariedad e incertidumbre laboral y dificultades para emanciparse, además de las restricciones asociadas a la COVID-19."
+    },
+    {
+        "id": "SFE-T7-28",
+        "num": 28,
+        "question": "Ante el abandono escolar en un instituto, el claustro evita aplicar recetas genéricas y diseña medidas ajustadas a las condiciones concretas del centro y su alumnado, apoyadas en formación docente. ¿Qué concepto ilustra?",
+        "options": {
+            "A": "Respuesta situada.",
+            "B": "Continuidad institucional.",
+            "C": "Competencia disciplinar.",
+            "D": "Despersonalización educativa."
+        },
+        "correct": "A",
+        "justification": "La respuesta situada consiste en ajustar la intervención educativa a las condiciones concretas del alumnado y del centro, reconociendo las causas sociales, estructurales y generacionales de los problemas escolares y apoyándose en la formación docente."
+    },
+    {
+        "id": "SFE-T7-29",
+        "num": 29,
+        "question": "En un instituto aumentan las dificultades escolares ligadas a la pobreza familiar, situaciones de violencia en el hogar y la llegada de alumnado migrante con diversidad cultural. ¿A qué nivel corresponden estos problemas?",
+        "options": {
+            "A": "Nivel metodológico.",
+            "B": "Nivel estructural.",
+            "C": "Nivel ocupacional.",
+            "D": "Nivel generacional."
+        },
+        "correct": "B",
+        "justification": "En la clasificación de los problemas del alumnado en Secundaria, el nivel estructural abarca la pobreza y exclusión social, el contexto familiar (violencia, problemas parentales o situaciones de desestructuración) y los movimientos migratorios con su diversidad cultural y religiosa."
+    },
+    {
+        "id": "SFE-T7-30",
+        "num": 30,
+        "question": "Marca la afirmación CORRECTA sobre la clasificación de los problemas del alumnado en Educación Secundaria:",
+        "options": {
+            "A": "La pobreza, la exclusión social y las migraciones pertenecen al nivel generacional.",
+            "B": "El ciberacoso, el vamping, las NEAE y la anorexia pertenecen al nivel generacional.",
+            "C": "Las adicciones al juego y la nomofobia pertenecen al nivel socioeconómico estructural.",
+            "D": "La violencia sexual y de género se clasifica exclusivamente en el nivel estructural."
+        },
+        "correct": "B",
+        "justification": "El nivel generacional incluye la convivencia y conflictividad (acoso y ciberacoso), las adicciones tempranas (como el juego), los riesgos de medios y tecnologías (ciberadicción, sexting, vamping y nomofobia), los trastornos alimentarios (anorexia y bulimia), las NEAE y la violencia sexual y de género. La pobreza, el contexto familiar y las migraciones pertenecen al nivel estructural."
     }
 ]
